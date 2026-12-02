@@ -27,3 +27,6 @@ if(!analytics.equals(fs.readFileSync('app/lib/analytics.ts')))throw Error('Unexp
 
 // Apply the verified interior content after all earlier source overlays.
 cp.execFileSync(process.execPath, ['zenith-interior-release-2026-12-02.cjs'], {stdio:'inherit'});
+
+// Apply the approved editorial interface after content overlays.
+cp.execFileSync(process.execPath, ['zenith-editorial-release-2026-12-02.cjs'], {stdio:'inherit'});
