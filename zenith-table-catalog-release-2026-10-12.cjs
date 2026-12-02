@@ -24,3 +24,6 @@ if(!analytics.equals(fs.readFileSync('app/lib/analytics.ts')))throw Error('Unexp
   }
   if (!analytics.equals(fs.readFileSync('app/lib/analytics.ts'))) throw Error('Unexpected analytics change');
 }
+
+// Apply the verified interior content after all earlier source overlays.
+cp.execFileSync(process.execPath, ['zenith-interior-release-2026-12-02.cjs'], {stdio:'inherit'});
