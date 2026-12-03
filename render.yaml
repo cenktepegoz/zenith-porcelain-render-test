@@ -4,41 +4,17 @@ services:
     runtime: node
     region: frankfurt
     plan: starter
-    buildCommand: >-
-      curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/seo-aio-final-2026-08-24/zenith-porcelain-source-seo-aio-final-2026-08-24.tar.gz -o /tmp/zenith-source.tar.gz
-      && tar -xzf /tmp/zenith-source.tar.gz
-      && curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/horeca-project-2026-08-25/zenith-horeca-web-overlay-2026-08-25.tar.gz -o /tmp/zenith-horeca-overlay.tar.gz
-      && tar -xzf /tmp/zenith-horeca-overlay.tar.gz
-      && curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/glass-vs-wood-guide-2026-08-26/zenith-glass-vs-wood-web-overlay-2026-08-26-v2.tar.gz -o /tmp/zenith-glass-vs-wood-overlay.tar.gz
-      && tar -xzf /tmp/zenith-glass-vs-wood-overlay.tar.gz
-      && curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/mobile-dock-knowledge-2026-08-26/zenith-mobile-dock-knowledge-2026-08-26.tar.gz -o /tmp/zenith-mobile-dock-overlay.tar.gz
-      && tar -xzf /tmp/zenith-mobile-dock-overlay.tar.gz
-      && curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/shower-lamination-guide-2026-08-27/zenith-shower-lamination-knowledge-2026-08-27.tar.gz -o /tmp/zenith-shower-lamination-overlay.tar.gz
-      && tar -xzf /tmp/zenith-shower-lamination-overlay.tar.gz
-      && curl -fsSL https://github.com/cenktepegoz/zenith-porcelain-render-test/releases/download/marmox-porselen-video-2026-08-31/zenith-marmox-porselen-lavabo-video-2026-08-31.tar.gz -o /tmp/zenith-marmox-overlay.tar.gz
-      && tar -xzf /tmp/zenith-marmox-overlay.tar.gz
-      && tar -xzf zenith-furniture-page-2026-09-04.tar.gz
-      && tar -xzf zenith-seo-nap-content-2026-09-07.tar.gz
-      && echo '25eb1f459190acdb9e43a42f0fb19a8b5e483b1d7ce011905481ffcdebe5d868  zenith-google-analytics-reviewed-2026-09-07.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-google-analytics-reviewed-2026-09-07.tar.gz
-      && echo 'bc5a140e3702d339f6ec8572f17a5f5ebdf8b56aa9edcd2b8d9ba3396a3b8a4f  zenith-ad-url-redirect-2026-09-09.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-ad-url-redirect-2026-09-09.tar.gz
-      && echo 'ebfda55d09b611419c3ec9ae6fa126ddea5c99d92f30397b7f1882dff6b3d779  zenith-index-url-repair-2026-09-09.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-index-url-repair-2026-09-09.tar.gz
-      && echo '7e0334fcbe2f141a99159baa5790daca40fd1edf05666f5d1093385317001b29  zenith-countertop-comparison-2026-09-14.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-countertop-comparison-2026-09-14.tar.gz
-      && echo '9ce18db89f734631bcb2e70f5678eb8372e386e84b44de00b9bb914e646b6ca1  zenith-showroom-retail-guide-2026-09-15.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-showroom-retail-guide-2026-09-15.tar.gz
-      && echo '9d9ab682769786d5956bb75a921f0eb553ab266f9b34dec0f9ee00212ac479ac  zenith-hotel-restoration-2026-09-16.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-hotel-restoration-2026-09-16.tar.gz
-      && echo '365a9698285f74cd89d00cc5f539c240c52f15a288b1cb522c04f9f4992e113b  zenith-local-regions-2026-09-21.tar.gz' | sha256sum -c -
-      && tar -xzf zenith-local-regions-2026-09-21.tar.gz
-      && corepack pnpm install --frozen-lockfile
-      && corepack pnpm build
-    startCommand: corepack pnpm start
+    buildCommand: bash render-build-renewal-2026-12-03.sh
+    startCommand: cd web && npm start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
+      - key: NODE_VERSION
+        value: 24.22.3
       - key: APP_VERSION
-        value: local-regions-2026-09-21
+        value: renewal-light-2026-12-03
+      - key: NEXT_PUBLIC_GA4_ID
+        value: G-2GRQYNBCQQ
+      - key: NEXT_PUBLIC_WHATSAPP_NUMBER
+        value: "908502425900"
