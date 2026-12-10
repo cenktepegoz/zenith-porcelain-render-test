@@ -67,5 +67,5 @@ test('Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değişt
   for(const [index,group] of surface.evidence.technicalGroups!.entries()){await expect(table.locator("tbody tr").nth(index).getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
  }
  await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
- await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');
+ await expect(page.locator('.rn-product-summary')).toContainText('Laminam 3 / Laminam 3+ / Laminam 5 / Laminam 5+ / Laminam 12+ / Laminam 20+');
  });

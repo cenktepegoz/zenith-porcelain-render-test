@@ -33,7 +33,7 @@ export function surfaceFinishLabel(s:Surface,en=false){
 export function surfaceProductSchema(s:Surface,en=false){
  const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
  const properties=[];
- if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
+ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:hasThicknessDesignation(s)?(en?'Manufacturer thickness designation':'Üretici kalınlık seri tanımı'):(en?'Thickness options':'Kalınlık seçenekleri'),value:surfaceThicknessLabel(s),...(!hasThicknessDesignation(s)?{unitText:'mm'}:{})});
  if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
  if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
  const product={'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
@@ -41,10 +41,16 @@ export function surfaceProductSchema(s:Surface,en=false){
  return product;
 }
 
+export function hasThicknessDesignation(s:Surface){
+ return s.brandId==='laminam'&&!!s.evidence.thicknessLabels?.length;
+}
 export function surfaceThicknessLabel(s:Surface){
- return (s.evidence.thicknessLabels||s.thicknesses.map(String)).join(' / ');
+ const labels=s.evidence.thicknessLabels||s.thicknesses.map(String);
+ return labels.map(label=>hasThicknessDesignation(s)?`Laminam ${label}`:label).join(' / ');
+}
+export function surfaceThicknessDisplay(s:Surface){
+ return surfaceThicknessLabel(s)+(hasThicknessDesignation(s)?'':' mm');
 }
 export function thicknessFacetLabel(value:string){
- const variants=[...new Set(surfaces.flatMap(s=>s.evidence.thicknessLabels||s.thicknesses.map(String)).filter(v=>Number.parseFloat(v)===Number(value)))];
- return variants.sort((a,b)=>a.length-b.length||a.localeCompare(b)).join(' / ')+' mm';
+ return value.startsWith('laminam-')?`Laminam ${value.slice(8)}`:`${value} mm`;
 }
