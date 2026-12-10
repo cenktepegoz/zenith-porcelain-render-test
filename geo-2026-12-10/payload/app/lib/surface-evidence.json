@@ -15,100 +15,350 @@
     "finishLabel": "Matte"
   },
   "dekton-rem": {
-    "source": "https://www.cosentino.com/colors/dekton/rem/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/rem/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3280x1480",
+      "3000x1000",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
   },
   "dekton-nara": {
-    "source": "https://www.cosentino.com/colors/dekton/nara/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/nara/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3000x1000",
+      "3260x1460"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
   },
   "dekton-ava": {
-    "source": "https://www.cosentino.com/colors/dekton/ava/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/ava/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
   },
   "dekton-trevi": {
-    "source": "https://www.cosentino.com/colors/dekton/trevi/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/trevi/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3280x1480",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
   },
   "dekton-sabbia": {
-    "source": "https://www.cosentino.com/colors/dekton/sabbia/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/sabbia/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
   },
   "dekton-neural": {
-    "source": "https://www.cosentino.com/colors/dekton/neural/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/neural/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470",
+      "3260x1460"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
   },
   "dekton-awake": {
-    "source": "https://www.cosentino.com/colors/dekton/awake/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/awake/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
   },
   "dekton-somnia": {
-    "source": "https://www.cosentino.com/colors/dekton/somnia/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/somnia/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3320x1660"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
   },
   "dekton-trance": {
-    "source": "https://www.cosentino.com/colors/dekton/trance/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/trance/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
   },
   "dekton-lucid": {
-    "source": "https://www.cosentino.com/colors/dekton/lucid/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/lucid/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
   },
   "dekton-morpheus": {
-    "source": "https://www.cosentino.com/colors/dekton/morpheus/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/morpheus/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
   },
   "dekton-bromo": {
-    "source": "https://www.cosentino.com/pt-pt/cores/dekton/bromo/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/bromo/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3220x1450",
+      "3210x1440"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
   },
   "dekton-aeris": {
-    "source": "https://www.cosentino.com/colors/dekton/aeris/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/aeris/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
   },
   "dekton-laos": {
-    "source": "https://www.cosentino.com/colors/dekton/laos/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/laos/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3210x1440",
+      "3220x1450"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
   },
   "dekton-kreta": {
-    "source": "https://www.cosentino.com/colors/dekton/kreta/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/kreta/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3320x1660",
+      "3210x1440",
+      "3220x1450"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
   },
   "dekton-helena": {
-    "source": "https://www.cosentino.com/colors/dekton/helena/",
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/helena/",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
   },
   "anatolia-ariel-bianco": {
     "source": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
@@ -291,10 +541,21 @@
     "finishLabel": "Parlak / Honlu"
   },
   "anatolia-gemma-bronze": {
-    "source": "https://www.anatolia.com/tr/collections/majesto/gemma-bronze",
+    "source": "https://www.anatolia.com/collections/marble-inspiration/gemma-bronze",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6
+    ],
+    "finishLabel": "Polished / Honed"
   },
   "anatolia-taj-mahal": {
     "source": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
@@ -770,7 +1031,54 @@
     "source": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Matte Silk",
+    "thicknesses": [
+      6,
+      12
+    ],
+    "technicalDocument": {
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
+      "title": "FLORIM stone · Catalogue 05/2026",
+      "sha256": "b5662b5730fdf9ead0ac7bf17a68b31c6aeffdfade3c8bfe548e9bf3fa32a3d4"
+    },
+    "technicalGroups": [
+      {
+        "page": 109,
+        "finishes": [
+          "Matte Silk"
+        ],
+        "sizeDescription": "Nominal 1600 × 3200 mm; manufacturing size 1597 × 3197 mm. Rectified; no mesh backing.",
+        "sizes": [
+          "1597x3197"
+        ],
+        "thicknessLabels": [
+          "6"
+        ],
+        "sizeDescriptionTr": "Nominal 1600 × 3200 mm; üretim ölçüsü 1597 × 3197 mm. Rektifiyeli; file arkalık yoktur."
+      },
+      {
+        "page": 109,
+        "finishes": [
+          "Matte Silk"
+        ],
+        "sizeDescription": "Nominal 1600 × 3200 mm. STU: with mesh backing. Exact manufacturing size is not specified in this product table.",
+        "sizes": [
+          "1600x3200"
+        ],
+        "thicknessLabels": [
+          "12"
+        ],
+        "sizeDescriptionTr": "Nominal 1600 × 3200 mm. STU: file arkalıklı. Kesin üretim ölçüsü bu ürün tablosunda belirtilmemiştir."
+      }
+    ]
   },
   "florim-marfil": {
     "source": "https://www.florim.com/en/products/all-collections/marble/marfil",
@@ -808,124 +1116,823 @@
     "finishLabel": "Matte Leather / Matte Silk"
   },
   "t-one-alaska-white": {
-    "source": "https://www.kale.com.tr/alaska-white-parlak-kalesinterflex-porselen-plaka-160x320-310101109146",
+    "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak",
+    "variants": [
+      {
+        "sku": "310101109149",
+        "brand": "T-One",
+        "name": "Alaska White Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149"
+      },
+      {
+        "sku": "310101109146",
+        "brand": "Kalesinterflex",
+        "name": "Alaska White Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109146"
+      }
+    ]
   },
   "t-one-arabescato-oro": {
-    "source": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868",
+    "source": "https://www.kale.com.tr/urunler",
     "checkedAt": "2026-12-10",
     "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868"
   },
   "t-one-arche": {
-    "source": "https://www.kale.com.tr/arche-mat-beyaz-kalesinterflex-porselen-plaka-100x300-310101108493",
+    "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3600",
+      "1000x3000"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101114000",
+        "brand": "Kalesinterflex",
+        "name": "KSF Arche Beyaz Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000"
+      },
+      {
+        "sku": "310101108494",
+        "brand": "Kalesinterflex",
+        "name": "KSF Arche Beyaz Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101108494"
+      }
+    ]
   },
   "t-one-jasmine": {
-    "source": "https://www.kale.com.tr/jasmine-mat-kalesinterflex-porselen-plaka-160x320-310101109575",
+    "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110582",
+        "brand": "Kalebodur",
+        "name": "Jasmine Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582"
+      }
+    ]
   },
   "t-one-moondust": {
-    "source": "https://www.kale.com.tr/moondust-mat-kalesinterflex-porselen-plaka-160x320-310101109365",
+    "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110584",
+        "brand": "Kalebodur",
+        "name": "Moondust Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584"
+      }
+    ]
   },
   "t-one-blue-blossoms": {
-    "source": "https://www.kale.com.tr/blue-blossoms-mat-kalesinterflex-porselen-plaka-160x320-310101109355",
+    "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110581",
+        "brand": "Kalebodur",
+        "name": "Blue Blossoms Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581"
+      }
+    ]
   },
   "t-one-artwall-lace": {
-    "source": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241",
+    "source": "https://www.kale.com.tr/urunler",
     "checkedAt": "2026-12-10",
     "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241"
   },
   "t-one-black-swan": {
-    "source": "https://www.kale.com.tr/black-swan-mat-kalesinterflex-porselen-plaka-160x320-310101111592",
+    "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111437",
+        "brand": "T-One",
+        "name": "Black Swan Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437"
+      },
+      {
+        "sku": "310101111592",
+        "brand": "Kalesinterflex",
+        "name": "Black Swan Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111592"
+      }
+    ]
   },
   "t-one-borgogna-stone-natural": {
-    "source": "https://www.kale.com.tr/borgogna-stone-natural-mat-porselen-plaka-160x320-310101111453",
+    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1600x3200",
+      "1620x3230",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111671",
+        "brand": "Kalebodur",
+        "name": "KSF Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671"
+      },
+      {
+        "sku": "310101111453",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111453"
+      },
+      {
+        "sku": "310101111676",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111676"
+      },
+      {
+        "sku": "310101111882",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111882"
+      }
+    ]
   },
   "t-one-borgogna-stone-bone": {
-    "source": "https://www.kale.com.tr/borgogna-stone-mat-kemik-porselen-plaka-162x323-310101114094",
+    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3230",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101113329",
+        "brand": "Kalebodur",
+        "name": "KSF Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329"
+      },
+      {
+        "sku": "310101113274",
+        "brand": "T-One",
+        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101113274"
+      },
+      {
+        "sku": "310101112518",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101112518"
+      }
+    ]
   },
   "t-one-bronze-line": {
-    "source": "https://www.kale.com.tr/bronze-line-parlak-kalesinterflex-porselen-plaka-162x323-310101108992",
+    "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak / Mat",
+    "variants": [
+      {
+        "sku": "310101108992",
+        "brand": "T-One",
+        "name": "Bronze Line Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992"
+      },
+      {
+        "sku": "310101109261",
+        "brand": "T-One",
+        "name": "Bronze Line Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101109261"
+      },
+      {
+        "sku": "310101108987",
+        "brand": "Kalesinterflex",
+        "name": "Bronze Line Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108987"
+      },
+      {
+        "sku": "310101108990",
+        "brand": "T-One",
+        "name": "Bronze Line Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101108990"
+      }
+    ]
   },
   "t-one-c-stone-anthracite": {
-    "source": "https://www.kale.com.tr/c-stone-mat-antrasit-porselen-plaka-60x360-310101105312",
+    "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "unavailable",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1200x3600"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101102456",
+        "brand": "Kalesinterflex",
+        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456"
+      },
+      {
+        "sku": "310101105173",
+        "brand": "Kalesinterflex",
+        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101105173"
+      }
+    ]
   },
   "t-one-calacatta-caldia": {
-    "source": "https://www.kale.com.tr/calacatta-caldia-mat-kalesinterflex-porselen-plaka-160x320-310101108715",
+    "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      12.0
+    ],
+    "finishLabel": "Mat / Parlak",
+    "variants": [
+      {
+        "sku": "310101108727",
+        "brand": "T-One",
+        "name": "Calacatta Caldia Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727"
+      },
+      {
+        "sku": "310101108729",
+        "brand": "T-One",
+        "name": "Calacatta Caldia Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-parlak-porselen-plaka-310101108729"
+      }
+    ]
   },
   "t-one-calacatta-capraia": {
-    "source": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829",
+    "source": "https://www.kale.com.tr/urunler",
     "checkedAt": "2026-12-10",
     "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829"
   },
   "t-one-calacatta-extra-vein": {
-    "source": "https://www.kale.com.tr/calacatta-extra-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110575",
+    "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110575",
+        "brand": "T-One",
+        "name": "Calacatta Extra Vein Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575"
+      }
+    ]
   },
   "t-one-calacatta-gold": {
-    "source": "https://www.kale.com.tr/calacatta-gold-mat-kalesinterflex-porselen-plaka-160x320-310101109056",
+    "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1200x2800",
+      "1600x3200",
+      "1620x3230"
+    ],
+    "thicknesses": [
+      5.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat / Parlak",
+    "variants": [
+      {
+        "sku": "310101105971",
+        "brand": "Kalesinterflex",
+        "name": "KSF Marbles Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971"
+      },
+      {
+        "sku": "310101111984",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101111984"
+      },
+      {
+        "sku": "310101110756",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101110756"
+      },
+      {
+        "sku": "310101109056",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109056"
+      },
+      {
+        "sku": "310101109061",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109061"
+      },
+      {
+        "sku": "310101109066",
+        "brand": "T-One",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109066"
+      },
+      {
+        "sku": "310101109064",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109064"
+      }
+    ]
   },
   "t-one-calacatta-macchia": {
-    "source": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076",
+    "source": "https://www.kale.com.tr/urunler",
     "checkedAt": "2026-12-10",
     "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076"
   },
   "t-one-calacatta-oro-vein": {
-    "source": "https://www.kale.com.tr/calacatta-oro-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110560",
+    "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      20.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101113349",
+        "brand": "T-One",
+        "name": "Calacatta Oro Vein Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 20.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349"
+      }
+    ]
   },
   "t-one-calacatta-unique": {
-    "source": "https://www.kale.com.tr/calacatta-unique-parlak-kalesinterflex-porselen-plaka-160x320-310101110205",
+    "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800",
+      "1600x3200",
+      "1620x3230",
+      "1200x3600",
+      "1000x3000"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak / Mat",
+    "variants": [
+      {
+        "sku": "310101110039",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039"
+      },
+      {
+        "sku": "310101110663",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101110663"
+      },
+      {
+        "sku": "310101108788",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108788"
+      },
+      {
+        "sku": "310101108793",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108793"
+      },
+      {
+        "sku": "310101108800",
+        "brand": "T-One",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108800"
+      },
+      {
+        "sku": "310101108802",
+        "brand": "T-One",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108802"
+      },
+      {
+        "sku": "310101108777",
+        "brand": "Kalesinterflex",
+        "name": "KSF Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108777"
+      },
+      {
+        "sku": "310101108763",
+        "brand": "Kalesinterflex",
+        "name": "KSF Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108763"
+      }
+    ]
   },
   "t-one-calcario-light": {
-    "source": "https://www.kale.com.tr/calcario-light-mat-kalesinterflex-porselen-plaka-162x323-310101109567",
+    "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823",
     "checkedAt": "2026-12-10",
-    "sourceStatus": "generic-page",
-    "verifiedFields": []
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800",
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111823",
+        "brand": "Kalesinterflex",
+        "name": "Calcario Light Grej Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823"
+      },
+      {
+        "sku": "310101109570",
+        "brand": "T-One",
+        "name": "Calcario Light Grej Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101109570"
+      },
+      {
+        "sku": "310101109567",
+        "brand": "Kalesinterflex",
+        "name": "Calcario Açık Grej Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-acik-grej-mat-porselen-plaka-310101109567"
+      }
+    ]
   },
   "belenco-iceberg": {
     "source": "https://www.belenco.com/tr/color/list#1685",

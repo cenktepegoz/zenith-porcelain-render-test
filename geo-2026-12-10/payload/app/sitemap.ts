@@ -16,7 +16,7 @@ import { installationPaths } from './installation-service';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://zenithporcelain.com";
-  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
+  const geoUpdatedPaths = new Set(["/koleksiyonlar","", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
   const geoModified = new Date("2026-12-10");
   const lastModified = new Date("2026-09-16");
   const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
@@ -51,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...surfaces.flatMap(s=>([false,true]).map(en=>({url:base+surfaceHref(s.id,en),alternates:{languages:{'tr-TR':base+surfaceHref(s.id),en:base+surfaceHref(s.id,true),'x-default':base+surfaceHref(s.id)}}}))),
     ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,lastModified:geoModified,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
     ...[undefined, ...brands.map(b => b.id)].flatMap(slug => (['tr', 'en'] as const).map(locale => ({
-      url: `${base}${brandPath(locale, slug)}`, lastModified: new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
+      url: `${base}${brandPath(locale, slug)}`, lastModified: !slug||['dekton','t-one','anatolia','florim'].includes(slug)?geoModified:new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
       alternates: { languages: { 'tr-TR': `${base}${brandPath('tr', slug)}`, en: `${base}${brandPath('en', slug)}`, 'x-default': `${base}${brandPath('tr', slug)}` } },
     }))),
     { url: `${base}${packagingResource.path}`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .8 },
@@ -60,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
     ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
       const pageKey = pageKeyForPath(path);
-      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/koleksiyonlar', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
     })),
     ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
     ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),

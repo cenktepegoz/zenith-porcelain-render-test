@@ -909,7 +909,7 @@
  
  export default function sitemap(): MetadataRoute.Sitemap {
    const base = "https://zenithporcelain.com";
-+  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
++  const geoUpdatedPaths = new Set(["/koleksiyonlar","", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
 +  const geoModified = new Date("2026-12-10");
    const lastModified = new Date("2026-09-16");
    const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
@@ -932,7 +932,8 @@
 -    ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
 +    ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,lastModified:geoModified,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
      ...[undefined, ...brands.map(b => b.id)].flatMap(slug => (['tr', 'en'] as const).map(locale => ({
-       url: `${base}${brandPath(locale, slug)}`, lastModified: new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
+-      url: `${base}${brandPath(locale, slug)}`, lastModified: new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
++      url: `${base}${brandPath(locale, slug)}`, lastModified: !slug||['dekton','t-one','anatolia','florim'].includes(slug)?geoModified:new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
        alternates: { languages: { 'tr-TR': `${base}${brandPath('tr', slug)}`, en: `${base}${brandPath('en', slug)}`, 'x-default': `${base}${brandPath('tr', slug)}` } },
      }))),
      { url: `${base}${packagingResource.path}`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .8 },
@@ -944,7 +945,7 @@
      ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
        const pageKey = pageKeyForPath(path);
 -      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
-+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
++      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/koleksiyonlar', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
      })),
 -    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
 +    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
@@ -3287,7 +3288,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +} satisfies Record<string,EditorialPage>;
 --- a/app/lib/catalog.ts
 +++ b/app/lib/catalog.ts
-@@ -1,18 +1,20 @@
+@@ -1,18 +1,21 @@
 +import evidenceData from './surface-evidence.json' with {type:'json'};
  import { collections } from '../../data/collections';
 -export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; verified?: string };
@@ -3297,8 +3298,9 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 - 'anatolia-ariel-bianco': { sizes:['1600x3200','1200x2800'], colors:['white'], verified:'2026-12-03' },
 - 'dekton-laurent': { thicknesses:[8,12,20], finishLabel:'Matte', finishes:['matte'], colors:['brown'], verified:'2026-12-03' },
 -};
-+export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizes:string[];thicknessLabels:string[]};
-+export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
++export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizeDescriptionTr?:string;sizes:string[];thicknessLabels:string[]};
++export type ManufacturerVariant={sku:string;brand:string;name:string;widthMm:number;heightMm:number;thicknessMm:number;finishLabel:string;source:string};
++export type SurfaceEvidence = {sourceMarket?:string;variants?:ManufacturerVariant[];source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
 +const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
  export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
   const id = `${c.id}-${slug(s.name)}`;
@@ -3314,17 +3316,17 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + if (/polish|parlak|xgloss|lucidato/i.test(finishLabel)) finishes.push('polished');
 + if (/honed|honlu|velvet|satin/i.test(finishLabel)) finishes.push('satin');
 + if (/grip|textur|bocciard|struttur/i.test(finishLabel)) finishes.push('textured');
-+ return {id,brand:c.name,brandId:c.id,model:s.name,image:s.texture,source:s.detailUrl,finishLabel,finishes,thicknesses:[...s.thickness.matchAll(/\d+(?:[.,]\d+)?/g)].map(m=>Number(m[0].replace(',','.'))),sizes:[],colors:[],applications:[],pattern:s.pattern,evidence,...(evidence?.sizes?{sizes:evidence.sizes}:{}),...(evidence?.thicknesses?{thicknesses:evidence.thicknesses}:{}),...(id==='anatolia-ariel-bianco'?{colors:['white']}:id==='dekton-laurent'?{colors:['brown']}:{})};
++ return {id,brand:c.name,brandId:c.id,model:s.name,image:s.texture,source:evidence?.source||s.detailUrl,finishLabel,finishes,thicknesses:[...s.thickness.matchAll(/\d+(?:[.,]\d+)?/g)].map(m=>Number(m[0].replace(',','.'))),sizes:[],colors:[],applications:[],pattern:s.pattern,evidence,...(evidence?.sizes?{sizes:evidence.sizes}:{}),...(evidence?.thicknesses?{thicknesses:evidence.thicknesses}:{}),...(id==='anatolia-ariel-bianco'?{colors:['white']}:id==='dekton-laurent'?{colors:['brown']}:{})};
  }));
  export const surfaceHref = (id:string, en=false) => `${en?'/en/products':'/urunler'}/${id}`;
  export function enquiryHref(en=false, intent='quote', product?:string) {
-@@ -23,3 +25,23 @@
+@@ -23,3 +26,25 @@
   brand:{tr:'Marka',en:'Brand'}, thickness:{tr:'Kalınlık',en:'Thickness'}, finish:{tr:'Yüzey dokusu',en:'Finish'}, size:{tr:'Plaka ebadı',en:'Slab size'}, color:{tr:'Renk',en:'Colour'}, application:{tr:'Uygulama alanı',en:'Application'},
   matte:{tr:'Mat',en:'Matte'},polished:{tr:'Parlak',en:'Polished'},satin:{tr:'Honlu / saten',en:'Honed / satin'},textured:{tr:'Dokulu',en:'Textured'},white:{tr:'Beyaz',en:'White'},brown:{tr:'Kahverengi',en:'Brown'},black:{tr:'Siyah',en:'Black'},'kitchen-countertop':{tr:'Mutfak tezgâhı',en:'Kitchen countertop'},outdoor:{tr:'Dış mekân',en:'Outdoor'}
  };
 +
 +export function surfaceFinishLabel(s:Surface,en=false){
-+ return en?s.finishLabel.replace(/Parlak/g,'Polished').replace(/Honlu/g,'Honed').replace(/Organik mat/g,'Organic matte'):s.finishLabel;
++ return en?s.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte').replace(/Honlu/g,'Honed').replace(/Organik mat/g,'Organic matte'):s.finishLabel;
 +}
 +export function surfaceProductSchema(s:Surface,en=false){
 + const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
@@ -3332,7 +3334,9 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
 + if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
 + if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
-+ return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
++ const product={'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
++ if(s.evidence.variants?.length)return {'@context':'https://schema.org','@type':'CollectionPage','@id':`${url}#product-options`,name:`${s.brand} ${s.model}`,url,image:`https://zenithporcelain.com${s.image}`,mainEntity:{'@type':'ItemList',numberOfItems:s.evidence.variants.length,itemListElement:s.evidence.variants.map((row,index)=>({'@type':'ListItem',position:index+1,item:{'@type':'Product','@id':`${url}#sku-${row.sku}`,url:`${url}#sku-${row.sku}`,name:row.name,sku:row.sku,brand:{'@type':'Brand',name:row.brand},size:`${row.widthMm} × ${row.heightMm} mm`,depth:{'@type':'QuantitativeValue',value:row.thicknessMm,unitText:'mm'},additionalProperty:[{'@type':'PropertyValue',name:en?'Finish':'Yüzey',value:en?row.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte'):row.finishLabel}],subjectOf:{'@type':'WebPage',url:row.source}}}))}};
++ return product;
 +}
 +
 +export function surfaceThicknessLabel(s:Surface){
@@ -3344,7 +3348,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +}
 --- a/app/lib/surface-evidence.json
 +++ b/app/lib/surface-evidence.json
-@@ -0,0 +1,2203 @@
+@@ -0,0 +1,3210 @@
 +{
 +  "dekton-laurent": {
 +    "source": "https://www.cosentino.com/colors/dekton/laurent/",
@@ -3362,100 +3366,350 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "finishLabel": "Matte"
 +  },
 +  "dekton-rem": {
-+    "source": "https://www.cosentino.com/colors/dekton/rem/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/rem/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3260x1460",
++      "3280x1480",
++      "3000x1000",
++      "3270x1470"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Velvet"
 +  },
 +  "dekton-nara": {
-+    "source": "https://www.cosentino.com/colors/dekton/nara/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/nara/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3000x1000",
++      "3260x1460"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Velvet"
 +  },
 +  "dekton-ava": {
-+    "source": "https://www.cosentino.com/colors/dekton/ava/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/ava/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3270x1470"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
 +  },
 +  "dekton-trevi": {
-+    "source": "https://www.cosentino.com/colors/dekton/trevi/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/trevi/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3280x1480",
++      "3270x1470"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
 +  },
 +  "dekton-sabbia": {
-+    "source": "https://www.cosentino.com/colors/dekton/sabbia/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/sabbia/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3260x1460",
++      "3270x1470"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte / Grip+"
 +  },
 +  "dekton-neural": {
-+    "source": "https://www.cosentino.com/colors/dekton/neural/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/neural/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3280x1480",
++      "3270x1470",
++      "3260x1460"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Velvet"
 +  },
 +  "dekton-awake": {
-+    "source": "https://www.cosentino.com/colors/dekton/awake/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/awake/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3280x1480",
++      "3270x1470"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Polished"
 +  },
 +  "dekton-somnia": {
-+    "source": "https://www.cosentino.com/colors/dekton/somnia/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/somnia/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3320x1660"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
 +  },
 +  "dekton-trance": {
-+    "source": "https://www.cosentino.com/colors/dekton/trance/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/trance/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Polished"
 +  },
 +  "dekton-lucid": {
-+    "source": "https://www.cosentino.com/colors/dekton/lucid/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/lucid/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Polished"
 +  },
 +  "dekton-morpheus": {
-+    "source": "https://www.cosentino.com/colors/dekton/morpheus/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/morpheus/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Velvet"
 +  },
 +  "dekton-bromo": {
-+    "source": "https://www.cosentino.com/pt-pt/cores/dekton/bromo/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/bromo/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3220x1450",
++      "3210x1440"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
 +  },
 +  "dekton-aeris": {
-+    "source": "https://www.cosentino.com/colors/dekton/aeris/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/aeris/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670",
++      "3260x1460",
++      "3270x1470"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte / Grip+"
 +  },
 +  "dekton-laos": {
-+    "source": "https://www.cosentino.com/colors/dekton/laos/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/laos/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3210x1440",
++      "3220x1450"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
 +  },
 +  "dekton-kreta": {
-+    "source": "https://www.cosentino.com/colors/dekton/kreta/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/kreta/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3320x1660",
++      "3210x1440",
++      "3220x1450"
++    ],
++    "thicknesses": [
++      4,
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte / Grip+"
 +  },
 +  "dekton-helena": {
-+    "source": "https://www.cosentino.com/colors/dekton/helena/",
++    "source": "https://www.cosentino.com/en-gb/colours/dekton/helena/",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "UK",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "3360x1670"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Polished"
 +  },
 +  "anatolia-ariel-bianco": {
 +    "source": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
@@ -3638,10 +3892,21 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "finishLabel": "Parlak / Honlu"
 +  },
 +  "anatolia-gemma-bronze": {
-+    "source": "https://www.anatolia.com/tr/collections/majesto/gemma-bronze",
++    "source": "https://www.anatolia.com/collections/marble-inspiration/gemma-bronze",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "thicknesses": [
++      6
++    ],
++    "finishLabel": "Polished / Honed"
 +  },
 +  "anatolia-taj-mahal": {
 +    "source": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
@@ -4117,7 +4382,54 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Matte Silk",
++    "thicknesses": [
++      6,
++      12
++    ],
++    "technicalDocument": {
++      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
++      "title": "FLORIM stone · Catalogue 05/2026",
++      "sha256": "b5662b5730fdf9ead0ac7bf17a68b31c6aeffdfade3c8bfe548e9bf3fa32a3d4"
++    },
++    "technicalGroups": [
++      {
++        "page": 109,
++        "finishes": [
++          "Matte Silk"
++        ],
++        "sizeDescription": "Nominal 1600 × 3200 mm; manufacturing size 1597 × 3197 mm. Rectified; no mesh backing.",
++        "sizes": [
++          "1597x3197"
++        ],
++        "thicknessLabels": [
++          "6"
++        ],
++        "sizeDescriptionTr": "Nominal 1600 × 3200 mm; üretim ölçüsü 1597 × 3197 mm. Rektifiyeli; file arkalık yoktur."
++      },
++      {
++        "page": 109,
++        "finishes": [
++          "Matte Silk"
++        ],
++        "sizeDescription": "Nominal 1600 × 3200 mm. STU: with mesh backing. Exact manufacturing size is not specified in this product table.",
++        "sizes": [
++          "1600x3200"
++        ],
++        "thicknessLabels": [
++          "12"
++        ],
++        "sizeDescriptionTr": "Nominal 1600 × 3200 mm. STU: file arkalıklı. Kesin üretim ölçüsü bu ürün tablosunda belirtilmemiştir."
++      }
++    ]
 +  },
 +  "florim-marfil": {
 +    "source": "https://www.florim.com/en/products/all-collections/marble/marfil",
@@ -4155,124 +4467,823 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "finishLabel": "Matte Leather / Matte Silk"
 +  },
 +  "t-one-alaska-white": {
-+    "source": "https://www.kale.com.tr/alaska-white-parlak-kalesinterflex-porselen-plaka-160x320-310101109146",
++    "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230",
++      "1600x3200"
++    ],
++    "thicknesses": [
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Parlak",
++    "variants": [
++      {
++        "sku": "310101109149",
++        "brand": "T-One",
++        "name": "Alaska White Parlak Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149"
++      },
++      {
++        "sku": "310101109146",
++        "brand": "Kalesinterflex",
++        "name": "Alaska White Parlak Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109146"
++      }
++    ]
 +  },
 +  "t-one-arabescato-oro": {
-+    "source": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868",
++    "source": "https://www.kale.com.tr/urunler",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "verifiedFields": [],
++    "originalSource": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868"
 +  },
 +  "t-one-arche": {
-+    "source": "https://www.kale.com.tr/arche-mat-beyaz-kalesinterflex-porselen-plaka-100x300-310101108493",
++    "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x3600",
++      "1000x3000"
++    ],
++    "thicknesses": [
++      5.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101114000",
++        "brand": "Kalesinterflex",
++        "name": "KSF Arche Beyaz Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 3600,
++        "thicknessMm": 5.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000"
++      },
++      {
++        "sku": "310101108494",
++        "brand": "Kalesinterflex",
++        "name": "KSF Arche Beyaz Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 5.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101108494"
++      }
++    ]
 +  },
 +  "t-one-jasmine": {
-+    "source": "https://www.kale.com.tr/jasmine-mat-kalesinterflex-porselen-plaka-160x320-310101109575",
++    "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101110582",
++        "brand": "Kalebodur",
++        "name": "Jasmine Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582"
++      }
++    ]
 +  },
 +  "t-one-moondust": {
-+    "source": "https://www.kale.com.tr/moondust-mat-kalesinterflex-porselen-plaka-160x320-310101109365",
++    "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101110584",
++        "brand": "Kalebodur",
++        "name": "Moondust Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584"
++      }
++    ]
 +  },
 +  "t-one-blue-blossoms": {
-+    "source": "https://www.kale.com.tr/blue-blossoms-mat-kalesinterflex-porselen-plaka-160x320-310101109355",
++    "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101110581",
++        "brand": "Kalebodur",
++        "name": "Blue Blossoms Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581"
++      }
++    ]
 +  },
 +  "t-one-artwall-lace": {
-+    "source": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241",
++    "source": "https://www.kale.com.tr/urunler",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "verifiedFields": [],
++    "originalSource": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241"
 +  },
 +  "t-one-black-swan": {
-+    "source": "https://www.kale.com.tr/black-swan-mat-kalesinterflex-porselen-plaka-160x320-310101111592",
++    "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230",
++      "1600x3200"
++    ],
++    "thicknesses": [
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101111437",
++        "brand": "T-One",
++        "name": "Black Swan Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437"
++      },
++      {
++        "sku": "310101111592",
++        "brand": "Kalesinterflex",
++        "name": "Black Swan Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111592"
++      }
++    ]
 +  },
 +  "t-one-borgogna-stone-natural": {
-+    "source": "https://www.kale.com.tr/borgogna-stone-natural-mat-porselen-plaka-160x320-310101111453",
++    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1600x3200",
++      "1620x3230",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      3.0,
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101111671",
++        "brand": "Kalebodur",
++        "name": "KSF Borgogna Stone Natural Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 3.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671"
++      },
++      {
++        "sku": "310101111453",
++        "brand": "Kalebodur",
++        "name": "Borgogna Stone Natural Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111453"
++      },
++      {
++        "sku": "310101111676",
++        "brand": "Kalebodur",
++        "name": "Borgogna Stone Natural Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111676"
++      },
++      {
++        "sku": "310101111882",
++        "brand": "Kalebodur",
++        "name": "Borgogna Stone Natural Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111882"
++      }
++    ]
 +  },
 +  "t-one-borgogna-stone-bone": {
-+    "source": "https://www.kale.com.tr/borgogna-stone-mat-kemik-porselen-plaka-162x323-310101114094",
++    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3230",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      3.0,
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101113329",
++        "brand": "Kalebodur",
++        "name": "KSF Borgogna Stone Kemik Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 3.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329"
++      },
++      {
++        "sku": "310101113274",
++        "brand": "T-One",
++        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101113274"
++      },
++      {
++        "sku": "310101112518",
++        "brand": "Kalebodur",
++        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101112518"
++      }
++    ]
 +  },
 +  "t-one-bronze-line": {
-+    "source": "https://www.kale.com.tr/bronze-line-parlak-kalesinterflex-porselen-plaka-162x323-310101108992",
++    "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230",
++      "1600x3200"
++    ],
++    "thicknesses": [
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Parlak / Mat",
++    "variants": [
++      {
++        "sku": "310101108992",
++        "brand": "T-One",
++        "name": "Bronze Line Parlak Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992"
++      },
++      {
++        "sku": "310101109261",
++        "brand": "T-One",
++        "name": "Bronze Line Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101109261"
++      },
++      {
++        "sku": "310101108987",
++        "brand": "Kalesinterflex",
++        "name": "Bronze Line Parlak Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108987"
++      },
++      {
++        "sku": "310101108990",
++        "brand": "T-One",
++        "name": "Bronze Line Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101108990"
++      }
++    ]
 +  },
 +  "t-one-c-stone-anthracite": {
-+    "source": "https://www.kale.com.tr/c-stone-mat-antrasit-porselen-plaka-60x360-310101105312",
++    "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "unavailable",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1200x3600"
++    ],
++    "thicknesses": [
++      5.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101102456",
++        "brand": "Kalesinterflex",
++        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 5.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456"
++      },
++      {
++        "sku": "310101105173",
++        "brand": "Kalesinterflex",
++        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 3600,
++        "thicknessMm": 5.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101105173"
++      }
++    ]
 +  },
 +  "t-one-calacatta-caldia": {
-+    "source": "https://www.kale.com.tr/calacatta-caldia-mat-kalesinterflex-porselen-plaka-160x320-310101108715",
++    "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230"
++    ],
++    "thicknesses": [
++      12.0
++    ],
++    "finishLabel": "Mat / Parlak",
++    "variants": [
++      {
++        "sku": "310101108727",
++        "brand": "T-One",
++        "name": "Calacatta Caldia Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727"
++      },
++      {
++        "sku": "310101108729",
++        "brand": "T-One",
++        "name": "Calacatta Caldia Parlak Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-parlak-porselen-plaka-310101108729"
++      }
++    ]
 +  },
 +  "t-one-calacatta-capraia": {
-+    "source": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829",
++    "source": "https://www.kale.com.tr/urunler",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "verifiedFields": [],
++    "originalSource": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829"
 +  },
 +  "t-one-calacatta-extra-vein": {
-+    "source": "https://www.kale.com.tr/calacatta-extra-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110575",
++    "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230"
++    ],
++    "thicknesses": [
++      12.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101110575",
++        "brand": "T-One",
++        "name": "Calacatta Extra Vein Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575"
++      }
++    ]
 +  },
 +  "t-one-calacatta-gold": {
-+    "source": "https://www.kale.com.tr/calacatta-gold-mat-kalesinterflex-porselen-plaka-160x320-310101109056",
++    "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1200x2800",
++      "1600x3200",
++      "1620x3230"
++    ],
++    "thicknesses": [
++      5.0,
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Mat / Parlak",
++    "variants": [
++      {
++        "sku": "310101105971",
++        "brand": "Kalesinterflex",
++        "name": "KSF Marbles Calacatta Gold Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 5.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971"
++      },
++      {
++        "sku": "310101111984",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Gold Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101111984"
++      },
++      {
++        "sku": "310101110756",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Gold Parlak Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101110756"
++      },
++      {
++        "sku": "310101109056",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Gold Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109056"
++      },
++      {
++        "sku": "310101109061",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Gold Parlak Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109061"
++      },
++      {
++        "sku": "310101109066",
++        "brand": "T-One",
++        "name": "Calacatta Gold Parlak Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109066"
++      },
++      {
++        "sku": "310101109064",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Gold Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109064"
++      }
++    ]
 +  },
 +  "t-one-calacatta-macchia": {
-+    "source": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076",
++    "source": "https://www.kale.com.tr/urunler",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "verifiedFields": [],
++    "originalSource": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076"
 +  },
 +  "t-one-calacatta-oro-vein": {
-+    "source": "https://www.kale.com.tr/calacatta-oro-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110560",
++    "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1620x3230"
++    ],
++    "thicknesses": [
++      20.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101113349",
++        "brand": "T-One",
++        "name": "Calacatta Oro Vein Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 20.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349"
++      }
++    ]
 +  },
 +  "t-one-calacatta-unique": {
-+    "source": "https://www.kale.com.tr/calacatta-unique-parlak-kalesinterflex-porselen-plaka-160x320-310101110205",
++    "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x2800",
++      "1600x3200",
++      "1620x3230",
++      "1200x3600",
++      "1000x3000"
++    ],
++    "thicknesses": [
++      3.0,
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Parlak / Mat",
++    "variants": [
++      {
++        "sku": "310101110039",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Unique Parlak Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039"
++      },
++      {
++        "sku": "310101110663",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Unique Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101110663"
++      },
++      {
++        "sku": "310101108788",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Unique Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108788"
++      },
++      {
++        "sku": "310101108793",
++        "brand": "Kalesinterflex",
++        "name": "Calacatta Unique Parlak Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108793"
++      },
++      {
++        "sku": "310101108800",
++        "brand": "T-One",
++        "name": "Calacatta Unique Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108800"
++      },
++      {
++        "sku": "310101108802",
++        "brand": "T-One",
++        "name": "Calacatta Unique Parlak Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Parlak",
++        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108802"
++      },
++      {
++        "sku": "310101108777",
++        "brand": "Kalesinterflex",
++        "name": "KSF Calacatta Unique Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 3600,
++        "thicknessMm": 3.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108777"
++      },
++      {
++        "sku": "310101108763",
++        "brand": "Kalesinterflex",
++        "name": "KSF Calacatta Unique Mat Porselen Plaka",
++        "widthMm": 1000,
++        "heightMm": 3000,
++        "thicknessMm": 3.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108763"
++      }
++    ]
 +  },
 +  "t-one-calcario-light": {
-+    "source": "https://www.kale.com.tr/calcario-light-mat-kalesinterflex-porselen-plaka-162x323-310101109567",
++    "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823",
 +    "checkedAt": "2026-12-10",
-+    "sourceStatus": "generic-page",
-+    "verifiedFields": []
++    "sourceStatus": "product-page",
++    "sourceMarket": "TR",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x2800",
++      "1620x3230",
++      "1600x3200"
++    ],
++    "thicknesses": [
++      6.0,
++      12.0
++    ],
++    "finishLabel": "Mat",
++    "variants": [
++      {
++        "sku": "310101111823",
++        "brand": "Kalesinterflex",
++        "name": "Calcario Light Grej Mat Porselen Plaka",
++        "widthMm": 1200,
++        "heightMm": 2800,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823"
++      },
++      {
++        "sku": "310101109570",
++        "brand": "T-One",
++        "name": "Calcario Light Grej Mat Porselen Plaka",
++        "widthMm": 1620,
++        "heightMm": 3230,
++        "thicknessMm": 12.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101109570"
++      },
++      {
++        "sku": "310101109567",
++        "brand": "Kalesinterflex",
++        "name": "Calcario Açık Grej Mat Porselen Plaka",
++        "widthMm": 1600,
++        "heightMm": 3200,
++        "thicknessMm": 6.0,
++        "finishLabel": "Mat",
++        "source": "https://www.kale.com.tr/urunler/calcario-acik-grej-mat-porselen-plaka-310101109567"
++      }
++    ]
 +  },
 +  "belenco-iceberg": {
 +    "source": "https://www.belenco.com/tr/color/list#1685",
@@ -5550,7 +6561,8 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +}
 --- a/app/components/renewal/product.tsx
 +++ b/app/components/renewal/product.tsx
-@@ -1,15 +1,16 @@
+@@ -1,15 +1,17 @@
++import ManufacturerVariants from "./manufacturer-variants";
 +import company from "../../company-data.json";
  import SurfaceImage from './media';
  import type { Surface } from '../../lib/catalog';
@@ -5558,8 +6570,9 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +import { enquiryHref, surfaceFinishLabel, surfaceThicknessLabel } from '../../lib/catalog';
  import RenewalShell from './shell';
 -export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const rows=[
+- [t('Marka / model','Brand / model'),`${s.brand} / ${s.model}`],
 +export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const field=(name:string,value:string)=>s.evidence.verifiedFields.includes(name)?value:`${value} — ${t('arşiv bilgisi; güncel teyit gerekli','archive information; current confirmation required')}`;const rows=[
-  [t('Marka / model','Brand / model'),`${s.brand} / ${s.model}`],
++ [s.evidence.variants?t('Üretici grubu / desen','Manufacturer group / pattern'):t('Marka / model','Brand / model'),`${s.brand} / ${s.model}`],
   [t('Plaka ebadı','Slab size'),s.sizes.length?s.sizes.map(v=>v.replace('x',' × ')+' mm').join(' / '):unknown],
 - [t('Kalınlık seçenekleri','Thickness options'),s.thicknesses.join(' / ')+' mm'],
 - [t('Yüzey bitişi','Finish'),s.finishLabel],
@@ -5572,7 +6585,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + [t('Garanti kapsamı','Warranty scope'),t(company.warranty.tr,company.warranty.en)],
   [t('Sertifika / teknik föy / CAD–BIM','Certificate / datasheet / CAD–BIM'),t('Güncel üretici belgesi talep edin','Request current manufacturer documentation')],
 - ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {s.finishLabel}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici ürün sayfası','Manufacturer product page')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.verified?t(`Seçili verilerin kaynak kontrolü: ${s.verified}.`,`Selected fields checked against source: ${s.verified}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır. Sipariş öncesinde güncel üretici bilgisi esas alınır.','Options are carried over from the existing surface archive. Current manufacturer information governs the final specification.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
-+ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessLabel(s)} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={group.page}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{group.thicknessLabels.join(' / ')} mm</td><td>{group.finishes.join(' / ')}</td><td>{group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
++ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessLabel(s)} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {s.evidence.sourceMarket==='UK'&&t('Kaynak, üreticinin Birleşik Krallık sayfasıdır; Türkiye tedariki ve stokları ayrıca teyit edilir. ','The source is the manufacturer’s UK page; Türkiye supply and stock require separate confirmation. ')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p><ManufacturerVariants surface={s} en={en}/>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={`${group.page}-${group.thicknessLabels.join("-")}`}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{group.thicknessLabels.join(' / ')} mm</td><td>{group.finishes.join(' / ')}</td><td>{en?group.sizeDescription:group.sizeDescriptionTr||group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
 --- a/app/components/renewal/catalog.tsx
 +++ b/app/components/renewal/catalog.tsx
 @@ -1,7 +1,7 @@
@@ -5625,7 +6638,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[surfaceProductSchema(s,true),{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://zenithporcelain.com/en'},{'@type':'ListItem',position:2,name:'Surfaces',item:'https://zenithporcelain.com/en/collections'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,true)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} en/></>}
 --- a/tests/release/product-evidence.spec.ts
 +++ b/tests/release/product-evidence.spec.ts
-@@ -0,0 +1,68 @@
+@@ -0,0 +1,71 @@
 +import {test,expect} from '@playwright/test';
 +import {surfaces,surfaceHref} from '../../app/lib/catalog';
 +import evidence from '../../app/lib/surface-evidence.json' with {type:'json'};
@@ -5634,19 +6647,20 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + test.setTimeout(180000);
 + expect(surfaces).toHaveLength(117);
 + expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
-+ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(53);
++ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(87);
 + for(const en of [false,true])for(const s of surfaces){
 +  expect(s.evidence.source,s.id).toBe(s.source);
 +  const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
 +  const parsed=await page.evaluate(html=>{
 +   const doc=new DOMParser().parseFromString(html,'text/html');
 +   const nodes=[...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{const v=JSON.parse(el.textContent||'{}');return Array.isArray(v)?v:v['@graph']||[v]});
-+   return {product:nodes.find(x=>x['@type']==='Product'),text:doc.querySelector('#technical')?.textContent,canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href')};
++   return {product:nodes.find(x=>x['@type']==='Product'||x['@type']==='CollectionPage'),text:doc.querySelector('#technical')?.textContent,canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href')};
 +  },await response.text());
 +  expect(parsed.canonical,path).toBe('https://zenithporcelain.com'+path);
 +  expect(parsed.product.name,path).toBe(`${s.brand} ${s.model}`);
 +  expect(parsed.product.offers,path).toBeUndefined();expect(parsed.product.aggregateRating,path).toBeUndefined();
 +  const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
++  if(s.evidence.variants){expect(parsed.product['@type'],path).toBe('CollectionPage');expect(parsed.product.mainEntity.itemListElement,path).toHaveLength(s.evidence.variants.length);continue;}
 +  expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
 +  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.evidence.technicalDocument?.url||s.source);expect(parsed.text,path).toContain('2026-12-10');}
 +  else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
@@ -5661,7 +6675,9 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  await expect(page.locator('#technical')).toContainText('tüm kombinasyonların üretildiği anlamına gelmez');
 + }
 + await page.goto(surfaceHref('t-one-alaska-white',true));
-+ await expect(page.locator('#technical')).toContainText('archive information; current confirmation required');
++ await expect(page.locator('#technical')).toContainText('Manufacturer options by product code');
++ await expect(page.locator('#technical')).toContainText('Kalesinterflex');
++ await expect(page.locator('#technical')).toContainText('310101109149');
 +});
 +
 + test('12 marka rehberi mobilde taşmadan tüm yüzeyleri güncel ürün ayrıntılarına bağlar',async({page})=>{
@@ -5689,7 +6705,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  const table=page.getByRole('region',{name:'Üretici plaka grupları, yatay kaydırılabilir'});await expect(table).toHaveAttribute('tabindex','0');
 +  await expect(table.locator('tbody tr')).toHaveCount(surface.evidence.technicalGroups!.length);
 +  await expect(page.getByRole('link',{name:'Üretici teknik föyünü aç (PDF)'})).toHaveAttribute('href',surface.evidence.technicalDocument!.url);
-+  for(const group of surface.evidence.technicalGroups!){await expect(table.getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
++  for(const [index,group] of surface.evidence.technicalGroups!.entries()){await expect(table.locator("tbody tr").nth(index).getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
 + }
 + await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
 + await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');
@@ -5706,6 +6722,72 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
   */
  const surface = (name, finish, thickness, texture, detailUrl, pattern = "stone") => ({
    name, finish, thickness, texture, detailUrl, pattern,
+@@ -30,7 +31,7 @@
+     manufacturer: "Florim Ceramiche",
+     description: "Büyük ebatlı porselen plakaları sürekli yüzey, mobilya ve tezgâh uygulamalarına taşıyan; İtalyan tasarımını teknik performansla birleştiren üreticidir.",
+   },
+-  TOne: {
++  Kale: {
+     category: "Porselen tezgâh yüzeyi",
+     manufacturer: "Kaleseramik",
+     description: "Kaleseramik'in büyük ebatlı porselen plaka çözümüdür; farklı kalınlık, yüzey ve desen seçenekleriyle mutfak tezgâhı ve mimari kullanım için geliştirilmiştir.",
+@@ -66,7 +67,7 @@
+       surface("Trance", "Velvet", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/trance.jpg", official.dekton("trance"), "marble"),
+       surface("Lucid", "XGloss", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/lucid.jpg", official.dekton("lucid"), "marble"),
+       surface("Morpheus", "Velvet", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/morpheus.jpg", official.dekton("morpheus"), "marble"),
+-      surface("Bromo", "Matte", "8 · 12 · 20 mm", "/images/surfaces/dekton/bromo.jpg", "https://www.cosentino.com/pt-pt/cores/dekton/bromo/"),
++      surface("Bromo", "Matte", "8 · 12 · 20 mm", "/images/surfaces/dekton/bromo.jpg", "https://www.cosentino.com/en-gb/colours/dekton/bromo/"),
+       surface("Aeris", "Matte / Grip+", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/aeris.jpg", official.dekton("aeris"), "concrete"),
+       surface("Laos", "Matte", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/laos.jpg", official.dekton("laos"), "concrete"),
+       surface("Kreta", "Matte", "4 · 8 · 12 · 20 mm", "/images/surfaces/dekton/kreta.jpg", official.dekton("kreta"), "concrete"),
+@@ -131,30 +132,30 @@
+   },
+   {
+     id: "t-one",
+-    name: "TOne",
++    name: "Kale",
+     manufacturer: "Kale",
+     source: "https://www.kale.com.tr/markalar/t-one",
+     surfaces: [
+-      surface("Alaska White", "Glossy", "6 · 12 mm", "/images/surfaces/kale/kale-alaska-white.webp", "https://www.kale.com.tr/alaska-white-parlak-kalesinterflex-porselen-plaka-160x320-310101109146", "marble"),
++      surface("Alaska White", "Glossy", "6 · 12 mm", "/images/surfaces/kale/kale-alaska-white.webp", "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149", "marble"),
+       surface("Arabescato Oro", "Polished", "6 · 12 mm", "/images/surfaces/kale/kale-arabescato-oro.webp", "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868", "marble"),
+-      surface("Arche", "Matte", "3 · 5 mm", "/images/surfaces/kale/kale-arche.webp", "https://www.kale.com.tr/arche-mat-beyaz-kalesinterflex-porselen-plaka-100x300-310101108493"),
+-      surface("Jasmine", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-jasmine.webp", "https://www.kale.com.tr/jasmine-mat-kalesinterflex-porselen-plaka-160x320-310101109575"),
+-      surface("Moondust", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-moondust.webp", "https://www.kale.com.tr/moondust-mat-kalesinterflex-porselen-plaka-160x320-310101109365", "concrete"),
+-      surface("Blue Blossoms", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-blue-blossoms.webp", "https://www.kale.com.tr/blue-blossoms-mat-kalesinterflex-porselen-plaka-160x320-310101109355", "marble"),
++      surface("Arche", "Matte", "3 · 5 mm", "/images/surfaces/kale/kale-arche.webp", "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000"),
++      surface("Jasmine", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-jasmine.webp", "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582"),
++      surface("Moondust", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-moondust.webp", "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584", "concrete"),
++      surface("Blue Blossoms", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-blue-blossoms.webp", "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581", "marble"),
+       surface("Artwall Lace", "Matte", "3 mm", "/images/surfaces/kale/kale-lace.webp", "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241"),
+-      surface("Black Swan", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-black-swan.webp", "https://www.kale.com.tr/black-swan-mat-kalesinterflex-porselen-plaka-160x320-310101111592", "marble"),
+-      surface("Borgogna Stone Natural", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-borgogna-stone-natural.webp", "https://www.kale.com.tr/borgogna-stone-natural-mat-porselen-plaka-160x320-310101111453"),
+-      surface("Borgogna Stone Bone", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-borgogna-stone.webp", "https://www.kale.com.tr/borgogna-stone-mat-kemik-porselen-plaka-162x323-310101114094"),
+-      surface("Bronze Line", "Glossy", "6 · 12 mm", "/images/surfaces/kale/kale-bronze-line.webp", "https://www.kale.com.tr/bronze-line-parlak-kalesinterflex-porselen-plaka-162x323-310101108992", "metal"),
+-      surface("C-Stone Anthracite", "Matte", "3 · 5 mm", "/images/surfaces/kale/kale-c-stone.webp", "https://www.kale.com.tr/c-stone-mat-antrasit-porselen-plaka-60x360-310101105312", "concrete"),
+-      surface("Calacatta Caldia", "Matte", "3 · 5 · 6 · 12 mm", "/images/surfaces/kale/kale-calacatta-caldia.webp", "https://www.kale.com.tr/calacatta-caldia-mat-kalesinterflex-porselen-plaka-160x320-310101108715", "marble"),
++      surface("Black Swan", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-black-swan.webp", "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437", "marble"),
++      surface("Borgogna Stone Natural", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-borgogna-stone-natural.webp", "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671"),
++      surface("Borgogna Stone Bone", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-borgogna-stone.webp", "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329"),
++      surface("Bronze Line", "Glossy", "6 · 12 mm", "/images/surfaces/kale/kale-bronze-line.webp", "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992", "metal"),
++      surface("C-Stone Anthracite", "Matte", "3 · 5 mm", "/images/surfaces/kale/kale-c-stone.webp", "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456", "concrete"),
++      surface("Calacatta Caldia", "Matte", "3 · 5 · 6 · 12 mm", "/images/surfaces/kale/kale-calacatta-caldia.webp", "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727", "marble"),
+       surface("Calacatta Capraia", "Polished", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-capraia.webp", "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829", "marble"),
+-      surface("Calacatta Extra Vein", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-extra-vein.webp", "https://www.kale.com.tr/calacatta-extra-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110575", "marble"),
+-      surface("Calacatta Gold", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-gold.webp", "https://www.kale.com.tr/calacatta-gold-mat-kalesinterflex-porselen-plaka-160x320-310101109056", "marble"),
++      surface("Calacatta Extra Vein", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-extra-vein.webp", "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575", "marble"),
++      surface("Calacatta Gold", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-gold.webp", "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971", "marble"),
+       surface("Calacatta Macchia", "Glossy", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-macchia.webp", "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076", "marble"),
+-      surface("Calacatta Oro Vein", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-oro-vein.webp", "https://www.kale.com.tr/calacatta-oro-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110560", "marble"),
+-      surface("Calacatta Unique", "Polished", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-unique.webp", "https://www.kale.com.tr/calacatta-unique-parlak-kalesinterflex-porselen-plaka-160x320-310101110205", "marble"),
+-      surface("Calcario Light", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calcario-light.webp", "https://www.kale.com.tr/calcario-light-mat-kalesinterflex-porselen-plaka-162x323-310101109567"),
++      surface("Calacatta Oro Vein", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-oro-vein.webp", "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349", "marble"),
++      surface("Calacatta Unique", "Polished", "6 · 12 mm", "/images/surfaces/kale/kale-calacatta-unique.webp", "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039", "marble"),
++      surface("Calcario Light", "Matte", "6 · 12 mm", "/images/surfaces/kale/kale-calcario-light.webp", "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823"),
+     ],
+   },
+   {
 --- a/app/components/brand-pages.tsx
 +++ b/app/components/brand-pages.tsx
 @@ -1,4 +1,5 @@
@@ -6980,4 +8062,57 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +});
 +test('Skip link focuses the actual content on all fourteen brand pages',async({page})=>{
 + for(const en of [false,true])for(const id of [undefined,...brands.map(b=>b.id)]){await page.goto(brandPath(en?'en':'tr',id));const skip=page.locator('a[href="#main-content"]').first();await skip.focus();await page.keyboard.press('Enter');await expect(page.locator('main#main-content')).toBeFocused();}
++});
+--- a/app/brands-data.ts
++++ b/app/brands-data.ts
+@@ -19,9 +19,9 @@
+   { id: 'florim', name: 'Florim', type: 'porcelain', official: 'https://www.florim.com/en',
+     tr: { category: 'Porselen plaka', title: 'Florim porselen tezgâh ve yüzey rehberi', summary: 'Florim porselen plakaları mutfak, mobilya ve iç mekân yüzeyleri için inceleyin. Büyük desenleri plaka yerleşimi ve birleşim çizgileriyle birlikte değerlendirin.', focus: 'Florim ile uzun bir tezgâh ya da büyük masa planlarken desenin nerede başladığı ve birleşimin nerede kaldığı önemlidir. Aynı renk adı, her plakanın yerleşimde aynı etkiyi vereceği anlamına gelmez. Kesim planı, mimari görünümün üretimdeki karşılığıdır.', checks: [['Plaka yerleşimi', 'Ada, duvar paneli ve masa parçalarını aynı yerleşimde değerlendirin. Birleşimleri görünürlük ve üretilebilirlik açısından planlayın.'], ['Bitiş ve ışık', 'Mat ve parlak alternatiflerin ışık yansımasını gerçek mekânda karşılaştırın. Görseldeki renk fiziksel numunenin yerini tutmaz.'], ['Kullanım koşulu', 'Tezgâh, zemin ve mobilya için aynı ürünün uygun olduğunu varsaymayın. İlgili serinin kullanım bilgisi kontrol edilir.']], question: 'Florim plakalarda birleşim görünmez olur mu?', answer: 'Birleşimin görünürlüğü desen, yerleşim, derz ve uygulama detayına bağlıdır. Tamamen görünmez birleşim taahhüdü yerine, birleşim konumunu ve damar ilişkisini üretimden önce çizimde onaylamak gerekir.' },
+     en: { category: 'Porcelain slab', title: 'Florim porcelain worktop guide', summary: 'Review Florim porcelain slabs for kitchens, furniture and interior surfaces. Consider large patterns together with slab layouts and joint positions.', focus: 'On a long worktop or large table, where a pattern begins and a joint falls matters. A colour name alone does not determine the appearance of the installed layout. The cutting plan turns design intent into a fabrication decision.', checks: [['Slab layout', 'Coordinate island, wall-panel and tabletop pieces, considering joint visibility as well as fabrication constraints.'], ['Finish and light', 'Compare matte and glossy finishes under the intended lighting. A screen image is not a substitute for a physical sample.'], ['Intended use', 'Do not assume that one product suits every worktop, floor and furniture application. Check the relevant range documentation.']], question: 'Can joints in Florim slabs be invisible?', answer: 'Joint visibility depends on pattern, layout and installation detail. Rather than promising invisible seams, approve the joint positions and vein relationships in the drawings before production.' } },
+-  { id: 't-one', name: 'T-One', type: 'porcelain', official: 'https://www.kale.com.tr/markalar/t-one',
+-    tr: { category: 'Porselen yüzey', title: 'T-One porselen mutfak tezgâhı rehberi', summary: 'Kaleseramik T-One porselen yüzeylerini mutfak tezgâhı ve tezgâh arası tasarımı için inceleyin. Renk seçimini cihaz, kenar ve montaj kararlarıyla tamamlayın.', focus: 'T-One tezgâh seçimini mutfak dolabı, ocak ve evye kararlarından ayrı düşünmeyin. Tezgâh arasıyla aynı deseni kullanmak görsel devamlılık sağlayabilir; bunun için prizler, köşeler ve birleşimler baştan planlanmalıdır.', checks: [['Tezgâh arası', 'Priz ve duvar çıkışlarını ölçü aşamasında işaretleyin. Aynı desenin farklı yüzeylere yerleşimi birlikte onaylanır.'], ['Kalınlık seçimi', 'Katalogdaki ince kaplama ve tezgâh seçeneklerini birbirinden ayırın. Uygunluk, ilgili ürün ve destek çözümü üzerinden belirlenir.'], ['Cihaz koordinasyonu', 'Ocak ve evye ürün kodlarını paylaşın. Kesim ölçüsü yalnızca cihazın dış ölçüsünden çıkarılmaz.']], question: 'T-One tezgâh ve tezgâh arası aynı desenden yapılabilir mi?', answer: 'Seçilen desenin uygun kalınlık ve ebatlarda bulunması, uygulama koşulları ve tedarik teyidiyle değerlendirilebilir. Damar yönü ve birleşim yerleşimi üretimden önce planlanmalıdır.' },
+-    en: { category: 'Porcelain surface', title: 'T-One porcelain kitchen worktop guide', summary: 'Explore Kaleseramik T-One porcelain for kitchen worktops and splashbacks. Complete colour selection with appliance, edge and installation decisions.', focus: 'Consider T-One worktops alongside cabinetry, hob and sink decisions. A coordinated splashback can extend the material language, provided sockets, corners and joints are planned from the outset.', checks: [['Splashback details', 'Mark sockets and wall penetrations at the measurement stage. Approve the pattern layout across adjoining surfaces together.'], ['Thickness selection', 'Distinguish thin cladding options from worktop specifications. Review the selected product with its supporting assembly.'], ['Appliance coordination', 'Supply the hob and sink product codes. Cutout dimensions cannot be derived from the appliance’s outer dimensions alone.']], question: 'Can T-One worktops and splashbacks use the same pattern?', answer: 'This depends on suitable formats and thicknesses, application requirements and confirmed availability. Plan the vein direction and joint layout before fabrication.' } },
++  { id: 't-one', name: 'Kale', type: 'porcelain', official: 'https://www.kale.com.tr/',
++    tr: { category: 'Porselen yüzey', title: 'Kale porselen plaka seçim rehberi', summary: 'Kale grubunun T-One, Kalesinterflex ve Kalebodur plaka kayıtlarını ürün kodu bazında inceleyin. Aynı desen adı, aynı ürün veya uygulama uygunluğu anlamına gelmez. Renk seçimini cihaz, kenar ve montaj kararlarıyla tamamlayın.', focus: 'T-One tezgâh seçimini mutfak dolabı, ocak ve evye kararlarından ayrı düşünmeyin. Tezgâh arasıyla aynı deseni kullanmak görsel devamlılık sağlayabilir; bunun için prizler, köşeler ve birleşimler baştan planlanmalıdır.', checks: [['Tezgâh arası', 'Priz ve duvar çıkışlarını ölçü aşamasında işaretleyin. Aynı desenin farklı yüzeylere yerleşimi birlikte onaylanır.'], ['Kalınlık seçimi', 'Katalogdaki ince kaplama ve tezgâh seçeneklerini birbirinden ayırın. Uygunluk, ilgili ürün ve destek çözümü üzerinden belirlenir.'], ['Cihaz koordinasyonu', 'Ocak ve evye ürün kodlarını paylaşın. Kesim ölçüsü yalnızca cihazın dış ölçüsünden çıkarılmaz.']], question: 'T-One tezgâh ve tezgâh arası aynı desenden yapılabilir mi?', answer: 'Seçilen desenin uygun kalınlık ve ebatlarda bulunması, uygulama koşulları ve tedarik teyidiyle değerlendirilebilir. Damar yönü ve birleşim yerleşimi üretimden önce planlanmalıdır.' },
++    en: { category: 'Porcelain surface', title: 'Kale porcelain slab selection guide', summary: 'Compare code-specific T-One, Kalesinterflex and Kalebodur records within the Kale group. Explore Kaleseramik T-One porcelain for kitchen worktops and splashbacks. Complete colour selection with appliance, edge and installation decisions.', focus: 'Consider T-One worktops alongside cabinetry, hob and sink decisions. A coordinated splashback can extend the material language, provided sockets, corners and joints are planned from the outset.', checks: [['Splashback details', 'Mark sockets and wall penetrations at the measurement stage. Approve the pattern layout across adjoining surfaces together.'], ['Thickness selection', 'Distinguish thin cladding options from worktop specifications. Review the selected product with its supporting assembly.'], ['Appliance coordination', 'Supply the hob and sink product codes. Cutout dimensions cannot be derived from the appliance’s outer dimensions alone.']], question: 'Can T-One worktops and splashbacks use the same pattern?', answer: 'This depends on suitable formats and thicknesses, application requirements and confirmed availability. Plan the vein direction and joint layout before fabrication.' } },
+   { id: 'belenco', name: 'Belenco', type: 'quartz', official: 'https://www.belenco.com/tr',
+     tr: { category: 'Kuvars yüzey', title: 'Belenco kuvars tezgâh ve renk rehberi', summary: 'Belenco kuvars tezgâh renklerini inceleyin; porselenle malzeme farkını, günlük bakım beklentisini ve mutfak kullanımını birlikte değerlendirin.', focus: 'Belenco porselen değil, kuvars esaslı bir yüzeydir. Karşılaştırmayı yalnızca mermer görünümlü desenler üzerinden yapmak, farklı malzemelerin bakım ve kullanım sınırlarını gözden kaçırabilir. Günlük alışkanlıklarınızı seçim sürecine dahil edin.', checks: [['Malzeme ayrımı', 'Teklifte marka ve renk kadar malzeme sınıfının da yazılı olmasını isteyin. Kuvars yüzey ile porselen plaka aynı başlık altında değerlendirilmez.'], ['Sıcak temas', 'Nihale kullanın ve seçilen ürünün bakım talimatına uyun. Sıcak tencereyi doğrudan yüzeye bırakma alışkanlığını teknik performans varsayımına dönüştürmeyin.'], ['Bakım ve konum', 'Temizleyici seçimini üretici talimatına göre yapın. Dış ortam veya özel kimyasal temas için ayrıca ürün uygunluğu teyidi isteyin.']], question: 'Belenco mu porselen mi seçmeliyim?', answer: 'Tek bir marka herkes için doğru değildir. Kullanım alışkanlıkları, yüzey beklentisi, bakım koşulları ve proje detayları belirleyicidir. Belenco kuvars yüzeyleri ile porseleni, ilgili ürün föyleri ve aynı işçilik kapsamı üzerinden karşılaştırın.' },
+     en: { category: 'Engineered quartz', title: 'Belenco quartz worktop and colour guide', summary: 'Explore Belenco quartz worktop colours and understand how quartz differs from porcelain. Compare care requirements and everyday kitchen use.', focus: 'Belenco is an engineered quartz surface, not porcelain. Comparing marble-look patterns alone can hide important differences in care and use. Bring your everyday cooking habits into the selection process.', checks: [['Material identity', 'Ask for the material category as well as brand and colour in the proposal. Engineered quartz and porcelain are distinct specifications.'], ['Hot contact', 'Use a trivet and follow the chosen product’s care instructions. Do not assume that direct contact with a hot pan is an intended use.'], ['Care and location', 'Choose cleaners according to the manufacturer’s instructions. Obtain specific confirmation for exterior exposure or unusual chemical contact.']], question: 'Should I choose Belenco or porcelain?', answer: 'There is no universal winner. Use, finish expectations, maintenance and project details matter. Compare the relevant technical sheets with an equivalent scope of fabrication and installation.' } },
+--- a/app/components/renewal/manufacturer-variants.tsx
++++ b/app/components/renewal/manufacturer-variants.tsx
+@@ -0,0 +1,10 @@
++import type {Surface} from '../../lib/catalog';
++export default function ManufacturerVariants({surface,en=false}:{surface:Surface;en?:boolean}){
++ const rows=surface.evidence.variants;if(!rows?.length)return null;
++ const t=(tr:string,english:string)=>en?english:tr;
++ return <section aria-labelledby="manufacturer-variants"><h3 id="manufacturer-variants">{t('Ürün koduna göre üretici seçenekleri','Manufacturer options by product code')}</h3>
++ <p>{t('Kale grubu içinde aynı desen adı T-One, Kalesinterflex veya Kalebodur ürünlerinde bulunabilir. Aşağıdaki her satır ayrı bir üretici kodudur; markaları, ebatları ve kalınlıkları birbirinin yerine kullanmayın.','Within the Kale group, the same pattern name can appear in T-One, Kalesinterflex or Kalebodur products. Each row below is a separate manufacturer code; brands, sizes and thicknesses are not interchangeable.')}</p>
++ <p className="rn-fine">{t('Yalnızca doğrulanan büyük ebat plaka kayıtları gösterilir. Bu liste tüm üretici seçeneklerini veya güncel stokları kapsamaz. Nominal ebat, kullanılabilir kesim alanı değildir; net ölçü ve uygulama uygunluğu ilgili ürün koduyla teyit edilir. Tüm sütunlar için tabloyu yatay kaydırabilirsiniz.','Only checked large-format slab records are shown. This list does not establish the complete manufacturer range or current stock. Nominal size is not the usable cutting area; confirm net dimensions and application suitability for the specific product code. Scroll horizontally to view every column.')}</p>
++ <div role="region" aria-label={t('Üretici ürün kodları, yatay kaydırılabilir','Manufacturer product codes, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:720}}><caption>{surface.model} · {t('Kod bazlı ebat, kalınlık ve yüzey','Code-specific size, thickness and finish')}</caption><thead><tr>{[t('Üretici kodu ve kaynak','Manufacturer code and source'),t('Üretici markası','Manufacturer brand'),t('Nominal ebat','Nominal size'),t('Kalınlık','Thickness'),t('Yüzey','Finish')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{rows.map(row=><tr id={`sku-${row.sku}`} key={row.sku} data-manufacturer-sku={row.sku} style={{scrollMarginTop:110}}><th scope="row" style={{width:'auto'}}><a href={row.source} target="_blank" rel="noopener noreferrer">{row.sku} ↗</a></th><td>{row.brand}</td><td>{row.widthMm} × {row.heightMm} mm</td><td>{row.thicknessMm} mm</td><td>{en?row.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte'):row.finishLabel}</td></tr>)}</tbody></table></div>
++ </section>;
++}
+--- a/tests/release/manufacturer-options.spec.ts
++++ b/tests/release/manufacturer-options.spec.ts
+@@ -0,0 +1,22 @@
++import {test,expect} from '@playwright/test';
++import {surfaces,surfaceHref} from '../../app/lib/catalog';
++import {readFileSync} from 'node:fs';
++test('Kale options keep brands, product codes and exact combinations distinct in HTML and schema',async({page})=>{
++ for(const en of [false,true]){
++ await page.goto(surfaceHref('t-one-alaska-white',en));const rows=page.locator('[data-manufacturer-sku]');await expect(rows).toHaveCount(2);
++ await expect(page.locator('[data-manufacturer-sku="310101109149"]')).toContainText('T-One');await expect(page.locator('[data-manufacturer-sku="310101109149"]')).toContainText('1620 × 3230 mm');await expect(page.locator('[data-manufacturer-sku="310101109149"]')).toContainText('12 mm');
++ await expect(page.locator('[data-manufacturer-sku="310101109146"]')).toContainText('Kalesinterflex');await expect(page.locator('[data-manufacturer-sku="310101109146"]')).toContainText('1600 × 3200 mm');await expect(page.locator('[data-manufacturer-sku="310101109146"]')).toContainText('6 mm');
++ const nodes=await page.locator('script[type="application/ld+json"]').evaluateAll(els=>els.flatMap(el=>{const x=JSON.parse(el.textContent||'{}');return Array.isArray(x)?x:x['@graph']||[x]}));const collection=nodes.find(n=>n['@type']==='CollectionPage');expect(collection.mainEntity['@type']).toBe('ItemList');const items=collection.mainEntity.itemListElement.map((x:any)=>x.item);expect(items.map((x:any)=>[x.sku,x.brand.name,x.depth.value])).toEqual([['310101109149','T-One',12],['310101109146','Kalesinterflex',6]]);expect(nodes.some(x=>x['@type']==='ProductGroup')).toBe(false);for(const item of items){expect(item.offers).toBeUndefined();expect(item.aggregateRating).toBeUndefined();expect(item.subjectOf.url).toContain(item.sku);}
++ }
++});
++test('Excluded inconsistent or small-format manufacturer records are absent from all sixteen option lists',async({page,request})=>{
++ const reviewed=JSON.parse(readFileSync('../../geo-2026-12-10/verification/kale-variant-evidence.json','utf8'));const excluded=new Set(reviewed.excluded.map((r:{sku:string})=>r.sku));expect(excluded.has('310101113350')).toBe(true);expect(excluded.has('310101113908')).toBe(true);
++ for(const s of surfaces.filter(s=>s.evidence.variants)){
++  const response=await request.get(surfaceHref(s.id));const html=await response.text();const result=await page.evaluate(html=>{const doc=new DOMParser().parseFromString(html,'text/html');const nodes=[...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{const x=JSON.parse(el.textContent||'{}');return Array.isArray(x)?x:[x]});const c=nodes.find(x=>x['@type']==='CollectionPage');return {htmlCodes:[...doc.querySelectorAll('[data-manufacturer-sku]')].map(el=>el.getAttribute('data-manufacturer-sku')),schemaCodes:c.mainEntity.itemListElement.map((x:any)=>x.item.sku)};},html);expect(result.htmlCodes).toEqual(result.schemaCodes);for(const code of result.htmlCodes)expect(excluded.has(code||""),code||"missing code").toBe(false);
++ }
++});
++test('Regional source scope and nominal versus manufacturing size remain explicit',async({page})=>{
++ for(const en of [false,true]){await page.goto(surfaceHref('dekton-nara',en));await expect(page.locator('#technical')).toContainText('Velvet');await expect(page.locator('#technical')).toContainText(en?'manufacturer’s UK page':'Birleşik Krallık sayfasıdır');await expect(page.locator('#technical')).toContainText(en?'separate confirmation':'ayrıca teyit edilir');
++ await page.goto(surfaceHref('florim-marble-sequoia',en));const groups=page.locator('section[aria-labelledby="manufacturer-slab-groups"]');await expect(groups).toContainText('1597 × 3197');await expect(groups).toContainText(en?'with mesh':'file arkalıklı');await expect(groups.locator('tbody tr')).toHaveCount(2);}
++ await page.setViewportSize({width:390,height:844});await page.goto(surfaceHref('t-one-calacatta-unique'));await expect(page.locator('[data-manufacturer-sku]')).toHaveCount(8);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
 +});

@@ -70,7 +70,7 @@
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
       "status": "in_progress",
-      "product_source_review": "117 source records; 53 models have selected technical fields checked on 2026-12-10, including 14 PDF-backed Laminam models. 64 remain. Performance values are not copied from sheets into blanket application claims.",
+      "product_source_review": "117 source records; 87 models have at least one manufacturer-checked technical field. 30 have no checked technical fields. Current expansion adds 16 UK-market Dekton records, 16 Kale model/color records with 44 accepted product-code combinations, Gemma Bronze and Marble Sequoia. This is not complete verification of all technical fields.",
       "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained."
     },
     {
@@ -94,17 +94,18 @@
       "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
       "status": "in_progress",
       "source_records": 117,
-      "verified_technical_records": 53,
-      "remaining_technical_records": 64,
-      "local_implementation": "53 models have selected source-checked fields. 14 Laminam models also retain original plus-designated thickness labels and model/color-specific technical-sheet header groups. Groups for other colors and 1000x1000 tile rows are excluded from the large-format slab scope. Current stock and exact supply combinations still require written confirmation.",
-      "remaining_acceptance": "For each of 64 remaining models, verify current manufacturer identity, size, nominal thickness, finish and exact available combinations from a model-specific source. For all 117, obtain requested weight, applicable installation guidance, certificates and warranty scope without claiming blanket suitability. A failed automated fetch is not proof of a broken public website.",
-      "pdf_backed_models": 14
+      "verified_technical_records": 87,
+      "remaining_technical_records": 30,
+      "local_implementation": "87 models with selected source-checked fields. Kale model/color pages identify each of 44 manufacturer codes separately across T-One, Kalesinterflex and Kalebodur. Seven internally inconsistent source records and five smaller tiles are excluded, along with two incomplete/unfetched records. UK-market source scope is explicit. Florim Sequoia distinguishes nominal format from 6 mm manufacturing size and mesh-backing scope.",
+      "remaining_acceptance": "30 models have no checked technical fields: Belenco 20, Laminam 6, Kale 4. For all 117, exact current supply, weight, applicable installation requirements, certifications and product-specific document scope still require verification. A generic manufacturer catalogue is not evidence for a model; archive URLs and model identities remain traceable.",
+      "pdf_backed_models": 15,
+      "verification_definition": "At least one checked technical field per counted model; not a complete technical dossier."
     },
     {
       "id": "schema",
       "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
       "status": "in_progress",
-      "product_local_change": "TR/EN Product schema uses only checked fields, preserves manufacturer plus labels, and identifies PDF sources as DigitalDocument with application/pdf encoding. No unsupported offers or ratings.",
+      "product_local_change": "Code-specific Kale references use CollectionPage/ItemList with separate Product entries and actual manufacturer brands. Different brands are not combined into a ProductGroup. Other product pages publish only checked technical properties; unsupported offers, ratings and certifications remain absent.",
       "location_local_change": "LocalBusiness details render where their addresses are visible: one entity per location detail page, four in location directories/profiles. Global layout keeps Organization/WebSite and stable location references. No fabricated coordinates, ratings or images."
     },
     {
@@ -141,7 +142,7 @@
       "id": "pdf",
       "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
       "status": "in_progress",
-      "local_product_verified": "14 product models link to manufacturer PDF sheets and applicable pages with document hashes, color-specific inclusion and explicit exclusions. No performance certification is inferred for the fabricated/laminated component.",
+      "local_product_verified": "15 models link to manufacturer PDF documents. Florim Sequoia uses current 05/2026 catalogue page 109: model table lists 6/12 mm, 6 mm rectified manufacturing size 1597x3197 mm with no mesh, and 12 mm STU mesh backing. No 20 mm model option is inferred from the general brand logo.",
       "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review.",
       "company_profile_local_verified": "Two-page English capability PDF is generated at build time from company-data.json, location-pages.ts and capability-resource.ts. Revision 1.1, review date, identity, addresses, hours, scope and seven URI links checked by extraction/rendering and HTTP/HTML/schema tests. Handbook approved by owner; two-year broad warranty implemented in shared company data and revised PDF.",
       "company_profile_delivery": "Versioned Revision 1.1 PDF URL; legacy stable filename redirects to it. HTML uses the new version URL, preventing reuse of a cached old PDF through the new download cards."
@@ -222,17 +223,17 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 34,
+    "e2e_tests": 37,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 429,
     "preview_only": true,
     "product_response_pages": 234,
     "product_source_records": 117,
-    "verified_product_technical_records": 53,
+    "verified_product_technical_records": 87,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 83,
-    "pdf_backed_product_models": 14,
+    "overlay_source_operations": 86,
+    "pdf_backed_product_models": 15,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
     "lab_mobile_templates": 4,
@@ -246,7 +247,8 @@
     "gallery_project_context_sources": 4,
     "unique_internal_hrefs": 2606,
     "internal_http_failures": 0,
-    "missing_static_anchor_targets": 0
+    "missing_static_anchor_targets": 0,
+    "kale_verified_product_codes": 44
   },
   "warranty_revision": {
     "owner_confirmed": true,

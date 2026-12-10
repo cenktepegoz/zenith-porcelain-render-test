@@ -6,19 +6,20 @@ test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğr
  test.setTimeout(180000);
  expect(surfaces).toHaveLength(117);
  expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
- expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(53);
+ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(87);
  for(const en of [false,true])for(const s of surfaces){
   expect(s.evidence.source,s.id).toBe(s.source);
   const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
   const parsed=await page.evaluate(html=>{
    const doc=new DOMParser().parseFromString(html,'text/html');
    const nodes=[...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{const v=JSON.parse(el.textContent||'{}');return Array.isArray(v)?v:v['@graph']||[v]});
-   return {product:nodes.find(x=>x['@type']==='Product'),text:doc.querySelector('#technical')?.textContent,canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href')};
+   return {product:nodes.find(x=>x['@type']==='Product'||x['@type']==='CollectionPage'),text:doc.querySelector('#technical')?.textContent,canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href')};
   },await response.text());
   expect(parsed.canonical,path).toBe('https://zenithporcelain.com'+path);
   expect(parsed.product.name,path).toBe(`${s.brand} ${s.model}`);
   expect(parsed.product.offers,path).toBeUndefined();expect(parsed.product.aggregateRating,path).toBeUndefined();
   const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
+  if(s.evidence.variants){expect(parsed.product['@type'],path).toBe('CollectionPage');expect(parsed.product.mainEntity.itemListElement,path).toHaveLength(s.evidence.variants.length);continue;}
   expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
   if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.evidence.technicalDocument?.url||s.source);expect(parsed.text,path).toContain('2026-12-10');}
   else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
@@ -33,7 +34,9 @@ test('Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değişt
   await expect(page.locator('#technical')).toContainText('tüm kombinasyonların üretildiği anlamına gelmez');
  }
  await page.goto(surfaceHref('t-one-alaska-white',true));
- await expect(page.locator('#technical')).toContainText('archive information; current confirmation required');
+ await expect(page.locator('#technical')).toContainText('Manufacturer options by product code');
+ await expect(page.locator('#technical')).toContainText('Kalesinterflex');
+ await expect(page.locator('#technical')).toContainText('310101109149');
 });
 
  test('12 marka rehberi mobilde taşmadan tüm yüzeyleri güncel ürün ayrıntılarına bağlar',async({page})=>{
@@ -61,7 +64,7 @@ test('Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değişt
   const table=page.getByRole('region',{name:'Üretici plaka grupları, yatay kaydırılabilir'});await expect(table).toHaveAttribute('tabindex','0');
   await expect(table.locator('tbody tr')).toHaveCount(surface.evidence.technicalGroups!.length);
   await expect(page.getByRole('link',{name:'Üretici teknik föyünü aç (PDF)'})).toHaveAttribute('href',surface.evidence.technicalDocument!.url);
-  for(const group of surface.evidence.technicalGroups!){await expect(table.getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
+  for(const [index,group] of surface.evidence.technicalGroups!.entries()){await expect(table.locator("tbody tr").nth(index).getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
  }
  await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
  await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');

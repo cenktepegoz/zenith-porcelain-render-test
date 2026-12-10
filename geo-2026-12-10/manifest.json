@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "f359da9b477b5ed12a7f4d3ff045caf4c6cf431127f2fa60eaa0eef1f67b444d"
+      "after": "85a9bbb9ab47ab5246135aecd47188aceca910cb6ca10e597ae6f7b30b72cf39"
     },
     {
       "path": "package.json",
@@ -189,17 +189,17 @@
     {
       "path": "app/lib/catalog.ts",
       "before": "d8d6db50c1f32de281e13c2c0ccc3eafb85a82f461b6ce68125758470ff46eab",
-      "after": "ec4c72825048555c0b75fe239e0ea84292c3c3b8fb24be609d1309fe91cfeb09"
+      "after": "d66934a96af0037bf7b77c34dbace81561185fb38e4914c491ffa216a20f0117"
     },
     {
       "path": "app/lib/surface-evidence.json",
       "before": null,
-      "after": "8d121350dae0a134976b781634fc2a599cb374103ed30e75518b09b061d79190"
+      "after": "21c1b8244e0c96a2043734ffaf2edfb4f0a85ba5a102a467e701d70d98691798"
     },
     {
       "path": "app/components/renewal/product.tsx",
       "before": "86ba5098dd5d1c29f4eb18544c5aad39510ae99ea3ddcb663475e589dbccdefa",
-      "after": "29aa5aa2f5aa417e484ed4eee627bf0987cbbfd9c9916168b9c44fdcdf7f0b39"
+      "after": "eb884631c1efa8278fb4495f93aad9c5670f6c63d635467eb90cf32fe745011d"
     },
     {
       "path": "app/components/renewal/catalog.tsx",
@@ -219,12 +219,12 @@
     {
       "path": "tests/release/product-evidence.spec.ts",
       "before": null,
-      "after": "63252637a6eafac033ce534bfe17ff3f572927d7f5de09ba0a1cece4f3254d7c"
+      "after": "305f72c8c5ad5209c3574ea721b3b91d14f27a6359a7a4281bd619b616dcc259"
     },
     {
       "path": "data/collections.js",
       "before": "12bbcd491ed822aabad130b0ef13bb59fa36a371604003a1ea80ece86b631424",
-      "after": "99a0e7f63ea3363246aa8dd9df03d74e42482b1aad5dfea723504bbd2d4cb5dd"
+      "after": "1ab891330afabd192f86a63834a42c084a7df39a7cc7c4630d8ce05696bc0534"
     },
     {
       "path": "app/components/brand-pages.tsx",
@@ -415,6 +415,21 @@
       "path": "tests/release/navigation-links.spec.ts",
       "before": null,
       "after": "b480a824cc23f6f397f75a5541de9929a61d5896581d11007c28516c70461bb4"
+    },
+    {
+      "path": "app/brands-data.ts",
+      "before": "458af39a22d273d37a3af094ef35f4b10292c007ef0114fe8bd652330992c17f",
+      "after": "57accd57825694670ca52f5c24cbc8136bcd1568ac36eb656da38c5415c7e684"
+    },
+    {
+      "path": "app/components/renewal/manufacturer-variants.tsx",
+      "before": null,
+      "after": "16571993cb61e9e891ead6f6d276e8fdfd43f2f7723235d80c1477330a2c97ef"
+    },
+    {
+      "path": "tests/release/manufacturer-options.spec.ts",
+      "before": null,
+      "after": "4bd076597a8426ff0e313168a6b54caedb6f591a1a8aa85349995a890e8eda58"
     }
   ]
 }

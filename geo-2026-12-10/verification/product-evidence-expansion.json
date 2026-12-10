@@ -1,0 +1,192 @@
+{
+  "reviewed": "2026-12-10",
+  "newFieldCheckedModels": [
+    "dekton-awake",
+    "dekton-somnia",
+    "dekton-trance",
+    "dekton-lucid",
+    "dekton-rem",
+    "dekton-ava",
+    "dekton-sabbia",
+    "dekton-neural",
+    "dekton-morpheus",
+    "dekton-bromo",
+    "dekton-aeris",
+    "dekton-laos",
+    "dekton-kreta",
+    "dekton-helena",
+    "dekton-nara",
+    "dekton-trevi",
+    "t-one-alaska-white",
+    "t-one-arche",
+    "t-one-jasmine",
+    "t-one-moondust",
+    "t-one-blue-blossoms",
+    "t-one-black-swan",
+    "t-one-borgogna-stone-natural",
+    "t-one-borgogna-stone-bone",
+    "t-one-bronze-line",
+    "t-one-c-stone-anthracite",
+    "t-one-calacatta-caldia",
+    "t-one-calacatta-extra-vein",
+    "t-one-calacatta-gold",
+    "t-one-calacatta-oro-vein",
+    "t-one-calacatta-unique",
+    "t-one-calcario-light",
+    "anatolia-gemma-bronze",
+    "florim-marble-sequoia"
+  ],
+  "totalModelsWithSomeVerifiedTechnicalFields": 87,
+  "kaleVariantSourcePages": 58,
+  "kaleAcceptedVariantRows": 44,
+  "kaleAcceptedModels": 16,
+  "excluded": [
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114004",
+      "sku": "310101114004",
+      "family": "arche",
+      "header": "3mm, Düz, Rektifiyeli",
+      "selected": "120X360 - 5 mm",
+      "brand": "Kalesinterflex",
+      "name": "KSF Arche Beyaz Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101108492",
+      "sku": "310101108492",
+      "family": "arche",
+      "header": "3 mm, Düz",
+      "selected": "100X300 - 5 mm",
+      "brand": "Kalesinterflex",
+      "name": "KSF Arche Beyaz Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101113908",
+      "sku": "310101113908",
+      "family": "borgogna-stone",
+      "header": "8mm, Düz",
+      "selected": "120X120 - 8 mm",
+      "brand": "Kalebodur",
+      "name": "Borgogna Stone Natural Mat Porselen Plaka",
+      "reason": "not_large_format_slab"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101113350",
+      "sku": "310101113350",
+      "family": "borgogna-stone",
+      "header": "20mm, Düz",
+      "selected": "162X323 - 12 mm",
+      "brand": "T-One",
+      "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101113907",
+      "sku": "310101113907",
+      "family": "borgogna-stone",
+      "header": "8mm, Düz",
+      "selected": "120X120 - 8 mm",
+      "brand": "Kalebodur",
+      "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+      "reason": "not_large_format_slab"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101115359",
+      "sku": "310101115359",
+      "family": "borgogna-stone",
+      "header": null,
+      "selected": "160X320 - 6 mm",
+      "brand": "Kalebodur",
+      "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+      "reason": "expected string or bytes-like object"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101105172",
+      "sku": "310101105172",
+      "family": "c-stone",
+      "header": "3mm Tekil,Rektifiyeli",
+      "selected": "120X360 - 5 mm",
+      "brand": "Kalesinterflex",
+      "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102450",
+      "sku": "310101102450",
+      "family": "c-stone",
+      "header": "3mm Tekil,Rektifiyeli",
+      "selected": "100X300 - 5 mm",
+      "brand": "Kalesinterflex",
+      "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105974",
+      "sku": "310101105974",
+      "family": "calacatta-gold",
+      "header": "3mm Tekil,Rektifiyeli",
+      "selected": "100X300 - 5 mm",
+      "brand": "Kalesinterflex",
+      "name": "KSF Marbles Calacatta Gold Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101113906",
+      "sku": "310101113906",
+      "family": "calacatta-unique",
+      "header": "8mm, Düz",
+      "selected": "120X120 - 8 mm",
+      "brand": "Kalesinterflex",
+      "name": "Calacatta Unique Parlak Porselen Plaka",
+      "reason": "not_large_format_slab"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101113905",
+      "sku": "310101113905",
+      "family": "calacatta-unique",
+      "header": "8mm, Düz",
+      "selected": "120X120 - 8 mm",
+      "brand": "Kalesinterflex",
+      "name": "Calacatta Unique Mat Porselen Plaka",
+      "reason": "not_large_format_slab"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101109535",
+      "sku": "310101109535",
+      "family": "calacatta-unique",
+      "header": "12mm, Düz",
+      "selected": "160X320 - 6 mm",
+      "brand": "Kalesinterflex",
+      "name": "Calacatta Unique Mat Porselen Plaka",
+      "reason": "selected_size_disagrees_with_product"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101113909",
+      "sku": "310101113909",
+      "family": "calcario",
+      "header": "8mm, Düz",
+      "selected": "120X120 - 8 mm",
+      "brand": "Kalesinterflex",
+      "name": "Calcario Light Grej Mat Porselen Plaka",
+      "reason": "not_large_format_slab"
+    },
+    {
+      "url": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101108493",
+      "sku": "310101108493",
+      "family": "arche",
+      "reason": "source_not_fetched"
+    }
+  ],
+  "scope": "Field-level manufacturer evidence, not stock, installation approval, certification or weight verification. UK source options are labelled by market; cross-combinations are not inferred. Kale source rows require matching visible SKU/header, selected size and manufacturer Product data. Tiles and inconsistent records are excluded.",
+  "modelsWithoutAnyCheckedTechnicalFields": 30,
+  "completeTechnicalDossiersVerified": false,
+  "florimCatalogue": {
+    "title": "FLORIM stone 05/2026",
+    "pages": 122,
+    "reviewedPdfPage": 109,
+    "bytes": 33495170,
+    "sha256": "b5662b5730fdf9ead0ac7bf17a68b31c6aeffdfade3c8bfe548e9bf3fa32a3d4",
+    "scope": "Model-specific code table verifies 6/12 mm only; 6 mm exact manufacturing size and mesh distinction preserved. General logo 6/12/20 is not treated as model availability."
+  }
+}
