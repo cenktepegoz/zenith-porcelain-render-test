@@ -140,7 +140,15 @@
     {
       "id": "performance",
       "requirement": "Mobil Core Web Vitals",
-      "status": "pending"
+      "status": "in_progress",
+      "local_verified": "Final mobile Lighthouse samples for home, catalog, product and Arabic home scored 100. LCP ranged 1354–1662 ms, CLS 0–0.0017. Same-setting home transfer snapshot fell from 893065 to 674243 bytes; Arabic home LCP snapshot from 3907 to 1657 ms. Single lab snapshots are not field Core Web Vitals.",
+      "remaining_acceptance": [
+        "Verify deployed priority templates, including solution/project pages not represented by these four local samples.",
+        "Verify mobile field p75 LCP <=2500 ms, INP <=200 ms and CLS <=0.1 with sufficient CrUX or consented RUM data; public API returned HTTP 429 in this session.",
+        "Evaluate CSS, fonts and interaction performance against field evidence after release."
+      ],
+      "field_status": "Not verified. Public PageSpeed API returned HTTP 429; no INP/CrUX claim.",
+      "local_media": "136 original inputs match the pinned baseline. AVIF/WebP assets use content-hashed URLs with immutable caching limited to those URLs; original/PDF policies unchanged. Pre-hydration derivative failures recover to the same original image."
     },
     {
       "id": "bot-logs",
@@ -194,7 +202,7 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 19,
+    "e2e_tests": 22,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 421,
@@ -203,8 +211,10 @@
     "product_source_records": 117,
     "verified_product_technical_records": 53,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 46,
+    "overlay_source_operations": 52,
     "pdf_backed_product_models": 14,
-    "final_product_retests": 4
+    "responsive_media_sources": 136,
+    "localized_mobile_hero_pages": 92,
+    "lab_mobile_templates": 4
   }
 }

@@ -1,19 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T08:54:58.135Z",
-    "duration": 12067.235999999999,
-    "expected": 19,
+    "startTime": "2026-12-10T09:20:10.052Z",
+    "duration": 12641.671999999999,
+    "expected": 22,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "finalProductRetest": {
-    "startTime": "2026-12-10T08:57:10.156Z",
-    "duration": 5520.8189999999995,
-    "expected": 4,
-    "skipped": 0,
-    "unexpected": 0,
-    "flaky": 0
-  },
-  "scope": "19 release tests passed including 234 product responses, 12 mobile brand guides, 92 mobile editorial routes and all 14 PDF-backed product groups. After reordering table columns and adding the visible mobile scroll hint, the final product suite (4 tests) passed again. Local production preview only; no deployment/indexing claims."
+  "scope": "Final production preview: 22 release tests include 234 product responses, 12 mobile brand guides, 92 mobile editorial hero images, 14 PDF-backed model groups, content-addressed media headers/body hashes, mutable-document cache policies and pre-hydration network-failure recovery. Not a deployed or field-performance verification."
 }

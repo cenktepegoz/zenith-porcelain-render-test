@@ -4,7 +4,7 @@
     {
       "path": "app/[locale]/[[...path]]/page.tsx",
       "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
-      "after": "9fd6e77813f4b3ad30d2cf671164686672d03a7fb013d16f44e2e1af46cdf106"
+      "after": "838efeaf31c861b454aac4972caa27b369379f648e53f93f5c91696e33a1cbda"
     },
     {
       "path": "app/boffi-interface.css",
@@ -24,12 +24,12 @@
     {
       "path": "app/components/renewal/home.tsx",
       "before": "d173c3db2f4680eeecc5c1d83453c2849227be86c5682f9c13688b8c48de6e2a",
-      "after": "047b36827f4e0341b3b3c450b8c76c33f51f3ac8d1701f943fb3816102751530"
+      "after": "23ac5084d8e2cc660533935b3b6e6e092d825c3f04d619f3a34fd8bf0167e104"
     },
     {
       "path": "app/components/footer.tsx",
       "before": "9425f94b0b5b20f1766821c4c9761971dee1a9e6a38ce098eea96d226c628ae5",
-      "after": "3c9dbc8de4e627262c9555f47729676e95dbce770ea1251e0aa97fece08e9b08"
+      "after": "d3bb8d6eea11eba8b9400419d72184a4757b87e53e4465343ca5a8754197ca53"
     },
     {
       "path": "app/cozumler/[slug]/page.tsx",
@@ -154,12 +154,12 @@
     {
       "path": "app/localized-editorial.css",
       "before": null,
-      "after": "47adaf07cc07b7e0c50edf538f48df0764e00e4e564c2fcf6dd9b4d77ec923c6"
+      "after": "441e4c2c2c1019619f1bb551b4abf4db9e52c3ba742f214efd8afa165d9e1114"
     },
     {
       "path": "tests/release/localized-content.spec.ts",
       "before": null,
-      "after": "7a4e8a541be49a3d35151dae0394dd0221d103c929b1e2f1fcfb7e34842131df"
+      "after": "81fda2ff705a7be9d3141edba6916558f9b1494a7ef029bd76290029ec52a201"
     },
     {
       "path": "app/components/analytics-consent.tsx",
@@ -230,6 +230,36 @@
       "path": "app/components/brand-pages.tsx",
       "before": "666937f7163780c2634edcaefb3f400eb0e5dbefd4f9fecefcd3172985256664",
       "after": "d035bb15cc423acd393dcf9e37393bcbdd345e3f1e39dd107047a330e571901f"
+    },
+    {
+      "path": "app/components/renewal/media.tsx",
+      "before": "0ba1b7ddd4c0e48b43b1dabe3cddc44067fb3f8aab8cff8f2f7ab426f388f123",
+      "after": "be96cb56c11af0567ca498bdaa5e4d41e296d91d9f3b74c10a82dfad05208f64"
+    },
+    {
+      "path": "scripts/prepare-renewal-media.mjs",
+      "before": "7f9c77b64c9f5f84ca744caa4bf6ba63f64ee857ebf0bf8982f8b851321c9225",
+      "after": "2baf8d69c07e98ad498bcfd10ed1f3b6aaee079b5a6247f49ddac4f7f670c2c8"
+    },
+    {
+      "path": "next.config.ts",
+      "before": "1b64534ce519b31ed028a5242f920b857de353cc5fa5e6deb12299e89754a835",
+      "after": "eaaed4d2ec19a7f322f7040e0e71bff7103b789aaf3483f0ea04796523298eee"
+    },
+    {
+      "path": "tests/release/media-delivery.spec.ts",
+      "before": null,
+      "after": "540a980c6975ab86ab7b9de3bea1db62355358c32f54796bdcbe92ee69790e89"
+    },
+    {
+      "path": "app/lib/localized-hero-images.json",
+      "before": null,
+      "after": "27bc9d067ec01dfe3a6e42b852211b1922b7aceeabf9f08f81f666648387bc0c"
+    },
+    {
+      "path": "app/components/resilient-image.tsx",
+      "before": "4859439508e95147e1fe0b2bf91bde3d8e6d39c986a45b732963a46773c6075a",
+      "after": "87e45050a5be385b5b5d401640905a6ae79b2ac0afc1c74b9da09f10410d75b5"
     }
   ]
 }

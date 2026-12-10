@@ -65,6 +65,11 @@ test('92 yerelleştirilmiş sayfanın tamamı mobilde taşmadan ve başlığı k
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path).toBe(true);
     const h1=await page.locator('h1').boundingBox();expect(h1).not.toBeNull();expect(h1!.y).toBeGreaterThanOrEqual(0);
     const hero=await page.locator('.locale-hero').boundingBox();expect(h1!.y+h1!.height).toBeLessThanOrEqual(hero!.y+hero!.height+1);
+    const heroImage=page.locator('.locale-hero picture img');
+    await expect(heroImage).toHaveAttribute('fetchpriority','high');
+    await expect.poll(()=>heroImage.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    expect(await heroImage.evaluate(el=>(el as HTMLImageElement).currentSrc),path).toMatch(/\/media\/renewal\/[a-f0-9]{12}\//);
+    const imageBox=await heroImage.boundingBox();expect(Math.abs(imageBox!.width-hero!.width),path).toBeLessThanOrEqual(1);expect(Math.abs(imageBox!.height-hero!.height),path).toBeLessThanOrEqual(1);
     await expect(page.locator('.locale-hero a')).toBeVisible();
   }
 });

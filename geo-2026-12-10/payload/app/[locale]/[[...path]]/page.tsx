@@ -3,6 +3,8 @@ import LocalizedEditorialBody from "../../components/localized-editorial-body";
 import { serviceArea } from "../../company-schema";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
+import localizedHeroImages from "../../lib/localized-hero-images.json";
+import SurfaceImage from "../../components/renewal/media";
 import ResilientImage from "../../components/resilient-image";
 import { recoveredGuides } from "../../en/guides/guide-data";
 import {
@@ -57,32 +59,7 @@ function compactSeoTitle(title: string) {
   return `${shortened}${brand}`;
 }
 
-const pageImages: Record<string, string> = {
-  "": "/images/zenith-hero-kitchen-1800.jpg",
-  cozumler: "/images/legacy/magellano-kitchen-island.webp",
-  projeler: "/images/projects/villa-tigertail-kitchen-wide.jpg",
-  koleksiyonlar: "/images/zenith-porcelain-table-1400.jpg",
-  profesyoneller: "/images/cafe-restoran-projesi.jpeg",
-  "uretim-teknolojileri": "/images/facility/leica-icon-ics50-site-measurement-wide.jpg",
-  "yesil-enerji-ve-su-donusumu": "/images/reverse-osmoz-endustriyel-aritma.jpg",
-  "bilgi-merkezi": "/images/legacy/calacatta-hermitage-table.webp",
-  hakkimizda: "/images/legacy/eskisehir-factory.webp",
-  "kurumsal-profil": "/images/legacy/eskisehir-factory.webp",
-  iletisim: "/images/zenith-porcelain-bathroom-1400.jpg",
-  "collections/endustriyel-beton": "/images/zenith-porcelain-table-1400.jpg",
-  "collections/statuario-mermer": "/images/zenith-hero-kitchen-1800.jpg",
-  "collections/antrasit-tas": "/images/zenith-porcelain-bathroom-1400.jpg",
-  "cozumler/mutfak-tezgahlari": "/images/zenith-hero-kitchen-1800.jpg",
-  "cozumler/banyo-tezgahlari-ve-lavabolar": "/images/zenith-porcelain-bathroom-1400.jpg",
-  "cozumler/porselen-masa-ve-sehpalar": "/images/zenith-porcelain-table-1400.jpg",
-  "cozumler/porselen-lavabo-cozumleri": "/images/zenith-porcelain-bathroom-1400.jpg",
-  "cozumler/mimari-ve-ozel-projeler": "/images/cafe-restoran-projesi.jpeg",
-  "cozumler/cnc-su-jeti-fason-uretim": "/images/waterjet-cutting-service.jpeg",
-  "cozumler/cam-porselen-laminasyonu": "/images/zenith-porcelain-table-1400.jpg",
-  "cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar": "/images/marmox-porselen-lavabo-tezgah-video.jpg",
-  "cozumler/3-mm-porselen-mobilya-kaplama": "/images/projects/3mm-porselen-mobilya-saloni.jpg",
-  [nextGenerationKitchenPath]: "/images/projects/invisible-induction-island-hero.png",
-};
+const pageImages:Record<string,string>=localizedHeroImages;
 
 const titleKeys: Record<string, string> = {
   "": "home", cozumler: "solutions", projeler: "projects", koleksiyonlar: "collections", profesyoneller: "professionals",
@@ -248,12 +225,12 @@ export default async function LocalizedPage({params}:{params:Promise<{locale:str
   }
   const c=copy[selectedLocale]; const key=titleKeys[pageKey] as keyof typeof c.title; const title=localizedEditorial(selectedLocale,pageKey)?.title||c.title[key]||c.title.home; const description=localizedEditorial(selectedLocale,pageKey)?.description || localizedDescription(selectedLocale,title);
   return <div className={localizedEditorial(selectedLocale,pageKey)?"locale-site locale-editorial-site":"locale-site"} lang={selectedLocale} dir={c.dir}>
-    {selectedLocale === 'en' ? <EnglishHeader turkishHref={`/${pageKey}`}/> : <header className="locale-header"><a href={`/${selectedLocale}`}><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain"/></a><nav>{c.nav.map((n,i)=><a key={n} href={localizedHref(selectedLocale,navPageKeys[i])}>{n}</a>)}</nav><details className="locale-mobile-menu"><summary aria-label={`${c.language} menu`}>☰</summary><div>{c.nav.map((n,i)=><a key={n} href={localizedHref(selectedLocale,navPageKeys[i])}>{n}</a>)}</div></details><div className="locale-language-switcher" role="navigation" aria-label={c.language}><a href={pageKey?`/${pageKey}`:"/"}>TR</a>{locales.map(l=><a key={l} className={l===selectedLocale?"is-active":undefined} aria-current={l===selectedLocale?"page":undefined} href={localizedHref(l,pageKey)}>{l.toUpperCase()}</a>)}</div></header>}
-    <main data-analytics-page="ready" id="main-content" data-pagefind-body><section className="locale-hero"><ResilientImage src={localizedEditorial(selectedLocale,pageKey)&&pageKey==="projeler"?"/images/zenith-laminam/zenith-laminam-banyo-genel.jpg":pageImages[pageKey]||pageImages[""]} alt={`${title} | Zenith Porcelain`} loading="eager" fetchPriority="high"/><div className="locale-shade"/><div><p>{c.kicker}</p><h1>{title}</h1><span>{localizedEditorial(selectedLocale,pageKey)?.intro||description}</span><a href={whatsappProjectHref}>{c.cta} ↗</a></div></section>
+    {selectedLocale === 'en' ? <EnglishHeader turkishHref={`/${pageKey}`}/> : <header className="locale-header"><a href={`/${selectedLocale}`}><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain" width="1072" height="122"/></a><nav>{c.nav.map((n,i)=><a key={n} href={localizedHref(selectedLocale,navPageKeys[i])}>{n}</a>)}</nav><details className="locale-mobile-menu"><summary aria-label={`${c.language} menu`}>☰</summary><div>{c.nav.map((n,i)=><a key={n} href={localizedHref(selectedLocale,navPageKeys[i])}>{n}</a>)}</div></details><div className="locale-language-switcher" role="navigation" aria-label={c.language}><a href={pageKey?`/${pageKey}`:"/"}>TR</a>{locales.map(l=><a key={l} className={l===selectedLocale?"is-active":undefined} aria-current={l===selectedLocale?"page":undefined} href={localizedHref(l,pageKey)}>{l.toUpperCase()}</a>)}</div></header>}
+    <main data-analytics-page="ready" id="main-content" data-pagefind-body><section className="locale-hero"><SurfaceImage src={localizedEditorial(selectedLocale,pageKey)&&pageKey==="projeler"?"/images/zenith-laminam/zenith-laminam-banyo-genel.jpg":pageImages[pageKey]||pageImages[""]} alt={`${title} | Zenith Porcelain`} priority sizes="100vw"/><div className="locale-shade"/><div><p>{c.kicker}</p><h1>{title}</h1><span>{localizedEditorial(selectedLocale,pageKey)?.intro||description}</span><a href={whatsappProjectHref}>{c.cta} ↗</a></div></section>
     {localizedEditorial(selectedLocale,pageKey)?<LocalizedEditorialBody locale={selectedLocale} pageKey={pageKey}/>:<><section className="locale-features"><div><p>{c.why}</p><h2>{title}</h2></div>{c.features.map((f,i)=><article key={f[0]}><span>0{i+1}</span><h3>{f[0]}</h3><p>{f[1]}</p></article>)}</section>
     {selectedLocale === "en" && pageKey === "bilgi-merkezi" && <><PackagingDownloadCard /><section className="locale-services"><div><p>Buying guides</p><h2>Plan your countertop</h2></div><ul>{recoveredGuides.map(a => <li key={a.slug}><a href={`/en/guides/${a.slug}`}>{a.title}</a></li>)}</ul></section></>}
     <section className="locale-services"><div><p>{c.services}</p><h2>Zenith Porcelain</h2></div><ul>{c.list.map(x=><li key={x}>{x}</li>)}</ul></section>
     </>}<section className="locale-cta"><h2>{c.cta}</h2><a href={whatsappProjectHref}>WhatsApp · +90 850 242 59 00 ↗</a></section></main>
-    {selectedLocale === 'en' ? <EnglishFooter/> : <footer className="locale-footer"><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain"/><p>{c.footer}</p><a href="tel:+902222555400">+90 222 255 54 00</a></footer>}
+    {selectedLocale === 'en' ? <EnglishFooter/> : <footer className="locale-footer"><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain" width="1072" height="122"/><p>{c.footer}</p><a href="tel:+902222555400">+90 222 255 54 00</a></footer>}
   </div>
 }

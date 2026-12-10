@@ -6,7 +6,7 @@ export default function Footer() {
   const office=company.locations.find(location=>location.id==="istanbul-office")!;
   return (
     <footer className="zp-footer">
-      <div className="zp-footer-top"><a className="zp-footer-brand" href="/"><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain" /></a><p>Porseleni yüzeyden ürüne dönüştüren<br />mühendislik ve üretim kültürü.</p></div>
+      <div className="zp-footer-top"><a className="zp-footer-brand" href="/"><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain" width="1072" height="122" /></a><p>Porseleni yüzeyden ürüne dönüştüren<br />mühendislik ve üretim kültürü.</p></div>
       <a href="/markalar" className="brand-footer-link">Markalar ve yüzey seçim rehberleri →</a>
       <div className="zp-footer-grid">
         <div><h3>Eskişehir Fabrika</h3><address>{factory.address.streetAddress}<br />{factory.address.addressLocality} / {factory.address.addressRegion}</address><a href="tel:+902222555400">+90 222 255 54 00</a><a href="https://wa.me/908502425900?text=Merhaba%20Zenith%20Porcelain%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp · +90 850 242 59 00</a></div>
