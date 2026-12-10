@@ -1,0 +1,191 @@
+{
+  "checkedAt": "2026-12-10",
+  "status": "local_change_not_published",
+  "models": [
+    {
+      "id": "laminam-cristallo-macchia-vecchia",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/80b3de27-4c85-4ef8-9544-2946029063f3/xw7w1m/WEB/technical-sheet-diamond-",
+        "title": "Laminam Technical Sheet — Cristallo Macchia Vecchia",
+        "sha256": "05e3ceaa4584170f24fac9f12ef218689121a9fa2a0873a0becc9f3f708fe882"
+      },
+      "applicableGroups": [
+        {
+          "page": 1,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA"
+          ],
+          "finishes": [
+            "Rain"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED",
+          "sizes": [
+            "1200x3000"
+          ],
+          "thicknessLabels": [
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA",
+            "ONICE GRIGIO"
+          ],
+          "finishes": [
+            "Bocciardato",
+            "Caress",
+            "Natural",
+            "Polished Starlit"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1200x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA",
+            "ONICE GRIGIO"
+          ],
+          "finishes": [
+            "Natural",
+            "Bocciardato",
+            "Caress",
+            "Polished Starlit"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedGroups": [
+        {
+          "page": 7,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD"
+          ],
+          "reason": "model/color not named"
+        }
+      ],
+      "sourceDate": "Metadata creation 2025-09-23; not asserted to be a formal product revision date.",
+      "review": "All four model/color header pages inspected visually. Following-page footnotes checked for ceramic-only scope, fiberglass exceptions, hydrofluoric-acid exclusion and order-time conditions. No numerical performance result or certificate claim copied.",
+      "fieldPolicy": "Primary website finish label and selector tuples preserved. PDF group finish lists are not converted into per-color combinations. Only grade and size coverage naming the model is unioned."
+    },
+    {
+      "id": "laminam-noir-desir",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/66c66043-bbe5-4cc0-abf8-2422e0ac4e8d/ufbqcj/WEB/technical-sheet-noir-desir",
+        "title": "Laminam Technical Sheet — Noir Désir",
+        "sha256": "2a56ab8f213971e02bc285a11121f97297079fb5299a9a0c6662a838ab9d30ba"
+      },
+      "applicableGroups": [
+        {
+          "page": 1,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 7,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedGroups": [],
+      "sourceDate": "Metadata creation 2025-09-23; not asserted to be a formal product revision date.",
+      "review": "All four model/color header pages inspected visually. Following-page footnotes checked for ceramic-only scope, fiberglass exceptions, hydrofluoric-acid exclusion and order-time conditions. No numerical performance result or certificate claim copied.",
+      "fieldPolicy": "Primary website finish label and selector tuples preserved. PDF group finish lists are not converted into per-color combinations. Only grade and size coverage naming the model is unioned."
+    }
+  ],
+  "existingLaminamGroupColorsAdded": 14,
+  "performanceValuesPublished": false,
+  "scope": "Document access and model/color header coverage; not stock, certification or final-assembly performance validation.",
+  "validation": {
+    "productionBuild": "passed",
+    "typescript": "passed",
+    "targetedBrowserTests": 14,
+    "overlaySafetyTests": 5,
+    "sourceOperations": 93,
+    "realBaselineReplay": "passed",
+    "secondApplyIdempotent": true,
+    "scope": "Local production preview; 234 product responses, grade exclusions, dual source references, header scope, mobile group tables and primary flows."
+  }
+}

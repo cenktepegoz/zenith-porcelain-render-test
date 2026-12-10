@@ -558,7 +558,7 @@
       "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
     }
   ],
-  "publicationStatus": "local_change_not_published",
+  "publicationStatus": "live_verified",
   "scope": "Basic manufacturer-listed sizes, grade designations and finish combinations only. PDF-specific performance, current stock, installation suitability and certifications remain unverified. Missing PDF acceptance requirements are not relaxed for those claims.",
   "validation": {
     "productionBuild": "passed",
@@ -569,5 +569,40 @@
     "realBaselineReplay": "passed",
     "secondApplyIdempotent": true,
     "scope": "Local production preview only; manufacturer UI tuples, variant sources, 234 product responses, grade facets, brand pages and main user flows."
+  },
+  "liveRelease": {
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/3",
+    "mergeCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+    "sourceTree": "b9ff042a7560e2a26fecca2be4bc1a0166657d7e",
+    "deployId": "dep-dcda9t6q1p3s73c3ofhg",
+    "renderStatus": "live",
+    "domainCommitVerified": true,
+    "targetedLiveTests": 13,
+    "modelsWithAtLeastOneCheckedBasicField": 93,
+    "modelsWithoutCheckedBasicFields": 24,
+    "completeTechnicalDossiersClaimed": false,
+    "indexNow": {
+      "urlCount": 44,
+      "receiptHttpStatus": 200,
+      "indexingConfirmed": false
+    },
+    "observationStatus": "completed_no_probe_errors",
+    "observationSummary": {
+      "complete": true,
+      "postMatchSeconds": 911,
+      "postMatchRounds": 31,
+      "healthDomainCount": 2,
+      "independentConnectivityControl": true,
+      "probeErrors": 0,
+      "sourceCommitMismatches": 0,
+      "runtimeErrorLogs": 0,
+      "http5xxSeriesObserved": false,
+      "renderP95Metric": "unavailable",
+      "renderOtherStatuses": {
+        "404": 1,
+        "499": 5
+      },
+      "scope": "Sampled release checks and Render metric/log review; not an uninterrupted availability guarantee."
+    }
   }
 }

@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-10",
+  "source": "Connected Google Drive metadata search",
+  "queries": [
+    {
+      "query": "Belenco",
+      "item_type": "document",
+      "results": 0
+    },
+    {
+      "query": "Calacatta Macchia",
+      "item_type": "document",
+      "results": 0
+    }
+  ],
+  "scope": "No matching accessible metadata returned; not proof that supplier documents do not exist. No private document or price was published."
+}

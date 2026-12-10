@@ -21,6 +21,9 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "CALACATTA ORO VENATO"
           ]
         },
         {
@@ -37,6 +40,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "CALACATTA ORO VENATO"
           ]
         },
         {
@@ -51,6 +57,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "CALACATTA ORO VENATO"
           ]
         },
         {
@@ -64,6 +73,9 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "CALACATTA ORO VENATO"
           ]
         }
       ],
@@ -92,6 +104,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "CALACATTA MICHELANGELO"
           ]
         },
         {
@@ -107,6 +122,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "CALACATTA MICHELANGELO"
           ]
         },
         {
@@ -122,6 +140,9 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "CALACATTA MICHELANGELO"
           ]
         }
       ],
@@ -147,6 +168,9 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "BIANCO STATUARIO VENATO"
           ]
         },
         {
@@ -163,6 +187,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "BIANCO STATUARIO VENATO"
           ]
         },
         {
@@ -177,6 +204,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "BIANCO STATUARIO VENATO"
           ]
         }
       ],
@@ -202,6 +232,9 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "BIANCO LASA"
           ]
         },
         {
@@ -217,6 +250,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "BIANCO LASA"
           ]
         },
         {
@@ -231,6 +267,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "BIANCO LASA"
           ]
         },
         {
@@ -244,6 +283,9 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "BIANCO LASA"
           ]
         }
       ],
@@ -270,6 +312,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "VERDE ALPI"
           ]
         },
         {
@@ -284,6 +329,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "VERDE ALPI"
           ]
         }
       ],
@@ -308,6 +356,12 @@
           ],
           "thicknessLabels": [
             "3+"
+          ],
+          "colors": [
+            "TRAVERTINO BEIGE",
+            "TRAVERTINO BIANCO",
+            "TRAVERTINO NOCE",
+            "TRAVERTINO SILVER"
           ]
         },
         {
@@ -324,6 +378,12 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "TRAVERTINO BEIGE",
+            "TRAVERTINO BIANCO",
+            "TRAVERTINO NOCE",
+            "TRAVERTINO SILVER"
           ]
         },
         {
@@ -337,6 +397,12 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "TRAVERTINO BEIGE",
+            "TRAVERTINO BIANCO",
+            "TRAVERTINO NOCE",
+            "TRAVERTINO SILVER"
           ]
         }
       ],
@@ -370,6 +436,12 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA AVORIO",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         },
         {
@@ -385,6 +457,48 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA AVORIO",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
+          ]
+        },
+        {
+          "page": 9,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         }
       ],
@@ -434,6 +548,12 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA AVORIO",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         },
         {
@@ -449,6 +569,12 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA AVORIO",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         },
         {
@@ -462,6 +588,11 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         },
         {
@@ -475,6 +606,11 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
           ]
         }
       ],
@@ -506,6 +642,15 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "RENA",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         },
         {
@@ -521,6 +666,15 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "RENA",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         },
         {
@@ -534,19 +688,14 @@
           ],
           "thicknessLabels": [
             "12+"
-          ]
-        },
-        {
-          "page": 9,
-          "finishes": [
-            "Textured"
           ],
-          "sizeDescription": "1620x3240 mm FULL SIZE",
-          "sizes": [
-            "1620x3240"
-          ],
-          "thicknessLabels": [
-            "20+"
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         }
       ],
@@ -578,6 +727,15 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "RENA",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         },
         {
@@ -593,6 +751,15 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "RENA",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         },
         {
@@ -606,6 +773,14 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "ROCCIA",
+            "SALE",
+            "TALCO",
+            "TERRA"
           ]
         }
       ],
@@ -648,6 +823,11 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "BRUNO",
+            "NERO",
+            "VERDERAME"
           ]
         },
         {
@@ -663,6 +843,11 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "BRUNO",
+            "NERO",
+            "VERDERAME"
           ]
         },
         {
@@ -676,6 +861,11 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "BRUNO",
+            "NERO",
+            "VERDERAME"
           ]
         }
       ],
@@ -711,6 +901,10 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "ARDESIA BIANCO",
+            "ARDESIA NERO"
           ]
         },
         {
@@ -724,6 +918,10 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "ARDESIA BIANCO",
+            "ARDESIA NERO"
           ]
         },
         {
@@ -737,6 +935,10 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "ARDESIA BIANCO",
+            "ARDESIA NERO"
           ]
         }
       ],
@@ -762,6 +964,9 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "DIAMOND CREAM"
           ]
         },
         {
@@ -779,6 +984,9 @@
           "thicknessLabels": [
             "5",
             "5+"
+          ],
+          "colors": [
+            "DIAMOND CREAM"
           ]
         },
         {
@@ -793,6 +1001,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "DIAMOND CREAM"
           ]
         },
         {
@@ -807,6 +1018,9 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "DIAMOND CREAM"
           ]
         }
       ],
@@ -838,6 +1052,9 @@
           "thicknessLabels": [
             "3",
             "3+"
+          ],
+          "colors": [
+            "FUSION WHITE"
           ]
         },
         {
@@ -852,6 +1069,9 @@
           ],
           "thicknessLabels": [
             "12+"
+          ],
+          "colors": [
+            "FUSION WHITE"
           ]
         },
         {
@@ -865,10 +1085,181 @@
           ],
           "thicknessLabels": [
             "20+"
+          ],
+          "colors": [
+            "FUSION WHITE"
           ]
         }
       ],
       "excludedPages": []
+    },
+    {
+      "id": "laminam-cristallo-macchia-vecchia",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/80b3de27-4c85-4ef8-9544-2946029063f3/xw7w1m/WEB/technical-sheet-diamond-",
+        "title": "Laminam Technical Sheet — Cristallo Macchia Vecchia",
+        "sha256": "05e3ceaa4584170f24fac9f12ef218689121a9fa2a0873a0becc9f3f708fe882"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA"
+          ],
+          "finishes": [
+            "Rain"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED",
+          "sizes": [
+            "1200x3000"
+          ],
+          "thicknessLabels": [
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA",
+            "ONICE GRIGIO"
+          ],
+          "finishes": [
+            "Bocciardato",
+            "Caress",
+            "Natural",
+            "Polished Starlit"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1200x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD",
+            "CRISTALLO MACCHIA VECCHIA",
+            "ONICE GRIGIO"
+          ],
+          "finishes": [
+            "Natural",
+            "Bocciardato",
+            "Caress",
+            "Polished Starlit"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 7,
+          "colors": [
+            "CALACATTA BLACK",
+            "CRISTALLO GOLD"
+          ],
+          "reason": "model/color not named"
+        }
+      ],
+      "publicationStatus": "local_change_not_published"
+    },
+    {
+      "id": "laminam-noir-desir",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/66c66043-bbe5-4cc0-abf8-2422e0ac4e8d/ufbqcj/WEB/technical-sheet-noir-desir",
+        "title": "Laminam Technical Sheet — Noir Désir",
+        "sha256": "2a56ab8f213971e02bc285a11121f97297079fb5299a9a0c6662a838ab9d30ba"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 7,
+          "colors": [
+            "NOIR DESIR"
+          ],
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": [],
+      "publicationStatus": "local_change_not_published"
     }
   ],
   "scope": "Relevant model/color header groups and exclusions checked; source PDF hashes retained. Performance values are not copied. 1000x1000 tile rows are excluded from this slab catalog. No extrapolation from one color to another, from slab tests to an assembled component, or from listed options to current stock.",
@@ -904,28 +1295,6 @@
       "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
       "basicSelectorFieldsVerified": true,
       "currentProductSource": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
-      "pdfRequirementStillOpenForPerformance": true
-    },
-    {
-      "model": "Noir Désir",
-      "productSource": "https://www.laminam.com/en/products/noir-desir-book-match/",
-      "linkedDocument": null,
-      "status": "no-linked-sheet",
-      "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
-      "basicSelectorFieldsVerified": true,
-      "currentProductSource": "https://www.laminam.com/en/products/i-naturali-noir-desir/",
-      "pdfRequirementStillOpenForPerformance": true
-    },
-    {
-      "model": "Cristallo Macchia Vecchia",
-      "productSource": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
-      "linkedDocument": null,
-      "status": "no-linked-sheet",
-      "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
-      "basicSelectorFieldsVerified": true,
-      "currentProductSource": "https://www.laminam.com/en/products/diamond-cristallo-macchia-vecchia/",
       "pdfRequirementStillOpenForPerformance": true
     },
     {

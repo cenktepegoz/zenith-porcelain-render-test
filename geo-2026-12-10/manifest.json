@@ -189,17 +189,17 @@
     {
       "path": "app/lib/catalog.ts",
       "before": "d8d6db50c1f32de281e13c2c0ccc3eafb85a82f461b6ce68125758470ff46eab",
-      "after": "ab83d57f31eadd76e4b7b7fd429e5d8d0e3672b2f54020c5f31d12bd181be6e3"
+      "after": "01d95f9774f3431125b1179927fd9bc4e5765ac23e1d83e692451a5a74158d92"
     },
     {
       "path": "app/lib/surface-evidence.json",
       "before": null,
-      "after": "063ae0fa725dac5dd4110600f701d31b78025ad683431e71945b4befbbee6ea0"
+      "after": "55e5f0f7451402a0b565cd1a24d778cf8470c5205ad1a7344ea6113be2f2088f"
     },
     {
       "path": "app/components/renewal/product.tsx",
       "before": "86ba5098dd5d1c29f4eb18544c5aad39510ae99ea3ddcb663475e589dbccdefa",
-      "after": "a39ce99dc77dbe9f6c3f2c93fe4f89cf628b83b61a7586965a482a224ec402a3"
+      "after": "2dcf4d30f6af268cc93c5dda6267f2b925683f09749a3cfb4e04e83eee7b045a"
     },
     {
       "path": "app/components/renewal/catalog.tsx",
@@ -219,7 +219,7 @@
     {
       "path": "tests/release/product-evidence.spec.ts",
       "before": null,
-      "after": "4dfd87db2c2ec0eea8000418a10def76fab25c41494bb3dfeb6f58ca40555c37"
+      "after": "5ad8c54045c1ca0c6b45cd0982c1ae47e941761151aaf884cfd30f2d095bdc13"
     },
     {
       "path": "data/collections.js",
@@ -459,7 +459,12 @@
     {
       "path": "tests/release/laminam-selector.spec.ts",
       "before": null,
-      "after": "74e02c8c4b309e1c23570209ba8f3be37963a5313af97a550a5c5ee55f24175d"
+      "after": "f1ff96c709d60b00f7f7a1cceb48d0dfd7e0cc662f3f07b3e49170873e84c74c"
+    },
+    {
+      "path": "tests/release/laminam-pdf-scope.spec.ts",
+      "before": null,
+      "after": "462594b417b44f3c8e43387e1966cc75a2b5994fe20c11bedbef9d967b7355d2"
     }
   ]
 }

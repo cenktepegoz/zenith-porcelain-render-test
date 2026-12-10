@@ -6,5 +6,6 @@
   "directFetch": "timed out",
   "browserFetch": "unavailable",
   "acceptedForProductData": false,
-  "requiredBeforeUse": "Fetch complete original PDF; verify bytes and EOF; visually inspect every relevant model/brand/code/finish/size/thickness row and preserve rectified/unrectified distinctions. Search-cache excerpts alone are not accepted."
+  "requiredBeforeUse": "Fetch complete original PDF; verify bytes and EOF; visually inspect every relevant model/brand/code/finish/size/thickness row and preserve rectified/unrectified distinctions. Search-cache excerpts alone are not accepted.",
+  "secondDirectFetch": "timed out after 45.13 seconds"
 }

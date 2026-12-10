@@ -2095,6 +2095,9 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "CALACATTA ORO VENATO"
         ]
       },
       {
@@ -2111,6 +2114,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "CALACATTA ORO VENATO"
         ]
       },
       {
@@ -2125,6 +2131,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "CALACATTA ORO VENATO"
         ]
       },
       {
@@ -2138,6 +2147,9 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "CALACATTA ORO VENATO"
         ]
       }
     ],
@@ -2258,6 +2270,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "CALACATTA MICHELANGELO"
         ]
       },
       {
@@ -2273,6 +2288,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "CALACATTA MICHELANGELO"
         ]
       },
       {
@@ -2288,6 +2306,9 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "CALACATTA MICHELANGELO"
         ]
       }
     ],
@@ -2377,6 +2398,9 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "BIANCO STATUARIO VENATO"
         ]
       },
       {
@@ -2393,6 +2417,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "BIANCO STATUARIO VENATO"
         ]
       },
       {
@@ -2407,6 +2434,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "BIANCO STATUARIO VENATO"
         ]
       }
     ],
@@ -2485,14 +2515,18 @@
       "1200x3000"
     ],
     "thicknessLabels": [
-      "5+",
-      "5",
+      "3",
       "3+",
-      "3"
+      "5",
+      "5+",
+      "12+",
+      "20+"
     ],
     "thicknesses": [
       3.0,
-      5.0
+      5.0,
+      12.0,
+      20.0
     ],
     "finishLabel": "Natural / Bush Hammered / Polished",
     "selectorOptions": [
@@ -2577,8 +2611,86 @@
         "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
       }
     ],
-    "sourceScopeTr": "Üretici sayfasının açıklaması ve seçim alanı farklı kapsamlar içeriyor. Burada seçim alanında görünen plaka seçenekleri listelenir; diğer varyantlar sipariş öncesinde üreticiyle teyit edilir. Bu kayıt standart desen sürümünün kaynağına dayanır. Kitap eşleme (Book Match) sürümünü ve istenen yüz eşleşmesini ayrıca teyit edin.",
-    "sourceScopeEn": "The manufacturer page description and selector cover different ranges. This list contains the slab options shown in the selector; confirm other variants with the manufacturer before ordering. This record uses the standard pattern version. Confirm the separate Book Match version and required face matching independently."
+    "sourceScopeTr": "Üretici sayfasının seçicisi ve teknik föy farklı kapsamlar içeriyor. Her tablo kendi kaynağındaki bilgiyi gösterir. Standart desen ile kitap eşleme (Book Match) sürümü, kesin yüzey/ebat/seri eşleşmesi ve güncel tedarik sipariş öncesinde ayrıca teyit edilir.",
+    "sourceScopeEn": "The manufacturer selector and technical sheet cover different ranges. Each table shows its own source scope. Confirm the standard versus Book Match version, exact finish/size/grade combination and current supply before ordering.",
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/66c66043-bbe5-4cc0-abf8-2422e0ac4e8d/ufbqcj/WEB/technical-sheet-noir-desir",
+      "title": "Laminam Technical Sheet — Noir Désir",
+      "sha256": "2a56ab8f213971e02bc285a11121f97297079fb5299a9a0c6662a838ab9d30ba"
+    },
+    "technicalGroups": [
+      {
+        "page": 1,
+        "colors": [
+          "NOIR DESIR"
+        ],
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "colors": [
+          "NOIR DESIR"
+        ],
+        "finishes": [
+          "Natural",
+          "Bocciardato",
+          "Polished"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "colors": [
+          "NOIR DESIR"
+        ],
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 7,
+        "colors": [
+          "NOIR DESIR"
+        ],
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ]
   },
   "laminam-cristallo-macchia-vecchia": {
     "source": "https://www.laminam.com/en/products/diamond-cristallo-macchia-vecchia/",
@@ -2595,11 +2707,14 @@
     ],
     "thicknessLabels": [
       "3+",
-      "5"
+      "5",
+      "5+",
+      "12+"
     ],
     "thicknesses": [
       3.0,
-      5.0
+      5.0,
+      12.0
     ],
     "finishLabel": "Rain / Polished Starlit / Natural",
     "selectorOptions": [
@@ -2636,8 +2751,79 @@
         "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
       }
     ],
-    "sourceScopeTr": " Bu kayıt standart desen sürümünün kaynağına dayanır. Kitap eşleme (Book Match) sürümünü ve istenen yüz eşleşmesini ayrıca teyit edin.",
-    "sourceScopeEn": " This record uses the standard pattern version. Confirm the separate Book Match version and required face matching independently."
+    "sourceScopeTr": "Üretici sayfasının seçicisi ve teknik föy farklı kapsamlar içeriyor. Her tablo kendi kaynağındaki bilgiyi gösterir. Standart desen ile kitap eşleme (Book Match) sürümü, kesin yüzey/ebat/seri eşleşmesi ve güncel tedarik sipariş öncesinde ayrıca teyit edilir.",
+    "sourceScopeEn": "The manufacturer selector and technical sheet cover different ranges. Each table shows its own source scope. Confirm the standard versus Book Match version, exact finish/size/grade combination and current supply before ordering.",
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/80b3de27-4c85-4ef8-9544-2946029063f3/xw7w1m/WEB/technical-sheet-diamond-",
+      "title": "Laminam Technical Sheet — Cristallo Macchia Vecchia",
+      "sha256": "05e3ceaa4584170f24fac9f12ef218689121a9fa2a0873a0becc9f3f708fe882"
+    },
+    "technicalGroups": [
+      {
+        "page": 1,
+        "colors": [
+          "CALACATTA BLACK",
+          "CRISTALLO GOLD",
+          "CRISTALLO MACCHIA VECCHIA"
+        ],
+        "finishes": [
+          "Rain"
+        ],
+        "sizeDescription": "1200x3000 mm RECTIFIED",
+        "sizes": [
+          "1200x3000"
+        ],
+        "thicknessLabels": [
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "colors": [
+          "CALACATTA BLACK",
+          "CRISTALLO GOLD",
+          "CRISTALLO MACCHIA VECCHIA",
+          "ONICE GRIGIO"
+        ],
+        "finishes": [
+          "Bocciardato",
+          "Caress",
+          "Natural",
+          "Polished Starlit"
+        ],
+        "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1200x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "colors": [
+          "CALACATTA BLACK",
+          "CRISTALLO GOLD",
+          "CRISTALLO MACCHIA VECCHIA",
+          "ONICE GRIGIO"
+        ],
+        "finishes": [
+          "Natural",
+          "Bocciardato",
+          "Caress",
+          "Polished Starlit"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ]
   },
   "laminam-bianco-lasa": {
     "source": "https://www.laminam.com/en/products/bianco-lasa/",
@@ -2680,6 +2866,9 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "BIANCO LASA"
         ]
       },
       {
@@ -2695,6 +2884,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "BIANCO LASA"
         ]
       },
       {
@@ -2709,6 +2901,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "BIANCO LASA"
         ]
       },
       {
@@ -2722,6 +2917,9 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "BIANCO LASA"
         ]
       }
     ],
@@ -2768,6 +2966,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "VERDE ALPI"
         ]
       },
       {
@@ -2782,6 +2983,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "VERDE ALPI"
         ]
       }
     ],
@@ -2869,6 +3073,12 @@
         ],
         "thicknessLabels": [
           "3+"
+        ],
+        "colors": [
+          "TRAVERTINO BEIGE",
+          "TRAVERTINO BIANCO",
+          "TRAVERTINO NOCE",
+          "TRAVERTINO SILVER"
         ]
       },
       {
@@ -2885,6 +3095,12 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "TRAVERTINO BEIGE",
+          "TRAVERTINO BIANCO",
+          "TRAVERTINO NOCE",
+          "TRAVERTINO SILVER"
         ]
       },
       {
@@ -2898,6 +3114,12 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "TRAVERTINO BEIGE",
+          "TRAVERTINO BIANCO",
+          "TRAVERTINO NOCE",
+          "TRAVERTINO SILVER"
         ]
       }
     ],
@@ -2944,6 +3166,12 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA AVORIO",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       },
       {
@@ -2959,6 +3187,12 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA AVORIO",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       }
     ],
@@ -3009,6 +3243,12 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA AVORIO",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       },
       {
@@ -3024,6 +3264,12 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA AVORIO",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       },
       {
@@ -3037,6 +3283,11 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       },
       {
@@ -3050,6 +3301,11 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "PIETRA DI SAVOIA ANTRACITE",
+          "PIETRA DI SAVOIA GRIGIA",
+          "PIETRA DI SAVOIA PERLA"
         ]
       }
     ],
@@ -3100,6 +3356,15 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "RENA",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       },
       {
@@ -3115,6 +3380,15 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "RENA",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       },
       {
@@ -3128,6 +3402,14 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       },
       {
@@ -3141,6 +3423,13 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "ROCCIA",
+          "SALE",
+          "TERRA"
         ]
       }
     ],
@@ -3189,6 +3478,15 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "RENA",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       },
       {
@@ -3204,6 +3502,15 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "RENA",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       },
       {
@@ -3217,6 +3524,14 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "GRAFITE",
+          "PIOMBO",
+          "ROCCIA",
+          "SALE",
+          "TALCO",
+          "TERRA"
         ]
       }
     ],
@@ -3265,6 +3580,11 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "BRUNO",
+          "NERO",
+          "VERDERAME"
         ]
       },
       {
@@ -3280,6 +3600,11 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "BRUNO",
+          "NERO",
+          "VERDERAME"
         ]
       },
       {
@@ -3293,6 +3618,11 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "BRUNO",
+          "NERO",
+          "VERDERAME"
         ]
       }
     ],
@@ -3341,6 +3671,10 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "ARDESIA BIANCO",
+          "ARDESIA NERO"
         ]
       },
       {
@@ -3354,6 +3688,10 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "ARDESIA BIANCO",
+          "ARDESIA NERO"
         ]
       },
       {
@@ -3367,6 +3705,10 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "ARDESIA BIANCO",
+          "ARDESIA NERO"
         ]
       }
     ],
@@ -3417,6 +3759,9 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "DIAMOND CREAM"
         ]
       },
       {
@@ -3434,6 +3779,9 @@
         "thicknessLabels": [
           "5",
           "5+"
+        ],
+        "colors": [
+          "DIAMOND CREAM"
         ]
       },
       {
@@ -3448,6 +3796,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "DIAMOND CREAM"
         ]
       },
       {
@@ -3462,6 +3813,9 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "DIAMOND CREAM"
         ]
       }
     ],
@@ -3509,6 +3863,9 @@
         "thicknessLabels": [
           "3",
           "3+"
+        ],
+        "colors": [
+          "FUSION WHITE"
         ]
       },
       {
@@ -3523,6 +3880,9 @@
         ],
         "thicknessLabels": [
           "12+"
+        ],
+        "colors": [
+          "FUSION WHITE"
         ]
       },
       {
@@ -3536,6 +3896,9 @@
         ],
         "thicknessLabels": [
           "20+"
+        ],
+        "colors": [
+          "FUSION WHITE"
         ]
       }
     ],

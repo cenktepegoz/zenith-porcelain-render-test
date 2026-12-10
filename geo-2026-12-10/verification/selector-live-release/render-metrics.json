@@ -1,0 +1,962 @@
+{
+  "resourceId": "srv-da6788bm8hqs73eqcto0",
+  "timeRange": {
+    "start": "2026-12-10T13:14:26Z"
+  },
+  "metrics": [
+    {
+      "type": "http_request_count",
+      "data": [
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "200"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 16
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 65
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 503
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 318
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 33
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 9
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 6
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 6
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 10
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 2
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 5
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 5
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 4
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 4
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 8
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 15
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "206"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "301"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "304"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 4
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "307"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "308"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 1
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "400"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "404"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 1
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "statusCode",
+              "value": "499"
+            }
+          ],
+          "unit": "unitless",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 2
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 3
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "http_latency",
+      "data": []
+    },
+    {
+      "type": "memory_usage",
+      "data": [
+        {
+          "labels": [
+            {
+              "field": "service",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "resource",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "instance",
+              "value": "srv-da6788bm8hqs73eqcto0-dh9mm"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 97878020
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 135467000
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 128561150
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 128671740
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 128851970
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 129056770
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 128798720
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 128811010
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 128974850
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 129150980
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 129155070
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 136462340
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 136482820
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 136609800
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 136650750
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 136359940
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "service",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "resource",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "instance",
+              "value": "srv-da6788bm8hqs73eqcto0-tvh7n"
+            }
+          ],
+          "unit": "bytes",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 140402690
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 142835710
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 142835710
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cpu_usage",
+      "data": [
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-da6788bm8hqs73eqcto0-dh9mm"
+            },
+            {
+              "field": "service",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "resource",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            }
+          ],
+          "unit": "cpu",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0.089235984
+            },
+            {
+              "timestamp": "2026-12-10T13:17:26Z",
+              "value": 0.07347522
+            },
+            {
+              "timestamp": "2026-12-10T13:18:26Z",
+              "value": 0.00565245
+            },
+            {
+              "timestamp": "2026-12-10T13:19:26Z",
+              "value": 0.0028020167
+            },
+            {
+              "timestamp": "2026-12-10T13:20:26Z",
+              "value": 0.001651
+            },
+            {
+              "timestamp": "2026-12-10T13:21:26Z",
+              "value": 0.0025743668
+            },
+            {
+              "timestamp": "2026-12-10T13:22:26Z",
+              "value": 0.0026423
+            },
+            {
+              "timestamp": "2026-12-10T13:23:26Z",
+              "value": 0.0019857166
+            },
+            {
+              "timestamp": "2026-12-10T13:24:26Z",
+              "value": 0.0031265668
+            },
+            {
+              "timestamp": "2026-12-10T13:25:26Z",
+              "value": 0.0020287833
+            },
+            {
+              "timestamp": "2026-12-10T13:26:26Z",
+              "value": 0.0018749167
+            },
+            {
+              "timestamp": "2026-12-10T13:27:26Z",
+              "value": 0.0014960667
+            },
+            {
+              "timestamp": "2026-12-10T13:28:26Z",
+              "value": 0.0012544167
+            },
+            {
+              "timestamp": "2026-12-10T13:29:26Z",
+              "value": 0.0024997834
+            },
+            {
+              "timestamp": "2026-12-10T13:30:26Z",
+              "value": 0.0025893
+            }
+          ]
+        },
+        {
+          "labels": [
+            {
+              "field": "instance",
+              "value": "srv-da6788bm8hqs73eqcto0-tvh7n"
+            },
+            {
+              "field": "service",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            },
+            {
+              "field": "resource",
+              "value": "srv-da6788bm8hqs73eqcto0"
+            }
+          ],
+          "unit": "cpu",
+          "values": [
+            {
+              "timestamp": "2026-12-10T13:14:26Z",
+              "value": 0.0014337
+            },
+            {
+              "timestamp": "2026-12-10T13:15:26Z",
+              "value": 0.018471917
+            },
+            {
+              "timestamp": "2026-12-10T13:16:26Z",
+              "value": 0.0010447167
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
