@@ -1,0 +1,33 @@
+{
+  "templates": [
+    {
+      "route": "/de",
+      "width": 390,
+      "broken": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/es/soluciones/encimeras-de-cocina",
+      "width": 390,
+      "broken": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/de/kontakt",
+      "width": 1440,
+      "broken": [],
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/es/proyectos",
+      "width": 1440,
+      "broken": [],
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "scope": "Four DE/ES template/viewport samples scanned with axe WCAG tags; not a full accessibility certification. Above-fold mobile screenshots also inspected."
+}

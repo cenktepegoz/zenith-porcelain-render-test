@@ -1,11 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T07:00:36.912Z",
-    "duration": 6443.03,
-    "expected": 9,
+    "startTime": "2026-12-10T07:30:17.663Z",
+    "duration": 6952.5740000000005,
+    "expected": 14,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "Local Chrome: navigation, filters, forms, language, search, comparison, company profiles, hours, consent-gated attribution and nonproduction analytics guard. Google requests are mocked for attribution tests."
+  "scope": "Local Chrome: base navigation, filters, forms, search and attribution; all 46 DE/ES pages checked for content, metadata and mobile layout; translated consent controls. No proof of live deployment or ranking."
 }

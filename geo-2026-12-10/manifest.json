@@ -4,7 +4,7 @@
     {
       "path": "app/[locale]/[[...path]]/page.tsx",
       "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
-      "after": "2c110ee2f45ca8f26df983a898b318fce3c787b44a88742b8481fa15e644cc52"
+      "after": "d5ac7708d0ef3d8c1622f345d99edc604c90b373e037f8616cd8b475dc40a7cc"
     },
     {
       "path": "app/boffi-interface.css",
@@ -49,7 +49,7 @@
     {
       "path": "app/layout.tsx",
       "before": "e4ef0c53ea929c2975aa274352b017525e238c1c1831c9ef7efe2f6d4d43febf",
-      "after": "83f84aa16a7b8e22c94560dfd268b35f9399eb07dd0c25e99894c874ae09771a"
+      "after": "75f74ee44e7ae1f0e48b04bfdf9ceab0c0d992e5faeb7b6e94e52e69870cd709"
     },
     {
       "path": "app/location-schema.ts",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "2472e45da34d89f01236e1e9f4f63b0b3c8b017a075de3bfec6a0c6d67f40464"
+      "after": "0809c13ec9f0f29c8a65fe6d8fdfead48704e8315eaa699e7b424f31ebde5aef"
     },
     {
       "path": "package.json",
@@ -125,6 +125,56 @@
       "path": "public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png",
       "before": "c983a11c456a12be91148e6526802337a400ae2d5cf11676ac2ab10eeb6e4b9a",
       "after": null
+    },
+    {
+      "path": "app/components/localized-editorial-body.tsx",
+      "before": null,
+      "after": "8cd12163c41a2904a164f0d6f4fcebc72be0199802b1a3a4dbf0cbe1c3a528bf"
+    },
+    {
+      "path": "app/localized-editorial/types.ts",
+      "before": null,
+      "after": "b29356b601d8ec48ce2d82067156f9ee6b4c6f1862359cd45d93ca614c22a2d6"
+    },
+    {
+      "path": "app/localized-editorial/de.ts",
+      "before": null,
+      "after": "a00b646d1fa0b0fc6edf584b9bc1bae41eb92a88310d27db0d3c79f22349ced4"
+    },
+    {
+      "path": "app/localized-editorial/es.ts",
+      "before": null,
+      "after": "0d51fe853d6fe94d6f53f4f9772945ccd326e1dd8cc5831f32ba2f95e84d5c59"
+    },
+    {
+      "path": "app/localized-editorial/index.ts",
+      "before": null,
+      "after": "60a2341e531a81099be15a4f98b17512b08c44f5d14a259885209c0312318943"
+    },
+    {
+      "path": "app/localized-editorial.css",
+      "before": null,
+      "after": "47adaf07cc07b7e0c50edf538f48df0764e00e4e564c2fcf6dd9b4d77ec923c6"
+    },
+    {
+      "path": "tests/release/localized-content.spec.ts",
+      "before": null,
+      "after": "b458369da0167474793148efce469bd3902fc2c0655e9a451eacd8944f7480a3"
+    },
+    {
+      "path": "app/components/analytics-consent.tsx",
+      "before": "2c274850d4de36068d4e9906b5fa1303c0ea8883ccaa37439c174efb35d7871c",
+      "after": "e5e335acde3464b2466de76214dbd7236b5734066f3162cf74d544d741508429"
+    },
+    {
+      "path": "app/components/mobile-dock.tsx",
+      "before": "ecd3ae6fc9bc18ae4f8707be646299739e725c170792ab5e9b57409bcbd148ee",
+      "after": "8ab483049dbb399948c0945c5c1bff6a45c0e4fefbd7c6a8d1993411629d72e3"
+    },
+    {
+      "path": "scripts/verify-hreflang.mjs",
+      "before": null,
+      "after": "eefaab560acf89bcb0a9e38e9fd2807eebdc5f1dd623d7f5bbc4e87811a951b1"
     }
   ]
 }

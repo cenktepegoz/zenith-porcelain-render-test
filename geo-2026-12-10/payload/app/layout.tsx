@@ -15,6 +15,7 @@ import "./editorial-interface.css";
 import "./tokens.css";
 import "./renewal.css";
 import "./boffi-interface.css";
+import "./localized-editorial.css";
 import { locationSchema } from "./location-schema";
 import { organizationSchema } from "./company-schema";
 
@@ -58,7 +59,7 @@ export default async function RootLayout({
     <html lang={language} dir={direction}>
       <head>{["inter-latin","inter-latin-ext","newsreader-latin","newsreader-latin-ext"].map(font=><link key={font} rel="preload" href={`/fonts/${font}.woff2`} as="font" type="font/woff2" crossOrigin="anonymous"/>)}</head>
       <body className="antialiased impact-interface editorial-interface">
-        <a className="rn-skip" href="#main-content">{language === "en" ? "Skip to content" : "İçeriğe geç"}</a>
+        <a className="rn-skip" href="#main-content">{{en:"Skip to content",de:"Zum Inhalt",es:"Ir al contenido",it:"Vai al contenuto",ar:"انتقل إلى المحتوى",tr:"İçeriğe geç"}[language]}</a>
         <AnalyticsEvents />
         <ConversionTracking />
         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}, ...locationSchema["@graph"]] }) }} />
