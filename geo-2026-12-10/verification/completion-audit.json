@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-10T13:49:06.019787+00:00",
+  "checkedAt": "2026-12-10T14:06:15.669961+00:00",
   "fullGoalComplete": false,
-  "scope": "All 27 requirements retained; current PR4 live checks verified, post-deploy observation pending. Local water-claim correction is not published.",
+  "scope": "All 27 requirements retained. PR4 observation completed; PR5 live, browser/viewport accepted, current observation pending. Kitchen technical-claim correction remains local and under verification.",
   "rankingGuarantee": "Cannot be provided; no search-engine or AI first-place result is claimed.",
   "requirements": [
     {
@@ -13,7 +13,17 @@
         "capability-pdf-review.json"
       ],
       "verificationLimit": "Published identity is consistent in sampled TR/EN profiles and machine JSON. Current statutory registry extract is not established by an HTTP check.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-machine-profiles.json",
+          "exists": true
+        },
+        {
+          "file": "capability-pdf-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "locations",
@@ -24,7 +34,17 @@
         "live-release/live-hreflang-review.json"
       ],
       "verificationLimit": "Four locations and eight TR/EN pages are published; exact map entrance/place IDs and external listings remain separate.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "location-review.json",
+          "exists": true
+        },
+        {
+          "file": "live-release/live-hreflang-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "nap-yandex",
@@ -34,7 +54,13 @@
         "../external-record-corrections.json"
       ],
       "verificationLimit": "Prepared corrections are not submitted or published.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "../external-record-corrections.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "nap-directories",
@@ -44,7 +70,13 @@
         "../external-record-corrections.json"
       ],
       "verificationLimit": "Public records remain inconsistent; management access required.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "../external-record-corrections.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "gbp",
@@ -54,7 +86,13 @@
         "search-account-access-review.json"
       ],
       "verificationLimit": "Not connected; Windsor Free account limit is 1/1, currently GA4.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "search-account-access-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "languages",
@@ -65,7 +103,17 @@
         "localized-browser-review.json"
       ],
       "verificationLimit": "92 DE/ES/IT/AR pages passed functional/mobile checks. This does not substitute for a native technical editor sign-off.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-e2e-results.json",
+          "exists": true
+        },
+        {
+          "file": "localized-browser-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "hreflang",
@@ -76,7 +124,13 @@
       ],
       "verificationLimit": "429 live URLs, 405 with alternates; zero status/canonical/reciprocity errors in the recorded base-release crawl. Google indexing is separate.",
       "fullRequirementComplete": false,
-      "currentReleaseEvidence": "pdf-scope-live-release/"
+      "currentReleaseEvidence": "pdf-scope-live-release/",
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-hreflang-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "comparison",
@@ -86,7 +140,13 @@
         "live-release/live-e2e-results.json"
       ],
       "verificationLimit": "Unsupported scoring removed; comparisons still require product/conditions/source-specific claims.",
-      "fullRequirementComplete": true
+      "fullRequirementComplete": true,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-e2e-results.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "claims",
@@ -96,8 +156,21 @@
         "product-source-evidence.json",
         "laminam-designation-units-review.json"
       ],
-      "verificationLimit": "Field-level checks and manufacturer-grade correction do not certify every performance assertion or every product dossier.",
-      "fullRequirementComplete": false
+      "verificationLimit": "Water-reuse absolute claims corrected live. Kitchen claim-scope findings and incomplete product dossiers still prevent complete technical-claim verification.",
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "product-source-evidence.json",
+          "exists": true
+        },
+        {
+          "file": "laminam-designation-units-review.json",
+          "exists": true
+        }
+      ],
+      "currentEvidence": [
+        "water-reuse-claims-review.json"
+      ]
     },
     {
       "id": "gallery",
@@ -107,7 +180,13 @@
         "gallery-source-inventory.json"
       ],
       "verificationLimit": "47 asset records; actual photo rights and Zenith role are not fully established.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "gallery-source-inventory.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "cases",
@@ -117,7 +196,13 @@
         "project-file-discovery-2026-12-10.json"
       ],
       "verificationLimit": "Three current Drive metadata searches returned no matches. Publication-ready project folder and 3–5 cases are still required.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "project-file-discovery-2026-12-10.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "product-data",
@@ -128,7 +213,17 @@
         "kale-pending-document-discovery.json"
       ],
       "verificationLimit": "93/117 models have at least one checked basic field; 24 without (20 Belenco, four Kale); 17 PDF-backed. Full dossiers, weight, certification, current supply and applicability still require evidence.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "product-source-evidence.json",
+          "exists": true
+        },
+        {
+          "file": "kale-pending-document-discovery.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "schema",
@@ -140,7 +235,17 @@
       ],
       "verificationLimit": "Base-release 429-page JSON-LD syntax/host audit plus follow-up product-schema checks; not Google rich-result or AI selection validation.",
       "fullRequirementComplete": false,
-      "currentReleaseEvidence": "pdf-scope-live-release/"
+      "currentReleaseEvidence": "pdf-scope-live-release/",
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-schema-audit.json",
+          "exists": true
+        },
+        {
+          "file": "laminam-live-release/laminam-live-e2e-results.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "service-scope",
@@ -150,7 +255,13 @@
         "live-release/live-e2e-results.json"
       ],
       "verificationLimit": "Measurement/installation cities, domestic shipping and export enquiries distinguished. Actual project obligations depend on written scope.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-e2e-results.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "ai-profile",
@@ -160,7 +271,13 @@
         "live-release/live-machine-profiles.json"
       ],
       "verificationLimit": "Machine files are reachable and reflect shared data. llms files do not imply Google ranking benefits.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-machine-profiles.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "homepage",
@@ -170,7 +287,13 @@
         "live-release/live-e2e-results.json"
       ],
       "verificationLimit": "Fabricator role and mobile navigation verified. Actual commercial performance is not inferred.",
-      "fullRequirementComplete": true
+      "fullRequirementComplete": true,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-e2e-results.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "guides",
@@ -181,7 +304,17 @@
         "product-source-evidence.json"
       ],
       "verificationLimit": "Approved handbook revised; full technical-claim review and ongoing editorial maintenance remain.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "handbook-warranty-review.json",
+          "exists": true
+        },
+        {
+          "file": "product-source-evidence.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "linking",
@@ -192,7 +325,13 @@
       ],
       "verificationLimit": "429 pages and 2606 hrefs passed recorded live crawl. Future real case studies still require evidence before linking/publishing.",
       "fullRequirementComplete": false,
-      "currentReleaseEvidence": "pdf-scope-live-release/"
+      "currentReleaseEvidence": "pdf-scope-live-release/",
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-internal-link-audit.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "pdf",
@@ -203,7 +342,17 @@
         "capability-pdf-review.json"
       ],
       "verificationLimit": "Published revisions and source/hash checks exist. No claim that manufacturer certificates or missing case files were supplied.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "handbook-warranty-review.json",
+          "exists": true
+        },
+        {
+          "file": "capability-pdf-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "media",
@@ -213,7 +362,13 @@
         "gallery-source-inventory.json"
       ],
       "verificationLimit": "Production/site footage origin, permissions and project scope remain evidence-dependent.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "gallery-source-inventory.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "indexation",
@@ -223,7 +378,13 @@
         "search-account-access-review.json"
       ],
       "verificationLimit": "No current Search Console access. Site search/cache and HTTP checks do not prove selected canonical or index status.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "search-account-access-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "performance",
@@ -232,8 +393,17 @@
       "evidenceFiles": [
         "performance-summary.json"
       ],
-      "verificationLimit": "Lab snapshots exist; field LCP/INP/CLS and sample sufficiency are unverified.",
-      "fullRequirementComplete": false
+      "verificationLimit": "Two additional current-live mobile lab snapshots: solution 99, project 100. These are not field p75 LCP/INP/CLS or stable user-performance proof.",
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "performance-summary.json",
+          "exists": true
+        }
+      ],
+      "currentEvidence": [
+        "pdf-scope-live-release/mobile-lab.json"
+      ]
     },
     {
       "id": "bot-logs",
@@ -241,7 +411,8 @@
       "taskStatus": "access_required",
       "evidenceFiles": [],
       "verificationLimit": "User-agent names are not IP verification. Current evidence does not establish authenticated crawler traffic or WAF behaviour.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": []
     },
     {
       "id": "measurement",
@@ -252,7 +423,17 @@
         "search-account-access-review.json"
       ],
       "verificationLimit": "Actual deployed consent/attribution privacy check passed with Google mocked. Search/CRM attribution requires access and real records.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "live-release/live-attribution-results.json",
+          "exists": true
+        },
+        {
+          "file": "search-account-access-review.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "conversion",
@@ -262,7 +443,13 @@
         "laminam-live-release/laminam-live-e2e-results.json"
       ],
       "verificationLimit": "Form and WhatsApp draft intent checked. Actual message receipt, qualified lead, quotation and sale are unverified; test sending requires explicit authorization.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "laminam-live-release/laminam-live-e2e-results.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "authority",
@@ -272,7 +459,13 @@
         "gallery-source-inventory.json"
       ],
       "verificationLimit": "Existing mentions/reference identities do not substitute for publication-permitted completed Zenith cases and authentic partner citations.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "gallery-source-inventory.json",
+          "exists": true
+        }
+      ]
     },
     {
       "id": "release",
@@ -282,36 +475,47 @@
         "laminam-live-release/laminam-live-health.json",
         "laminam-live-release/laminam-live-e2e-results.json"
       ],
-      "verificationLimit": "PR4 live, matching source on both hosts, 14 tests and 429-page audits passed; 15-minute observation pending.",
-      "fullRequirementComplete": false
+      "verificationLimit": "PR5 live, matching source on both hosts, five browser tests plus four viewport checks passed. PR4 completed 911-second observation; PR5 15-minute observation pending.",
+      "fullRequirementComplete": false,
+      "evidenceExistence": [
+        {
+          "file": "laminam-live-release/laminam-live-health.json",
+          "exists": true
+        },
+        {
+          "file": "laminam-live-release/laminam-live-e2e-results.json",
+          "exists": true
+        }
+      ]
     }
   ],
   "currentLiveRelease": {
-    "checkedAt": "2026-12-10T13:49:06.019787+00:00",
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
-    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
-    "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
-    "deployId": "dep-dcdamf29lscs7386c52g",
+    "checkedAt": "2026-12-10T13:59:51.833410+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
+    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+    "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
+    "deployId": "dep-dcdauek9v7es73ee5rk0",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 14,
-    "sitemapPages": 429,
-    "alternatePages": 405,
-    "internalHrefs": 2606,
-    "httpLinkOrStaticAnchorErrors": 0,
-    "jsonldBlocks": 837,
-    "jsonldSyntaxOrCanonicalHostErrors": 0,
+    "targetedLiveTests": 5,
+    "waterPageResponsiveWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "waterPageImageLoadAndClippingChecks": "passed",
     "modelsWithAtLeastOneCheckedBasicField": 93,
     "modelsWithoutCheckedBasicFields": 24,
     "pdfBackedModels": 17,
     "completeTechnicalDossiersClaimed": false,
+    "observationStatus": "in_progress",
+    "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
     "indexNow": {
-      "urlCount": 36,
+      "urlCount": 1,
       "receiptHttpStatus": 200,
       "searchIndexingConfirmed": false,
       "rankingEffectVerified": false
-    },
-    "observationStatus": "in_progress",
-    "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
+    }
   }
 }

@@ -1,0 +1,119 @@
+{
+  "origin": "http://127.0.0.1:4390",
+  "checkedAt": "2026-12-10T14:06:00.166Z",
+  "rows": [
+    {
+      "path": "/cozumler/yeni-nesil-mutfak-tezgahi-detaylari",
+      "title": "Yeni nesil mutfak tezgâhı detayları | Zenith",
+      "canonical": "https://zenithporcelain.com/cozumler/yeni-nesil-mutfak-tezgahi-detaylari",
+      "h1Count": 1,
+      "overflow": false,
+      "visibleFaqCount": 5,
+      "jsonLdFaqCount": 5,
+      "faq": [
+        {
+          "question": "Görünmez ocak hangi porselen plakalarla çalışır?",
+          "schemaAnswer": "Uygunluk, ocak üreticisinin güncel onay listesi ve montaj talimatlarıyla seçilen plakanın teknik koşullarına göre kontrol edilir. Kalınlık tek başına uyumluluk kanıtı değildir. Destek, havalandırma, kontrol ünitesi ve gerekiyorsa üreticinin belirttiği koruyucu aksesuarlar proje detayında birlikte değerlendirilir.",
+          "visibleAnswer": "Uygunluk, ocak üreticisinin güncel onay listesi ve montaj talimatlarıyla seçilen plakanın teknik koşullarına göre kontrol edilir. Kalınlık tek başına uyumluluk kanıtı değildir. Destek, havalandırma, kontrol ünitesi ve gerekiyorsa üreticinin belirttiği koruyucu aksesuarlar proje detayında birlikte değerlendirilir."
+        },
+        {
+          "question": "Porselen tezgâh kenarı 40 mm görünebilir mi?",
+          "schemaAnswer": "Seçilen plaka ve taşıyıcı detay uygunsa gönyeli birleşimle 40 mm görünümlü kenar tasarlanabilir. Plaka kalınlığı, birleşim, yapıştırıcı ve destekler kesit çiziminde onaylanır; gövde rengi ve damar devamlılığı ürüne bağlıdır.",
+          "visibleAnswer": "Seçilen plaka ve taşıyıcı detay uygunsa gönyeli birleşimle 40 mm görünümlü kenar tasarlanabilir. Plaka kalınlığı, birleşim, yapıştırıcı ve destekler kesit çiziminde onaylanır; gövde rengi ve damar devamlılığı ürüne bağlıdır."
+        },
+        {
+          "question": "Ek yeri görünür mü?",
+          "schemaAnswer": "Tek parça yapılabilirlik; plaka ebadı, tezgâh geometrisi, boşaltmalar, taşıma güzergâhı ve montaj koşullarına bağlıdır. Gerekli ekler çizimde belirlenir. Damar uyumu ve kitap eşleme, seçilen plakanın desenine ve eşleşen parça bulunurluğuna göre onaylanır; ek çizgisi görünür kalabilir.",
+          "visibleAnswer": "Tek parça yapılabilirlik; plaka ebadı, tezgâh geometrisi, boşaltmalar, taşıma güzergâhı ve montaj koşullarına bağlıdır. Gerekli ekler çizimde belirlenir. Damar uyumu ve kitap eşleme, seçilen plakanın desenine ve eşleşen parça bulunurluğuna göre onaylanır; ek çizgisi görünür kalabilir."
+        },
+        {
+          "question": "Entegre porselen evye mi, çelik evye mi?",
+          "schemaAnswer": "Seçim; ilgili porselen ve evye ürününün teknik verileri, darbe ihtimali, temizlik kimyasalları, bakım, gider ve destek detaylarıyla birlikte yapılır. Yoğun ticari kullanım veya konut olması tek başına seçim ölçütü değildir; kullanım senaryosu ve onaylı evye sistemi üzerinden seçenekleri karşılaştırırız.",
+          "visibleAnswer": "Seçim; ilgili porselen ve evye ürününün teknik verileri, darbe ihtimali, temizlik kimyasalları, bakım, gider ve destek detaylarıyla birlikte yapılır. Yoğun ticari kullanım veya konut olması tek başına seçim ölçütü değildir; kullanım senaryosu ve onaylı evye sistemi üzerinden seçenekleri karşılaştırırız."
+        },
+        {
+          "question": "Mimar için detay çizimi sağlanıyor mu?",
+          "schemaAnswer": "Kenar profili, gönye, evye açıklığı, şelale birleşimi ve görünmez ocak altlığı için kesit ve DWG detayları Profesyoneller sayfası üzerinden proje bazında paylaşılır.",
+          "visibleAnswer": "Kenar profili, gönye, evye açıklığı, şelale birleşimi ve görünmez ocak altlığı için kesit ve DWG detayları Profesyoneller sayfası üzerinden proje bazında paylaşılır."
+        }
+      ],
+      "safetyLinks": [
+        {
+          "url": "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf#page=76",
+          "label": "üretici güvenlik notlarını (EN, s. 74)"
+        }
+      ]
+    },
+    {
+      "path": "/en/solutions/next-generation-kitchen-countertop-details",
+      "title": "Next-generation kitchen countertop details | Zenith",
+      "canonical": "https://zenithporcelain.com/en/solutions/next-generation-kitchen-countertop-details",
+      "h1Count": 1,
+      "overflow": false,
+      "visibleFaqCount": 5,
+      "jsonLdFaqCount": 5,
+      "faq": [
+        {
+          "question": "Which porcelain slabs work with an invisible induction hob?",
+          "schemaAnswer": "Check the hob manufacturer’s current approved-material list and installation instructions against the selected slab’s technical requirements. Thickness alone does not establish compatibility. Supports, ventilation, controls and any specified protective accessories are reviewed together in the project detail.",
+          "visibleAnswer": "Check the hob manufacturer’s current approved-material list and installation instructions against the selected slab’s technical requirements. Thickness alone does not establish compatibility. Supports, ventilation, controls and any specified protective accessories are reviewed together in the project detail."
+        },
+        {
+          "question": "Can a porcelain countertop edge look 40 mm thick?",
+          "schemaAnswer": "A 40 mm visual edge can be designed with a mitred assembly where the selected slab and support detail allow it. Slab thickness, joints, adhesive and supports are approved in the section drawing; body colour and through-body veining depend on the actual product.",
+          "visibleAnswer": "A 40 mm visual edge can be designed with a mitred assembly where the selected slab and support detail allow it. Slab thickness, joints, adhesive and supports are approved in the section drawing; body colour and through-body veining depend on the actual product."
+        },
+        {
+          "question": "Will the joint be visible?",
+          "schemaAnswer": "One-piece feasibility depends on slab format, countertop geometry, openings, the transport route and installation conditions. Required joints are defined in the drawing. Vein alignment and book-matching depend on the selected pattern and matching pieces and require approval; a joint line can remain visible.",
+          "visibleAnswer": "One-piece feasibility depends on slab format, countertop geometry, openings, the transport route and installation conditions. Required joints are defined in the drawing. Vein alignment and book-matching depend on the selected pattern and matching pieces and require approval; a joint line can remain visible."
+        },
+        {
+          "question": "Integrated porcelain sink or stainless-steel sink?",
+          "schemaAnswer": "Compare the selected slab and sink specifications with likely impacts, cleaning chemicals, maintenance, drainage and support details. Commercial or residential use alone does not determine the choice; we assess the proposed workflow and approved sink system together.",
+          "visibleAnswer": "Compare the selected slab and sink specifications with likely impacts, cleaning chemicals, maintenance, drainage and support details. Commercial or residential use alone does not determine the choice; we assess the proposed workflow and approved sink system together."
+        },
+        {
+          "question": "Do you provide detail drawings for architects?",
+          "schemaAnswer": "Project-specific sections and DWG details are available for edge profiles, mitres, sink openings, waterfall joints and invisible hob substrates through the Professionals page.",
+          "visibleAnswer": "Project-specific sections and DWG details are available for edge profiles, mitres, sink openings, waterfall joints and invisible hob substrates through the Professionals page."
+        }
+      ],
+      "safetyLinks": [
+        {
+          "url": "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf#page=76",
+          "label": "manufacturer’s safety notes (EN, p. 74)"
+        }
+      ]
+    },
+    {
+      "path": "/bilgi-merkezi/3-mm-porselenden-mobilyaya",
+      "title": "3 mm Porselen Mobilya ve Cam Laminasyonu | Zenith",
+      "canonical": "https://zenithporcelain.com/bilgi-merkezi/3-mm-porselenden-mobilyaya",
+      "h1Count": 1,
+      "overflow": false,
+      "visibleFaqCount": 3,
+      "jsonLdFaqCount": 3,
+      "faq": [
+        {
+          "question": "3 mm porselen mobilyada tek başına kullanılabilir mi?",
+          "schemaAnswer": "Uygulama ölçüsü ve kullanım senaryosuna göre uygun taşıyıcı veya cam laminasyonu gerekir. Sistem; açıklık, bağlantı, kenar ve beklenen yüklerle birlikte projelendirilmelidir.",
+          "visibleAnswer": "Uygulama ölçüsü ve kullanım senaryosuna göre uygun taşıyıcı veya cam laminasyonu gerekir. Sistem; açıklık, bağlantı, kenar ve beklenen yüklerle birlikte projelendirilmelidir."
+        },
+        {
+          "question": "Cam laminasyonu porselen mobilyaya ne kazandırır?",
+          "schemaAnswer": "Yüzeyin rijitliğine, düzlemselliğine ve ölçü kararlılığına katkı sağlar; bağlantı ve kenar detaylarının daha kontrollü çözülmesine yardımcı olur.",
+          "visibleAnswer": "Yüzeyin rijitliğine, düzlemselliğine ve ölçü kararlılığına katkı sağlar; bağlantı ve kenar detaylarının daha kontrollü çözülmesine yardımcı olur."
+        },
+        {
+          "question": "Porselen mobilya yüzeylerinin bakımı zor mudur?",
+          "schemaAnswer": "Genellikle hayır. Günlük temizlikte yumuşak bir bez, ılık su ve uygun nötr temizleyici yeterlidir. Nihai bakım seçilen porselen üreticisinin teknik talimatına göre yapılmalıdır.",
+          "visibleAnswer": "Genellikle hayır. Günlük temizlikte yumuşak bir bez, ılık su ve uygun nötr temizleyici yeterlidir. Nihai bakım seçilen porselen üreticisinin teknik talimatına göre yapılmalıdır."
+        }
+      ],
+      "safetyLinks": [],
+      "articleDate": "2026-12-10"
+    }
+  ],
+  "scope": "Mobile rendering, metadata, source links and equality of published FAQ JSON-LD answers to visible answers. FAQ schema is not a Google rich-result claim."
+}

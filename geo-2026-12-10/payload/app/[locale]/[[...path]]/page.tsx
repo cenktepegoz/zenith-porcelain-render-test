@@ -1,3 +1,4 @@
+import { compactMetaTitle } from "../../seo";
 import MediaAttribution from "../../components/media-attribution";
 import {localizedEditorial} from "../../localized-editorial";
 import LocalizedEditorialBody from "../../components/localized-editorial-body";
@@ -53,11 +54,7 @@ function localizedDescription(locale: Locale, title: string) {
 }
 
 function compactSeoTitle(title: string) {
-  const brand = " | Zenith";
-  if ([...`${title}${brand}`].length <= 60) return `${title}${brand}`;
-  const limit = 60 - brand.length;
-  const shortened = [...title].slice(0, limit).join("").replace(/\s+\S*$/, "").replace(/[,:;.]$/, "");
-  return `${shortened}${brand}`;
+  return compactMetaTitle(title);
 }
 
 const pageImages:Record<string,string>=localizedHeroImages;
