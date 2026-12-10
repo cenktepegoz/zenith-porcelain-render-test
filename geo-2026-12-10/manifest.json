@@ -189,17 +189,17 @@
     {
       "path": "app/lib/catalog.ts",
       "before": "d8d6db50c1f32de281e13c2c0ccc3eafb85a82f461b6ce68125758470ff46eab",
-      "after": "0e38977422441ad321a6ac776c10e92a28a497afebe3462fd184d229d861bd95"
+      "after": "ab83d57f31eadd76e4b7b7fd429e5d8d0e3672b2f54020c5f31d12bd181be6e3"
     },
     {
       "path": "app/lib/surface-evidence.json",
       "before": null,
-      "after": "21c1b8244e0c96a2043734ffaf2edfb4f0a85ba5a102a467e701d70d98691798"
+      "after": "063ae0fa725dac5dd4110600f701d31b78025ad683431e71945b4befbbee6ea0"
     },
     {
       "path": "app/components/renewal/product.tsx",
       "before": "86ba5098dd5d1c29f4eb18544c5aad39510ae99ea3ddcb663475e589dbccdefa",
-      "after": "7335a7553a60b28587466c1c910004d758d668574c6e87f65c82555e8de79b72"
+      "after": "a39ce99dc77dbe9f6c3f2c93fe4f89cf628b83b61a7586965a482a224ec402a3"
     },
     {
       "path": "app/components/renewal/catalog.tsx",
@@ -219,7 +219,7 @@
     {
       "path": "tests/release/product-evidence.spec.ts",
       "before": null,
-      "after": "941c587e55cd21e4c4c5cbff03f98ef4a2ce8d88d1402d4b0dd29dd803beef67"
+      "after": "4dfd87db2c2ec0eea8000418a10def76fab25c41494bb3dfeb6f58ca40555c37"
     },
     {
       "path": "data/collections.js",
@@ -450,6 +450,16 @@
       "path": "tests/release/laminam-designation.spec.ts",
       "before": null,
       "after": "6645f393e28eb8e3bdaf0be6c222fb67d841680300bc90c3439bf4ff7cc6a969"
+    },
+    {
+      "path": "app/components/renewal/manufacturer-selector.tsx",
+      "before": null,
+      "after": "623b1a8b41bb98165f3705269e187400c10f64a03a92c5cd186ad54543264de6"
+    },
+    {
+      "path": "tests/release/laminam-selector.spec.ts",
+      "before": null,
+      "after": "74e02c8c4b309e1c23570209ba8f3be37963a5313af97a550a5c5ee55f24175d"
     }
   ]
 }

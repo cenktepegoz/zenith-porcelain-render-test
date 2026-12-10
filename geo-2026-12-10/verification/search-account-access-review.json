@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-10",
+  "provider": "Windsor connected-account discovery",
+  "connectedSources": [
+    {
+      "id": "googleanalytics4",
+      "accountName": "Zenith Porcelain Web"
+    }
+  ],
+  "notConnectedInThisProvider": [
+    "searchconsole",
+    "google_my_business"
+  ],
+  "scope": "Current connected accounts in this provider; does not prove the organisation lacks these accounts elsewhere.",
+  "connectionCapabilityVerified": true,
+  "planLimit": {
+    "provider": "Windsor",
+    "plan": "Free",
+    "accountLimit": 1,
+    "currentAccounts": 1,
+    "usedBy": "Google Analytics 4"
+  },
+  "effect": "Additional Search Console and Google Business Profile accounts cannot be saved under the current provider capacity.",
+  "remainingPaths": [
+    "Existing authorised direct Google account access or another connected provider",
+    "User-provided Search Console/Business Profile exports with date and property/listing identity",
+    "User-managed provider capacity change; no purchase or disconnection performed"
+  ],
+  "security": "Signed connect/manage URLs are not stored in repository evidence."
+}

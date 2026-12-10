@@ -879,7 +879,10 @@
       "linkedDocument": null,
       "status": "no-linked-sheet",
       "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/taj-mahal/",
+      "pdfRequirementStillOpenForPerformance": true
     },
     {
       "model": "Invisible White",
@@ -887,7 +890,10 @@
       "linkedDocument": "https://laminam-cdn.thron.com/delivery/public/document/laminam/4ea9b48d-5938-4ebe-ba36-8b98ba0d0182/pauv1k/WEB/technical-sheet-invisible-white%20",
       "status": "fetch-failed",
       "observation": "HTTP Error 404: Not Found",
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+      "pdfRequirementStillOpenForPerformance": true
     },
     {
       "model": "Calacatta Viola",
@@ -895,7 +901,10 @@
       "linkedDocument": null,
       "status": "no-linked-sheet",
       "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+      "pdfRequirementStillOpenForPerformance": true
     },
     {
       "model": "Noir Désir",
@@ -903,7 +912,10 @@
       "linkedDocument": null,
       "status": "no-linked-sheet",
       "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/i-naturali-noir-desir/",
+      "pdfRequirementStillOpenForPerformance": true
     },
     {
       "model": "Cristallo Macchia Vecchia",
@@ -911,7 +923,10 @@
       "linkedDocument": null,
       "status": "no-linked-sheet",
       "observation": null,
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/diamond-cristallo-macchia-vecchia/",
+      "pdfRequirementStillOpenForPerformance": true
     },
     {
       "model": "Travertino Navona",
@@ -919,7 +934,10 @@
       "linkedDocument": "https://laminam-cdn.thron.com/delivery/public/document/laminam/9d659d74-7231-4ac0-b5ee-30edcf7fe9d5/luji9g/WEB/scheda-i-naturali-travertino-navona-bocciardato",
       "status": "fetch-failed",
       "observation": "HTTP Error 404: Not Found",
-      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields.",
+      "basicSelectorFieldsVerified": true,
+      "currentProductSource": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+      "pdfRequirementStillOpenForPerformance": true
     }
   ]
 }

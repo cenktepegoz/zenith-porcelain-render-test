@@ -2151,7 +2151,71 @@
     "source": "https://www.laminam.com/en/products/taj-mahal/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3000"
+    ],
+    "thicknessLabels": [
+      "5"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "DNA / Polished / DNA Code",
+    "selectorOptions": [
+      {
+        "finish": "DNA",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "DNA",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "DNA Code",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "DNA Code",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      }
+    ]
   },
   "laminam-calacatta-michelangelo": {
     "source": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
@@ -2237,7 +2301,42 @@
     "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3240"
+    ],
+    "thicknessLabels": [
+      "5",
+      "5+"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Natural",
+    "selectorOptions": [
+      {
+        "finish": "Natural",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5",
+        "sizeDescription": "1620×3240 mm Full Size",
+        "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5+",
+        "sizeDescription": "1620×3240 mm",
+        "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+      }
+    ],
+    "sourceScopeTr": "Üretici sayfasının açıklaması ve seçim alanı farklı kapsamlar içeriyor. Burada seçim alanında görünen plaka seçenekleri listelenir; diğer varyantlar sipariş öncesinde üreticiyle teyit edilir.",
+    "sourceScopeEn": "The manufacturer page description and selector cover different ranges. This list contains the slab options shown in the selector; confirm other variants with the manufacturer before ordering."
   },
   "laminam-bianco-statuario-venato": {
     "source": "https://www.laminam.com/en/products/bianco-statuario-venato/",
@@ -2321,19 +2420,224 @@
     "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3000"
+    ],
+    "thicknessLabels": [
+      "5"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Polished / Natural",
+    "selectorOptions": [
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      }
+    ]
   },
   "laminam-noir-desir": {
-    "source": "https://www.laminam.com/en/products/noir-desir-book-match/",
+    "source": "https://www.laminam.com/en/products/i-naturali-noir-desir/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3240",
+      "1000x3000",
+      "1200x3000"
+    ],
+    "thicknessLabels": [
+      "5+",
+      "5",
+      "3+",
+      "3"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0
+    ],
+    "finishLabel": "Natural / Bush Hammered / Polished",
+    "selectorOptions": [
+      {
+        "finish": "Natural",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5+",
+        "sizeDescription": "1620×3240 mm",
+        "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5",
+        "sizeDescription": "1620×3240 mm Full Size",
+        "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 3+",
+        "sizeDescription": "1000×3000 mm",
+        "sourceText": "1000×3000 mm – Laminam 3+ 6 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 3",
+        "sizeDescription": "1000×3000 mm Full Size",
+        "sourceText": "1000x3000 mm Full Size - Laminam 3 6 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Bush Hammered",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1000×3000 mm",
+        "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5+",
+        "sizeDescription": "1620×3240 mm",
+        "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1000×3000 mm",
+        "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5",
+        "sizeDescription": "1620×3240 mm Full Size",
+        "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      }
+    ],
+    "sourceScopeTr": "Üretici sayfasının açıklaması ve seçim alanı farklı kapsamlar içeriyor. Burada seçim alanında görünen plaka seçenekleri listelenir; diğer varyantlar sipariş öncesinde üreticiyle teyit edilir. Bu kayıt standart desen sürümünün kaynağına dayanır. Kitap eşleme (Book Match) sürümünü ve istenen yüz eşleşmesini ayrıca teyit edin.",
+    "sourceScopeEn": "The manufacturer page description and selector cover different ranges. This list contains the slab options shown in the selector; confirm other variants with the manufacturer before ordering. This record uses the standard pattern version. Confirm the separate Book Match version and required face matching independently."
   },
   "laminam-cristallo-macchia-vecchia": {
-    "source": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
+    "source": "https://www.laminam.com/en/products/diamond-cristallo-macchia-vecchia/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3000",
+      "1620x3240"
+    ],
+    "thicknessLabels": [
+      "3+",
+      "5"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0
+    ],
+    "finishLabel": "Rain / Polished Starlit / Natural",
+    "selectorOptions": [
+      {
+        "finish": "Rain",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 3+",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200×3000 mm – Laminam 3+ 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Polished Starlit",
+        "widthMm": 1620,
+        "heightMm": 3240,
+        "designation": "Laminam 5",
+        "sizeDescription": "1620×3240 mm Full Size",
+        "sourceText": "1620×3240 mm Full Size – Laminam 5 1 Available Face"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm",
+        "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Natural",
+        "widthMm": 1200,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1200×3000 mm Full Size",
+        "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+      }
+    ],
+    "sourceScopeTr": " Bu kayıt standart desen sürümünün kaynağına dayanır. Kitap eşleme (Book Match) sürümünü ve istenen yüz eşleşmesini ayrıca teyit edin.",
+    "sourceScopeEn": " This record uses the standard pattern version. Confirm the separate Book Match version and required face matching independently."
   },
   "laminam-bianco-lasa": {
     "source": "https://www.laminam.com/en/products/bianco-lasa/",
@@ -2491,7 +2795,41 @@
     "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
     "checkedAt": "2026-12-10",
     "sourceStatus": "product-page",
-    "verifiedFields": []
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000"
+    ],
+    "thicknessLabels": [
+      "5",
+      "3+"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0
+    ],
+    "finishLabel": "Bush Hammered",
+    "selectorOptions": [
+      {
+        "finish": "Bush Hammered",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 5",
+        "sizeDescription": "1000×3000 mm",
+        "sourceText": "1000×3000 mm – Laminam 5 5 Available Faces Supplied Randomly"
+      },
+      {
+        "finish": "Bush Hammered",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "designation": "Laminam 3+",
+        "sizeDescription": "1000×3000 mm",
+        "sourceText": "1000×3000 mm – Laminam 3+ 5 Available Faces Supplied Randomly"
+      }
+    ]
   },
   "laminam-hado-travertino-beige": {
     "source": "https://www.laminam.com/en/products/hado-travertino-beige/",

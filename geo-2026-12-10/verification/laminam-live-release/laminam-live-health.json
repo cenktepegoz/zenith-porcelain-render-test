@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "service": "zenith-porcelain",
+  "version": "geo-2026-12-10",
+  "baseVersion": "renewal-light-2026-12-03",
+  "sourceCommit": "62b0eb5b27126ecb90a449bb343c149438bf3847",
+  "timestamp": "2026-12-10T12:50:12.703Z"
+}

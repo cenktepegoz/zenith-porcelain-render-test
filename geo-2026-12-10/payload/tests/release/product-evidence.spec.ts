@@ -6,7 +6,7 @@ test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğr
  test.setTimeout(180000);
  expect(surfaces).toHaveLength(117);
  expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
- expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(87);
+ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(93);
  for(const en of [false,true])for(const s of surfaces){
   expect(s.evidence.source,s.id).toBe(s.source);
   const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
