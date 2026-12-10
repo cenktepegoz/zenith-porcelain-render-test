@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-10T13:51:37.476983+00:00",
-  "status": "locally_verified_not_published",
+  "status": "live_verified",
   "route": "/yesil-enerji-ve-su-donusumu",
   "changes": [
     "Replace absolute zero-consumption and guaranteed streak-free wording with conditional process language.",
@@ -60,5 +60,28 @@
   "remainingEvidence": [
     "Facility-specific water balance for a defined period before numerical consumption/savings claims.",
     "Exact equipment image provenance and any independent environmental certification require separate evidence."
-  ]
+  ],
+  "liveRelease": {
+    "checkedAt": "2026-12-10T13:59:51.833410+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
+    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+    "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
+    "deployId": "dep-dcdauek9v7es73ee5rk0",
+    "renderStatus": "live",
+    "domainCommitVerified": true,
+    "targetedLiveTests": 5,
+    "waterPageResponsiveWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "waterPageImageLoadAndClippingChecks": "passed",
+    "modelsWithAtLeastOneCheckedBasicField": 93,
+    "modelsWithoutCheckedBasicFields": 24,
+    "pdfBackedModels": 17,
+    "completeTechnicalDossiersClaimed": false,
+    "observationStatus": "in_progress",
+    "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim."
+  }
 }

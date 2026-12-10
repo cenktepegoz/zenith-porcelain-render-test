@@ -103,7 +103,7 @@
       "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained.",
       "priority": "P1",
       "completion_criterion_tr": "Her teknik vaat için ürün, üretici belgesi, tarih/sürüm ve koşul kaydı bulunur; kaynaksız kesin dayanım/garanti ifadeleri yayınlanmaz; tüm rehberlerde iddia envanteri tamamlanır.",
-      "content_review": "Turkish water-reuse absolute claims identified; corrective copy built locally, not published."
+      "content_review": "Water-reuse zero-consumption and guaranteed streak-free claims qualified and published; mobile clipping corrected. Kitchen-detail generic low-silica, guaranteed no-site-cutting, joint-prevalence and blanket sink advice identified for source-scoped correction."
     },
     {
       "id": "gallery",
@@ -345,7 +345,7 @@
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
       "status": "live_verified_observation_in_progress",
       "remaining_acceptance": [
-        "PR4 14 live tests and 429-page technical audits passed; 15-minute post-deploy observation and Render error/metric summary still pending. Separate water-claim copy changes are local only."
+        "PR5 Render live, exact source tree/commit, five primary browser tests and four viewport checks passed. Fifteen-minute post-deploy observation and Render metric/error summary pending."
       ],
       "priority": "P0",
       "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır."
@@ -402,7 +402,8 @@
     "unique_internal_hrefs": 2606,
     "internal_http_failures": 0,
     "missing_static_anchor_targets": 0,
-    "kale_verified_product_codes": 44
+    "kale_verified_product_codes": 44,
+    "scope": "Historical cumulative local acceptance notes. Initial e2e_tests=38 is the original full local suite, not a current full-suite rerun; each release and pending package records exact test scope."
   },
   "warranty_revision": {
     "owner_confirmed": true,
@@ -455,32 +456,33 @@
     "evidence": "verification/laminam-designation-units-review.json"
   },
   "current_live_release": {
-    "checkedAt": "2026-12-10T13:49:06.019787+00:00",
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
-    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
-    "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
-    "deployId": "dep-dcdamf29lscs7386c52g",
+    "checkedAt": "2026-12-10T13:59:51.833410+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
+    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+    "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
+    "deployId": "dep-dcdauek9v7es73ee5rk0",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 14,
-    "sitemapPages": 429,
-    "alternatePages": 405,
-    "internalHrefs": 2606,
-    "httpLinkOrStaticAnchorErrors": 0,
-    "jsonldBlocks": 837,
-    "jsonldSyntaxOrCanonicalHostErrors": 0,
+    "targetedLiveTests": 5,
+    "waterPageResponsiveWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "waterPageImageLoadAndClippingChecks": "passed",
     "modelsWithAtLeastOneCheckedBasicField": 93,
     "modelsWithoutCheckedBasicFields": 24,
     "pdfBackedModels": 17,
     "completeTechnicalDossiersClaimed": false,
+    "observationStatus": "in_progress",
+    "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
     "indexNow": {
-      "urlCount": 36,
+      "urlCount": 1,
       "receiptHttpStatus": 200,
       "searchIndexingConfirmed": false,
       "rankingEffectVerified": false
-    },
-    "observationStatus": "in_progress",
-    "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
+    }
   },
   "pendingProductExpansion": {
     "status": "live_verified",
@@ -578,6 +580,57 @@
         },
         "scope": "Sampled release checks and Render metric/log review; not an uninterrupted availability guarantee."
       }
+    },
+    {
+      "checkedAt": "2026-12-10T13:49:06.019787+00:00",
+      "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+      "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+      "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
+      "deployId": "dep-dcdamf29lscs7386c52g",
+      "renderStatus": "live",
+      "domainCommitVerified": true,
+      "targetedLiveTests": 14,
+      "sitemapPages": 429,
+      "alternatePages": 405,
+      "internalHrefs": 2606,
+      "httpLinkOrStaticAnchorErrors": 0,
+      "jsonldBlocks": 837,
+      "jsonldSyntaxOrCanonicalHostErrors": 0,
+      "modelsWithAtLeastOneCheckedBasicField": 93,
+      "modelsWithoutCheckedBasicFields": 24,
+      "pdfBackedModels": 17,
+      "completeTechnicalDossiersClaimed": false,
+      "indexNow": {
+        "urlCount": 36,
+        "receiptHttpStatus": 200,
+        "searchIndexingConfirmed": false,
+        "rankingEffectVerified": false
+      },
+      "observationStatus": "completed_no_probe_errors",
+      "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim.",
+      "observationSummary": {
+        "complete": true,
+        "postMatchSeconds": 911,
+        "postMatchRounds": 31,
+        "healthDomainCount": 2,
+        "independentConnectivityControl": true,
+        "probeErrors": 0,
+        "sourceCommitMismatches": 0,
+        "runtimeErrorLogs": 0,
+        "http5xxSeriesObserved": false,
+        "renderP95Metric": "unavailable",
+        "renderOtherStatuses": {
+          "301": 2,
+          "308": 3,
+          "404": 15,
+          "499": 10
+        },
+        "metricReviewPeriod": {
+          "start": "2026-12-10T13:42:03Z",
+          "end": "2026-12-10T13:57:00Z"
+        },
+        "scope": "Sampled post-deploy checks; no uninterrupted availability, field latency or indexing guarantee. 404 and client-aborted 499 responses remain visible in the metric summary."
+      }
     }
   ],
   "nextDocumentReview": {
@@ -587,7 +640,6 @@
       "laminam-noir-desir"
     ],
     "notYetClaimed": [
-      "additional verified grades",
       "model-specific finish combinations from pooled color headers",
       "performance approval",
       "certifications"
@@ -595,7 +647,7 @@
     "evidence": "verification/laminam-new-sheet-discovery.json"
   },
   "pendingPdfScope": {
-    "status": "live_verified_observation_in_progress",
+    "status": "live_verified",
     "models": [
       "laminam-noir-desir",
       "laminam-cristallo-macchia-vecchia"
@@ -615,7 +667,7 @@
     }
   },
   "pendingContentClaims": {
-    "status": "locally_verified_not_published",
+    "status": "live_verified_observation_in_progress",
     "route": "/yesil-enerji-ve-su-donusumu",
     "scope": "Qualify zero-consumption and guaranteed streak-free claims; distinguish RO concentrate stream; retain approved images and URL.",
     "validation": {
@@ -660,6 +712,35 @@
       "sourceOperations": 95,
       "realBaselineReplay": "passed",
       "secondApplyIdempotent": true
-    }
+    },
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
+    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+    "deployId": "dep-dcdauek9v7es73ee5rk0"
+  },
+  "pendingTechnicalClaims": {
+    "status": "locally_verified_not_published",
+    "evidence": "verification/kitchen-claims-review.json",
+    "validation": {
+      "productionBuild": "passed",
+      "targetedLocalTests": 10,
+      "overlaySafetyTests": 5,
+      "sourceOperations": 95,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true,
+      "reviewedMobilePages": 3,
+      "faqSchemaAnswersMatchedVisible": 13,
+      "canonicalAndOneH1": "passed",
+      "duplicatedBrandSeparator": "absent in reviewed pages",
+      "status": "local_preview_only"
+    },
+    "scope": [
+      "Require product-specific SDS and specified silica threshold; porcelain label alone is not low-silica approval.",
+      "Qualify no-site-cutting, one-piece prevalence and automatic book-match statements.",
+      "Replace blanket porcelain/steel sink recommendations; preserve joint, waterproofing and support requirements.",
+      "Separate nominal thickness, body colour and through-body veining; no universal 20 mm cantilever load claim.",
+      "Require appliance approved-material list and installation/accessory conditions, rather than thickness alone.",
+      "Align furniture-guide resistance claim with selected product data and usage; real revision date updated.",
+      "Use shared title helper to remove duplicated brand separator in English fallback metadata; add complete furniture-guide SEO title."
+    ]
   }
 }

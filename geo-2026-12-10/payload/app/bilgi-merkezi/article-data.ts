@@ -515,11 +515,12 @@ export const knowledgeArticles: KnowledgeArticle[] = [
   {
     slug: "3-mm-porselenden-mobilyaya",
     title: "3 mm Porselenden Mobilyaya: Porselen Artık Sadece Mutfak ve Banyoda Değil",
+    seoTitle: "3 mm Porselen Mobilya ve Cam Laminasyonu | Zenith",
     description: "3 mm porselen ve cam laminasyonunun masa, sehpa ve mobilyalara kattığı estetik, dayanıklılık ve uzun ömürlü kullanım avantajlarını keşfedin.",
     eyebrow: "Mobilya ve tasarım",
     intro: "Porseleni çoğu zaman mutfak tezgâhı, banyo yüzeyi veya duvar kaplaması olarak düşünüyoruz. Oysa yeni nesil üretim teknikleri, bu güçlü malzemeyi mobilyanın da doğal bir parçasına dönüştürüyor. Özellikle 3 mm porselenin camla lamine edilmesi; masa, sehpa, TV ünitesi, konsol, komodin ve özel tasarım mobilyalarda ince, hafif görünümlü ve güven veren yüzeylerin önünü açıyor.",
     published: "2026-09-07",
-    updated: "2026-09-07",
+    updated: "2026-12-10",
     image: "/images/saloni-heritage-modular-sofa-porselen-mobilya.jpg",
     imageAlt: "Saloni modern oturma odasında porselen yüzeyli TV ünitesi ve orta sehpalar",
     keywords: ["3 mm porselen", "porselen mobilya", "cam porselen laminasyonu", "porselen masa", "porselen sehpa"],
@@ -542,7 +543,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       {
         heading: "Estetik kadar günlük kullanım da önemli",
         paragraphs: [
-          "Bir mobilya ilk gün güzel görünmekle yetinmemeli; günlük hayata da uyum sağlamalıdır. Porselen yüzeyler leke, ısı, UV ışığı ve günlük kullanımda oluşabilecek çizilme etkilerine karşı yüksek direnç gösterir. Düşük bakım ihtiyacı ve kolay temizlenebilir yapısı, özellikle sehpa ve masa gibi sık temas edilen mobilyalarda önemli bir avantajdır.",
+          "Bir mobilya ilk gün güzel görünmekle yetinmemeli; günlük hayata da uyum sağlamalıdır. Seçilen porselenin teknik verileri ve kullanım koşullarına bağlı olarak yüzey; leke, ısı, UV ışığı ve günlük çizilme etkilerine karşı direnç sunabilir. Düşük bakım ihtiyacı ve kolay temizlenebilir yapısı, özellikle sehpa ve masa gibi sık temas edilen mobilyalarda önemli bir avantajdır.",
           "Uzun ömürlü sonuç; doğru porselenin seçilmesi, laminasyon tekniği, taşıyıcı tasarımı, kenar işçiliği ve montajın birlikte ele alınmasıyla ortaya çıkar.",
         ],
       },

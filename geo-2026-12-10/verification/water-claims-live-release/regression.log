@@ -1,0 +1,12 @@
+
+Running 5 tests using 1 worker
+
+(node:62173) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/release/site.spec.ts:4:1 › Ana sayfa ve mobil navigasyon (2.8s)
+  ✓  2 tests/release/site.spec.ts:14:1 › Filtre, paylaşılabilir URL ve ürün bağlamı (2.8s)
+  ✓  3 tests/release/site.spec.ts:25:1 › Form doğrulama ve WhatsApp aktarımı (783ms)
+  ✓  4 tests/release/site.spec.ts:35:1 › Dil geçişi ve hreflang (983ms)
+  ✓  5 tests/release/site.spec.ts:42:1 › TR ve EN statik arama (3.5s)
+
+  5 passed (12.1s)

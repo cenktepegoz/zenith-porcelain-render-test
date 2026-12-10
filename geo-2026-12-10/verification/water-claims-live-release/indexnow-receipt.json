@@ -1,0 +1,21 @@
+{
+  "submittedAt": "2026-12-10T13:59:52.542286+00:00",
+  "sourceCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "urlCount": 1,
+  "preflight": [
+    {
+      "url": "https://zenithporcelain.com/yesil-enerji-ve-su-donusumu",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/yesil-enerji-ve-su-donusumu"
+    }
+  ],
+  "processExitCode": 0,
+  "responseMessage": "1 URL IndexNow tarafından alındı (HTTP 200).",
+  "receiptHttpStatus": 200,
+  "acceptedReceipt": true,
+  "searchIndexingConfirmed": false,
+  "googleIndexingConfirmed": false,
+  "rankingEffectVerified": false,
+  "scope": "One submission of 1 changed public URLs after exact live commit and HTTP-200 preflight. Receipt means received; HTTP 202 additionally leaves key validation pending. No claim of indexing or ranking."
+}

@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-10T14:07:15.490034+00:00",
+  "status": "locally_verified_not_published",
+  "routes": [
+    "/cozumler/yeni-nesil-mutfak-tezgahi-detaylari",
+    "/en/solutions/next-generation-kitchen-countertop-details",
+    "/bilgi-merkezi/3-mm-porselenden-mobilyaya"
+  ],
+  "changes": [
+    "Require product-specific SDS and specified silica threshold; porcelain label alone is not low-silica approval.",
+    "Qualify no-site-cutting, one-piece prevalence and automatic book-match statements.",
+    "Replace blanket porcelain/steel sink recommendations; preserve joint, waterproofing and support requirements.",
+    "Separate nominal thickness, body colour and through-body veining; no universal 20 mm cantilever load claim.",
+    "Require appliance approved-material list and installation/accessory conditions, rather than thickness alone.",
+    "Align furniture-guide resistance claim with selected product data and usage; real revision date updated.",
+    "Use shared title helper to remove duplicated brand separator in English fallback metadata; add complete furniture-guide SEO title."
+  ],
+  "source": {
+    "url": "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf#page=76",
+    "title": "Laminam Technical guide for furnishing & design 1620x3240 12+ / 20+, February 2025",
+    "pdfPage": 76,
+    "printedPage": 74,
+    "section": "11 Safety information",
+    "scope": "Primary manufacturer guidance flags crystalline silica and glass-fibre dust during processing and refers to the product safety sheet; no composition percentage or project compliance inferred."
+  },
+  "validation": {
+    "productionBuild": "passed",
+    "targetedLocalTests": 10,
+    "overlaySafetyTests": 5,
+    "sourceOperations": 95,
+    "realBaselineReplay": "passed",
+    "secondApplyIdempotent": true,
+    "reviewedMobilePages": 3,
+    "faqSchemaAnswersMatchedVisible": 13,
+    "canonicalAndOneH1": "passed",
+    "duplicatedBrandSeparator": "absent in reviewed pages",
+    "status": "local_preview_only"
+  },
+  "remainingEvidence": [
+    "Product-specific current SDS and actual composition before claiming a silica threshold.",
+    "Project-approved slab pair, geometry, support/load, sink/hob detail and installation conditions.",
+    "Full claim-by-claim review and product dossiers are not declared complete."
+  ]
+}

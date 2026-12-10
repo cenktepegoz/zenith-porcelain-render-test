@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-10",
-  "scope": "Manufacturer evidence for explicitly listed fields only. Current 87 count means at least one checked technical field, not a complete technical dossier. Kale code combinations are separately sourced and excluded when inconsistent. UK options do not establish Turkish stock. No unsupported weight, certification, installation approval or supply claims.",
+  "scope": "Historical base snapshot: 87 models with at least one checked technical field and 30 without. Original model rows and HTTP observations retained as history. Current source data and follow-up reviews supersede this snapshot; no full dossier, supply, certification or installation approval is implied.",
   "products": [
     {
       "id": "dekton-laurent",
@@ -5601,5 +5601,18 @@
     }
   ],
   "modelsWithSomeVerifiedFields": 87,
-  "modelsWithoutCheckedFields": 30
+  "modelsWithoutCheckedFields": 30,
+  "snapshotStatus": "historical_base_snapshot_superseded_by_followup_checks",
+  "currentLiveSummary": {
+    "sourceCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+    "modelsWithAtLeastOneCheckedBasicField": 93,
+    "modelsWithoutCheckedBasicFields": 24,
+    "pdfBackedModels": 17,
+    "currentSourceRegister": "../payload/app/lib/surface-evidence.json",
+    "followupEvidence": [
+      "laminam-selector-evidence.json",
+      "laminam-pdf-scope-review.json",
+      "pdf-scope-live-release/release.json"
+    ]
+  }
 }

@@ -76,8 +76,8 @@ export const solutions: Solution[] = [
     },
     benefits: [
       { title: "Görünmez ocak ve kesintisiz yüzey", text: "İndüksiyon ocağı uyumlu porselen plakanın altına gizleriz. Ada; tezgâh-ocak-tezgâh diye bölünmez, tek yüzey olarak yemek masasına dönüşür." },
-      { title: "Tam gövde 20 mm ve gönyeli kenar", text: "Damar bütün kalınlık boyunca devam eder; kesilen kenar üst yüzeyle aynıdır. 12 mm plakada ise gönyeli birleşimle 40 mm ve üzeri görünüm elde ederiz." },
-      { title: "Entegre evye ve damlalık", text: "Aynı plakadan hazne ve yüzeye işlenmiş damlalık kanalları; evye çevresindeki silikon derz ortadan kalkar. Çelik evyede sıfır (flush) montaj standarttır." },
+      { title: "Tam gövde 20 mm ve gönyeli kenar", text: "Kenar görünümü seçilen plakanın gövde ve desen teknolojisine bağlıdır; 20 mm kalınlık tek başına damarların tüm kesitte devam ettiğini göstermez. Uygun plakada gönyeli birleşimle daha kalın bir görünüm tasarlanabilir; kesit numune ve çizimle onaylanır." },
+      { title: "Entegre evye ve damlalık", text: "Uygun plaka ve onaylı sistemle hazne ve damlalık detayları tasarlanabilir. Birleşim, yapıştırma, sızdırmazlık ve destekler ayrıca çözülür. Çelik evyede sıfır (flush) montaj, ilgili evye ve plaka üreticilerinin detayları uygunsa değerlendirilir." },
     ],
     featureMedia: {
       eyebrow: "Görünmez ocak ve sıfır montaj",
@@ -104,18 +104,19 @@ export const solutions: Solution[] = [
       items: [
         { title: "Yekpare ada", text: "İki yanı şelale, üstü görünmez ocak, ortası entegre evye; tek taş bloğu hissi." },
         { title: "Ocak yerine masa", text: "Görünmez ocaklı adayı yemek masası olarak planlayın; küçük dairede yemek odası serbest kalır." },
-        { title: "Açık porselen raflar", text: "Tam gövde 20 mm plakadan konsol raflar, tezgâhla aynı damar." },
+        { title: "Açık porselen raflar", text: "Raflarda tezgâhla aynı malzeme dili sürdürülebilir. Açıklık, yük, bağlantı ve destekler birlikte projelendirilir; 20 mm plaka kalınlığı tek başına konsol taşıma kapasitesini belirlemez." },
         { title: "Kitap eşlemeli ek", text: "Ek gerektiğinde damarlar aynada karşılaşır; ek yeri tasarımın parçası olur." },
         { title: "İç–dış devamlılık", text: "Servis penceresinden terasa aynı plaka, aynı kalınlık, aynı detay." },
         { title: "Banyoyla ortak dil", text: "Aynı plaka lavabo tezgâhında entegre lavabo ile tekrar eder." },
         { title: "Kaplama mobilya", text: "Yemek masası, konsol ve TV ünitesi aynı desenle salona uzar." },
-        { title: "Düşük silika şartnamesi", text: "Uluslararası projelerde istenen düşük silikalı yüzey maddesini porselen karşılar." },
+        { title: "Düşük silika şartnamesi", text: "Düşük silika koşulu varsa, seçilen ürünün güncel güvenlik bilgi formu (SDS) ve şartnamedeki eşik birlikte kontrol edilir. Porselen adı tek başına bu koşula uygunluk kanıtı değildir; işleme güvenliği ayrıca değerlendirilir." },
       ],
     },
     internalLinks: [
       { before: "Malzeme ve ana uygulama yaklaşımını ", label: "porselen mutfak tezgâhları", href: "/cozumler/mutfak-tezgahlari", after: " bölümünde inceleyebilirsiniz." },
       { before: "Hazne, eğim ve gider seçenekleri için ", label: "porselen lavabo çözümlerine", href: "/cozumler/porselen-lavabo-cozumleri", after: " bakın." },
       { before: "Kesit ve DWG detaylarını proje bazında istemek için ", label: "Profesyoneller", href: "/profesyoneller", after: " sayfasını kullanın." },
+      { before: "Laminam 12+/20+ ürünlerinin işlenmesine ilişkin ", label: "üretici güvenlik notlarını (EN, s. 74)", href: "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf#page=76", after: " inceleyin. Kılavuz silika oranı veya her proje için uygunluk belgesi yerine geçmez." },
     ],
     gallery: {
       title: "Detayın mekândaki karşılığı.",
@@ -125,7 +126,7 @@ export const solutions: Solution[] = [
       { number: "01", title: "Plaka ve ocak uyumu", text: "Görünmez ocak her plaka ile çalışmaz; kalınlık, gövde yapısı ve ocak üreticisinin onay listesi proje aşamasında birlikte kontrol edilir." },
       { number: "02", title: "Damar planı ve ek yeri", text: "Plaka ebadı, damar yönü, kitap eşleme ihtiyacı ve ek konumu numune onayından önce üretim çizimine işlenir; 10x10 numune ile plaka farkı böyle kapanır." },
       { number: "03", title: "Kenar ve kalınlık kararı", text: "Tam gövde 20 mm düz kenar veya 12 mm gönyeli kalın görünüm tercihi; taşıyıcı sistem, evye açıklığı ve raf yükü ile birlikte belirlenir." },
-      { number: "04", title: "Ölçü, sevkiyat ve montaj", text: "Leica iCON iCS50 saha verisi ile parça ölçüsü giriş, asansör ve montaj sırasına göre planlanır; sahada kesim ihtiyacı kalmaz." },
+      { number: "04", title: "Ölçü, sevkiyat ve montaj", text: "Leica iCON iCS50 saha verisiyle parça ölçüsü; giriş, asansör ve montaj sırasına göre planlanır. Onaylı ölçü ve değişmeyen saha koşullarıyla montaj sırasında ek kesim ihtiyacını azaltmayı hedefleriz." },
     ],
     process: [
       "Ön bilgi ve proje değerlendirmesi",
@@ -135,10 +136,10 @@ export const solutions: Solution[] = [
       "Kalite kontrol, sevkiyat ve montaj",
     ],
     faqs: [
-      { q: "Görünmez ocak hangi porselen plakalarla çalışır?", a: "Belirli 12 mm seriler ve ocak üreticisinin onayladığı plakalar uygundur. Plaka ve ocak, proje aşamasında birlikte seçilir; teknik ekibimiz uyumluluğu doğrular." },
-      { q: "Porselen tezgâh kenarı 40 mm görünebilir mi?", a: "Evet. 12 mm plaka gönyeli birleşimle istenen kalınlıkta görünür. Tam gövde 20 mm plakada düz kenar doğrudan kullanılır." },
-      { q: "Ek yeri görünür mü?", a: "Büyük format sayesinde çoğu mutfak tek parçadır. Ek gerektiğinde CNC hassasiyeti ve kitap eşleme ile damar uyumlu, milimetrik ek uygulanır." },
-      { q: "Entegre porselen evye mi, çelik evye mi?", a: "Isı, leke ve kimyasala karşı porselen; sert cisim darbesine karşı çelik daha toleranslıdır. Yoğun ticari mutfakta flush çelik, konutta entegre porselen önerilir." },
+      { q: "Görünmez ocak hangi porselen plakalarla çalışır?", a: "Uygunluk, ocak üreticisinin güncel onay listesi ve montaj talimatlarıyla seçilen plakanın teknik koşullarına göre kontrol edilir. Kalınlık tek başına uyumluluk kanıtı değildir. Destek, havalandırma, kontrol ünitesi ve gerekiyorsa üreticinin belirttiği koruyucu aksesuarlar proje detayında birlikte değerlendirilir." },
+      { q: "Porselen tezgâh kenarı 40 mm görünebilir mi?", a: "Seçilen plaka ve taşıyıcı detay uygunsa gönyeli birleşimle 40 mm görünümlü kenar tasarlanabilir. Plaka kalınlığı, birleşim, yapıştırıcı ve destekler kesit çiziminde onaylanır; gövde rengi ve damar devamlılığı ürüne bağlıdır." },
+      { q: "Ek yeri görünür mü?", a: "Tek parça yapılabilirlik; plaka ebadı, tezgâh geometrisi, boşaltmalar, taşıma güzergâhı ve montaj koşullarına bağlıdır. Gerekli ekler çizimde belirlenir. Damar uyumu ve kitap eşleme, seçilen plakanın desenine ve eşleşen parça bulunurluğuna göre onaylanır; ek çizgisi görünür kalabilir." },
+      { q: "Entegre porselen evye mi, çelik evye mi?", a: "Seçim; ilgili porselen ve evye ürününün teknik verileri, darbe ihtimali, temizlik kimyasalları, bakım, gider ve destek detaylarıyla birlikte yapılır. Yoğun ticari kullanım veya konut olması tek başına seçim ölçütü değildir; kullanım senaryosu ve onaylı evye sistemi üzerinden seçenekleri karşılaştırırız." },
       { q: "Mimar için detay çizimi sağlanıyor mu?", a: "Kenar profili, gönye, evye açıklığı, şelale birleşimi ve görünmez ocak altlığı için kesit ve DWG detayları Profesyoneller sayfası üzerinden proje bazında paylaşılır." },
     ],
     finalCta: {
@@ -432,8 +433,8 @@ export const nextGenerationKitchenEn: Solution = {
   },
   benefits: [
     { title: "Invisible hob and uninterrupted surface", text: "We conceal the induction hob beneath a compatible porcelain slab. The island is no longer divided into countertop–hob–countertop; it becomes one surface that can also serve as a dining table." },
-    { title: "20 mm full-body slab and mitred edge", text: "The vein continues through the full thickness, so the cut edge matches the top surface. With a 12 mm slab, a mitred joint creates a 40 mm or thicker visual profile." },
-    { title: "Integrated sink and drainboard", text: "A basin made from the same slab with channels machined into the surface removes the silicone joint around the sink. Flush-mount installation is standard for stainless-steel sinks." },
+    { title: "20 mm full-body slab and mitred edge", text: "The edge appearance depends on the selected slab’s body and pattern technology; 20 mm thickness alone does not establish through-body veining. A thicker visual edge can be designed with a suitable mitred assembly and approved in a sample and section drawing." },
+    { title: "Integrated sink and drainboard", text: "A basin and drainboard can be designed with a suitable slab and approved system. Joints, bonding, waterproofing and supports require their own details. Flush-mount stainless-steel installation is considered where the sink and slab manufacturers’ details allow it." },
   ],
   featureMedia: {
     eyebrow: "Invisible induction and flush mounting",
@@ -460,18 +461,19 @@ export const nextGenerationKitchenEn: Solution = {
     items: [
       { title: "Monolithic island", text: "Waterfall sides, an invisible hob above and an integrated sink at the centre create the impression of one stone block." },
       { title: "A table instead of a hob", text: "Plan the island with an invisible hob as a dining table and release the dining room in a compact apartment." },
-      { title: "Open porcelain shelves", text: "Cantilevered shelves made from 20 mm full-body slabs continue the same veining as the countertop." },
+      { title: "Open porcelain shelves", text: "Shelves can continue the countertop’s material language. Span, load, fixing and supports must be designed together; 20 mm slab thickness alone does not establish a safe cantilever capacity." },
       { title: "Book-matched joint", text: "Where a joint is required, the veins meet as a mirror image and the joint becomes part of the design." },
       { title: "Indoor–outdoor continuity", text: "Carry the same slab, thickness and detail through a serving window to the terrace." },
       { title: "A shared language with the bathroom", text: "Repeat the same slab on the vanity with an integrated porcelain basin." },
       { title: "Clad furniture", text: "Extend the same pattern into the living space on the dining table, console and TV unit." },
-      { title: "Low-silica specification", text: "Porcelain meets the low-silica surface requirement requested in international projects." },
+      { title: "Low-silica specification", text: "Where a low-silica requirement applies, check the selected product’s current safety data sheet (SDS) against the specified threshold. The porcelain label alone does not establish compliance; processing safety requires separate assessment." },
     ],
   },
   internalLinks: [
     { before: "Explore the core material and application approach in our ", label: "porcelain kitchen countertops", href: "/en/solutions/kitchen-countertops", after: " solution." },
     { before: "For basin, slope and waste details, review our ", label: "porcelain basin solutions", href: "/en/solutions/bespoke-porcelain-basins", after: "." },
     { before: "Request project-specific sections and DWG details through our ", label: "Professionals", href: "/en/professionals", after: " page." },
+    { before: "For processing Laminam 12+/20+ slabs, review the ", label: "manufacturer’s safety notes (EN, p. 74)", href: "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf#page=76", after: ". The guide does not establish a silica percentage or project-specific approval." },
   ],
   gallery: {
     title: "How the detail reads in the space.",
@@ -481,7 +483,7 @@ export const nextGenerationKitchenEn: Solution = {
     { number: "01", title: "Slab and hob compatibility", text: "An invisible induction hob does not work with every slab. Thickness, body composition and the hob manufacturer's approved material list are checked together at the project stage." },
     { number: "02", title: "Vein plan and joint position", text: "Slab size, vein direction, book-match requirements and joint position are placed on the production drawing before sample approval, closing the gap between a 10 × 10 cm sample and the full slab." },
     { number: "03", title: "Edge and thickness decision", text: "A straight edge on a 20 mm full-body slab or a thicker mitred look on a 12 mm slab is selected together with the support system, sink opening and shelf load." },
-    { number: "04", title: "Measurement, delivery and installation", text: "Leica iCON iCS50 site data is used to plan each part around the entrance, lift and installation sequence, removing the need for cutting on site." },
+    { number: "04", title: "Measurement, delivery and installation", text: "Leica iCON iCS50 site data supports part planning around the entrance, lift and installation sequence. Approved measurements and unchanged site conditions help reduce the need for additional cutting during installation." },
   ],
   process: [
     "Initial information and project review",
@@ -491,10 +493,10 @@ export const nextGenerationKitchenEn: Solution = {
     "Quality control, delivery and installation",
   ],
   faqs: [
-    { q: "Which porcelain slabs work with an invisible induction hob?", a: "Selected 12 mm collections and slabs approved by the hob manufacturer are suitable. The slab and hob are selected together at the project stage, and our technical team confirms compatibility." },
-    { q: "Can a porcelain countertop edge look 40 mm thick?", a: "Yes. A 12 mm slab can be mitred to create the required visual thickness. A straight edge can be used directly on a 20 mm full-body slab." },
-    { q: "Will the joint be visible?", a: "Large-format slabs allow most kitchens to be made in one piece. Where a joint is required, CNC precision and book-matching create a millimetric, vein-aligned joint." },
-    { q: "Integrated porcelain sink or stainless-steel sink?", a: "Porcelain performs strongly against heat, staining and chemicals; stainless steel is more tolerant of impact from hard objects. We recommend flush-mount stainless steel for intensive commercial kitchens and integrated porcelain for residential projects." },
+    { q: "Which porcelain slabs work with an invisible induction hob?", a: "Check the hob manufacturer’s current approved-material list and installation instructions against the selected slab’s technical requirements. Thickness alone does not establish compatibility. Supports, ventilation, controls and any specified protective accessories are reviewed together in the project detail." },
+    { q: "Can a porcelain countertop edge look 40 mm thick?", a: "A 40 mm visual edge can be designed with a mitred assembly where the selected slab and support detail allow it. Slab thickness, joints, adhesive and supports are approved in the section drawing; body colour and through-body veining depend on the actual product." },
+    { q: "Will the joint be visible?", a: "One-piece feasibility depends on slab format, countertop geometry, openings, the transport route and installation conditions. Required joints are defined in the drawing. Vein alignment and book-matching depend on the selected pattern and matching pieces and require approval; a joint line can remain visible." },
+    { q: "Integrated porcelain sink or stainless-steel sink?", a: "Compare the selected slab and sink specifications with likely impacts, cleaning chemicals, maintenance, drainage and support details. Commercial or residential use alone does not determine the choice; we assess the proposed workflow and approved sink system together." },
     { q: "Do you provide detail drawings for architects?", a: "Project-specific sections and DWG details are available for edge profiles, mitres, sink openings, waterfall joints and invisible hob substrates through the Professionals page." },
   ],
   finalCta: {

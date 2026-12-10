@@ -1,0 +1,1528 @@
+{
+  "expectedCommit": "45852cc905966280131c80ae30a4990365092b2c",
+  "observationComplete": true,
+  "postMatchSeconds": 911,
+  "rounds": [
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:38:19.844311+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:38:20.333Z"
+          },
+          "seconds": 0.471
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:38:19.844557+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:38:20.434Z"
+          },
+          "seconds": 0.577
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:38:19.844692+00:00",
+          "status": 204,
+          "seconds": 0.406
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:38:50.428194+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:38:50.800Z"
+          },
+          "seconds": 0.316
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:38:50.428999+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:38:50.804Z"
+          },
+          "seconds": 0.318
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:38:50.436388+00:00",
+          "status": 204,
+          "seconds": 0.236
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:39:20.754308+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:39:21.143Z"
+          },
+          "seconds": 0.327
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:39:20.754603+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:39:21.150Z"
+          },
+          "seconds": 0.339
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:39:20.754771+00:00",
+          "status": 204,
+          "seconds": 0.211
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:39:51.101342+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:39:51.525Z"
+          },
+          "seconds": 0.365
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:39:51.101745+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:39:51.517Z"
+          },
+          "seconds": 0.363
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:39:51.113630+00:00",
+          "status": 204,
+          "seconds": 0.255
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:40:21.473418+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:40:21.882Z"
+          },
+          "seconds": 0.353
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:40:21.473851+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:40:21.879Z"
+          },
+          "seconds": 0.352
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:40:21.480372+00:00",
+          "status": 204,
+          "seconds": 0.262
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:40:51.829310+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:40:52.144Z"
+          },
+          "seconds": 0.296
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:40:51.829691+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:40:52.148Z"
+          },
+          "seconds": 0.294
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:40:51.841001+00:00",
+          "status": 204,
+          "seconds": 0.183
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:41:22.132536+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:41:22.479Z"
+          },
+          "seconds": 0.294
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:41:22.132937+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:41:22.467Z"
+          },
+          "seconds": 0.277
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:41:22.144473+00:00",
+          "status": 204,
+          "seconds": 0.202
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:41:52.435101+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:41:52.785Z"
+          },
+          "seconds": 0.295
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:41:52.435452+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+            "timestamp": "2026-12-10T13:41:52.778Z"
+          },
+          "seconds": 0.367
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:41:52.441425+00:00",
+          "status": 204,
+          "seconds": 0.177
+        }
+      ],
+      "bothExpectedCommit": false
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:42:22.810311+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:42:23.146Z"
+          },
+          "seconds": 0.277
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:42:22.810710+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:42:23.152Z"
+          },
+          "seconds": 0.285
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:42:22.817842+00:00",
+          "status": 204,
+          "seconds": 0.191
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:42:53.100419+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:42:53.517Z"
+          },
+          "seconds": 0.363
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:42:53.100786+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:42:53.492Z"
+          },
+          "seconds": 0.336
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:42:53.100986+00:00",
+          "status": 204,
+          "seconds": 0.28
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:43:23.470589+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:43:23.847Z"
+          },
+          "seconds": 0.32
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:43:23.470933+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:43:23.858Z"
+          },
+          "seconds": 0.328
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:43:23.477580+00:00",
+          "status": 204,
+          "seconds": 0.231
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:43:53.803373+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:43:54.191Z"
+          },
+          "seconds": 0.329
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:43:53.809515+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:43:54.200Z"
+          },
+          "seconds": 0.335
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:43:53.809852+00:00",
+          "status": 204,
+          "seconds": 0.239
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:44:24.152650+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:44:24.478Z"
+          },
+          "seconds": 0.307
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:44:24.153017+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:44:24.463Z"
+          },
+          "seconds": 0.305
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:44:24.158802+00:00",
+          "status": 204,
+          "seconds": 0.175
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:44:54.465061+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:44:54.787Z"
+          },
+          "seconds": 0.265
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:44:54.469580+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:44:54.867Z"
+          },
+          "seconds": 0.397
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:44:54.469718+00:00",
+          "status": 204,
+          "seconds": 0.204
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:45:24.871629+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:45:25.221Z"
+          },
+          "seconds": 0.291
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:45:24.872000+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:45:25.199Z"
+          },
+          "seconds": 0.267
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:45:24.877924+00:00",
+          "status": 204,
+          "seconds": 0.194
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:45:55.170442+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:45:55.487Z"
+          },
+          "seconds": 0.256
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:45:55.173372+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:45:55.504Z"
+          },
+          "seconds": 0.274
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:45:55.173467+00:00",
+          "status": 204,
+          "seconds": 0.167
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:46:25.450149+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:46:26.137Z"
+          },
+          "seconds": 0.699
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:46:25.453216+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:46:26.206Z"
+          },
+          "seconds": 0.713
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:46:25.456383+00:00",
+          "status": 204,
+          "seconds": 0.266
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:46:56.171810+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:46:56.700Z"
+          },
+          "seconds": 0.512
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:46:56.172211+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:46:56.747Z"
+          },
+          "seconds": 0.553
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:46:56.178716+00:00",
+          "status": 204,
+          "seconds": 0.174
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:47:26.731885+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:47:27.099Z"
+          },
+          "seconds": 0.308
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:47:26.732445+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:47:27.108Z"
+          },
+          "seconds": 0.319
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:47:26.743762+00:00",
+          "status": 204,
+          "seconds": 0.736
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:47:57.490215+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:47:57.817Z"
+          },
+          "seconds": 0.267
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:47:57.491011+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:47:57.806Z"
+          },
+          "seconds": 0.26
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:47:57.491138+00:00",
+          "status": 204,
+          "seconds": 0.182
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:48:27.765559+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:48:28.234Z"
+          },
+          "seconds": 0.494
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:48:27.766034+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:48:28.113Z"
+          },
+          "seconds": 0.295
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:48:27.779020+00:00",
+          "status": 204,
+          "seconds": 0.173
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:48:58.267896+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:48:58.591Z"
+          },
+          "seconds": 0.284
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:48:58.268646+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:48:58.594Z"
+          },
+          "seconds": 0.283
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:48:58.274514+00:00",
+          "status": 204,
+          "seconds": 0.166
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:49:28.557144+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:49:28.860Z"
+          },
+          "seconds": 0.244
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:49:28.563820+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:49:28.865Z"
+          },
+          "seconds": 0.246
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:49:28.564231+00:00",
+          "status": 204,
+          "seconds": 0.2
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:49:58.815360+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:49:59.217Z"
+          },
+          "seconds": 0.342
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:49:58.815562+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:49:59.236Z"
+          },
+          "seconds": 0.371
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:49:58.818888+00:00",
+          "status": 204,
+          "seconds": 0.289
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:50:29.193086+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:50:29.574Z"
+          },
+          "seconds": 0.325
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:50:29.193355+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:50:29.567Z"
+          },
+          "seconds": 0.322
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:50:29.203463+00:00",
+          "status": 204,
+          "seconds": 0.234
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:50:59.524159+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:50:59.938Z"
+          },
+          "seconds": 0.367
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:50:59.525178+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:50:59.919Z"
+          },
+          "seconds": 0.345
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:50:59.531773+00:00",
+          "status": 204,
+          "seconds": 0.249
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:51:29.899699+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:51:30.219Z"
+          },
+          "seconds": 0.29
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:51:29.900112+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:51:30.374Z"
+          },
+          "seconds": 0.424
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:51:29.912521+00:00",
+          "status": 204,
+          "seconds": 0.164
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:52:00.345023+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:52:00.743Z"
+          },
+          "seconds": 0.364
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:52:00.345397+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:52:00.741Z"
+          },
+          "seconds": 0.364
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:52:00.356653+00:00",
+          "status": 204,
+          "seconds": 0.26
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:52:30.721473+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:52:31.020Z"
+          },
+          "seconds": 0.309
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:52:30.722117+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:52:31.052Z"
+          },
+          "seconds": 0.306
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:52:30.734728+00:00",
+          "status": 204,
+          "seconds": 0.205
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:53:01.039767+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:53:01.390Z"
+          },
+          "seconds": 0.398
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:53:01.040684+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:53:01.379Z"
+          },
+          "seconds": 0.4
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:53:01.040852+00:00",
+          "status": 204,
+          "seconds": 0.209
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:53:31.449293+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:53:31.783Z"
+          },
+          "seconds": 0.304
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:53:31.449546+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:53:31.805Z"
+          },
+          "seconds": 0.398
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:53:31.455837+00:00",
+          "status": 204,
+          "seconds": 0.205
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:54:01.855463+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:54:02.156Z"
+          },
+          "seconds": 0.267
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:54:01.855904+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:54:02.181Z"
+          },
+          "seconds": 0.294
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:54:01.868760+00:00",
+          "status": 204,
+          "seconds": 0.17
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:54:32.156162+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:54:32.442Z"
+          },
+          "seconds": 0.256
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:54:32.156845+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:54:32.468Z"
+          },
+          "seconds": 0.284
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:54:32.163558+00:00",
+          "status": 204,
+          "seconds": 0.159
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:55:02.448140+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:55:02.833Z"
+          },
+          "seconds": 0.349
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:55:02.448506+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:55:02.822Z"
+          },
+          "seconds": 0.344
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:55:02.453963+00:00",
+          "status": 204,
+          "seconds": 0.278
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:55:32.804703+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:55:33.210Z"
+          },
+          "seconds": 0.379
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:55:32.804984+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:55:33.191Z"
+          },
+          "seconds": 0.361
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:55:32.815578+00:00",
+          "status": 204,
+          "seconds": 0.224
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:56:03.193240+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:56:03.544Z"
+          },
+          "seconds": 0.322
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:56:03.194804+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:56:03.560Z"
+          },
+          "seconds": 0.335
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:56:03.201413+00:00",
+          "status": 204,
+          "seconds": 0.231
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:56:33.540394+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:56:33.889Z"
+          },
+          "seconds": 0.318
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:56:33.540748+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:56:33.886Z"
+          },
+          "seconds": 0.317
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:56:33.545438+00:00",
+          "status": 204,
+          "seconds": 0.232
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:57:03.868163+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:57:04.194Z"
+          },
+          "seconds": 0.317
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:57:03.868289+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:57:04.207Z"
+          },
+          "seconds": 0.331
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:57:03.871049+00:00",
+          "status": 204,
+          "seconds": 0.314
+        }
+      ],
+      "bothExpectedCommit": true
+    },
+    {
+      "probes": [
+        {
+          "url": "https://zenithporcelain.com/api/health",
+          "time": "2026-12-10T13:57:34.205474+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:57:34.531Z"
+          },
+          "seconds": 0.391
+        },
+        {
+          "url": "https://zenith-porcelain-test.onrender.com/api/health",
+          "time": "2026-12-10T13:57:34.205699+00:00",
+          "status": 200,
+          "health": {
+            "status": "ok",
+            "service": "zenith-porcelain",
+            "version": "geo-2026-12-10",
+            "baseVersion": "renewal-light-2026-12-03",
+            "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+            "timestamp": "2026-12-10T13:57:34.492Z"
+          },
+          "seconds": 0.255
+        },
+        {
+          "url": "https://www.google.com/generate_204",
+          "time": "2026-12-10T13:57:34.213825+00:00",
+          "status": 204,
+          "seconds": 0.164
+        }
+      ],
+      "bothExpectedCommit": true
+    }
+  ]
+}

@@ -23,6 +23,29 @@
     "searchIndexingConfirmed": false,
     "rankingEffectVerified": false
   },
-  "observationStatus": "in_progress",
-  "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
+  "observationStatus": "completed_no_probe_errors",
+  "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim.",
+  "observationSummary": {
+    "complete": true,
+    "postMatchSeconds": 911,
+    "postMatchRounds": 31,
+    "healthDomainCount": 2,
+    "independentConnectivityControl": true,
+    "probeErrors": 0,
+    "sourceCommitMismatches": 0,
+    "runtimeErrorLogs": 0,
+    "http5xxSeriesObserved": false,
+    "renderP95Metric": "unavailable",
+    "renderOtherStatuses": {
+      "301": 2,
+      "308": 3,
+      "404": 15,
+      "499": 10
+    },
+    "metricReviewPeriod": {
+      "start": "2026-12-10T13:42:03Z",
+      "end": "2026-12-10T13:57:00Z"
+    },
+    "scope": "Sampled post-deploy checks; no uninterrupted availability, field latency or indexing guarantee. 404 and client-aborted 499 responses remain visible in the metric summary."
+  }
 }

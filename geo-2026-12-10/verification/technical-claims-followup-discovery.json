@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-10T13:56:02.045027+00:00",
+  "status": "read_only_review_no_runtime_change",
+  "items": [
+    {
+      "id": "kitchen-silica-blanket",
+      "file": "app/site-data.ts",
+      "route": "/cozumler/yeni-nesil-mutfak-tezgahi-detaylari",
+      "issue": "Blanket claim that porcelain meets a low-silica specification without model-specific SDS or threshold.",
+      "status": "primary_safety_guidance_identified_not_yet_changed",
+      "proposedFix": "Require chosen product SDS, stated threshold and project evidence; no generic low-silica approval.",
+      "source": {
+        "url": "https://www.laminam.com/usa/wp-content/uploads/sites/12/2025/10/Guida-tecnica-per-arredo-e-complementi_ENG_2025-02.pdf",
+        "title": "Laminam Technical guide for furnishing & design, 2025-02",
+        "pdfPage": 76,
+        "printedPage": 74,
+        "section": "11 Safety information",
+        "scope": "Manufacturer states processing can release crystalline silica and glass fibres; refers to reserved-area safety information sheet. No composition percentage or material-specific SDS verified here."
+      }
+    },
+    {
+      "id": "kitchen-no-site-cutting",
+      "file": "app/site-data.ts",
+      "locales": [
+        "tr",
+        "en"
+      ],
+      "issue": "Measurement/installation text guarantees no cutting on site despite site changes and installation conditions.",
+      "status": "identified_not_changed",
+      "proposedFix": "State risk-reduction objective subject to approved survey, substrate and unchanged site."
+    },
+    {
+      "id": "kitchen-seam-prevalence",
+      "file": "app/site-data.ts",
+      "locales": [
+        "tr",
+        "en"
+      ],
+      "issue": "Most kitchens one-piece is an unsupported prevalence claim; book-match is assumed rather than product-specific.",
+      "status": "identified_not_changed",
+      "proposedFix": "Describe joint feasibility by slab format, access, transport, cutouts and selected matching pair; drawing approval."
+    },
+    {
+      "id": "kitchen-sink-recommendation",
+      "file": "app/site-data.ts",
+      "locale": "tr",
+      "issue": "Generic porcelain-vs-steel resistance ordering and universal commercial/residential recommendation lack selected product evidence.",
+      "status": "identified_not_changed",
+      "proposedFix": "Compare documented material properties, hygiene/cleaning workflow, geometry, service and project constraints rather than prescribe by broad market."
+    },
+    {
+      "id": "furniture-guide-resistance",
+      "file": "app/bilgi-merkezi/article-data.ts",
+      "issue": "General high-resistance statement is less conditional than the related solution page.",
+      "status": "identified_not_changed",
+      "proposedFix": "Align with selected slab technical data, installation and usage conditions."
+    }
+  ],
+  "scope": "Targeted wording review; not a claim that every technical assertion is certified."
+}

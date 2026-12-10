@@ -4,7 +4,7 @@
     {
       "path": "app/[locale]/[[...path]]/page.tsx",
       "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
-      "after": "5c816ef9fccecdcaff847ba2ad8c14e4a3058c042001ad96f646bcad58d2d225"
+      "after": "0eaee7829be5ca9a707c9b54568814d402419d234d6f0515608b82bc2f6a9719"
     },
     {
       "path": "app/boffi-interface.css",
@@ -14,7 +14,7 @@
     {
       "path": "app/bilgi-merkezi/article-data.ts",
       "before": "67731006333c71f3e74c8f9d621487f77cc497009173d64132d6061641d97a37",
-      "after": "40bfeae12baa0ae0803cc2df6409312e85dd5b7cf88152d147537cdb57df2adc"
+      "after": "acfefc2ba3e3c9f044a47cb50440d313a7d73f079ebae0a7286d56314603f15c"
     },
     {
       "path": "app/bilgi-merkezi/[slug]/page.tsx",
@@ -399,7 +399,7 @@
     {
       "path": "app/site-data.ts",
       "before": "a83e6c4699671f88efee15d651071e3543b7508a85302847dfb919d7e46df699",
-      "after": "8b6152862fd71b5cdecd34a85236b0233eb3ceb149bec31d9eca7e9366912380"
+      "after": "958d3a77439b13212413a3d5ed390b729a2754b88a34577eed4317e14a1ca4d3"
     },
     {
       "path": "app/components/editorial-navigation.tsx",
