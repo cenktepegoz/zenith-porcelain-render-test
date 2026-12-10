@@ -13,7 +13,7 @@ const sources=[['Company profile','/kurumsal-profil'],['About','/hakkimizda'],['
 const official=bullets(org.sameAs);
 const references=bullets(org.subjectOf.map(item=>`${item.publisher.name}: ${item.url}`));
 const scope=company.scope.en;
-const locations=company.locations.map(location=>`### ${location.name}\n\n${location.address.streetAddress}, ${location.address.addressLocality}, ${location.address.addressRegion}, Türkiye\nCanonical location: ${base}/iletisim#${location.id}\nVisiting hours: ${company.visitingHours.en}`).join('\n\n');
+const locations=company.locations.map(location=>`### ${location.name}\n\n${location.address.streetAddress}, ${location.address.addressLocality}, ${location.address.addressRegion}, Türkiye\nCanonical location: ${location.url}\nVisiting hours: ${company.visitingHours.en}`).join('\n\n');
 const contact=bullets([`Telephone: ${org.telephone}`,`WhatsApp: ${company.whatsapp}`,`Email: ${org.email}`]);
 const authority=bullets(sources.map(([label,path])=>`${label}: ${base}${path}`));
 const accuracy='The canonical HTML pages and current manufacturer documents govern product and project information. Zenith purchases and fabricates slabs; it is not a raw slab manufacturer. Application references do not establish a completed Zenith project unless the fabrication or installation role is explicitly stated. Product availability, dimensions, performance, certification, warranty, prices and lead times are confirmed for the actual product and written scope. The website does not publish prices. Zenith does not offer facade systems. No award, dealer status, certification or destination installation coverage is implied.';

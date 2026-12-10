@@ -1,3 +1,4 @@
+import {locationSchema} from "../location-schema";
 import company from "../company-data.json";
 import type { Metadata } from "next";
 import SubpageShell from "../components/subpage-shell";
@@ -34,6 +35,7 @@ export default function CompanyProfilePage() {
 
   return (
     <SubpageShell>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(locationSchema).replace(/</g,'\\u003c')}}/>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([profileSchema, breadcrumb]) }} />
 
       <section className="sub-hero section-shell">
@@ -80,7 +82,7 @@ export default function CompanyProfilePage() {
         <div className="two-col">
           <div><p className="eyebrow">Tesis ve lokasyonlar</p><h2>İstanbul, Eskişehir ve Ankara'da doğrudan temas.</h2></div>
           <div>
-            {company.locations.map(location => <p key={location.id}><strong>{location.name}:</strong> {location.address.streetAddress}, {location.address.addressLocality} / {location.address.addressRegion}</p>)}
+            {company.locations.map(location => <p key={location.id}><strong>{location.name}:</strong> {location.address.streetAddress}, {location.address.addressLocality} / {location.address.addressRegion} · <a href={new URL(location.url).pathname}>Ziyaret ayrıntıları →</a></p>)}
             <p><strong>Üretim alanı:</strong> {company.facility.indoorSquareMetres.toLocaleString('tr-TR')} m² kapalı ve {company.facility.outdoorSquareMetres.toLocaleString('tr-TR')} m² açık alan</p>
             <p><strong>Ziyaret saatleri:</strong> {company.visitingHours.tr}</p>
             <p><strong>Hizmet kapsamı:</strong> {company.scope.tr}</p>

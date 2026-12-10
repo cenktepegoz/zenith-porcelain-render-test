@@ -16,7 +16,6 @@ import "./tokens.css";
 import "./renewal.css";
 import "./boffi-interface.css";
 import "./localized-editorial.css";
-import { locationSchema } from "./location-schema";
 import { organizationSchema } from "./company-schema";
 
 export const metadata: Metadata = {
@@ -62,7 +61,7 @@ export default async function RootLayout({
         <a className="rn-skip" href="#main-content">{{en:"Skip to content",de:"Zum Inhalt",es:"Ir al contenido",it:"Vai al contenuto",ar:"انتقل إلى المحتوى",tr:"İçeriğe geç"}[language]}</a>
         <AnalyticsEvents />
         <ConversionTracking />
-        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}, ...locationSchema["@graph"]] }) }} />
+        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}] }) }} />
         {children}
         <AnalyticsConsent />
         <MobileDock />

@@ -1,3 +1,4 @@
+import {locationIds,locationHref,locationAlternates} from './location-pages';
 import {editorialLocales} from './localized-editorial';
 import {surfaces, surfaceHref} from './lib/catalog';
 import type { MetadataRoute } from "next";
@@ -39,13 +40,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const languages = (path: string) => ({
     "x-default": `${base}${path}`,
     "tr-TR": `${base}${path}`,
-    ...Object.fromEntries(localesForPath(path).map((locale) => {
+    ...Object.fromEntries(localesForPath(path).map((locale):[string,string] => {
       const pageKey = pageKeyForPath(path);
-      return [
-locale, pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`];
+      return [locale, pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`];
     })),
   });
   return [
+    ...locationIds.flatMap(id=>[false,true].map(en=>({url:base+locationHref(id,en),lastModified:geoModified,changeFrequency:'monthly' as const,priority:.7,alternates:{languages:locationAlternates(id)}}))),
     ...surfaces.flatMap(s=>([false,true]).map(en=>({url:base+surfaceHref(s.id,en),alternates:{languages:{'tr-TR':base+surfaceHref(s.id),en:base+surfaceHref(s.id,true),'x-default':base+surfaceHref(s.id)}}}))),
     ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
     ...[undefined, ...brands.map(b => b.id)].flatMap(slug => (['tr', 'en'] as const).map(locale => ({
@@ -58,7 +59,7 @@ locale, pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base
     ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
     ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
       const pageKey = pageKeyForPath(path);
-      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && path === '' ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
     })),
     ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
     ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),

@@ -105,7 +105,7 @@
       "parentOrganization": {
         "@id": "https://zenithporcelain.com/#organization"
       },
-      "url": "https://zenithporcelain.com/iletisim",
+      "url": "https://zenithporcelain.com/lokasyonlar/istanbul-merkez-ofis",
       "telephone": "+90 222 255 54 00",
       "address": {
         "@type": "PostalAddress",
@@ -125,7 +125,7 @@
       "parentOrganization": {
         "@id": "https://zenithporcelain.com/#organization"
       },
-      "url": "https://zenithporcelain.com/iletisim",
+      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-fabrika",
       "telephone": "+90 222 255 54 00",
       "address": {
         "@type": "PostalAddress",
@@ -145,7 +145,7 @@
       "parentOrganization": {
         "@id": "https://zenithporcelain.com/#organization"
       },
-      "url": "https://zenithporcelain.com/iletisim",
+      "url": "https://zenithporcelain.com/lokasyonlar/ankara-showroom",
       "telephone": "+90 222 255 54 00",
       "address": {
         "@type": "PostalAddress",
@@ -166,7 +166,7 @@
       "parentOrganization": {
         "@id": "https://zenithporcelain.com/#organization"
       },
-      "url": "https://zenithporcelain.com/iletisim",
+      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-showroom",
       "telephone": "+90 222 255 54 00",
       "address": {
         "@type": "PostalAddress",

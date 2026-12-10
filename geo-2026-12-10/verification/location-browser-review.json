@@ -1,0 +1,29 @@
+{
+  "templates": [
+    {
+      "route": "/lokasyonlar/eskisehir-fabrika",
+      "width": 390,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/en/locations/istanbul-office",
+      "width": 390,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/en/locations/ankara-showroom",
+      "width": 1440,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "route": "/en/contact",
+      "width": 1440,
+      "overflow": false,
+      "violations": []
+    }
+  ],
+  "scope": "Four location/contact viewport samples; automated checks do not establish full WCAG compliance."
+}

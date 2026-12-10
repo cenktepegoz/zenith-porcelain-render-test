@@ -8,7 +8,7 @@ export const locationSchema = {
       dayOfWeek:company.visitingHours.days.map(day=>`https://schema.org/${day}`),
       opens:company.visitingHours.opens,closes:company.visitingHours.closes,
     }],
-    url:`${company.organization.url}iletisim#${id}`,
+    url:location.url,
     hasMap:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`,
   })),
 };

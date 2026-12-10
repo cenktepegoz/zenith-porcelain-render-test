@@ -626,7 +626,7 @@
      <section className="sub-hero section-shell"><p className="eyebrow">İletişim & lokasyonlar</p><h1>Projenizi doğru<br />ekiple başlatın.</h1><p>Merkez ofisimiz, üretim tesisimiz ve showroomlarımız; numune inceleme, teknik değerlendirme, keşif ve proje görüşmeleri için hizmet verir.</p></section>
      <section id="showrooms" aria-label="Showroomlar ve lokasyonlar" className="contact-grid section-shell">
 -      {locations.map(([type, city, address, district]) => <div key={`${type}-${city}`}><p className="eyebrow">{type}</p><h2>{city}</h2><p>{address}<br />{district}</p><a className="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address} ${district}`)}`} target="_blank" rel="noreferrer">Haritada açın</a></div>)}
-+      {company.locations.map(location => <div id={location.id} key={location.id}><p className="eyebrow">{location.typeTr}</p><h2>{location.cityLabel}</h2><p>{location.address.streetAddress}<br />{location.address.addressLocality} / {location.address.addressRegion}</p><p>{company.visitingHours.tr}</p>{location.id===company.formerFactory.currentLocationId && <p>Teksan / Adahisar’daki eski adresimiz kapalıdır. Üretim tesisimiz Osmangazi Caddesi No:48 adresinde hizmet verir.</p>}<p>Görmek istediğiniz numunenin bulunurluğunu ziyaret öncesinde teyit edin.</p><a className="text-link" href={locationSchema['@graph'].find(item => item['@id']===location['@id'])?.hasMap} target="_blank" rel="noreferrer">Haritada açın</a></div>)}
++      {company.locations.map(location => <div id={location.id} key={location.id}><p className="eyebrow">{location.typeTr}</p><h2>{location.cityLabel}</h2><p>{location.address.streetAddress}<br />{location.address.addressLocality} / {location.address.addressRegion}</p><p>{company.visitingHours.tr}</p>{location.id===company.formerFactory.currentLocationId && <p>Teksan / Adahisar’daki eski adresimiz kapalıdır. Üretim tesisimiz Osmangazi Caddesi No:48 adresinde hizmet verir.</p>}<p>Görmek istediğiniz numunenin bulunurluğunu ziyaret öncesinde teyit edin.</p><a className="text-link" href={locationSchema['@graph'].find(item => item['@id']===location['@id'])?.hasMap} target="_blank" rel="noreferrer">Haritada açın</a><p><a className="text-link" href={new URL(location.url).pathname}>Adres ve ziyaret ayrıntıları →</a></p></div>)}
        <div><p className="eyebrow">Doğrudan iletişim</p><h2><a href="tel:+902222555400">+90 222 255 54 00</a></h2><p><a href="mailto:info@zenithporcelain.com">info@zenithporcelain.com</a><br /><a href="https://wa.me/908502425900">WhatsApp: +90 850 242 59 00</a><br /><a href="https://instagram.com/zenith_porcelain">Instagram: @zenith_porcelain</a></p><a className="button button-dark" href="/#contact">Projenizi Gönderin</a></div>
      </section>
 +    <section className="detail-section section-shell"><h2>Ölçü, montaj ve sevkiyat kapsamı</h2><p>{company.scope.tr}</p></section>
@@ -635,12 +635,13 @@
  }
 --- a/app/kurumsal-profil/page.tsx
 +++ b/app/kurumsal-profil/page.tsx
-@@ -1,3 +1,4 @@
+@@ -1,3 +1,5 @@
++import {locationSchema} from "../location-schema";
 +import company from "../company-data.json";
  import type { Metadata } from "next";
  import SubpageShell from "../components/subpage-shell";
  import { breadcrumbSchema, localizedAlternates } from "../seo";
-@@ -21,7 +22,7 @@
+@@ -21,7 +23,7 @@
    "@id": "https://zenithporcelain.com/kurumsal-profil#profile",
    url: "https://zenithporcelain.com/kurumsal-profil",
    name: "Zenith Porcelain Kurumsal Profil ve Üretim Yetkinlikleri",
@@ -649,7 +650,15 @@
    mainEntity: { "@id": "https://zenithporcelain.com/#organization" },
  };
  
-@@ -79,17 +80,16 @@
+@@ -33,6 +35,7 @@
+ 
+   return (
+     <SubpageShell>
++      <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(locationSchema).replace(/</g,'\\u003c')}}/>
+       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([profileSchema, breadcrumb]) }} />
+ 
+       <section className="sub-hero section-shell">
+@@ -79,17 +82,16 @@
          <div className="two-col">
            <div><p className="eyebrow">Tesis ve lokasyonlar</p><h2>İstanbul, Eskişehir ve Ankara'da doğrudan temas.</h2></div>
            <div>
@@ -658,7 +667,7 @@
 -            <p><strong>Ankara Showroom:</strong> Siteler, Koçak Sk. No: 4, Altındağ / Ankara</p>
 -            <p><strong>Eskişehir Showroom:</strong> Bülent Ecevit Blv. No: 16 Batıkent, Tepebaşı / Eskişehir</p>
 -            <p><strong>Üretim alanı:</strong> 5.000 m² kapalı ve 8.000 m² açık alan</p>
-+            {company.locations.map(location => <p key={location.id}><strong>{location.name}:</strong> {location.address.streetAddress}, {location.address.addressLocality} / {location.address.addressRegion}</p>)}
++            {company.locations.map(location => <p key={location.id}><strong>{location.name}:</strong> {location.address.streetAddress}, {location.address.addressLocality} / {location.address.addressRegion} · <a href={new URL(location.url).pathname}>Ziyaret ayrıntıları →</a></p>)}
 +            <p><strong>Üretim alanı:</strong> {company.facility.indoorSquareMetres.toLocaleString('tr-TR')} m² kapalı ve {company.facility.outdoorSquareMetres.toLocaleString('tr-TR')} m² açık alan</p>
 +            <p><strong>Ziyaret saatleri:</strong> {company.visitingHours.tr}</p>
 +            <p><strong>Hizmet kapsamı:</strong> {company.scope.tr}</p>
@@ -674,18 +683,18 @@
        </section>
 --- a/app/layout.tsx
 +++ b/app/layout.tsx
-@@ -15,8 +15,9 @@
+@@ -15,8 +15,8 @@
  import "./tokens.css";
  import "./renewal.css";
  import "./boffi-interface.css";
-+import "./localized-editorial.css";
- import { locationSchema } from "./location-schema";
+-import { locationSchema } from "./location-schema";
 -import { countertopServiceCities } from "./region-data";
++import "./localized-editorial.css";
 +import { organizationSchema } from "./company-schema";
  
  export const metadata: Metadata = {
    metadataBase: new URL("https://zenithporcelain.com"),
-@@ -41,78 +42,6 @@
+@@ -41,78 +41,6 @@
    },
  };
  
@@ -764,7 +773,7 @@
  
  export default async function RootLayout({
    children,
-@@ -130,7 +59,7 @@
+@@ -130,10 +58,10 @@
      <html lang={language} dir={direction}>
        <head>{["inter-latin","inter-latin-ext","newsreader-latin","newsreader-latin-ext"].map(font=><link key={font} rel="preload" href={`/fonts/${font}.woff2`} as="font" type="font/woff2" crossOrigin="anonymous"/>)}</head>
        <body className="antialiased impact-interface editorial-interface">
@@ -772,7 +781,11 @@
 +        <a className="rn-skip" href="#main-content">{{en:"Skip to content",de:"Zum Inhalt",es:"Ir al contenido",it:"Vai al contenuto",ar:"انتقل إلى المحتوى",tr:"İçeriğe geç"}[language]}</a>
          <AnalyticsEvents />
          <ConversionTracking />
-         <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}, ...locationSchema["@graph"]] }) }} />
+-        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}, ...locationSchema["@graph"]] }) }} />
++        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@graph": [organizationSchema, {"@type":"WebSite","@id":"https://zenithporcelain.com/#website",url:"https://zenithporcelain.com",name:"Zenith Porcelain",publisher:{"@id":"https://zenithporcelain.com/#organization"},inLanguage:["tr","en","de","es","it","ar"]}] }) }} />
+         {children}
+         <AnalyticsConsent />
+         <MobileDock />
 --- a/app/location-schema.ts
 +++ b/app/location-schema.ts
 @@ -1,41 +1,14 @@
@@ -825,7 +838,7 @@
 +      dayOfWeek:company.visitingHours.days.map(day=>`https://schema.org/${day}`),
 +      opens:company.visitingHours.opens,closes:company.visitingHours.closes,
 +    }],
-+    url:`${company.organization.url}iletisim#${id}`,
++    url:location.url,
 +    hasMap:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`,
 +  })),
  };
@@ -848,12 +861,13 @@
    {
 --- a/app/sitemap.ts
 +++ b/app/sitemap.ts
-@@ -1,3 +1,4 @@
+@@ -1,3 +1,5 @@
++import {locationIds,locationHref,locationAlternates} from './location-pages';
 +import {editorialLocales} from './localized-editorial';
  import {surfaces, surfaceHref} from './lib/catalog';
  import type { MetadataRoute } from "next";
  import { solutions } from "./site-data";
-@@ -13,6 +14,8 @@
+@@ -13,6 +15,8 @@
  
  export default function sitemap(): MetadataRoute.Sitemap {
    const base = "https://zenithporcelain.com";
@@ -862,7 +876,24 @@
    const lastModified = new Date("2026-09-16");
    const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
    const projectPages = ["/projeler/otel-cafe-restoran-porselen-projesi", "/projeler/laminam-porselen-uygulamalari"];
-@@ -52,10 +55,10 @@
+@@ -36,13 +40,13 @@
+   const languages = (path: string) => ({
+     "x-default": `${base}${path}`,
+     "tr-TR": `${base}${path}`,
+-    ...Object.fromEntries(localesForPath(path).map((locale) => {
++    ...Object.fromEntries(localesForPath(path).map((locale):[string,string] => {
+       const pageKey = pageKeyForPath(path);
+-      return [
+-locale, pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`];
++      return [locale, pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`];
+     })),
+   });
+   return [
++    ...locationIds.flatMap(id=>[false,true].map(en=>({url:base+locationHref(id,en),lastModified:geoModified,changeFrequency:'monthly' as const,priority:.7,alternates:{languages:locationAlternates(id)}}))),
+     ...surfaces.flatMap(s=>([false,true]).map(en=>({url:base+surfaceHref(s.id,en),alternates:{languages:{'tr-TR':base+surfaceHref(s.id),en:base+surfaceHref(s.id,true),'x-default':base+surfaceHref(s.id)}}}))),
+     ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
+     ...[undefined, ...brands.map(b => b.id)].flatMap(slug => (['tr', 'en'] as const).map(locale => ({
+@@ -52,10 +56,10 @@
      { url: `${base}${packagingResource.path}`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .8 },
      { url: `${base}/en/export-oem`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .9 },
      ...recoveredGuides.map(({ slug }) => ({ url: `${base}/en/guides/${slug}`, lastModified: new Date("2026-09-09"), changeFrequency: "monthly" as const, priority: .8 })),
@@ -871,7 +902,7 @@
      ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
        const pageKey = pageKeyForPath(path);
 -      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
-+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && path === '' ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
++      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
      })),
      ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
      ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),
@@ -1083,7 +1114,7 @@
  
 -Esentepe Mahallesi, Büyükdere Caddesi, Levent 199 No: 199, Interior Door No: 6, Şişli, Istanbul, Turkey
 +Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6, Şişli, İstanbul, Türkiye
-+Canonical location: https://zenithporcelain.com/iletisim#istanbul-office
++Canonical location: https://zenithporcelain.com/lokasyonlar/istanbul-merkez-ofis
 +Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
  
 -### Factory
@@ -1091,7 +1122,7 @@
  
 -75. Yıl Organized Industrial Zone, Osmangazi Caddesi No: 48, Odunpazarı, Eskişehir, Turkey
 +75. Yıl OSB, Osmangazi Caddesi No: 48, Odunpazarı, Eskişehir, Türkiye
-+Canonical location: https://zenithporcelain.com/iletisim#eskisehir-factory
++Canonical location: https://zenithporcelain.com/lokasyonlar/eskisehir-fabrika
 +Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
  
 -### Ankara Showroom
@@ -1099,7 +1130,7 @@
  
 -Siteler, Koçak Sokak No: 4, 06160 Altındağ, Ankara, Turkey
 +Siteler, Koçak Sk. No: 4, Altındağ, Ankara, Türkiye
-+Canonical location: https://zenithporcelain.com/iletisim#ankara-showroom
++Canonical location: https://zenithporcelain.com/lokasyonlar/ankara-showroom
 +Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
  
 -### Eskişehir Showroom
@@ -1107,7 +1138,7 @@
  
 -Bülent Ecevit Bulvarı No: 16, Batıkent, 26180 Tepebaşı, Eskişehir, Turkey
 +Bülent Ecevit Blv. No: 16, Batıkent, Tepebaşı, Eskişehir, Türkiye
-+Canonical location: https://zenithporcelain.com/iletisim#eskisehir-showroom
++Canonical location: https://zenithporcelain.com/lokasyonlar/eskisehir-showroom
 +Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
  
 -## Audiences
@@ -1480,7 +1511,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim#istanbul-office",
++      "url": "https://zenithporcelain.com/lokasyonlar/istanbul-merkez-ofis",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1513,7 +1544,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim#eskisehir-factory",
++      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-fabrika",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1546,7 +1577,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim#ankara-showroom",
++      "url": "https://zenithporcelain.com/lokasyonlar/ankara-showroom",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1580,7 +1611,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim#eskisehir-showroom",
++      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-showroom",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1719,7 +1750,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim",
++      "url": "https://zenithporcelain.com/lokasyonlar/istanbul-merkez-ofis",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1739,7 +1770,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim",
++      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-fabrika",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1759,7 +1790,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim",
++      "url": "https://zenithporcelain.com/lokasyonlar/ankara-showroom",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1780,7 +1811,7 @@
 +      "parentOrganization": {
 +        "@id": "https://zenithporcelain.com/#organization"
 +      },
-+      "url": "https://zenithporcelain.com/iletisim",
++      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-showroom",
 +      "telephone": "+90 222 255 54 00",
 +      "address": {
 +        "@type": "PostalAddress",
@@ -1932,7 +1963,7 @@
 +const official=bullets(org.sameAs);
 +const references=bullets(org.subjectOf.map(item=>`${item.publisher.name}: ${item.url}`));
 +const scope=company.scope.en;
-+const locations=company.locations.map(location=>`### ${location.name}\n\n${location.address.streetAddress}, ${location.address.addressLocality}, ${location.address.addressRegion}, Türkiye\nCanonical location: ${base}/iletisim#${location.id}\nVisiting hours: ${company.visitingHours.en}`).join('\n\n');
++const locations=company.locations.map(location=>`### ${location.name}\n\n${location.address.streetAddress}, ${location.address.addressLocality}, ${location.address.addressRegion}, Türkiye\nCanonical location: ${location.url}\nVisiting hours: ${company.visitingHours.en}`).join('\n\n');
 +const contact=bullets([`Telephone: ${org.telephone}`,`WhatsApp: ${company.whatsapp}`,`Email: ${org.email}`]);
 +const authority=bullets(sources.map(([label,path])=>`${label}: ${base}${path}`));
 +const accuracy='The canonical HTML pages and current manufacturer documents govern product and project information. Zenith purchases and fabricates slabs; it is not a raw slab manufacturer. Application references do not establish a completed Zenith project unless the fabrication or installation role is explicitly stated. Product availability, dimensions, performance, certification, warranty, prices and lead times are confirmed for the actual product and written scope. The website does not publish prices. Zenith does not offer facade systems. No award, dealer status, certification or destination installation coverage is implied.';
@@ -2132,7 +2163,8 @@
 Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png
 --- a/app/components/localized-editorial-body.tsx
 +++ b/app/components/localized-editorial-body.tsx
-@@ -0,0 +1,50 @@
+@@ -0,0 +1,52 @@
++import {locationSchema} from '../location-schema';
 +import company from '../company-data.json';
 +import {localizedHref, type Locale, type LocalizedPageKey} from '../localized-routes';
 +import {localizedEditorial} from '../localized-editorial';
@@ -2145,6 +2177,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  it:{home:'Home',solutions:'Soluzioni',related:'Informazioni correlate',scope:'Rilievo, installazione e spedizione',scopeText:`Il rilievo e l’installazione di piani cucina sono disponibili a ${company.countertopServiceCities.join(', ')}. Lavabi, tavoli e piani possono essere spediti in Turchia. Esportazione, trasporto e installazione a destinazione vengono concordati per iscritto per ogni progetto.`,locations:'Sedi e orari di visita',hours:'Lunedì–sabato',closed:'Chiuso la domenica.',oldFactory:'La precedente sede Teksan / Adahisar è chiusa. Lo stabilimento attuale si trova in Osmangazi Caddesi No:48.',sample:'Prima della visita, verificare la disponibilità del campione desiderato.',map:'Apri la mappa',legal:'Identità giuridica dell’impresa',registration:'Prima registrazione',phone:'Telefono centrale',message:'Apri una conversazione WhatsApp',language:'Le richieste di progetto vengono coordinate in turco o inglese.',references:'Applicazioni realizzate e documentazione',projectLink:'Applicazioni Laminam: lavorazione e applicazione Zenith (turco)',projectCaption:'Laminam indica il materiale. Lavorazione e applicazione: Zenith Porcelain. Le fotografie mostrano applicazioni diverse.',resources:[['Guida al rilievo e all’installazione (turco)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['Confronto tra gres porcellanato, quarzo e granito (inglese)','/en/guides/porcelain-quartz-granite-comparison','en'],['Standard di imballaggio e movimentazione (inglese)','/en/resources/porcelain-packaging-handling-standard','en']]},
 +  ar:{home:'الرئيسية',solutions:'الحلول',related:'معلومات ذات صلة',scope:'القياس والتركيب والشحن',scopeText:`تتوفر خدمة القياس والتركيب الموقعي لأسطح المطابخ في ${company.countertopServiceCities.join(', ')}. يمكن شحن الأحواض والطاولات وأسطحها داخل تركيا. تُحدد ترتيبات التصدير والنقل والتركيب في الوجهة كتابياً لكل مشروع.`,locations:'المواقع ومواعيد الزيارة',hours:'من الاثنين إلى السبت',closed:'مغلق يوم الأحد.',oldFactory:'أُغلق الموقع السابق في Teksan / Adahisar. يقع المصنع الحالي في Osmangazi Caddesi No:48.',sample:'يرجى التأكد من توفر العينة المطلوبة قبل الزيارة.',map:'فتح الخريطة',legal:'الهوية القانونية للشركة',registration:'تاريخ التسجيل الأول',phone:'رقم الهاتف المركزي',message:'فتح محادثة واتساب',language:'تُنسق استفسارات المشاريع باللغة التركية أو الإنجليزية.',references:'تطبيقات منفذة ووثائق ذات صلة',projectLink:'تطبيقات Laminam: تصنيع وتطبيق Zenith (بالتركية)',projectCaption:'يشير Laminam إلى مادة الألواح. التصنيع والتطبيق: Zenith Porcelain. تعرض الصور تطبيقات مختلفة.',resources:[['دليل القياس والتركيب (بالتركية)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['مقارنة البورسلان والكوارتز والجرانيت (بالإنجليزية)','/en/guides/porcelain-quartz-granite-comparison','en'],['معيار التعبئة والمناولة (بالإنجليزية)','/en/resources/porcelain-packaging-handling-standard','en']]},
 +};
++const detailLabels={de:'Standortdetails (Türkisch)',es:'Detalles de la ubicación (turco)',it:'Dettagli della sede (turco)',ar:'تفاصيل الموقع (بالتركية)'};
 +const locationNames:Record<string,Record<string,string>>={
 +  de:{'istanbul-office':'Hauptbüro İstanbul','eskisehir-factory':'Werk Eskişehir','ankara-showroom':'Showroom Ankara','eskisehir-showroom':'Showroom Eskişehir'},
 +  it:{'istanbul-office':'Ufficio centrale İstanbul','eskisehir-factory':'Stabilimento Eskişehir','ankara-showroom':'Showroom Ankara','eskisehir-showroom':'Showroom Eskişehir'},
@@ -2166,17 +2199,17 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  const isService=pageKey.startsWith('cozumler/');
 +  const webType=pageKey==='kurumsal-profil'?'ProfilePage':pageKey==='iletisim'?'ContactPage':pageKey==='projeler'||pageKey==='koleksiyonlar'?'CollectionPage':'WebPage';
 +  const org={'@id':company.organization['@id']};
-+  const graph=[{'@type':webType,'@id':`${canonical}#webpage`,url:canonical,name:page.title,description:page.description,inLanguage:locale,dateModified:'2026-12-10',about:org,publisher:org,...(isService?{mainEntity:{'@id':`${canonical}#service`}}:pageKey==='kurumsal-profil'?{mainEntity:org}:{})},
++  const graph=[...((pageKey==='iletisim'||pageKey==='kurumsal-profil')?locationSchema['@graph']:[]),{'@type':webType,'@id':`${canonical}#webpage`,url:canonical,name:page.title,description:page.description,inLanguage:locale,dateModified:'2026-12-10',about:org,publisher:org,...(isService?{mainEntity:{'@id':`${canonical}#service`}}:pageKey==='kurumsal-profil'?{mainEntity:org}:{})},
 +    ...(isService?[{'@type':'Service','@id':`${canonical}#service`,name:page.title,description:page.intro,url:canonical,provider:org,areaServed:serviceArea(pageKey.replace(/^cozumler\//,''))}]:[]),
 +    breadcrumbSchema([{name:t.home,path:localizedHref(locale,'')},...(pageKey.startsWith('cozumler/')?[{name:t.solutions,path:localizedHref(locale,'cozumler')}]:[]),...(pageKey?[{name:page.title,path:localizedHref(locale,pageKey)}]:[])])];
 +  return <article className="localized-editorial section-shell" data-localized-editorial={locale}>
 +    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')}}/>
 +    <div className="localized-editorial-sections">{page.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2><p>{section.text}</p></section>)}</div>
-+    {pageKey==='projeler'&&<section><h2>{t.references}</h2><div className="localized-project-grid">{projectPhotos.map(image=><figure key={image.stem}><img src={`/images/zenith-laminam/${image.stem}.jpg`} alt={image.alt[language]} loading="lazy"/><figcaption>{t.projectCaption}</figcaption></figure>)}</div><p><a href="/projeler/laminam-porselen-uygulamalari" lang="tr">{t.projectLink} ↗</a></p></section>}
++    {pageKey==='projeler'&&<section><h2>{t.references}</h2><div className="localized-project-grid">{projectPhotos.map(image=><figure key={image.stem}><img src={`/images/zenith-laminam/${image.stem}.jpg`} alt={image.alt[language]} loading="lazy"/><figcaption>{t.projectCaption}</figcaption></figure>)}</div><p><a href="/projeler/laminam-porselen-uygulamalari" hrefLang="tr">{t.projectLink} ↗</a></p></section>}
 +    {pageKey==='bilgi-merkezi'&&<section><h2>{t.references}</h2><ul>{t.resources.map(([label,href,lang])=><li key={href}><a href={href} hrefLang={lang}>{label} ↗</a></li>)}</ul></section>}
 +    {(pageKey==='iletisim'||pageKey==='kurumsal-profil')&&<>
 +      {pageKey==='kurumsal-profil'&&<section><h2>{t.legal}</h2><p dir="ltr">{company.organization.legalName}</p><dl>{company.organization.identifier.map(item=><div key={item.propertyID}><dt>{item.propertyID}</dt><dd dir="ltr">{item.value}</dd></div>)}<div><dt>{t.registration}</dt><dd><time dir="ltr" dateTime={company.organization.foundingDate}>{company.organization.foundingDate}</time></dd></div></dl></section>}
-+      <section id="showrooms"><h2>{t.locations}</h2><div className="localized-locations">{company.locations.map(location=><section id={location.id} key={location.id}><h3>{locationNames[language][location.id]}</h3><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t.hours} <bdi dir="ltr">{company.visitingHours.opens}–{company.visitingHours.closes}</bdi>. {t.closed}</p><p>{t.sample}</p><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noreferrer">{t.map} ↗</a></section>)}</div><p>{t.oldFactory}</p></section>
++      <section id="showrooms"><h2>{t.locations}</h2><div className="localized-locations">{company.locations.map(location=><section id={location.id} key={location.id}><h3>{locationNames[language][location.id]}</h3><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t.hours} <bdi dir="ltr">{company.visitingHours.opens}–{company.visitingHours.closes}</bdi>. {t.closed}</p><p>{t.sample}</p><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noreferrer">{t.map} ↗</a><p><a href={new URL(location.url).pathname} hrefLang="tr">{detailLabels[language]} →</a></p></section>)}</div><p>{t.oldFactory}</p></section>
 +      <section><h2>{t.phone}</h2><p><a href={`tel:${company.organization.telephone.replaceAll(' ','')}`}><bdi dir="ltr">{company.organization.telephone}</bdi></a><br/><a href={`mailto:${company.organization.email}`}><bdi dir="ltr">{company.organization.email}</bdi></a><br/><a href="https://wa.me/908502425900">{t.message}: <bdi dir="ltr">{company.whatsapp}</bdi> ↗</a></p><p>{t.language}</p></section>
 +    </>}
 +    <section className="localized-scope"><h2>{t.scope}</h2><p>{t.scopeText}</p></section>
@@ -5830,3 +5863,139 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 -  return <img {...props} onError={handleError} decoding={props.decoding ?? "async"} />;
 +  return <img key={typeof props.src==="string"?props.src:undefined} ref={imageRef} {...props} onError={handleError} decoding={props.decoding??"async"}/>;
  }
+--- a/app/location-pages.ts
++++ b/app/location-pages.ts
+@@ -0,0 +1,21 @@
++import company from './company-data.json' with {type:'json'};
++import type {Metadata} from 'next';
++
++const details={
++ 'istanbul-office':{trSlug:'istanbul-merkez-ofis',enSlug:'istanbul-office',tr:'İstanbul merkez ofis',en:'İstanbul head office',trIntro:'Zenith Porcelain’in İstanbul merkez ofisi Şişli, Esentepe’de bulunur. Ziyaretinizi planlarken ofis adresini fabrika ve showroom adreslerinden ayrı değerlendirin.',enIntro:'Zenith Porcelain’s İstanbul head office is in Esentepe, Şişli. Use the office address when planning an office visit; the factory and showrooms have separate addresses.'},
++ 'eskisehir-factory':{trSlug:'eskisehir-fabrika',enSlug:'eskisehir-factory',tr:'Eskişehir fabrika',en:'Eskişehir factory',trIntro:'Eskişehir’deki güncel üretim tesisi Odunpazarı, 75. Yıl OSB’de Osmangazi Caddesi No:48 adresindedir. Teksan / Adahisar’daki eski fabrika adresi tamamen kapalıdır.',enIntro:'The current Eskişehir production facility is at Osmangazi Caddesi No:48 in 75. Yıl OSB, Odunpazarı. The former Teksan / Adahisar factory location is permanently closed.'},
++ 'ankara-showroom':{trSlug:'ankara-showroom',enSlug:'ankara-showroom',tr:'Ankara showroom',en:'Ankara showroom',trIntro:'Ankara showroom adresimiz Altındağ, Siteler’dedir. Görmek istediğiniz marka, model ve yüzey numunesinin burada bulunup bulunmadığını gelmeden önce teyit edin.',enIntro:'The Ankara showroom is in Siteler, Altındağ. Before travelling, confirm whether the brand, model and finish sample you wish to see is available at this location.'},
++ 'eskisehir-showroom':{trSlug:'eskisehir-showroom',enSlug:'eskisehir-showroom',tr:'Eskişehir showroom',en:'Eskişehir showroom',trIntro:'Eskişehir showroom Tepebaşı, Batıkent’te Bülent Ecevit Bulvarı üzerindedir. Showroom ile Odunpazarı’ndaki fabrika ayrı lokasyonlardır; ziyaret adresini buna göre seçin.',enIntro:'The Eskişehir showroom is on Bülent Ecevit Bulvarı in Batıkent, Tepebaşı. It is separate from the factory in Odunpazarı; choose the address that matches your visit.'},
++} as const;
++export type LocationId=keyof typeof details;
++export const locationIds=Object.keys(details) as LocationId[];
++export const locationDetails=details;
++export const locationHref=(id:LocationId,en=false)=>`${en?'/en/locations':'/lokasyonlar'}/${en?details[id].enSlug:details[id].trSlug}`;
++export function locationIdFromSlug(slug:string,en=false){return locationIds.find(id=>(en?details[id].enSlug:details[id].trSlug)===slug);}
++export function companyLocation(id:LocationId){return company.locations.find(location=>location.id===id)!;}
++export function locationAlternates(id:LocationId){return {'tr-TR':'https://zenithporcelain.com'+locationHref(id),en:'https://zenithporcelain.com'+locationHref(id,true),'x-default':'https://zenithporcelain.com'+locationHref(id)};}
++export function locationMetadata(id:LocationId,en=false):Metadata{
++ const title=`${en?details[id].en:details[id].tr} | Zenith Porcelain`;
++ const description=en?details[id].enIntro:details[id].trIntro;
++ return {title:{absolute:title},description,alternates:{canonical:locationHref(id,en),languages:locationAlternates(id)},openGraph:{title,description,url:locationHref(id,en),type:'website',locale:en?'en_GB':'tr_TR',images:[]},twitter:{card:'summary',title,description,images:[]}};
++}
+--- a/app/components/location-detail.tsx
++++ b/app/components/location-detail.tsx
+@@ -0,0 +1,14 @@
++import company from '../company-data.json';
++import {companyLocation,locationDetails,locationHref,locationIds,type LocationId} from '../location-pages';
++import {locationSchema} from '../location-schema';
++import {breadcrumbSchema} from '../seo';
++import Navbar from './navbar';
++import Footer from './footer';
++import {EnglishHeader,EnglishFooter} from './english-export-site';
++
++export default function LocationDetail({id,en=false}:{id:LocationId;en?:boolean}){
++ const location=companyLocation(id),copy=locationDetails[id],path=locationHref(id,en),title=en?copy.en:copy.tr,t=(tr:string,eng:string)=>en?eng:tr;
++ const entity=locationSchema['@graph'].find(item=>item['@id']===location['@id'])!;
++ const graph=[entity,{'@type':'ContactPage','@id':`https://zenithporcelain.com${path}#webpage`,url:`https://zenithporcelain.com${path}`,name:`Zenith Porcelain ${title}`,description:en?copy.enIntro:copy.trIntro,inLanguage:en?'en':'tr',dateModified:'2026-12-10',mainEntity:{'@id':location['@id']},publisher:{'@id':company.organization['@id']}},breadcrumbSchema([{name:t('Ana sayfa','Home'),path:en?'/en':'/'},{name:t('İletişim ve lokasyonlar','Contact and locations'),path:en?'/en/contact':'/iletisim'},{name:title,path}])];
++ return <>{en?<EnglishHeader turkishHref={locationHref(id)}/>:<Navbar brandEnglishHref={locationHref(id,true)}/>}<main id="main-content" className="rn-main" data-analytics-page="ready" data-analytics-language={en?'en':'tr'} data-pagefind-body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')}}/><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('ZENITH PORCELAIN / LOKASYON','ZENITH PORCELAIN / LOCATION')}</p><h1>Zenith Porcelain {title}</h1><p>{en?copy.enIntro:copy.trIntro}</p></section><section className="rn-container rn-section" aria-labelledby="visit-details"><h2 id="visit-details">{t('Adres ve ziyaret bilgileri','Address and visiting information')}</h2><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{'postalCode' in location.address?location.address.postalCode+' ':''}{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t(company.visitingHours.tr,company.visitingHours.en)}</p><p>{t('Ziyaret planınızı ve görmek istediğiniz numuneyi gelmeden önce iletişime geçerek teyit edin. Numune bulunurluğu lokasyona ve seçilen yüzeye göre değişebilir. Resmî tatiller ve özel günler için ziyaret saatini ayrıca teyit edin.','Contact us before travelling to confirm your visit plans and the sample you wish to see. Sample availability can vary by location and selected surface. Confirm visiting hours separately for public holidays and special dates.')}</p><div className="rn-actions"><a className="rn-button" href={entity.hasMap} target="_blank" rel="noopener noreferrer">{t('Adresi haritada aç','Open address on map')} ↗</a><a className="rn-link" href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noopener noreferrer">{t('Yol tarifi al','Get directions')} ↗</a></div><h3>{t('İletişim','Contact')}</h3><p><a href={`tel:${location.telephone.replaceAll(' ','')}`}>{location.telephone}</a><br/><a href={`mailto:${company.organization.email}`}>{company.organization.email}</a></p><a className="rn-link" href={`https://wa.me/908502425900?text=${encodeURIComponent(t(`Merhaba, Zenith Porcelain ${title} için ziyaret planımı teyit etmek istiyorum.`,`Hello, I would like to confirm a visit to Zenith Porcelain ${title}.`))}`}>{t('WhatsApp ile ziyaretinizi konuşun','Discuss your visit on WhatsApp')} ↗</a></section><section className="rn-container rn-section"><h2>{t('Hizmet ve sevkiyat kapsamı','Service and shipping scope')}</h2><p>{t(company.scope.tr,company.scope.en)}</p><p>{t('Bir lokasyonun bu şehirde bulunması, tüm ürünler için yerinde montaj kapsamı anlamına gelmez. Ürün, proje konumu ve montaj/sevkiyat ihtiyacını teklif talebinde belirtin.','A location in this city does not establish on-site installation coverage for every product. Include the product, project location and installation/shipping needs in your enquiry.')}</p><a className="rn-link" href={en?'/en/enquiry':'/talep'}>{t('Proje talebi hazırlayın','Prepare a project enquiry')} →</a></section><nav className="rn-container rn-section" aria-label={t('Diğer Zenith lokasyonları','Other Zenith locations')}><h2>{t('Diğer lokasyonlar','Other locations')}</h2><ul>{locationIds.filter(other=>other!==id).map(other=><li key={other}><a href={locationHref(other,en)}>{en?locationDetails[other].en:locationDetails[other].tr} →</a></li>)}</ul><p><a href={locationHref(id,!en)} lang={en?'tr':'en'} hrefLang={en?'tr':'en'}>{en?'Türkçe lokasyon bilgileri':'Read this location in English'} →</a></p></nav></main>{en?<EnglishFooter/>:<Footer/>}</>;
++}
+--- a/app/components/location-directory.tsx
++++ b/app/components/location-directory.tsx
+@@ -0,0 +1,8 @@
++import {locationSchema} from '../location-schema';
++import company from '../company-data.json';
++import {companyLocation,locationDetails,locationHref,locationIds} from '../location-pages';
++
++export function LocationDirectory({en=false}:{en?:boolean}){
++ const t=(tr:string,eng:string)=>en?eng:tr;
++ return <section id="showrooms" className="rn-container rn-section" aria-labelledby="location-directory-heading"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(locationSchema).replace(/</g,'\\u003c')}}/><h2 id="location-directory-heading">{t('Ofis, fabrika ve showroom adresleri','Office, factory and showroom locations')}</h2><p>{t(company.visitingHours.tr,company.visitingHours.en)}</p><div className="rn-document-grid">{locationIds.map(id=>{const location=companyLocation(id);return <article key={id}><h3><a href={locationHref(id,en)}>{en?locationDetails[id].en:locationDetails[id].tr} ↗</a></h3><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p><a href={`tel:${location.telephone.replaceAll(' ','')}`}>{location.telephone}</a></p><p><a className="rn-link" href={locationHref(id,en)}>{t('Adres, yol tarifi ve ziyaret ayrıntıları','Address, directions and visit details')} →</a></p></article>;})}</div></section>;
++}
+--- a/app/lokasyonlar/[slug]/page.tsx
++++ b/app/lokasyonlar/[slug]/page.tsx
+@@ -0,0 +1,7 @@
++import {notFound} from 'next/navigation';
++import LocationDetail from '../../components/location-detail';
++import {locationIds,locationDetails,locationIdFromSlug,locationMetadata} from '../../location-pages';
++export const dynamicParams=false;
++export function generateStaticParams(){return locationIds.map(id=>({slug:locationDetails[id].trSlug}));}
++export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,false);if(!id)notFound();return locationMetadata(id,false);}
++export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,false);if(!id)notFound();return <LocationDetail id={id} en={false}/>;}
+--- a/app/lokasyonlar/page.tsx
++++ b/app/lokasyonlar/page.tsx
+@@ -0,0 +1,2 @@
++import {permanentRedirect} from 'next/navigation';
++export default function Page(){permanentRedirect('/iletisim#showrooms');}
+--- a/app/en/locations/[slug]/page.tsx
++++ b/app/en/locations/[slug]/page.tsx
+@@ -0,0 +1,7 @@
++import {notFound} from 'next/navigation';
++import LocationDetail from '../../../components/location-detail';
++import {locationIds,locationDetails,locationIdFromSlug,locationMetadata} from '../../../location-pages';
++export const dynamicParams=false;
++export function generateStaticParams(){return locationIds.map(id=>({slug:locationDetails[id].enSlug}));}
++export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,true);if(!id)notFound();return locationMetadata(id,true);}
++export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,true);if(!id)notFound();return <LocationDetail id={id} en={true}/>;}
+--- a/app/en/locations/page.tsx
++++ b/app/en/locations/page.tsx
+@@ -0,0 +1,2 @@
++import {permanentRedirect} from 'next/navigation';
++export default function Page(){permanentRedirect('/en/contact#showrooms');}
+--- a/app/components/english-export-site.tsx
++++ b/app/components/english-export-site.tsx
+@@ -1,3 +1,4 @@
++import {LocationDirectory} from './location-directory';
+ import EditorialNavigation from "./editorial-navigation";
+ import type { ReactNode } from 'react';
+ import TableCatalog from './table-catalog';
+@@ -57,6 +58,7 @@
+     {(pageKey === 'projeler' || pageKey === 'cozumler/3-mm-porselen-mobilya-kaplama') && <ReferenceGallery/>}
+     {pageKey === 'cozumler/porselen-masa-ve-sehpalar' && <EnglishTableDetails/>}
+     {additional}
++    {(pageKey==='iletisim'||pageKey==='kurumsal-profil')&&<LocationDirectory en/>}
+     {(exportCenter || pageKey === 'kurumsal-profil' || pageKey === 'profesyoneller') && <section className="export-section"><h2>Download the capability profile.</h2><p>A two-page English overview of our fabrication scope, equipment, company identity and export enquiry checklist. It is a company introduction, not a product certificate.</p><a className="export-button" href="/downloads/zenith-porcelain-export-capabilities-en.pdf" download>Download company profile (PDF)</a></section>}
+     {(pageKey === 'profesyoneller' || exportCenter) && <section className="export-section export-resources"><h2>Evaluate the complete fabrication scope.</h2><p>Start with our <a href="/en/company-profile">company profile</a> and <a href="/en/production-technologies">production capabilities</a>. For a comparable proposal, use the checklists below.</p><div className="export-actions">{recoveredGuides.map(guide => <a key={guide.slug} href={`/en/guides/${guide.slug}`}>{guide.title} →</a>)}</div></section>}
+     {showForm ? <ExportInquiryForm/> : <section className="export-section export-closing"><h2>Turn the idea into a technical brief.</h2><p>Send the destination, quantity and component details. We will review the scope before confirming feasibility or commercial terms.</p><a className="export-button" href="/en/export-oem#export-inquiry">Prepare an export enquiry</a><a className="export-secondary" href="/en/production-technologies">Explore our production capabilities →</a></section>}
+--- a/tests/release/locations.spec.ts
++++ b/tests/release/locations.spec.ts
+@@ -0,0 +1,36 @@
++import {test,expect} from '@playwright/test';
++import company from '../../app/company-data.json' with {type:'json'};
++import {locationIds,companyLocation,locationDetails,locationHref,locationAlternates} from '../../app/location-pages';
++
++test('Sekiz lokasyon sayfası adres, saat, kimlik, canonical ve dil karşılığını aynı veriden sunar',async({page,request})=>{
++ for(const en of [false,true])for(const id of locationIds){
++  const loc=companyLocation(id),path=locationHref(id,en);expect((await page.goto(path))?.status(),path).toBe(200);
++  await expect(page.locator('html')).toHaveAttribute('lang',en?'en':'tr');
++  await expect(page.locator('h1')).toHaveCount(1);await expect(page.locator('h1')).toHaveText('Zenith Porcelain '+(en?locationDetails[id].en:locationDetails[id].tr));
++  await expect(page.locator('main address')).toContainText(loc.address.streetAddress);await expect(page.locator('main')).toContainText(en?company.visitingHours.en:company.visitingHours.tr);
++  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://zenithporcelain.com'+path);
++  for(const [lang,href] of Object.entries(locationAlternates(id)))await expect(page.locator(`link[hreflang="${lang}"]`)).toHaveAttribute('href',href);
++  const graph=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const v=JSON.parse(n.textContent||'{}');return v['@graph']||[v]}));
++  const locations=graph.filter(n=>n['@type']==='LocalBusiness');expect(locations,path).toHaveLength(1);const entity=locations[0];expect(entity['@id']).toBe(loc['@id']);expect(entity.url).toBe(loc.url);expect(entity.address).toEqual(loc.address);expect(entity.parentOrganization['@id']).toBe(company.organization['@id']);
++  expect(entity.openingHoursSpecification[0].opens).toBe('08:00');expect(entity.openingHoursSpecification[0].closes).toBe('19:00');expect(entity.openingHoursSpecification[0].dayOfWeek).toHaveLength(6);expect(entity.geo).toBeUndefined();expect(entity.aggregateRating).toBeUndefined();
++  const webpage=graph.find(n=>n['@id']==='https://zenithporcelain.com'+path+'#webpage');expect(webpage.mainEntity['@id']).toBe(loc['@id']);
++  if(id==='eskisehir-factory')await expect(page.locator('main')).toContainText(en?'permanently closed':'tamamen kapalıdır');
++  await page.locator('.zn-language summary').click();await expect(page.locator(`.zn-language a[data-language-to=${en?'tr':'en'}]`)).toHaveAttribute('href',locationHref(id,!en));
++  for(const link of await page.locator('main a[href*="/lokasyonlar/"],main a[href*="/en/locations/"]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('href')!)))expect((await request.get(link)).status(),link).toBe(200);
++ }
++ expect((await request.get('/lokasyonlar/uydurma-subesi')).status()).toBe(404);expect((await request.get('/en/locations/nonexistent-branch')).status()).toBe(404);
++});
++
++test('Lokasyon sayfaları mobilde taşmaz ve iletişim dizinlerinden bulunur',async({page})=>{
++ await page.setViewportSize({width:390,height:844});
++ for(const en of [false,true]){
++  for(const entry of en?['/en/contact','/en/company-profile']:['/iletisim','/kurumsal-profil']){await page.goto(entry);for(const id of locationIds)expect(await page.locator(`main a[href="${locationHref(id,en)}"]`).count(),entry).toBeGreaterThan(0);}
++  for(const id of locationIds){await page.goto(locationHref(id,en));expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await expect(page.getByRole('link',{name:en?'Get directions ↗':'Yol tarifi al ↗'})).toBeVisible();}
++ }
++});
++
++test('Makine profili ve AI profili lokasyonların yeni sayfalarına bağlanır; ürün sayfasında ilgisiz şube şeması yoktur',async({page,request})=>{
++ const profile=await(await request.get('/zenith-porcelain-company-profile.json')).json(),full=await(await request.get('/llms-full.txt')).text();
++ for(const id of locationIds){expect(profile['@graph'].find((x:any)=>x['@id']===companyLocation(id)['@id']).url).toBe('https://zenithporcelain.com'+locationHref(id));expect(full).toContain('Canonical location: https://zenithporcelain.com'+locationHref(id));}
++ await page.goto('/urunler/dekton-laurent');const count=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const x=JSON.parse(n.textContent||'{}');return x['@graph']||[x]}).filter(x=>x['@type']==='LocalBusiness').length);expect(count).toBe(0);
++});

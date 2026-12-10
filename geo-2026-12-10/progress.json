@@ -8,13 +8,18 @@
       "id": "identity",
       "requirement": "Şirket kimliği ve ortak veri",
       "status": "in_progress",
-      "local_verified": "German and Spanish company/contact pages read legal identity, addresses and hours from the shared company data."
+      "local_verified": "Location identity, addresses and hours in TR/EN detail/contact directories and DE/ES/IT/AR contact/profile pages read shared company data; English legal-registry prose and public PDF consistency remain to review."
     },
     {
       "id": "locations",
       "requirement": "Lokasyonlar ve ziyaret saatleri",
-      "status": "in_progress",
-      "local_verified": "Four location anchors, canonical addresses, opening hours and matching JSON-LD; individual location landing pages remain pending."
+      "status": "local_verified",
+      "local_verified": "Eight TR/EN detail pages use shared addresses, telephone and confirmed hours; location-specific descriptions, directions, cross-links and same-location language switching. Factory closure notice included. Index aliases redirect to contact directories.",
+      "remaining_acceptance": [
+        "Verify deployed pages and search-engine indexing after release.",
+        "Confirm the actual map destination/entrance and owner-approved place IDs before replacing address-search links.",
+        "GBP/Yandex/directory changes remain separate access-controlled tasks; holiday exceptions and location photography require evidence."
+      ]
     },
     {
       "id": "nap-yandex",
@@ -50,8 +55,8 @@
       "requirement": "Dil eşdeğerliği ve karşılıklı bağlantılar",
       "status": "in_progress",
       "technical_local_verified": {
-        "urls": 421,
-        "with_html_alternates": 397,
+        "urls": 429,
+        "with_html_alternates": 405,
         "errors": 0
       },
       "remaining": "Verify deployed responses and Search Console indexing; professional translation review remains recommended."
@@ -92,7 +97,8 @@
       "id": "schema",
       "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
       "status": "in_progress",
-      "product_local_change": "TR/EN Product schema uses only checked fields, preserves manufacturer plus labels, and identifies PDF sources as DigitalDocument with application/pdf encoding. No unsupported offers or ratings."
+      "product_local_change": "TR/EN Product schema uses only checked fields, preserves manufacturer plus labels, and identifies PDF sources as DigitalDocument with application/pdf encoding. No unsupported offers or ratings.",
+      "location_local_change": "LocalBusiness details render where their addresses are visible: one entity per location detail page, four in location directories/profiles. Global layout keeps Organization/WebSite and stable location references. No fabricated coordinates, ratings or images."
     },
     {
       "id": "service-scope",
@@ -102,7 +108,8 @@
     {
       "id": "ai-profile",
       "requirement": "HTML/JSON/llms/PDF tutarlılığı",
-      "status": "in_progress"
+      "status": "in_progress",
+      "location_local_change": "HTML, company JSON and llms-full canonical location URLs now resolve to the same four Turkish detail pages; English alternates are reciprocal."
     },
     {
       "id": "homepage",
@@ -118,7 +125,8 @@
       "id": "linking",
       "requirement": "Ürün–rehber–proje–teklif bağlantıları",
       "status": "in_progress",
-      "product_local_change": "All 12 TR/EN brand guides now link their 117 models to the matching internal product page and retain a separate manufacturer-source link. Brand finish labels use the same source-checked catalog data as product pages."
+      "product_local_change": "All 12 TR/EN brand guides now link their 117 models to the matching internal product page and retain a separate manufacturer-source link. Brand finish labels use the same source-checked catalog data as product pages.",
+      "location_local_change": "TR/EN contact and profile directories link to all four location pages. DE/ES/IT/AR contact/profile cards label their Turkish detail links. Location pages link to their language counterpart and other real locations."
     },
     {
       "id": "pdf",
@@ -148,7 +156,8 @@
         "Evaluate CSS, fonts and interaction performance against field evidence after release."
       ],
       "field_status": "Not verified. Public PageSpeed API returned HTTP 429; no INP/CrUX claim.",
-      "local_media": "136 original inputs match the pinned baseline. AVIF/WebP assets use content-hashed URLs with immutable caching limited to those URLs; original/PDF policies unchanged. Pre-hydration derivative failures recover to the same original image."
+      "local_media": "136 original inputs match the pinned baseline. AVIF/WebP assets use content-hashed URLs with immutable caching limited to those URLs; original/PDF policies unchanged. Pre-hydration derivative failures recover to the same original image.",
+      "lab_snapshot_commit": "acae81a0c93c71326ed7423231b9c524c60b99cc"
     },
     {
       "id": "bot-logs",
@@ -202,19 +211,21 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 22,
+    "e2e_tests": 25,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
-    "canonical_and_hreflang_urls": 421,
+    "canonical_and_hreflang_urls": 429,
     "preview_only": true,
     "product_response_pages": 234,
     "product_source_records": 117,
     "verified_product_technical_records": 53,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 52,
+    "overlay_source_operations": 61,
     "pdf_backed_product_models": 14,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
-    "lab_mobile_templates": 4
+    "lab_mobile_templates": 4,
+    "location_detail_pages": 8,
+    "search_indexed_preview_pages": 337
   }
 }

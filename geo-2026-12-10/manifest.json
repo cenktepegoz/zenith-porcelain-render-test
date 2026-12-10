@@ -39,22 +39,22 @@
     {
       "path": "app/iletisim/page.tsx",
       "before": "615d10907d4254cbad91e89083d6b80a12bbe0b1208b9ffcbead7e9c629ce994",
-      "after": "ecdf808187c10fb5cd0c8d7ced65eac9a99158b6e1310b7482a741727346eafe"
+      "after": "29d50068a886a17c2e7d2cd0c2ac8911910dac93ed390ce42003dce7278921e9"
     },
     {
       "path": "app/kurumsal-profil/page.tsx",
       "before": "dc56d06330fd9499e4c6e1d2b2f3c0db5482b3d830e2b0539ad0351c6036669c",
-      "after": "a7fe2dfa0bde6988a0bd7bef6a0e70c2e4f828f23c320e7e4fa0cc6095662dd1"
+      "after": "b764868d7899fc6bf9559dad4f4f99be8cd38667da920d4caf1ddc90a01e7af4"
     },
     {
       "path": "app/layout.tsx",
       "before": "e4ef0c53ea929c2975aa274352b017525e238c1c1831c9ef7efe2f6d4d43febf",
-      "after": "75f74ee44e7ae1f0e48b04bfdf9ceab0c0d992e5faeb7b6e94e52e69870cd709"
+      "after": "951d8c8657b674a902842d2f65d678f4923e4d597543b33a49bbe5d9b78f5b54"
     },
     {
       "path": "app/location-schema.ts",
       "before": "a96209f0899faf8cef0175ef19b4fd5515c8ca93e473d29441ccac7285d079b3",
-      "after": "ce31f0d6bac5938742394658fa1938ebbb11d80d0532015d068cacc6d9278067"
+      "after": "ab079bc65fcb8dc2459896c370b0e27b018b6ac7337f5d39762bc5f6078bbb3f"
     },
     {
       "path": "app/region-data.ts",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "0809c13ec9f0f29c8a65fe6d8fdfead48704e8315eaa699e7b424f31ebde5aef"
+      "after": "99cf2d40541aec2e3bbd06b0d2107a1c0059717e561afa45a49352b8797c9654"
     },
     {
       "path": "package.json",
@@ -79,17 +79,17 @@
     {
       "path": "public/llms-full.txt",
       "before": "41b10e1ea094c7b6a608b635702a39efff1bd683135c7a44369d822b914201e1",
-      "after": "f20af5e4a79f1698b17e6e984917f25bca1ef9bb85fb12aab5fc30948fa821a4"
+      "after": "b58a2b9b8d82867684b810a7454d91d8f8a07a55af1b242b6911e8c0ae7ab9be"
     },
     {
       "path": "public/zenith-porcelain-company-profile.json",
       "before": "8e85e439f6007773d4e6af9e2873f75d3a691cf0552b2b6b31d67a4506a72fb1",
-      "after": "47255e23e95a0d295f89a12d837d4b2aa90334a5af8e0e11631c49629e185472"
+      "after": "dae8fdbc97c50972530210d898132a2a0833da6071a22507f4f1cd74a0781be3"
     },
     {
       "path": "app/company-data.json",
       "before": null,
-      "after": "4d2a26ef82c97195ce7c99222d69dc79400dce9f2158e6c6176e336b8725e377"
+      "after": "2ca784650a96db55dca4b550d2163f3b1cc6f290edd2b715f3962b7803fb304c"
     },
     {
       "path": "app/company-schema.ts",
@@ -99,7 +99,7 @@
     {
       "path": "scripts/generate-company-profile.mjs",
       "before": null,
-      "after": "8041b1e839e98b834d08b1a9e9a2af86bd0a5ae1773f509c28551ed880d7de68"
+      "after": "d2861444447c62002302b8a81c2a650cb482c76e6c4b18cfb468c968e1e30ad7"
     },
     {
       "path": "tests/release/geo.spec.ts",
@@ -129,7 +129,7 @@
     {
       "path": "app/components/localized-editorial-body.tsx",
       "before": null,
-      "after": "7dbef146d8bd95b0b28499ee2bf72f435d95a871dc08bb180eadaf3e1015d7a2"
+      "after": "44d875e627449dc434861d5cc34372f0dcf542b656a38cddfe450981066d988b"
     },
     {
       "path": "app/localized-editorial/types.ts",
@@ -260,6 +260,51 @@
       "path": "app/components/resilient-image.tsx",
       "before": "4859439508e95147e1fe0b2bf91bde3d8e6d39c986a45b732963a46773c6075a",
       "after": "87e45050a5be385b5b5d401640905a6ae79b2ac0afc1c74b9da09f10410d75b5"
+    },
+    {
+      "path": "app/location-pages.ts",
+      "before": null,
+      "after": "57790e7f023b438b5d204dff54ada73c12bdfc0dd7e29499248290cea8c2d733"
+    },
+    {
+      "path": "app/components/location-detail.tsx",
+      "before": null,
+      "after": "32cb162315bcf9a6d584d35c4e78fc2beea031fb605f61662c20775d72bab0bc"
+    },
+    {
+      "path": "app/components/location-directory.tsx",
+      "before": null,
+      "after": "cd6d4c79ef9308c570dd060fd7cd65747f6fd661087ad2a4c44e90a353f01530"
+    },
+    {
+      "path": "app/lokasyonlar/[slug]/page.tsx",
+      "before": null,
+      "after": "e7575d012ce91e2b794f179920bc157fd04ec70f5507325d465f92b1c970c4fa"
+    },
+    {
+      "path": "app/lokasyonlar/page.tsx",
+      "before": null,
+      "after": "e8b0897b9900186551c9f344cf7f408c6744e1226c312de0c9474ee3ebf43a5d"
+    },
+    {
+      "path": "app/en/locations/[slug]/page.tsx",
+      "before": null,
+      "after": "a5f789670129f46d4e5b12fecde92eda686245e1332fed5903746746901eded6"
+    },
+    {
+      "path": "app/en/locations/page.tsx",
+      "before": null,
+      "after": "5ef3a231f63b7c0bedb50546928057590e9324e480b7f0115f0df37d7cc780ce"
+    },
+    {
+      "path": "app/components/english-export-site.tsx",
+      "before": "f818ed441a0104dbeca398e02a45bd20182025bc0605195a16a52ab70f505193",
+      "after": "e59d79583966da1400a8cbe956cb1e950c30d59e8ba4746d59ccb5247bfd1a84"
+    },
+    {
+      "path": "tests/release/locations.spec.ts",
+      "before": null,
+      "after": "dcbebfe9552d06b7291bb3563ee8da7b0521018d31c5ddb1e55575985be88435"
     }
   ]
 }

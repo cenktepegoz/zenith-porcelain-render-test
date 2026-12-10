@@ -1,5 +1,5 @@
 {
-  "sourceOperations": 52,
+  "sourceOperations": 61,
   "baselineArchiveSha256": "7f99642d564e99d4492a1c1b1c697fab20e3b881c591957efcda165a5a8e9a8d",
   "appliedFromBaseline": true,
   "secondApplyIdempotent": true,
