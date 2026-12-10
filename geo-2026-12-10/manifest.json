@@ -64,12 +64,12 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "99cf2d40541aec2e3bbd06b0d2107a1c0059717e561afa45a49352b8797c9654"
+      "after": "97162e7d1818876ea181ba4707892daa125aa1e24c712d9783ef48f75b4276e5"
     },
     {
       "path": "package.json",
       "before": "8fd4af2dae73081a393e94a46efaf700a1ad8e917783746181322b7eed434b2b",
-      "after": "c23b436984d1248b2283aa02505f049c82c0165e34f856483b5e5c5de25283a2"
+      "after": "09a6cb59b1d5b97f342435b4bc6b282d7d52e6ee1da7e4caa084d1055e05849d"
     },
     {
       "path": "public/llms.txt",
@@ -89,7 +89,7 @@
     {
       "path": "app/company-data.json",
       "before": null,
-      "after": "2ca784650a96db55dca4b550d2163f3b1cc6f290edd2b715f3962b7803fb304c"
+      "after": "53b37df7140da0e230be5c219407cae5570402456ff2e768542817ce538f1ad9"
     },
     {
       "path": "app/company-schema.ts",
@@ -199,7 +199,7 @@
     {
       "path": "app/components/renewal/product.tsx",
       "before": "86ba5098dd5d1c29f4eb18544c5aad39510ae99ea3ddcb663475e589dbccdefa",
-      "after": "4215573b32d993a99c560d11d66cfa6dabb169734a8f72f2e469274d4ba41d11"
+      "after": "29aa5aa2f5aa417e484ed4eee627bf0987cbbfd9c9916168b9c44fdcdf7f0b39"
     },
     {
       "path": "app/components/renewal/catalog.tsx",
@@ -244,7 +244,7 @@
     {
       "path": "next.config.ts",
       "before": "1b64534ce519b31ed028a5242f920b857de353cc5fa5e6deb12299e89754a835",
-      "after": "eaaed4d2ec19a7f322f7040e0e71bff7103b789aaf3483f0ea04796523298eee"
+      "after": "110200ff2017ef59ca8529bb33e7d406bd573b52032e187acd15088f94396c32"
     },
     {
       "path": "tests/release/media-delivery.spec.ts",
@@ -299,12 +299,62 @@
     {
       "path": "app/components/english-export-site.tsx",
       "before": "f818ed441a0104dbeca398e02a45bd20182025bc0605195a16a52ab70f505193",
-      "after": "e59d79583966da1400a8cbe956cb1e950c30d59e8ba4746d59ccb5247bfd1a84"
+      "after": "d33240a0ed9eeb9e39a3f423f65715edac22b139fb04d631d33a4f55cdf71fc4"
     },
     {
       "path": "tests/release/locations.spec.ts",
       "before": null,
       "after": "dcbebfe9552d06b7291bb3563ee8da7b0521018d31c5ddb1e55575985be88435"
+    },
+    {
+      "path": "package-lock.json",
+      "before": "8a184330e65071ac48c6ca3103c250e5252976910acf617b19741c6dddfb8ff4",
+      "after": "9793fb91e70138ddf8645495ceb9090e10c318ec844a1f779f3c57d2ff3d2523"
+    },
+    {
+      "path": "scripts/generate-capability-pdf.mjs",
+      "before": null,
+      "after": "d84f36756eed03c051b83a12f80528d0d8a77cc44f64c97db4cf27c9ba455d08"
+    },
+    {
+      "path": "app/capability-resource.ts",
+      "before": null,
+      "after": "c9a01cffdfafb57472b46ce9b8ac9fbc891d4f53e199f90a16ace3b4c00018e0"
+    },
+    {
+      "path": "tests/release/capability-pdf.spec.ts",
+      "before": null,
+      "after": "d81a7a9f5bdfec345997ad8722b4f716d2bacd7650a833c9bb194f030a7c65b1"
+    },
+    {
+      "path": "app/handbook-resource.ts",
+      "before": null,
+      "after": "33312c4d5258de769dd3d4593647442dbb140c2f5c7d46c4517ced3470031249"
+    },
+    {
+      "path": "app/lib/handbook-pdf-meta.json",
+      "before": null,
+      "after": "f4d2f0ba2bb3d89798d8c36d3fad3a12aaa64bd566d0afd08cef73cc6f88e930"
+    },
+    {
+      "path": "scripts/generate-handbook-revision.mjs",
+      "before": null,
+      "after": "b8331464df67f6b1efc6eb31d320714816ce0dbec6776c3d86cc3795249bc31e"
+    },
+    {
+      "path": "tests/release/handbook-warranty.spec.ts",
+      "before": null,
+      "after": "5773c42c287aa2bd5a7333e6fd490bc3235ca35487b5a5d1b297decad5a47b79"
+    },
+    {
+      "path": "app/bilgi-merkezi/handbook-article.ts",
+      "before": "09b396e8eeecf778207ff0dadb84708232c2c441b404d6013b513fb3a13770de",
+      "after": "0f911ea71d6b97ed9b3820a7abc4bf4d420d8a2d57204b34df862ad9cc50ef08"
+    },
+    {
+      "path": "app/components/renewal/resources.tsx",
+      "before": "f01b20cc4d81669d55731c23205bd437a2df238034e5ef2d8cea240d0fe7c98b",
+      "after": "61995b7017c28c25dcf0c63b828c439e411fee6b6bebbd353dbcbd8d17458764"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "document": "zenith-porcelain-export-capabilities-en-rev1-1-2026.pdf",
+  "pages": 2,
+  "sha256": "79379fe62dfa1de0d1cf9f838ac9f874a01a8af9982a941a4af710fe153e744d",
+  "revision": "ZP-CAP-EN \u00b7 Revision 1.1",
+  "reviewed": "2026-12-10",
+  "shared_fields_checked": 9,
+  "unicode_extraction": "passed; no NUL replacement glyphs",
+  "links": [
+    "https://zenithporcelain.com/en/export-oem",
+    "https://zenithporcelain.com/en/locations/istanbul-office",
+    "https://zenithporcelain.com/en/locations/eskisehir-factory",
+    "https://zenithporcelain.com/en/locations/ankara-showroom",
+    "https://zenithporcelain.com/en/locations/eskisehir-showroom",
+    "mailto:info@zenithporcelain.com",
+    "https://zenithporcelain.com/en/company-profile"
+  ],
+  "visual_review": "Both final pages rendered and inspected; missing arrow glyphs corrected to underlined link labels.",
+  "source": "company-data.json, location-pages.ts and capability-resource.ts; generated at build time.",
+  "scope": "Company profile only. Does not certify workmanship warranty or technical dimensions in the separate installation handbook.",
+  "url": "/downloads/zenith-porcelain-export-capabilities-en-rev1-1-2026.pdf",
+  "legacyAlias": "/downloads/zenith-porcelain-export-capabilities-en.pdf",
+  "aliasStatus": 308,
+  "warranty": "Owner-approved two-year non-customer-caused defect coverage; prior written commitments and statutory rights preserved."
+}

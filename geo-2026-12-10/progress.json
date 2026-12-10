@@ -70,7 +70,8 @@
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
       "status": "in_progress",
-      "product_source_review": "117 source records; 53 models have selected technical fields checked on 2026-12-10, including 14 PDF-backed Laminam models. 64 remain. Performance values are not copied from sheets into blanket application claims."
+      "product_source_review": "117 source records; 53 models have selected technical fields checked on 2026-12-10, including 14 PDF-backed Laminam models. 64 remain. Performance values are not copied from sheets into blanket application claims.",
+      "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained."
     },
     {
       "id": "gallery",
@@ -109,7 +110,8 @@
       "id": "ai-profile",
       "requirement": "HTML/JSON/llms/PDF tutarlılığı",
       "status": "in_progress",
-      "location_local_change": "HTML, company JSON and llms-full canonical location URLs now resolve to the same four Turkish detail pages; English alternates are reciprocal."
+      "location_local_change": "HTML, company JSON and llms-full canonical location URLs now resolve to the same four Turkish detail pages; English alternates are reciprocal.",
+      "capability_pdf_local_change": "English company PDF now shares master company facts with HTML/JSON/llms; generated in the build rather than maintained as a separate static copy."
     },
     {
       "id": "homepage",
@@ -133,7 +135,9 @@
       "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
       "status": "in_progress",
       "local_product_verified": "14 product models link to manufacturer PDF sheets and applicable pages with document hashes, color-specific inclusion and explicit exclusions. No performance certification is inferred for the fabricated/laminated component.",
-      "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review."
+      "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review.",
+      "company_profile_local_verified": "Two-page English capability PDF is generated at build time from company-data.json, location-pages.ts and capability-resource.ts. Revision 1.1, review date, identity, addresses, hours, scope and seven URI links checked by extraction/rendering and HTTP/HTML/schema tests. Handbook approved by owner; two-year broad warranty implemented in shared company data and revised PDF.",
+      "company_profile_delivery": "Versioned Revision 1.1 PDF URL; legacy stable filename redirects to it. HTML uses the new version URL, preventing reuse of a cached old PDF through the new download cards."
     },
     {
       "id": "media",
@@ -211,7 +215,7 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 25,
+    "e2e_tests": 29,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 429,
@@ -220,12 +224,29 @@
     "product_source_records": 117,
     "verified_product_technical_records": 53,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 61,
+    "overlay_source_operations": 71,
     "pdf_backed_product_models": 14,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
     "lab_mobile_templates": 4,
     "location_detail_pages": 8,
-    "search_indexed_preview_pages": 337
+    "search_indexed_preview_pages": 337,
+    "capability_pdf_pages": 2,
+    "capability_pdf_shared_fields": 9,
+    "handbook_pdf_pages": 31,
+    "handbook_unchanged_technical_pages_pixel_verified": 28
+  },
+  "warranty_revision": {
+    "owner_confirmed": true,
+    "years": 2,
+    "scope": "all material, fabrication and installation defects not caused by customer use",
+    "prior_written_commitments_preserved": true,
+    "pdf_modified_pages": [
+      1,
+      4,
+      31
+    ],
+    "unchanged_pages_pixel_verified": 28,
+    "publication": "local only"
   }
 }

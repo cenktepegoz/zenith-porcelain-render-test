@@ -1,3 +1,5 @@
+import {handbookResource} from './app/handbook-resource';
+import {capabilityResource} from './app/capability-resource';
 import type { NextConfig } from "next";
 import { legacyRedirects } from "./legacy-url-map";
 
@@ -18,6 +20,8 @@ const nextConfig: NextConfig = {
   skipProxyUrlNormalize: true,
   async redirects() {
     return [
+      {source:handbookResource.source,destination:handbookResource.pdf,permanent:true},
+      {source:capabilityResource.legacyPdf,destination:capabilityResource.pdf,permanent:true},
       ...Object.entries(legacyRedirects).flatMap(([source, destination]) =>
         [source, `${source}/`].map((path) => ({
           source: path,

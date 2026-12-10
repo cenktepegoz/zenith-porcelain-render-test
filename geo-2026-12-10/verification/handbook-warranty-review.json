@@ -1,0 +1,20 @@
+{
+  "ownerApprovedStandard": true,
+  "revision": "1.1",
+  "technicalRevision": "1",
+  "warrantyYears": 2,
+  "pages": 31,
+  "modifiedPages": [
+    1,
+    4,
+    31
+  ],
+  "unchangedTechnicalPagesPixelIdentical": 28,
+  "page4TextChangeOnly": "5 y\u0131l to 2 y\u0131l in exactly two references",
+  "legacyFiveYearTextAbsent": true,
+  "modifiedPagesVisuallyReviewed": true,
+  "priorWrittenCommitmentsAndStatutoryRightsPreserved": true,
+  "build": "passed",
+  "e2e": 29,
+  "publication": "local preview only"
+}

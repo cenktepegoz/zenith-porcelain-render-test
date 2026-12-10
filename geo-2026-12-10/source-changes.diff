@@ -876,7 +876,7 @@
    const lastModified = new Date("2026-09-16");
    const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
    const projectPages = ["/projeler/otel-cafe-restoran-porselen-projesi", "/projeler/laminam-porselen-uygulamalari"];
-@@ -36,13 +40,13 @@
+@@ -36,26 +40,26 @@
    const languages = (path: string) => ({
      "x-default": `${base}${path}`,
      "tr-TR": `${base}${path}`,
@@ -891,18 +891,22 @@
    return [
 +    ...locationIds.flatMap(id=>[false,true].map(en=>({url:base+locationHref(id,en),lastModified:geoModified,changeFrequency:'monthly' as const,priority:.7,alternates:{languages:locationAlternates(id)}}))),
      ...surfaces.flatMap(s=>([false,true]).map(en=>({url:base+surfaceHref(s.id,en),alternates:{languages:{'tr-TR':base+surfaceHref(s.id),en:base+surfaceHref(s.id,true),'x-default':base+surfaceHref(s.id)}}}))),
-     ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
+-    ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
++    ...[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources']].flatMap(([tr,en])=>[tr,en].map(path=>({url:base+path,lastModified:geoModified,alternates:{languages:{'tr-TR':base+tr,en:base+en,'x-default':base+tr}}}))),    ...Object.values(installationPaths).map(path => ({url:base+path,lastModified:new Date('2026-10-08'),changeFrequency:'monthly' as const,priority:.8,alternates:{languages:{'tr-TR':base+installationPaths.tr,en:base+installationPaths.en,'x-default':base+installationPaths.tr}}})),
      ...[undefined, ...brands.map(b => b.id)].flatMap(slug => (['tr', 'en'] as const).map(locale => ({
-@@ -52,10 +56,10 @@
+       url: `${base}${brandPath(locale, slug)}`, lastModified: new Date('2026-09-21'), changeFrequency: 'monthly' as const, priority: .8,
+       alternates: { languages: { 'tr-TR': `${base}${brandPath('tr', slug)}`, en: `${base}${brandPath('en', slug)}`, 'x-default': `${base}${brandPath('tr', slug)}` } },
+     }))),
      { url: `${base}${packagingResource.path}`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .8 },
-     { url: `${base}/en/export-oem`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .9 },
+-    { url: `${base}/en/export-oem`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .9 },
++    { url: `${base}/en/export-oem`, lastModified: geoModified, changeFrequency: 'monthly' as const, priority: .9 },
      ...recoveredGuides.map(({ slug }) => ({ url: `${base}/en/guides/${slug}`, lastModified: new Date("2026-09-09"), changeFrequency: "monthly" as const, priority: .8 })),
 -    ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
 +    ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
      ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
        const pageKey = pageKeyForPath(path);
 -      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
-+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
++      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
      })),
      ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
      ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),
@@ -913,10 +917,26 @@
    "scripts": {
      "dev": "next dev",
 -    "build": "node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
-+    "build": "node scripts/generate-company-profile.mjs && node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
++    "build": "node scripts/generate-company-profile.mjs && node scripts/generate-handbook-revision.mjs && node scripts/generate-capability-pdf.mjs && node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
      "start": "next start -H 0.0.0.0",
      "indexnow": "node scripts/indexnow-submit.mjs",
      "typecheck": "tsc --noEmit",
+@@ -16,6 +16,7 @@
+     "test:e2e": "playwright test"
+   },
+   "dependencies": {
++    "@pdf-lib/fontkit": "1.1.1",
+     "@types/node": "22.19.19",
+     "@types/react": "19.2.14",
+     "@types/react-dom": "19.2.3",
+@@ -23,6 +24,7 @@
+     "motion": "^13.1.0",
+     "next": "16.5.0",
+     "pagefind": "^1.6.0",
++    "pdf-lib": "1.17.1",
+     "react": "19.2.6",
+     "react-dom": "19.2.6",
+     "sharp": "^0.35.6",
 --- a/public/llms.txt
 +++ b/public/llms.txt
 @@ -1,69 +1,61 @@
@@ -1642,7 +1662,7 @@
  }
 --- a/app/company-data.json
 +++ b/app/company-data.json
-@@ -0,0 +1,272 @@
+@@ -0,0 +1,285 @@
 +{
 +  "reviewed": "2026-12-10",
 +  "organization": {
@@ -1913,6 +1933,19 @@
 +    "status": "closed",
 +    "addressLabel": "Teksan / Adahisar",
 +    "currentLocationId": "eskisehir-factory"
++  },
++  "warranty": {
++    "years": 2,
++    "startsAt": "delivery",
++    "reviewed": "2026-12-10",
++    "confirmedByOwner": true,
++    "tr": "Zenith Porcelain tarafından teslim edilen ürün ve uygulamalar, teslim tarihinden itibaren 2 yıl süreyle, müşteri kullanımından kaynaklanmayan tüm malzeme, üretim ve montaj kusurlarına karşı garanti kapsamındadır. Bu kapsamdaki kusurlar ücretsiz giderilir. Daha önce verilmiş yazılı garanti taahhütleri ve müşterinin yasal hakları saklıdır.",
++    "en": "Products and applications delivered by Zenith Porcelain are covered for two years from delivery against all material, fabrication and installation defects not caused by customer use. Defects within this scope are remedied free of charge. Previous written warranty commitments and statutory customer rights remain unaffected."
++  },
++  "handbookApproval": {
++    "status": "approved_company_standard",
++    "technicalRevision": "1",
++    "ownerConfirmed": "2026-12-10"
 +  }
 +}
 --- a/app/company-schema.ts
@@ -5476,7 +5509,8 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +}
 --- a/app/components/renewal/product.tsx
 +++ b/app/components/renewal/product.tsx
-@@ -1,15 +1,15 @@
+@@ -1,15 +1,16 @@
++import company from "../../company-data.json";
  import SurfaceImage from './media';
  import type { Surface } from '../../lib/catalog';
 -import { enquiryHref } from '../../lib/catalog';
@@ -5493,7 +5527,8 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
   [t('Ağırlık','Weight'),unknown],
   [t('Kesim ve kenar','Cutting and edges'),t('Ölçü, açıklık ve taşıyıcıya göre projelendirilir','Detailed for the dimensions, openings and support')],
   [t('Montaj','Installation'),t('Saha koşulları ve üretici kılavuzuna göre planlanır','Planned for site conditions and manufacturer guidance')],
-  [t('Garanti kapsamı','Warranty scope'),t('Seçilen ürün ve yazılı teklif kapsamında netleştirilir','Confirmed for the selected product in the written proposal')],
+- [t('Garanti kapsamı','Warranty scope'),t('Seçilen ürün ve yazılı teklif kapsamında netleştirilir','Confirmed for the selected product in the written proposal')],
++ [t('Garanti kapsamı','Warranty scope'),t(company.warranty.tr,company.warranty.en)],
   [t('Sertifika / teknik föy / CAD–BIM','Certificate / datasheet / CAD–BIM'),t('Güncel üretici belgesi talep edin','Request current manufacturer documentation')],
 - ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {s.finishLabel}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici ürün sayfası','Manufacturer product page')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.verified?t(`Seçili verilerin kaynak kontrolü: ${s.verified}.`,`Selected fields checked against source: ${s.verified}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır. Sipariş öncesinde güncel üretici bilgisi esas alınır.','Options are carried over from the existing surface archive. Current manufacturer information governs the final specification.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
 + ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessLabel(s)} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={group.page}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{group.thicknessLabels.join(' / ')} mm</td><td>{group.finishes.join(' / ')}</td><td>{group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
@@ -5747,7 +5782,22 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +console.log('Responsive media:',records.length,'sources;',generated,'generated;',records.length-generated,'verified cache hits. Original files retained.');
 --- a/next.config.ts
 +++ b/next.config.ts
-@@ -124,6 +124,8 @@
+@@ -1,3 +1,5 @@
++import {handbookResource} from './app/handbook-resource';
++import {capabilityResource} from './app/capability-resource';
+ import type { NextConfig } from "next";
+ import { legacyRedirects } from "./legacy-url-map";
+ 
+@@ -18,6 +20,8 @@
+   skipProxyUrlNormalize: true,
+   async redirects() {
+     return [
++      {source:handbookResource.source,destination:handbookResource.pdf,permanent:true},
++      {source:capabilityResource.legacyPdf,destination:capabilityResource.pdf,permanent:true},
+       ...Object.entries(legacyRedirects).flatMap(([source, destination]) =>
+         [source, `${source}/`].map((path) => ({
+           source: path,
+@@ -124,6 +128,8 @@
          headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
        },
        ...["media", "fonts", "pagefind", "downloads"].map(folder => ({source:`/${folder}/:path*`,headers:[{key:"Cache-Control",value:"public, max-age=3600"}]})),
@@ -5947,19 +5997,32 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export default function Page(){permanentRedirect('/en/contact#showrooms');}
 --- a/app/components/english-export-site.tsx
 +++ b/app/components/english-export-site.tsx
-@@ -1,3 +1,4 @@
+@@ -1,3 +1,5 @@
++import {capabilityResource} from '../capability-resource';
 +import {LocationDirectory} from './location-directory';
  import EditorialNavigation from "./editorial-navigation";
  import type { ReactNode } from 'react';
  import TableCatalog from './table-catalog';
-@@ -57,6 +58,7 @@
+@@ -43,7 +45,8 @@
+   const showCards = exportCenter || pageKey === '' || pageKey === 'cozumler';
+   const showForm = exportCenter || pageKey === 'iletisim';
+   const product = pageKey?.startsWith('cozumler/');
+-  const schema = [{ '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement: [ { '@type':'ListItem', position:1, name:'Home', item:'https://zenithporcelain.com/en' }, ...(pathname === '/en' ? [] : [{ '@type':'ListItem', position:2, name:page.title, item:`https://zenithporcelain.com${pathname}` }])] }, ...(product || exportCenter ? [{ '@context':'https://schema.org', '@type':'Service', name:page.title, description:page.description, url:`https://zenithporcelain.com${pathname}`, provider:{ '@id':'https://zenithporcelain.com/#organization' } }] : [])];
++  const capabilityDocument={'@context':'https://schema.org','@type':'DigitalDocument','@id':'https://zenithporcelain.com'+capabilityResource.pdf,url:'https://zenithporcelain.com'+capabilityResource.pdf,name:capabilityResource.title,inLanguage:'en',encodingFormat:'application/pdf',version:capabilityResource.version,dateModified:capabilityResource.reviewed,publisher:{'@id':'https://zenithporcelain.com/#organization'}};
++  const schema = [...((exportCenter||pageKey==='kurumsal-profil'||pageKey==='profesyoneller')?[capabilityDocument]:[]),{ '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement: [ { '@type':'ListItem', position:1, name:'Home', item:'https://zenithporcelain.com/en' }, ...(pathname === '/en' ? [] : [{ '@type':'ListItem', position:2, name:page.title, item:`https://zenithporcelain.com${pathname}` }])] }, ...(product || exportCenter ? [{ '@context':'https://schema.org', '@type':'Service', name:page.title, description:page.description, url:`https://zenithporcelain.com${pathname}`, provider:{ '@id':'https://zenithporcelain.com/#organization' } }] : [])];
+   let additional: ReactNode = null;
+   if (pageKey === 'kurumsal-profil' || pageKey === 'hakkimizda') additional = <section className="export-section"><h2>Independent company coverage.</h2><p>Read the reporting from the Eskişehir Chamber of Industry and Ekonomim about Zenith Porcelain’s European market ambitions. These articles describe company plans; they are not a substitute for project references or product certification.</p><div className="export-actions"><a href="https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor" target="_blank" rel="noopener noreferrer">Eskişehir Chamber of Industry (Turkish) ↗</a><a href="https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744" target="_blank" rel="noopener noreferrer">Ekonomim (Turkish) ↗</a></div></section>;
+   return <div className="locale-site export-site" lang="en"><EnglishHeader turkishHref={exportCenter ? '/profesyoneller' : `/${pageKey ?? ''}`}/><main data-analytics-page="ready" id="main-content" data-pagefind-body>
+@@ -57,7 +60,8 @@
      {(pageKey === 'projeler' || pageKey === 'cozumler/3-mm-porselen-mobilya-kaplama') && <ReferenceGallery/>}
      {pageKey === 'cozumler/porselen-masa-ve-sehpalar' && <EnglishTableDetails/>}
      {additional}
+-    {(exportCenter || pageKey === 'kurumsal-profil' || pageKey === 'profesyoneller') && <section className="export-section"><h2>Download the capability profile.</h2><p>A two-page English overview of our fabrication scope, equipment, company identity and export enquiry checklist. It is a company introduction, not a product certificate.</p><a className="export-button" href="/downloads/zenith-porcelain-export-capabilities-en.pdf" download>Download company profile (PDF)</a></section>}
 +    {(pageKey==='iletisim'||pageKey==='kurumsal-profil')&&<LocationDirectory en/>}
-     {(exportCenter || pageKey === 'kurumsal-profil' || pageKey === 'profesyoneller') && <section className="export-section"><h2>Download the capability profile.</h2><p>A two-page English overview of our fabrication scope, equipment, company identity and export enquiry checklist. It is a company introduction, not a product certificate.</p><a className="export-button" href="/downloads/zenith-porcelain-export-capabilities-en.pdf" download>Download company profile (PDF)</a></section>}
++    {(exportCenter || pageKey === 'kurumsal-profil' || pageKey === 'profesyoneller') && <section className="export-section"><h2>Download the capability profile.</h2><p>A two-page English overview of our fabrication scope, equipment, company identity and export enquiry checklist. It is a company introduction, not a product certificate.</p><a className="export-button" href={capabilityResource.pdf} download>Download company profile (PDF)</a><p>{capabilityResource.code} · Revision {capabilityResource.version} · Facts reviewed: {capabilityResource.reviewed}</p></section>}
      {(pageKey === 'profesyoneller' || exportCenter) && <section className="export-section export-resources"><h2>Evaluate the complete fabrication scope.</h2><p>Start with our <a href="/en/company-profile">company profile</a> and <a href="/en/production-technologies">production capabilities</a>. For a comparable proposal, use the checklists below.</p><div className="export-actions">{recoveredGuides.map(guide => <a key={guide.slug} href={`/en/guides/${guide.slug}`}>{guide.title} →</a>)}</div></section>}
      {showForm ? <ExportInquiryForm/> : <section className="export-section export-closing"><h2>Turn the idea into a technical brief.</h2><p>Send the destination, quantity and component details. We will review the scope before confirming feasibility or commercial terms.</p><a className="export-button" href="/en/export-oem#export-inquiry">Prepare an export enquiry</a><a className="export-secondary" href="/en/production-technologies">Explore our production capabilities →</a></section>}
+   </main><EnglishFooter/></div>;
 --- a/tests/release/locations.spec.ts
 +++ b/tests/release/locations.spec.ts
 @@ -0,0 +1,36 @@
@@ -5999,3 +6062,288 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + for(const id of locationIds){expect(profile['@graph'].find((x:any)=>x['@id']===companyLocation(id)['@id']).url).toBe('https://zenithporcelain.com'+locationHref(id));expect(full).toContain('Canonical location: https://zenithporcelain.com'+locationHref(id));}
 + await page.goto('/urunler/dekton-laurent');const count=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const x=JSON.parse(n.textContent||'{}');return x['@graph']||[x]}).filter(x=>x['@type']==='LocalBusiness').length);expect(count).toBe(0);
 +});
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -8,6 +8,7 @@
+       "name": "zenith-porcelain",
+       "version": "1.0.0",
+       "dependencies": {
++        "@pdf-lib/fontkit": "1.1.1",
+         "@types/node": "22.19.19",
+         "@types/react": "19.2.14",
+         "@types/react-dom": "19.2.3",
+@@ -15,6 +16,7 @@
+         "motion": "^13.1.0",
+         "next": "16.5.0",
+         "pagefind": "^1.6.0",
++        "pdf-lib": "1.17.1",
+         "react": "19.2.6",
+         "react-dom": "19.2.6",
+         "sharp": "^0.35.6",
+@@ -945,6 +947,33 @@
+       "os": [
+         "win32"
+       ]
++    },
++    "node_modules/@pdf-lib/fontkit": {
++      "version": "1.1.1",
++      "resolved": "https://registry.npmjs.org/@pdf-lib/fontkit/-/fontkit-1.1.1.tgz",
++      "integrity": "sha512-KjMd7grNapIWS/Dm0gvfHEilSyAmeLvrEGVcqLGi0VYebuqqzTbgF29efCx7tvx+IEbG3zQciRSWl3GkUSvjZg==",
++      "license": "MIT",
++      "dependencies": {
++        "pako": "^1.0.6"
++      }
++    },
++    "node_modules/@pdf-lib/standard-fonts": {
++      "version": "1.0.0",
++      "resolved": "https://registry.npmjs.org/@pdf-lib/standard-fonts/-/standard-fonts-1.0.0.tgz",
++      "integrity": "sha512-hU30BK9IUN/su0Mn9VdlVKsWBS6GyhVfqjwl1FjZN4TxP6cCw0jP2w7V3Hf5uX7M0AZJ16vey9yE0ny7Sa59ZA==",
++      "license": "MIT",
++      "dependencies": {
++        "pako": "^1.0.6"
++      }
++    },
++    "node_modules/@pdf-lib/upng": {
++      "version": "1.0.1",
++      "resolved": "https://registry.npmjs.org/@pdf-lib/upng/-/upng-1.0.1.tgz",
++      "integrity": "sha512-dQK2FUMQtowVP00mtIksrlZhdFXQZPC+taih1q4CvPZ5vqdxR/LKBaFg0oAfzd1GlHZXXSPdQfzQnt+ViGvEIQ==",
++      "license": "MIT",
++      "dependencies": {
++        "pako": "^1.0.10"
++      }
+     },
+     "node_modules/@playwright/test": {
+       "version": "1.62.1",
+@@ -1085,7 +1114,6 @@
+       "version": "2.3.2",
+       "resolved": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.2.tgz",
+       "integrity": "sha512-xiqMQR4xAeHTuB9uWm+fFRcIOgKBMiOBP+eXiyT7jsgVCq1bkVygt00oASowB7EdtpOHaaPgKt812P9ab+DDKA==",
+-      "dev": true,
+       "hasInstallScript": true,
+       "license": "MIT",
+       "optional": true,
+@@ -1237,6 +1265,30 @@
+         "@pagefind/windows-arm64": "1.6.0",
+         "@pagefind/windows-x64": "1.6.0"
+       }
++    },
++    "node_modules/pako": {
++      "version": "1.0.11",
++      "resolved": "https://registry.npmjs.org/pako/-/pako-1.0.11.tgz",
++      "integrity": "sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==",
++      "license": "(MIT AND Zlib)"
++    },
++    "node_modules/pdf-lib": {
++      "version": "1.17.1",
++      "resolved": "https://registry.npmjs.org/pdf-lib/-/pdf-lib-1.17.1.tgz",
++      "integrity": "sha512-V/mpyJAoTsN4cnP31vc0wfNA1+p20evqqnap0KLoRUN0Yk/p3wN52DOEsL4oBFcLdb76hlpKPtzJIgo67j/XLw==",
++      "license": "MIT",
++      "dependencies": {
++        "@pdf-lib/standard-fonts": "^1.0.0",
++        "@pdf-lib/upng": "^1.0.1",
++        "pako": "^1.0.11",
++        "tslib": "^1.11.1"
++      }
++    },
++    "node_modules/pdf-lib/node_modules/tslib": {
++      "version": "1.14.1",
++      "resolved": "https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz",
++      "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg==",
++      "license": "0BSD"
+     },
+     "node_modules/picocolors": {
+       "version": "1.1.1",
+--- a/scripts/generate-capability-pdf.mjs
++++ b/scripts/generate-capability-pdf.mjs
+@@ -0,0 +1,39 @@
++import {PDFDocument,PDFName,PDFString,rgb} from 'pdf-lib';
++import fontkit from '@pdf-lib/fontkit';
++import {readFile,writeFile,mkdir} from 'node:fs/promises';
++import {createHash} from 'node:crypto';
++import {capabilityResource as resource} from '../app/capability-resource.ts';
++import company from '../app/company-data.json' with {type:'json'};
++import {locationIds,locationDetails,locationHref,companyLocation} from '../app/location-pages.ts';
++const pdf=await PDFDocument.create();pdf.registerFontkit(fontkit);
++const regular=await pdf.embedFont(await readFile('public/fonts/barlow-regular.ttf'),{subset:true});
++const bold=await pdf.embedFont(await readFile('public/fonts/barlow-semibold.ttf'),{subset:true});
++const W=595.28,H=841.89,M=46,C=W-M*2,ink=rgb(.08,.22,.17),muted=rgb(.28,.31,.29),paper=rgb(.97,.965,.95),revision=`${resource.code} · Revision ${resource.version}`;
++let page,y;
++function text(value,{size=11,font=regular,color=muted,x=M,width=C,line=15,gap=8}={}){
++ let row='';for(const word of String(value).replace(/[–—]/g,'-').split(/\s+/)){const next=row?row+' '+word:word;if(font.widthOfTextAtSize(next,size)>width&&row){page.drawText(row,{x,y,size,font,color});y-=line;row=word;}else row=next;}
++ if(row){page.drawText(row,{x,y,size,font,color});y-=line;}y-=gap;if(y<47)throw Error('Capability PDF content exceeds page area');
++}
++function title(value){for(const line of value.split('\n'))text(line,{size:27,font:bold,color:ink,line:31,gap:0});y-=15;}
++function heading(value){y-=7;text(value,{size:13,font:bold,color:ink,line:17,gap:5});}
++function link(label,url,{x=M,size=10}={}){
++ const baseline=y;text(label,{size,color:ink,x,line:14,gap:3});
++ page.drawLine({start:{x,y:baseline-2},end:{x:x+regular.widthOfTextAtSize(label,size),y:baseline-2},color:ink,thickness:.45});
++ const annotation=pdf.context.obj({Type:'Annot',Subtype:'Link',Rect:[x,baseline-2,x+regular.widthOfTextAtSize(label,size),baseline+size+2],Border:[0,0,0],A:{Type:'Action',S:'URI',URI:PDFString.of(url)}});page.node.addAnnot(pdf.context.register(annotation));
++}
++function start(number){page=pdf.addPage([W,H]);page.drawRectangle({x:0,y:0,width:W,height:H,color:paper});y=H-45;text('ZENITH PORCELAIN',{size:12,font:bold,color:ink,gap:18});page.drawLine({start:{x:M,y:35},end:{x:W-M,y:35},color:rgb(.75,.78,.75),thickness:.6});page.drawText(`${revision} | Facts reviewed ${company.reviewed}`,{x:M,y:22,size:8,font:regular,color:muted});page.drawText(`${number} / 2`,{x:W-M-19,y:22,size:8,font:regular,color:muted});}
++start(1);title('From selected slab\nto finished component.');text(company.descriptionEn,{size:11,line:16,gap:9});
++heading('Fabrication scope');for(const service of company.services)text('• '+service.en,{size:10.7,line:14,gap:2});
++heading('Production capabilities');text(company.equipment.join(' · '),{size:10.7,line:15,gap:7});
++heading('Measurement, installation and shipping');text(company.scope.en,{size:10.7,line:15,gap:8});
++heading('Prepare a project brief');text('Send the destination, component type, quantity, dimensions, drawings, selected slab and requested date. Confirm supports, cut-outs, sample approval, packing, transport, unloading and installation responsibilities in the written proposal.',{size:10.7,line:15,gap:4});link('Prepare an export or OEM enquiry','https://zenithporcelain.com/en/export-oem');text('The website prepares an enquiry for WhatsApp; you complete the sending step. This profile is not a quotation, product certificate or warranty.',{size:9.2,line:12,gap:0});
++start(2);title('Company identity\nand visiting information.');text(company.organization.legalName,{size:10.6,font:bold,color:ink,line:15,gap:3});
++for(const field of company.organization.identifier)text(`${field.propertyID==='Ticaret Sicil No'?'Trade registry':field.propertyID}: ${field.value}`,{size:10.3,line:14,gap:0});text(`Initial registration: ${company.organization.foundingDate}`,{size:10.3,line:14,gap:7});heading('Four locations in Türkiye');text(company.visitingHours.en,{size:10.7,line:15,gap:10});
++const top=y;
++for(let i=0;i<locationIds.length;i++){
++ const id=locationIds[i],loc=companyLocation(id),x=M+(i%2)*(C/2+10);y=top-Math.floor(i/2)*126;
++ text(locationDetails[id].en,{x,width:C/2-14,size:12,font:bold,color:ink,line:15,gap:5});text(`${loc.address.streetAddress}, ${'postalCode' in loc.address?loc.address.postalCode+' ':''}${loc.address.addressLocality} / ${loc.address.addressRegion}, Türkiye`,{x,width:C/2-14,size:10.3,line:14,gap:5});link('Location and visit details','https://zenithporcelain.com'+locationHref(id,true),{x,size:9.5});
++}
++y=top-258;text(`The former ${company.formerFactory.addressLabel} factory location is permanently closed. Confirm your visit, sample availability and public-holiday hours before travelling.`,{size:10.2,line:14,gap:6});heading('Project contact');text(`Telephone: ${company.organization.telephone}   |   WhatsApp: ${company.whatsapp}`,{size:10.5,line:15,gap:2});link(company.organization.email,`mailto:${company.organization.email}`);link('Current company profile and legal identity','https://zenithporcelain.com/en/company-profile');text(company.warranty.en,{size:9.5,line:13,gap:0});
++pdf.setTitle(resource.title);pdf.setAuthor(company.organization.name);pdf.setSubject(`${revision}; company facts reviewed ${company.reviewed}`);pdf.setCreator('Zenith Porcelain company-data build');pdf.setProducer('pdf-lib');pdf.setCreationDate(new Date(company.reviewed+'T00:00:00Z'));pdf.setModificationDate(new Date(company.reviewed+'T00:00:00Z'));pdf.catalog.set(PDFName.of('Lang'),PDFString.of('en'));
++const bytes=await pdf.save();await writeFile('public'+resource.pdf,bytes);await mkdir('qa',{recursive:true});await writeFile('qa/capability-pdf-manifest.json',JSON.stringify({url:resource.pdf,revision,pages:2,reviewed:company.reviewed,bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')},null,2)+'\n');console.log('Generated capability PDF from shared company data:',bytes.length,'bytes');
+--- a/app/capability-resource.ts
++++ b/app/capability-resource.ts
+@@ -0,0 +1,7 @@
++import company from './company-data.json' with {type:'json'};
++export const capabilityResource={
++ pdf:'/downloads/zenith-porcelain-export-capabilities-en-rev1-1-2026.pdf',
++ legacyPdf:'/downloads/zenith-porcelain-export-capabilities-en.pdf',
++ title:'Zenith Porcelain | Export & OEM Fabrication Capabilities',
++ code:'ZP-CAP-EN',version:'1.1',pages:2,reviewed:company.reviewed,language:'en',
++} as const;
+--- a/tests/release/capability-pdf.spec.ts
++++ b/tests/release/capability-pdf.spec.ts
+@@ -0,0 +1,21 @@
++import {test,expect} from '@playwright/test';
++import {PDFDocument} from 'pdf-lib';
++import {readFileSync} from 'node:fs';
++import {createHash} from 'node:crypto';
++import {capabilityResource as resource} from '../../app/capability-resource';
++import company from '../../app/company-data.json' with {type:'json'};
++
++test('PDF indirmesi derlenen güncel belgeyi ve doğru sürüm bilgisini sunar',async({request})=>{
++ const response=await request.get(resource.pdf);expect(response.status()).toBe(200);expect(response.headers()['content-type']).toContain('application/pdf');expect(response.headers()['cache-control']).not.toContain('immutable');
++ const body=await response.body(),manifest=JSON.parse(readFileSync('qa/capability-pdf-manifest.json','utf8'));expect(createHash('sha256').update(body).digest('hex')).toBe(manifest.sha256);expect(body.length).toBe(manifest.bytes);expect(manifest.url).toBe(resource.pdf);
++ const alias=await request.get(resource.legacyPdf,{maxRedirects:0});expect(alias.status()).toBe(308);expect(alias.headers().location).toBe(resource.pdf);
++ const pdf=await PDFDocument.load(body);expect(pdf.getPageCount()).toBe(resource.pages);expect(pdf.getTitle()).toBe(resource.title);expect(pdf.getAuthor()).toBe(company.organization.name);expect(pdf.getSubject()).toContain(resource.code+' · Revision '+resource.version);expect(pdf.getSubject()).toContain(resource.reviewed);expect(pdf.getModificationDate()?.toISOString().slice(0,10)).toBe(resource.reviewed);
++});
++
++test('PDF bilgisi HTML indirme kartları ve DigitalDocument şemasıyla eşleşir',async({page})=>{
++ for(const path of ['/en/company-profile','/en/professionals','/en/export-oem']){
++  await page.goto(path);await expect(page.locator('main')).toContainText(resource.code+' · Revision '+resource.version);await expect(page.locator('main')).toContainText('Facts reviewed: '+resource.reviewed);expect(await page.locator(`main a[href="${resource.pdf}"]`).count()).toBeGreaterThan(0);
++  const schema=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const x=JSON.parse(n.textContent||'{}');return Array.isArray(x)?x:x['@graph']||[x]}));const doc=schema.find(x=>x['@id']==='https://zenithporcelain.com'+resource.pdf);expect(doc.version).toBe(resource.version);expect(doc.dateModified).toBe(resource.reviewed);expect(doc.encodingFormat).toBe('application/pdf');
++ }
++ for(const path of ['/teknik-kaynaklar','/en/resources']){await page.goto(path);await expect(page.locator('main')).toContainText(resource.code+' · Rev. '+resource.version);expect(await page.locator(`a[href="${resource.pdf}"]`).count()).toBeGreaterThan(0);}
++});
+--- a/app/handbook-resource.ts
++++ b/app/handbook-resource.ts
+@@ -0,0 +1,10 @@
++import company from './company-data.json' with {type:'json'};
++import meta from './lib/handbook-pdf-meta.json' with {type:'json'};
++export const handbookResource={
++ source:'/downloads/zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-2026.pdf',
++ pdf:'/downloads/zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-1-2026.pdf',
++ filename:'zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-1-2026.pdf',
++ title:'Ölçü, Kroki ve Montaj Teknik El Kitabı',code:'ZP-EK-01',version:'1.1',technicalRevision:'1',
++ reviewed:company.reviewed,pages:31,bytes:meta.bytes,
++ edition:'ZP-EK-01 · Rev. 1.1 · Garanti ve iletişim güncellemesi · 10.12.2026',
++};
+--- a/app/lib/handbook-pdf-meta.json
++++ b/app/lib/handbook-pdf-meta.json
+@@ -0,0 +1,3 @@
++{
++  "bytes": 208534
++}
+--- a/scripts/generate-handbook-revision.mjs
++++ b/scripts/generate-handbook-revision.mjs
+@@ -0,0 +1,31 @@
++import {PDFDocument,PDFName,PDFString,PDFArray,decodePDFRawStream,rgb} from 'pdf-lib';
++import fontkit from '@pdf-lib/fontkit';
++import {readFile,writeFile,mkdir} from 'node:fs/promises';
++import {createHash} from 'node:crypto';
++import company from '../app/company-data.json' with {type:'json'};
++import {handbookResource as resource} from '../app/handbook-resource.ts';
++import {locationIds,locationDetails,locationHref,companyLocation} from '../app/location-pages.ts';
++const source=await PDFDocument.load(await readFile('public'+resource.source));
++if(source.getPageCount()!==31)throw Error('Approved handbook baseline must have 31 pages');
++// Replace both legacy duration references in the approved process diagram itself.
++const processPage=source.getPage(3),contents=source.context.lookup(processPage.node.get(PDFName.of('Contents')));
++const streams=contents instanceof PDFArray?contents.asArray():[processPage.node.get(PDFName.of('Contents'))];let replacements=0;
++for(const ref of streams){const stream=source.context.lookup(ref);const raw=Buffer.from(decodePDFRawStream(stream).decode()).toString('latin1');const revised=raw.replace(/5 y(?=\\)/g,()=>{replacements++;return '2 y';});source.context.assign(ref,source.context.flateStream(Buffer.from(revised,'latin1')));}
++if(replacements!==2)throw Error('Expected exactly two legacy warranty durations on page 4');
++const pdf=await PDFDocument.create();pdf.registerFontkit(fontkit);
++const pages=await pdf.copyPages(source,Array.from({length:30},(_,i)=>i));for(const page of pages)pdf.addPage(page);
++const regular=await pdf.embedFont(await readFile('public/fonts/barlow-regular.ttf'),{subset:true}),bold=await pdf.embedFont(await readFile('public/fonts/barlow-semibold.ttf'),{subset:true});
++const W=595.28,H=841.89,M=46,C=W-M*2,ink=rgb(.09,.22,.17),paper=rgb(.97,.965,.95),white=rgb(1,1,1);let page=pdf.addPage([W,H]),y;
++function text(value,{x=M,width=C,size=11,font=regular,color=ink,line=15,gap=7}={}){
++ let row='';for(const word of String(value).replace(/[–—]/g,'-').split(/\s+/)){const next=row?row+' '+word:word;if(font.widthOfTextAtSize(next,size)>width&&row){page.drawText(row,{x,y,size,font,color});y-=line;row=word;}else row=next;}if(row){page.drawText(row,{x,y,size,font,color});y-=line;}y-=gap;if(y<45)throw Error('Handbook revision content exceeds page');
++}
++function link(label,url,{x=M}={}){const base=y;text(label,{x,size:9.3,line:13,gap:3});const width=regular.widthOfTextAtSize(label,9.3);page.drawLine({start:{x,y:base-2},end:{x:x+width,y:base-2},color:ink,thickness:.4});page.node.addAnnot(pdf.context.register(pdf.context.obj({Type:'Annot',Subtype:'Link',Rect:[x,base-2,x+width,base+10],Border:[0,0,0],A:{Type:'Action',S:'URI',URI:PDFString.of(url)}})));}
++page.drawRectangle({x:0,y:0,width:W,height:H,color:paper});page.drawRectangle({x:0,y:H-275,width:W,height:275,color:ink});
++y=H-65;text('Zenith Porcelain',{font:bold,size:19,line:25,color:white,gap:10});text('2 YIL GARANTİ',{font:bold,size:16,line:21,color:white,gap:10});text(company.warranty.tr,{size:10.6,line:15,color:white,gap:10});y=H-250;text(`WhatsApp ${company.whatsapp}  |  Tel ${company.organization.telephone}  |  ${company.organization.email}`,{size:9,color:white,line:13,gap:0});
++y=H-320;text('Adresler ve ziyaret saatleri',{font:bold,size:14,line:19,gap:8});text(company.visitingHours.tr,{size:10.5,line:14,gap:10});const top=y;
++for(let i=0;i<locationIds.length;i++){const id=locationIds[i],loc=companyLocation(id),x=M+(i%2)*(C/2+10);y=top-Math.floor(i/2)*108;text(locationDetails[id].tr,{font:bold,size:11.5,line:15,gap:5,x,width:C/2-15});text(`${loc.address.streetAddress}, ${loc.address.addressLocality} / ${loc.address.addressRegion}`,{size:10,line:14,gap:4,x,width:C/2-15});link('Ziyaret ayrıntıları','https://zenithporcelain.com'+locationHref(id),{x});}
++y=top-225;text(`Eski ${company.formerFactory.addressLabel} fabrika adresi kapalıdır. Ziyaret öncesinde numune bulunurluğunu ve özel gün saatlerini teyit edin.`,{size:9.8,line:14,gap:12});text('Onaylı şirket standardı - sürüm notu',{font:bold,size:11,line:15,gap:5});text('Teknik bölümler ve örnek krokiler onaylı Rev. 1 olarak korunmuştur. Rev. 1.1, garanti kapsamı ile güncel şirket ve ziyaret bilgilerini yeniler. Uygulamada seçilen ürünün güncel üretici kılavuzu esas alınır.',{size:9.4,line:13,gap:4});
++page.drawText(`${resource.code} · Rev. ${resource.version} · ${resource.reviewed}`,{x:M,y:27,size:8,font:regular,color:ink});page.drawText('31 / 31',{x:W-M-24,y:27,size:8,font:regular,color:ink});
++const cover=pdf.getPage(0);cover.drawText(`${resource.code} · Güncel sürüm: Rev. ${resource.version} · ${resource.reviewed}`,{x:M,y:108,size:8,font:bold,color:ink});cover.drawText('Onaylı teknik bölümler Rev. 1 olarak korunmuştur. Garanti ve iletişim bilgileri son sayfada güncellenmiştir.',{x:M,y:94,size:7.5,font:regular,color:ink});
++pdf.setTitle(`${resource.title} | Rev. ${resource.version}`);pdf.setAuthor(company.organization.name);pdf.setSubject(`Onaylı şirket standardı; teknik Rev. 1; garanti ve iletişim Rev. ${resource.version}`);pdf.setCreator('Zenith Porcelain approved handbook revision');pdf.setCreationDate(new Date(resource.reviewed+'T00:00:00Z'));pdf.setModificationDate(new Date(resource.reviewed+'T00:00:00Z'));pdf.catalog.set(PDFName.of('Lang'),PDFString.of('tr'));
++const bytes=await pdf.save();await writeFile('public'+resource.pdf,bytes);await writeFile('app/lib/handbook-pdf-meta.json',JSON.stringify({bytes:bytes.length},null,2)+'\n');await mkdir('qa',{recursive:true});await writeFile('qa/handbook-revision-manifest.json',JSON.stringify({url:resource.pdf,pages:31,version:resource.version,technicalRevision:'1',bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),approvedByOwner:true},null,2)+'\n');console.log('Generated approved handbook revision:',bytes.length,'bytes');
+--- a/tests/release/handbook-warranty.spec.ts
++++ b/tests/release/handbook-warranty.spec.ts
+@@ -0,0 +1,13 @@
++import {test,expect} from '@playwright/test';
++import {PDFDocument} from 'pdf-lib';
++import {handbookResource as resource} from '../../app/handbook-resource';
++import company from '../../app/company-data.json' with {type:'json'};
++import {readFileSync} from 'node:fs';
++import {createHash} from 'node:crypto';
++test('Approved handbook revision is served and old download redirects',async({request})=>{
++ const old=await request.get(resource.source,{maxRedirects:0});expect(old.status()).toBe(308);expect(old.headers().location).toBe(resource.pdf);
++ const response=await request.get(resource.pdf);expect(response.status()).toBe(200);const body=await response.body();const manifest=JSON.parse(readFileSync('qa/handbook-revision-manifest.json','utf8'));expect(createHash('sha256').update(body).digest('hex')).toBe(manifest.sha256);expect(body.length).toBe(resource.bytes);const pdf=await PDFDocument.load(body);expect(pdf.getPageCount()).toBe(31);expect(pdf.getTitle()).toContain('Rev. 1.1');
++});
++test('Handbook landing page publishes owner-approved warranty and current PDF',async({page})=>{
++ await page.goto('/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi');await expect(page.locator('main')).toContainText(company.warranty.tr);expect(await page.locator(`a[href="${resource.pdf}"]`).count()).toBeGreaterThan(0);
++});
+--- a/app/bilgi-merkezi/handbook-article.ts
++++ b/app/bilgi-merkezi/handbook-article.ts
+@@ -1,3 +1,5 @@
++import {handbookResource} from "../handbook-resource";
++import company from "../company-data.json";
+ import type { KnowledgeArticle } from "./article-data";
+ 
+ export const handbookArticle: KnowledgeArticle = {
+@@ -8,18 +10,19 @@
+   eyebrow: "İndirilebilir teknik rehber",
+   intro: "İyi bir porselen uygulaması, plaka kesilmeden önce başlar. Duvarın açısı, cihazın montaj föyü, birleşimin yeri ve parçanın taşıma güzergâhı aynı çizimde buluşmalıdır. Zenith Porcelain'in porselen tezgâh ölçü ve montaj rehberi, sahadaki bilgiyi üretim ve montaj ekiplerinin okuyabileceği ortak bir teknik dile dönüştürmek için hazırlandı.",
+   published: "2026-10-06",
+-  updated: "2026-10-06",
++  updated: handbookResource.reviewed,
+   keywords: ["porselen tezgâh ölçü ve montaj rehberi", "mutfak tezgâhı ölçüsü nasıl alınır", "porselen tezgâh krokisi", "porselen plaka montajı", "ada tezgâhı ölçülendirme"],
+   download: {
+-    url: "/downloads/zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-2026.pdf",
+-    filename: "zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-2026.pdf",
++    url: handbookResource.pdf,
++    filename: handbookResource.filename,
+     title: "Ölçü, Kroki ve Montaj Teknik El Kitabı",
+     pages: 31,
+-    bytes: 198942,
+-    version: "ZP-EK-01 · Rev. 1 · 2026",
++    bytes: handbookResource.bytes,
++    version: handbookResource.edition,
+     cover: "/images/porselen-olcu-kroki-montaj-el-kitabi-kapak.png",
+   },
+   sections: [
++    {heading: "İki yıllık garanti kapsamı", paragraphs: [company.warranty.tr, "Bu el kitabı onaylı şirket standardıdır. Rev. 1.1 garanti ve iletişim bilgilerini günceller; onaylı teknik bölümler Rev. 1 olarak korunmuştur."]},
+     {
+       heading: "Porselen tezgâh ölçü ve montaj rehberi neler içeriyor?",
+       paragraphs: ["31 sayfalık el kitabı, büyük ebat porselen yüzeylerde keşiften teslim kontrolüne uzanan iş akışını anlatır. Ölçü hazırlık listelerini, kroki sembollerini ve uygulama detaylarını aynı kaynakta toplar. Altı örnek kroki; L ve U mutfak tezgâhı, ada tezgâhı, şömine, duvar yerleşimi ve denizlik detayları üzerinden anlatımı somutlaştırır."],
+--- a/app/components/renewal/resources.tsx
++++ b/app/components/renewal/resources.tsx
+@@ -1,8 +1,10 @@
++import {handbookResource} from "../../handbook-resource";
++import {capabilityResource} from '../../capability-resource';
+ import RenewalShell from './shell';
+ import { enquiryHref } from '../../lib/catalog';
+ export const documents=[
+- {id:'measurement-installation',tr:'Ölçü, kroki ve montaj el kitabı',en:'Measurement, sketch & installation handbook',lang:'TR',file:'/downloads/zenith-porcelain-olcu-kroki-montaj-el-kitabi-rev1-2026.pdf',cover:'/images/porselen-olcu-kroki-montaj-el-kitabi-kapak.png',trText:'Saha ölçüsü, cihaz açıklıkları, kenarlar ve teslim kontrolleri için ortak teknik dil.',enText:'Site measurements, appliance openings, edges and handover checks in one technical reference.'},
++ {id:'measurement-installation',tr:'Ölçü, kroki ve montaj el kitabı',en:'Measurement, sketch & installation handbook',lang:'TR',file:handbookResource.pdf,cover:'/images/porselen-olcu-kroki-montaj-el-kitabi-kapak.png',trText:'Saha ölçüsü, cihaz açıklıkları, kenarlar ve teslim kontrolleri için ortak teknik dil.',enText:'Site measurements, appliance openings, edges and handover checks in one technical reference.'},
+  {id:'packaging-handling',tr:'Paketleme ve taşıma standardı',en:'Packaging & handling standard',lang:'EN',file:'/downloads/zenith-porcelain-packaging-handling-standard-rev1-2026.pdf',cover:'/images/zenith-packaging-handling-standard-cover.jpg',trText:'İhracat ve proje sevkiyatlarında paketleme, elleçleme ve kabul süreci.',enText:'Packaging, handling and receiving guidance for export and project deliveries.'},
+- {id:'export-capabilities',tr:'İhracat ve üretim yetkinlikleri',en:'Export & fabrication capabilities',lang:'EN',file:'/downloads/zenith-porcelain-export-capabilities-en.pdf',cover:'/images/legacy/eskisehir-factory.webp',trText:'Üretim kapsamı, tesis ve ihracat projesi için başlangıç bilgileri.',enText:'Fabrication scope, facilities and the information needed to begin an export enquiry.'}
++ {id:'export-capabilities',tr:'İhracat ve üretim yetkinlikleri',en:'Export & fabrication capabilities',lang:'EN',file:capabilityResource.pdf,cover:'/images/legacy/eskisehir-factory.webp',trText:'Üretim kapsamı, tesis ve ihracat projesi için başlangıç bilgileri.',enText:'Fabrication scope, facilities and the information needed to begin an export enquiry.'}
+ ];
+-export default function Resources({en=false}:{en?:boolean}) {const t=(a:string,b:string)=>en?b:a;return <RenewalShell en={en}><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('TEKNİK KAYNAKLAR','TECHNICAL RESOURCES')}</p><h1>{t('Doğru karar,','Better decisions.')}<br/><em>{t('erişilebilir bilgi.','Accessible information.')}</em></h1><p>{t('Projenin başından teslimine kadar kullanabileceğiniz rehberler. PDF dosyalarını üyelik veya form doldurmadan indirin.','Practical references from project planning to handover. Download the PDFs without registration or a form.')}</p></section><section className="rn-container rn-document-grid">{documents.map(d=><article key={d.id}><img src={d.cover} alt="" width="440" height="550" loading="lazy"/><p className="rn-eyebrow">{d.lang} / PDF</p><h2>{en?d.en:d.tr}</h2><p>{en?d.enText:d.trText}</p><a className="rn-button" href={d.file} download data-ga-event="teknik_foy_indir" data-document-id={d.id} data-file-extension="pdf" data-document-language={d.lang.toLowerCase()} data-cta-location="resource_library">{t('PDF indir','Download PDF')} ↓</a></article>)}</section><section className="rn-container rn-section rn-resource-strip"><div><p className="rn-eyebrow">{t('ÜRÜNE ÖZEL BELGELER','PRODUCT-SPECIFIC DOCUMENTATION')}</p><h2>{t('Teknik föy, CAD/BIM veya sertifika mı gerekiyor?','Need a datasheet, CAD/BIM file or certificate?')}</h2><p>{t('Marka, model, kalınlık ve ihtiyaç duyduğunuz belgeyi belirtin. Mevcut dosyalar ve üreticiden teyit edilmesi gereken bilgiler teknik görüşmede ayrılır. Genel rehberler ürün sertifikası veya garanti belgesi değildir.','Specify the brand, model, thickness and required document. We distinguish available files from information requiring manufacturer confirmation. General guides are not product certificates or warranties.')}</p></div><a className="rn-button" href={enquiryHref(en,'technical')}>{t('Teknik ekibe danış','Ask the technical team')} ↗</a></section></RenewalShell>}
++export default function Resources({en=false}:{en?:boolean}) {const t=(a:string,b:string)=>en?b:a;return <RenewalShell en={en}><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('TEKNİK KAYNAKLAR','TECHNICAL RESOURCES')}</p><h1>{t('Doğru karar,','Better decisions.')}<br/><em>{t('erişilebilir bilgi.','Accessible information.')}</em></h1><p>{t('Projenin başından teslimine kadar kullanabileceğiniz rehberler. PDF dosyalarını üyelik veya form doldurmadan indirin.','Practical references from project planning to handover. Download the PDFs without registration or a form.')}</p></section><section className="rn-container rn-document-grid">{documents.map(d=><article key={d.id}><img src={d.cover} alt="" width="440" height="550" loading="lazy"/><p className="rn-eyebrow">{d.lang} / PDF</p><h2>{en?d.en:d.tr}</h2><p>{en?d.enText:d.trText}</p>{d.id==='export-capabilities'&&<p className="rn-fine">{capabilityResource.code} · Rev. {capabilityResource.version} · {t('Bilgi kontrolü','Facts reviewed')}: {capabilityResource.reviewed}</p>}<a className="rn-button" href={d.file} download data-ga-event="teknik_foy_indir" data-document-id={d.id} data-file-extension="pdf" data-document-language={d.lang.toLowerCase()} data-cta-location="resource_library">{t('PDF indir','Download PDF')} ↓</a></article>)}</section><section className="rn-container rn-section rn-resource-strip"><div><p className="rn-eyebrow">{t('ÜRÜNE ÖZEL BELGELER','PRODUCT-SPECIFIC DOCUMENTATION')}</p><h2>{t('Teknik föy, CAD/BIM veya sertifika mı gerekiyor?','Need a datasheet, CAD/BIM file or certificate?')}</h2><p>{t('Marka, model, kalınlık ve ihtiyaç duyduğunuz belgeyi belirtin. Mevcut dosyalar ve üreticiden teyit edilmesi gereken bilgiler teknik görüşmede ayrılır. Genel rehberler ürün sertifikası veya garanti belgesi değildir.','Specify the brand, model, thickness and required document. We distinguish available files from information requiring manufacturer confirmation. General guides are not product certificates or warranties.')}</p></div><a className="rn-button" href={enquiryHref(en,'technical')}>{t('Teknik ekibe danış','Ask the technical team')} ↗</a></section></RenewalShell>}

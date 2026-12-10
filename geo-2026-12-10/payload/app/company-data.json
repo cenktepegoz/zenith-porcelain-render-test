@@ -268,5 +268,18 @@
     "status": "closed",
     "addressLabel": "Teksan / Adahisar",
     "currentLocationId": "eskisehir-factory"
+  },
+  "warranty": {
+    "years": 2,
+    "startsAt": "delivery",
+    "reviewed": "2026-12-10",
+    "confirmedByOwner": true,
+    "tr": "Zenith Porcelain tarafından teslim edilen ürün ve uygulamalar, teslim tarihinden itibaren 2 yıl süreyle, müşteri kullanımından kaynaklanmayan tüm malzeme, üretim ve montaj kusurlarına karşı garanti kapsamındadır. Bu kapsamdaki kusurlar ücretsiz giderilir. Daha önce verilmiş yazılı garanti taahhütleri ve müşterinin yasal hakları saklıdır.",
+    "en": "Products and applications delivered by Zenith Porcelain are covered for two years from delivery against all material, fabrication and installation defects not caused by customer use. Defects within this scope are remedied free of charge. Previous written warranty commitments and statutory customer rights remain unaffected."
+  },
+  "handbookApproval": {
+    "status": "approved_company_standard",
+    "technicalRevision": "1",
+    "ownerConfirmed": "2026-12-10"
   }
 }
