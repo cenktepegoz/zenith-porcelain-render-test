@@ -1,0 +1,2327 @@
+{
+  "checkedAt": "2026-12-10",
+  "scope": "Manufacturer page checks for listed fields only. HTTP success is not technical verification. No stock, warranty, installation suitability, certification or complete variant combination claims. Network failures are observations, not proof a public URL is broken.",
+  "products": [
+    {
+      "id": "dekton-laurent",
+      "model": "Laurent",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/laurent/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        8,
+        12,
+        20
+      ],
+      "finishLabel": "Matte",
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [
+        "Manufacturer page: Thicknesses 0.8, 1.2, 2.0 cm; finish Matte. Independently checked with web reader on 2026-12-10."
+      ],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-rem",
+      "model": "Rem",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/rem/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-nara",
+      "model": "Nara",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/nara/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-ava",
+      "model": "Ava",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/ava/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-trevi",
+      "model": "Trevi",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/trevi/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-sabbia",
+      "model": "Sabbia",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/sabbia/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-neural",
+      "model": "Neural",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/neural/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-awake",
+      "model": "Awake",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/awake/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-somnia",
+      "model": "Somnia",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/somnia/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-trance",
+      "model": "Trance",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/trance/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-lucid",
+      "model": "Lucid",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/lucid/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-morpheus",
+      "model": "Morpheus",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/morpheus/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-bromo",
+      "model": "Bromo",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/pt-pt/cores/dekton/bromo/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-aeris",
+      "model": "Aeris",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/aeris/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-laos",
+      "model": "Laos",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/laos/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-kreta",
+      "model": "Kreta",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/kreta/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "dekton-helena",
+      "model": "Helena",
+      "brand": "Dekton",
+      "source": "https://www.cosentino.com/colors/dekton/helena/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 307: Temporary Redirect",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "anatolia-ariel-bianco",
+      "model": "Ariel Bianco",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
+      "title": "Anatolia | Majesto, Ariel Bianco, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "d73ed6853a1967e3ee929d3c2e5d9ace920ad91ad195ec52f8ca2cb456a73aff"
+    },
+    {
+      "id": "anatolia-calacatta-borghini",
+      "model": "Calacatta Borghini",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-borghini",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/calacatta-borghini",
+      "title": "Anatolia | Majesto, Calacatta Borghini, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "88a0a5b23cc971ca9fa27d1d48b9c336557237748ea1f8f97e9b45fad1ee26e9"
+    },
+    {
+      "id": "anatolia-calacatta-oro",
+      "model": "Calacatta Oro",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-oro",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/calacatta-oro",
+      "title": "Anatolia | Majesto, Calacatta Oro, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "a132df5e1b70af06f0492af68397148e4f4d71b6e209fff7f979bbb4d7d08d7b"
+    },
+    {
+      "id": "anatolia-bianco-gioia",
+      "model": "Bianco Gioia",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/bianco-gioia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/bianco-gioia",
+      "title": "Anatolia | Majesto, Bianco Gioia, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka — 8 görsel; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka — 10 görsel; Parlak / Honlu"
+      ],
+      "htmlSha256": "b1fa5d4689e2b262cdc7ce83184b203c2627f0b2ab33ea449edfc0c729c8a10d"
+    },
+    {
+      "id": "anatolia-statuario",
+      "model": "Statuario",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/statuario",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/statuario",
+      "title": "Anatolia | Majesto, Statuario, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "c411f813a112e240e81ab01bdd89a7fc71902b94afe868ea7c7e65aef8fbb1f4"
+    },
+    {
+      "id": "anatolia-calacatta-corchia",
+      "model": "Calacatta Corchia",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-corchia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/calacatta-corchia",
+      "title": "Anatolia | Majesto, Calacatta Corchia, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka — 8 görsel; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka — 10 görsel; Parlak / Honlu"
+      ],
+      "htmlSha256": "6d85a23210b4829bdd7811c24117da49ac9b0b4cba90f3cf064fe1d364a7fc01"
+    },
+    {
+      "id": "anatolia-bianco-stratura",
+      "model": "Bianco Stratura",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/bianco-stratura",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/bianco-stratura",
+      "title": "Anatolia | Majesto, Bianco Stratura, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka — 6 görsel; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka — 8 görsel; Parlak / Honlu"
+      ],
+      "htmlSha256": "7a26f0e9f9723a3a8fd7d07ed073b898adc606fd8eab66ee59227f080cb115c3"
+    },
+    {
+      "id": "anatolia-calacatta-cremo",
+      "model": "Calacatta Cremo",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-cremo",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/calacatta-cremo",
+      "title": "Anatolia | Majesto, Calacatta Cremo, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "e9404020b2bd7f2031920960ddce7d2cf0f69b835829d96dfb7db0ace69a6333"
+    },
+    {
+      "id": "anatolia-crystal-bianco",
+      "model": "Crystal Bianco",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/crystal-bianco",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/crystal-bianco",
+      "title": "Anatolia | Majesto, Crystal Bianco, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "7e4e25e160ea30831a02448e187d00c8ceafa14aed938b1ed7ad311814b7640e"
+    },
+    {
+      "id": "anatolia-arabescato-corchia",
+      "model": "Arabescato Corchia",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/arabescato-corchia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/arabescato-corchia",
+      "title": "Anatolia | Majesto, Arabescato Corchia, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka — 8 görsel; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "98ac7347bd5d96d771598dba5428e8abe042557892fd143958cec263ef2a51b5"
+    },
+    {
+      "id": "anatolia-gemma-bronze",
+      "model": "Gemma Bronze",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/gemma-bronze",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/gemma-bronze",
+      "title": "Anatolia | Majesto, Gemma Bronze, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "f9a3b6bf02d3708a9474eadff50eb765310224a83e0d6de7f7d07c0830c7dc0b"
+    },
+    {
+      "id": "anatolia-taj-mahal",
+      "model": "Taj Mahal",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
+      "title": "Anatolia | Majesto, Taj Mahal, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "230a5d32f25993c5f778ad0f4ff268fc3909f102b6979e0d9a3f45a42073a18f"
+    },
+    {
+      "id": "anatolia-french-vanilla",
+      "model": "French Vanilla",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/french-vanilla",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/french-vanilla",
+      "title": "Anatolia | Majesto, French Vanilla, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "62558fc5a4593c92ebe341d4330a9bfdda2d77f76e8d91b76087ff7c429ed97f"
+    },
+    {
+      "id": "anatolia-travertino-classico",
+      "model": "Travertino Classico",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/travertino-classico",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Honlu Plus / Organik mat / Grained",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/travertino-classico",
+      "title": "Anatolia | Majesto, Travertino Classico, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Honlu Plus / Organik mat",
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Grained",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Honlu Plus"
+      ],
+      "htmlSha256": "9ab1f1384abca63cabf5a323af0e6b0c3ca2a2102286ef7bd56a3010571dac2b"
+    },
+    {
+      "id": "anatolia-foresta",
+      "model": "Foresta",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/foresta",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/foresta",
+      "title": "Anatolia | Majesto, Foresta, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "59a80f34650b7375b123f46432f113f4b479e8b96885925134ed57e48fd14d06"
+    },
+    {
+      "id": "anatolia-macchia-vecchia",
+      "model": "Macchia Vecchia",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/macchia-vecchia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/macchia-vecchia",
+      "title": "Anatolia | Majesto, Macchia Vecchia, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "f308ae9018d6049a835dca157061c13635f09cf95cc9187daa3a3dd840254ec1"
+    },
+    {
+      "id": "anatolia-travertino-titanium",
+      "model": "Travertino Titanium",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/travertino-titanium",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Honlu Plus / Organik mat / Grained",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/travertino-titanium",
+      "title": "Anatolia | Majesto, Travertino Titanium, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Honlu Plus / Organik mat",
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Grained",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Honlu Plus"
+      ],
+      "htmlSha256": "9514346bd41e9db4ea082058d146bef1be39c532cc79fc58d61e4018f32bd113"
+    },
+    {
+      "id": "anatolia-atlantic-ocean",
+      "model": "Atlantic Ocean",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/atlantic-ocean",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/atlantic-ocean",
+      "title": "Anatolia | Majesto, Atlantic Ocean, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "d0fe2db38878d673be9944fdca305eec2c35035991ab7d4f0858478dadd724b3"
+    },
+    {
+      "id": "anatolia-ceppo-di-gre",
+      "model": "Ceppo di Gré",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/ceppo-di-gre",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Honlu Plus / Organik mat",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/ceppo-di-gre",
+      "title": "Anatolia | Majesto, Ceppo di Gre, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Honlu Plus / Organik mat",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Honlu Plus"
+      ],
+      "htmlSha256": "b0ec71d9952d334c187ea20980b62c26327da50d84b22a61d808f909f2383374"
+    },
+    {
+      "id": "anatolia-pietra-imperiale",
+      "model": "Pietra Imperiale",
+      "brand": "Anatolia",
+      "source": "https://www.anatolia.com/tr/collections/majesto/pietra-imperiale",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "sizes",
+        "thicknesses",
+        "finishLabel"
+      ],
+      "sizes": [
+        "1600x3200",
+        "1200x2800"
+      ],
+      "thicknesses": [
+        6.0
+      ],
+      "finishLabel": "Parlak / Honlu",
+      "httpObservation": 200,
+      "finalUrl": "https://www.anatolia.com/tr/collections/majesto/pietra-imperiale",
+      "title": "Anatolia | Majesto, Pietra Imperiale, Colorsync Porselen.",
+      "error": null,
+      "sourceExcerpt": [
+        "160 x 320 x 0,6 cm; Rektifiye sinterlenmiş plaka; Parlak / Honlu",
+        "120 x 280 x 0,6 cm; Rektifiye porselen plaka; Parlak / Honlu"
+      ],
+      "htmlSha256": "b6f79b05a1be44ddfed65092eaf42b320e4d94270e54f5b3b7b281ffc661e6ba"
+    },
+    {
+      "id": "florim-bianco-lasa",
+      "model": "Bianco Lasa",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/bianco-lasa",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/bianco-lasa",
+      "title": "Color Bianco Lasa | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nBianco Lasa\n772951\n772948"
+      ],
+      "htmlSha256": "4323acab770d3d1ee5a5a1f67b2302aa6d7c0d9054afd6b6217b2b20d36f484d"
+    },
+    {
+      "id": "florim-marble-breach-a",
+      "model": "Marble Breach A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-breach-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-breach-a",
+      "title": "Color Marble Breach A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Breach A\n768749\n768746"
+      ],
+      "htmlSha256": "0bc6388e36ee0cb0677f52964bae9347bdfd9c6e6b53826af75f17a3dc9e50a3"
+    },
+    {
+      "id": "florim-marble-calacatta-a",
+      "model": "Marble Calacatta A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Matte Soft",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-a",
+      "title": "Color Marble Calacatta A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nMatte Soft\nTechnology\nSize\nEdge\nColor\nMatte Soft\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Calacatta A\n751367"
+      ],
+      "htmlSha256": "e7e0f31f938398b19c327c94bb29d9b23960ea3a2dc9430e1ef83fcbe94700a3"
+    },
+    {
+      "id": "florim-marble-calacatta-gold-a",
+      "model": "Marble Calacatta Gold A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-a",
+      "title": "Color Marble Calacatta Gold A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Calacatta Gold A\n751349\n751343"
+      ],
+      "htmlSha256": "41e9acfb9f1dee62f3201e744692d89f807a2f53d875e4d43dc5a6264d640ee6"
+    },
+    {
+      "id": "florim-marble-calacatta-gold-b",
+      "model": "Marble Calacatta Gold B",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-b",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-b",
+      "title": "Color Marble Calacatta Gold B | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Calacatta Gold B\n751361\n751355"
+      ],
+      "htmlSha256": "07b79cd1d7e8fb9034b95ff4399d4d42db9cb86293d404f0639a43752c4b4542"
+    },
+    {
+      "id": "florim-apuano-oro",
+      "model": "Apuano Oro",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/apuano-oro",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte Silk",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/apuano-oro",
+      "title": "Color Apuano Oro | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte Silk\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte Silk\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nApuano Oro\n791763\n791762"
+      ],
+      "htmlSha256": "dcdd65b92ff01b1b8b8e12a43de7c972abb7e463d86dc73f3f532d9800d4c667"
+    },
+    {
+      "id": "florim-marble-statuario-a",
+      "model": "Marble Statuario A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-a",
+      "title": "Color Marble Statuario A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Statuario A\n751325\n751319"
+      ],
+      "htmlSha256": "ea056480dfb9526d10bcbe2b9927b85d3b2c1e5191759836bd45cfc540f67b12"
+    },
+    {
+      "id": "florim-marble-statuario-b",
+      "model": "Marble Statuario B",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-b",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-b",
+      "title": "Color Marble Statuario B | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Statuario B\n751337\n751331"
+      ],
+      "htmlSha256": "9858b3c1c165508cb3a6e43f9fd66a092c14377b749e582105922188b9b17d32"
+    },
+    {
+      "id": "florim-eternal-gold-a",
+      "model": "Eternal Gold A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-a",
+      "title": "Color Eternal Gold A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nEternal Gold A\n777559"
+      ],
+      "htmlSha256": "5bdcfe675e6a73adccf1198717b960dca4d66a564c1dd719b008eb0a7df97274"
+    },
+    {
+      "id": "florim-eternal-gold-b",
+      "model": "Eternal Gold B",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-b",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-b",
+      "title": "Color Eternal Gold B | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nEternal Gold B\n777561"
+      ],
+      "htmlSha256": "b7cc9c209cf7799c6e560c286c3662be80bf6d35a14b3574a52e2d3ea1e85497"
+    },
+    {
+      "id": "florim-marble-mahal",
+      "model": "Marble Mahal",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-mahal",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Matte Silk",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-mahal",
+      "title": "Color Marble Mahal | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nMatte Silk\nTechnology\nSize\nEdge\nColor\nMatte Silk\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nMarble Mahal\n784121"
+      ],
+      "htmlSha256": "07f738670922ca75003faadffa449b57654d63c0a31fe7c4d48d19bd50423e02"
+    },
+    {
+      "id": "florim-yamuna",
+      "model": "Yamuna",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/yamuna",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/yamuna",
+      "title": "Color Yamuna | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nYamuna\n772929\n772928"
+      ],
+      "htmlSha256": "9b85f6950ba613d8be6a08acbbb98759b9c65241ee6c97a001aaf048fc515064"
+    },
+    {
+      "id": "florim-marble-yamuna-opal",
+      "model": "Marble Yamuna Opal",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-yamuna-opal",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte Silk",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-yamuna-opal",
+      "title": "Color Marble Yamuna Opal | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte Silk\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte Silk\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nMarble Yamuna Opal\n784233\n784173"
+      ],
+      "htmlSha256": "6bd8e92fe3981f1cf0626681eb281e383a7b559bf63ef32f852c048b8e2e2e2e"
+    },
+    {
+      "id": "florim-marble-capraia",
+      "model": "Marble Capraia",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-capraia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-capraia",
+      "title": "Color Marble Capraia | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nMarble Capraia\n773453\n773451"
+      ],
+      "htmlSha256": "16fcef5f4a01d49c43c3e44a774b349d576ca9ed1a4e15f1da45b2c6e1d39917"
+    },
+    {
+      "id": "florim-tundra",
+      "model": "Tundra",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/tundra",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/tundra",
+      "title": "Color Tundra | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nTundra\n777572\n777578"
+      ],
+      "htmlSha256": "0f0c3ffc1cb370a2d2c666882a70ebdf50091cd02a77407ffb09612cbe6fe48a"
+    },
+    {
+      "id": "florim-tundra-a",
+      "model": "Tundra A",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/tundra-a",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        12,
+        20
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/tundra-a",
+      "title": "Color Tundra A | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n12 mm | 1/2\n20 mm | 3/4\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nTundra A\n777584\n777594"
+      ],
+      "htmlSha256": "348ca58b3594b92c821c4b07c2b81c2c50090f3297cbadf64c5ebadea9357011"
+    },
+    {
+      "id": "florim-tundra-b",
+      "model": "Tundra B",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/tundra-b",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/tundra-b",
+      "title": "Color Tundra B | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nTundra B\n777585\n777595"
+      ],
+      "htmlSha256": "26854efb6a458149ec6d66347e761cdf5dd53b4b9bf4a60258dbc4b24b954e38"
+    },
+    {
+      "id": "florim-marble-sequoia",
+      "model": "Marble Sequoia",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
+      "title": "Color Marble Sequoia | Florim",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "af4ee605cf5524a835c08c8487b0ef0703852bcd449fdb15aa24608b20358ff7"
+    },
+    {
+      "id": "florim-marfil",
+      "model": "Marfil",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/marfil",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        6,
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Glossy Mirror / Matte - Naturale",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/marfil",
+      "title": "Color Marfil | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n6 mm | 1/4\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nTechnology\nSize\nEdge\nColor\nGlossy Mirror\nMatte - Naturale\nFine porcelain stoneware\n160x320\n63″x126″\nRectified (single caliber)*\nMarfil\n777606\n777600"
+      ],
+      "htmlSha256": "7b4c5109b455333c8c2956eda398479f0bd4eac2e54c05921d7bb1680893119c"
+    },
+    {
+      "id": "florim-bronze-fantasy",
+      "model": "Bronze Fantasy",
+      "brand": "Florim",
+      "source": "https://www.florim.com/en/products/all-collections/marble/bronze-fantasy",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [
+        "thicknesses",
+        "sizes",
+        "finishLabel"
+      ],
+      "thicknesses": [
+        12
+      ],
+      "sizes": [
+        "1600x3200"
+      ],
+      "finishLabel": "Matte Leather / Matte Silk",
+      "httpObservation": 200,
+      "finalUrl": "https://www.florim.com/en/products/all-collections/marble/bronze-fantasy",
+      "title": "Color Bronze Fantasy | Florim",
+      "error": null,
+      "sourceExcerpt": [
+        "Thickness\n:\n12 mm | 1/2\nTechnology\nSize\nEdge\nColor\nMatte Leather\nMatte Silk\nTechnology\nSize\nEdge\nColor\nMatte Leather\nMatte Silk\nPorcelain tile with glass fibre mat backing\n160x320\n63″x126″\nNatural (pressed)\nBronze Fantasy\n791726\n791725"
+      ],
+      "htmlSha256": "c006166666a5ba388145320df7be220434c06be4f5c9f6916f1b40024c969c33"
+    },
+    {
+      "id": "t-one-alaska-white",
+      "model": "Alaska White",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/alaska-white-parlak-kalesinterflex-porselen-plaka-160x320-310101109146",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "0a65ba7a22fab3076ea7e99d227f389e6cb429c139f994fa6a37e42aed6df51c"
+    },
+    {
+      "id": "t-one-arabescato-oro",
+      "model": "Arabescato Oro",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "8a8f944a3024a99e2b768f1772fb81f500b5415aeec4aeb9bfa2fe131c2669c7"
+    },
+    {
+      "id": "t-one-arche",
+      "model": "Arche",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/arche-mat-beyaz-kalesinterflex-porselen-plaka-100x300-310101108493",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "a641c135b6e75cfe3879c8fa30fc81daaa6a7989b422afca8459e36538e66d79"
+    },
+    {
+      "id": "t-one-jasmine",
+      "model": "Jasmine",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/jasmine-mat-kalesinterflex-porselen-plaka-160x320-310101109575",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "17399689740b0d27745e39a84b8e97ff7156fde92ee512cc37f6f876287f616c"
+    },
+    {
+      "id": "t-one-moondust",
+      "model": "Moondust",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/moondust-mat-kalesinterflex-porselen-plaka-160x320-310101109365",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "b33bf7d2241a385d1dda52f6988394fa2183be6f942b67108add90a2bff53999"
+    },
+    {
+      "id": "t-one-blue-blossoms",
+      "model": "Blue Blossoms",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/blue-blossoms-mat-kalesinterflex-porselen-plaka-160x320-310101109355",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "e31758b5430e59c417e69c99d6096115bb6030e76da2dd5bf5c3de8e08932079"
+    },
+    {
+      "id": "t-one-artwall-lace",
+      "model": "Artwall Lace",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "5f9b68d2ac06b0c248d5b00403207cb7786ed6b5703cd70bdf608d6f3bcdefe2"
+    },
+    {
+      "id": "t-one-black-swan",
+      "model": "Black Swan",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/black-swan-mat-kalesinterflex-porselen-plaka-160x320-310101111592",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "573e89d9594b469be89a4d0b970b762d1bc3a97a2b7269dcde31ba75b56d4f2a"
+    },
+    {
+      "id": "t-one-borgogna-stone-natural",
+      "model": "Borgogna Stone Natural",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/borgogna-stone-natural-mat-porselen-plaka-160x320-310101111453",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 404: Not Found",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "t-one-borgogna-stone-bone",
+      "model": "Borgogna Stone Bone",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/borgogna-stone-mat-kemik-porselen-plaka-162x323-310101114094",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 404: Not Found",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "t-one-bronze-line",
+      "model": "Bronze Line",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/bronze-line-parlak-kalesinterflex-porselen-plaka-162x323-310101108992",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "30aedf17075e9f43a5f596aa1bb119fb577a77c19fc87732a48f7b7d5ac68795"
+    },
+    {
+      "id": "t-one-c-stone-anthracite",
+      "model": "C-Stone Anthracite",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/c-stone-mat-antrasit-porselen-plaka-60x360-310101105312",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 404: Not Found",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "t-one-calacatta-caldia",
+      "model": "Calacatta Caldia",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-caldia-mat-kalesinterflex-porselen-plaka-160x320-310101108715",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "5eafe77b2efdc7cf1018552e4c17b90300c95f7ffa8cc5b8550034e7bfb22ca7"
+    },
+    {
+      "id": "t-one-calacatta-capraia",
+      "model": "Calacatta Capraia",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "136043411dd22fdc050eb9563560caabadbda25d498f740975b28d96c16fd202"
+    },
+    {
+      "id": "t-one-calacatta-extra-vein",
+      "model": "Calacatta Extra Vein",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-extra-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110575",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "3814de90d589a8f0d1049a8d7052582d02813d184c2993bbbca0d6dc54dc474e"
+    },
+    {
+      "id": "t-one-calacatta-gold",
+      "model": "Calacatta Gold",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-gold-mat-kalesinterflex-porselen-plaka-160x320-310101109056",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "8490d054900aa789aa14ee2452936d678a6aa6d1ed9967bb7e026813b8ceaf17"
+    },
+    {
+      "id": "t-one-calacatta-macchia",
+      "model": "Calacatta Macchia",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "3aa0e861d7f0f6022d7da73bba99669f77ae4c134eed6a0f73d9e83ac03b37b5"
+    },
+    {
+      "id": "t-one-calacatta-oro-vein",
+      "model": "Calacatta Oro Vein",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-oro-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110560",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "8c29d0f410f1418e62aec94aad5e1afaedd2cfdf3cd4c84672656a56df0bad7c"
+    },
+    {
+      "id": "t-one-calacatta-unique",
+      "model": "Calacatta Unique",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calacatta-unique-parlak-kalesinterflex-porselen-plaka-160x320-310101110205",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "cc38e93e8caf9f7a2baf0337cd45fd54185c52717d937de47bc7502a73b57972"
+    },
+    {
+      "id": "t-one-calcario-light",
+      "model": "Calcario Light",
+      "brand": "TOne",
+      "source": "https://www.kale.com.tr/calcario-light-mat-kalesinterflex-porselen-plaka-162x323-310101109567",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "generic-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.kale.com.tr/urunler",
+      "title": "Ürünler | Kale",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "8961f20f9460a5f9eef0fb2be2b13abd0f360f488d5594a27451970de89539b5"
+    },
+    {
+      "id": "belenco-iceberg",
+      "model": "Iceberg",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1685",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-kashmera-white",
+      "model": "Kashmera White",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1683",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-perla",
+      "model": "Perla",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1669",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-carola",
+      "model": "Carola",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1628",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-babilon",
+      "model": "Babilon",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1753",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-ashen",
+      "model": "Ashen",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1719",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-forza-fume",
+      "model": "Forza Fume",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1687",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-aizano",
+      "model": "Aizano",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1647",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-metropol-grey",
+      "model": "Metropol Grey",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1618",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-montana",
+      "model": "Montana",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1615",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-spa-black",
+      "model": "Spa Black",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1605",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-alinda",
+      "model": "Alinda",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1723",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-anemon",
+      "model": "Anemon",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1720",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-fairy-white",
+      "model": "Fairy White",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1688",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-boletus",
+      "model": "Boletus",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1638",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-polaris",
+      "model": "Polaris",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1610",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-calacatta-paletino",
+      "model": "Calacatta Paletino",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1708",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-calacatta-veneto",
+      "model": "Calacatta Veneto",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1705",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-marquina-tierra",
+      "model": "Marquina Tierra",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1680",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "belenco-statuario-crux",
+      "model": "Statuario Crux",
+      "brand": "Belenco",
+      "source": "https://www.belenco.com/tr/color/list#1602",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "unavailable",
+      "verifiedFields": [],
+      "httpObservation": "fetch_failed",
+      "finalUrl": null,
+      "title": null,
+      "error": "HTTP Error 503: Service Unavailable",
+      "sourceExcerpt": [],
+      "htmlSha256": null
+    },
+    {
+      "id": "laminam-calacatta-oro-venato",
+      "model": "Calacatta Oro Venato",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-calacatta-oro-venato/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-calacatta-oro-venato/",
+      "title": "Calacatta Oro Venato Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "f9f69fc7d74f8e06b0c6e3aa42a8bc908e950c3e8ce305cd2b3256ece9b65c78"
+    },
+    {
+      "id": "laminam-taj-mahal",
+      "model": "Taj Mahal",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/taj-mahal/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/taj-mahal/",
+      "title": "Taj Mahal Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "39e510a46f1a5b56a4fd5e06cae8c287c0dc91ca2b3631625d63ab9ec757f614"
+    },
+    {
+      "id": "laminam-calacatta-michelangelo",
+      "model": "Calacatta Michelangelo",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
+      "title": "Calacatta Michelangelo Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "51f1bcfbd3b8560cfc0c30d4e76c4e4525378acffbf5afd64780f460799e633a"
+    },
+    {
+      "id": "laminam-invisible-white",
+      "model": "Invisible White",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+      "title": "Invisible White Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "1b44fe16503ef5f6cc9d036e480476a1495d266f864b4d7ccf49da5fe5693067"
+    },
+    {
+      "id": "laminam-bianco-statuario-venato",
+      "model": "Bianco Statuario Venato",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/bianco-statuario-venato/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/bianco-statuario-venato/",
+      "title": "Bianco Statuario Venato Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "5a2f72d94f0503a28e49c03cf88c5658d8fcc92e270cfb61306d32833fb93edb"
+    },
+    {
+      "id": "laminam-calacatta-viola",
+      "model": "Calacatta Viola",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+      "title": "Calacatta Viola Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "4e25a9a753a5ad4b0b567f8f63f70c2db2546eb546f314e7cf9ac651b4a3338b"
+    },
+    {
+      "id": "laminam-noir-desir",
+      "model": "Noir Désir",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/noir-desir-book-match/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/noir-desir-book-match/",
+      "title": "Noir Desir Book Match Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "1d22d1d5bfd308d27e151eaab1832e9a651b7ad8c385969e1af578517ccfd300"
+    },
+    {
+      "id": "laminam-cristallo-macchia-vecchia",
+      "model": "Cristallo Macchia Vecchia",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
+      "title": "Cristallo Macchia Vecchia Book Match Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "77fb3813bd1ac9a592459a7360e7946be1148dea8fe87a5bfaf9a3f57658bb92"
+    },
+    {
+      "id": "laminam-bianco-lasa",
+      "model": "Bianco Lasa",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/bianco-lasa/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/bianco-lasa/",
+      "title": "Bianco Lasa Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "83a205d88b70f6185d050d8e76c818311cc69d3c0da774f1e57b1649c56c0bf9"
+    },
+    {
+      "id": "laminam-verde-alpi",
+      "model": "Verde Alpi",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-verde-alpi-book-match/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-verde-alpi-book-match/",
+      "title": "Verde Alpi Book Match Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "60000f94015232a39a96a9a43d9ddc53969d83ee7afbe7ad48614f2dc1ee356b"
+    },
+    {
+      "id": "laminam-travertino-navona",
+      "model": "Travertino Navona",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+      "title": "Travertino Navona Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "c0d7dabd2eabbcb3e57b77b309123ef596bb3cb94f29e3fb34a594a148208677"
+    },
+    {
+      "id": "laminam-hado-travertino-beige",
+      "model": "Hado Travertino Beige",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/hado-travertino-beige/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/hado-travertino-beige/",
+      "title": "Travertino Beige Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "47a748799f2ffebcb43eaa0d6b89380f5f6e6372b33d50ccf02d5719162f035f"
+    },
+    {
+      "id": "laminam-pietra-di-savoia-avorio",
+      "model": "Pietra di Savoia Avorio",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-avorio/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-avorio/",
+      "title": "Pietra Di Savoia Avorio Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "def0e1922321015b727507fb4c39980e69366860118b5f5d55b191dd0ee33558"
+    },
+    {
+      "id": "laminam-pietra-di-savoia-perla",
+      "model": "Pietra di Savoia Perla",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-perla/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-perla/",
+      "title": "Pietra Di Savoia Perla Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "3764ab5c555eefe0283a0df5593798858d070782fd077c069f2a8f4b8c79068d"
+    },
+    {
+      "id": "laminam-fokos-sale",
+      "model": "Fokos Sale",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/fokos-sale/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/fokos-sale/",
+      "title": "Sale Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "f7386fec7d795137a21bac6f253d8e09db83c127de00aad4c9419418467ab8a0"
+    },
+    {
+      "id": "laminam-fokos-talco",
+      "model": "Fokos Talco",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/fokos-talco/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/fokos-talco/",
+      "title": "Talco Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "f409f26f46a831678b1daaaf65e65fac3c7e912e427cfaf4eda168c5be557437"
+    },
+    {
+      "id": "laminam-ossido-verderame",
+      "model": "Ossido Verderame",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/ossido-verderame/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/ossido-verderame/",
+      "title": "Verderame Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "1ca138474f277a0afef3f1f248c02963c5c83ad56ec86ba6faf4c3a5511cfa7a"
+    },
+    {
+      "id": "laminam-ardesia-bianco",
+      "model": "Ardesia Bianco",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-ardesia-bianco/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-ardesia-bianco/",
+      "title": "Ardesia Bianco Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "6099894358b15b5c0bd8877e30d26872d61d30b26db24641cf672355684f5f5e"
+    },
+    {
+      "id": "laminam-diamond-cream",
+      "model": "Diamond Cream",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-diamond-cream/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-diamond-cream/",
+      "title": "Diamond Cream Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "8e072b895921b2d57eb5b88f669e45bac95663c88e03fb576c54b210ee4a4ae2"
+    },
+    {
+      "id": "laminam-fusion-white",
+      "model": "Fusion White",
+      "brand": "Laminam",
+      "source": "https://www.laminam.com/en/products/i-naturali-fusion-white/",
+      "checkedAt": "2026-12-10",
+      "sourceStatus": "product-page",
+      "verifiedFields": [],
+      "httpObservation": 200,
+      "finalUrl": "https://www.laminam.com/en/products/i-naturali-fusion-white/",
+      "title": "Fusion White Surface Finishes - Product | Laminam INTL English",
+      "error": null,
+      "sourceExcerpt": [],
+      "htmlSha256": "9418e4468215f0732c59136a9c6f99e0894a101be5077e6fc436abce4710249d"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T07:42:38.471Z",
-    "duration": 10527.503,
-    "expected": 15,
+    "startTime": "2026-12-10T08:47:03.524Z",
+    "duration": 9990.099,
+    "expected": 18,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "Local production preview; 92 DE/ES/IT/AR editorial routes plus release regression checks. No deployment/indexing claims."
+  "scope": "Local production preview: all 234 TR/EN product responses, all 12 TR/EN brand guides on mobile, all 92 DE/ES/IT/AR mobile editorial routes, schema and release regression checks. No deployed/indexing claims."
 }

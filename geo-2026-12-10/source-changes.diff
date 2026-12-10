@@ -3114,3 +3114,1385 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    sections:[{heading:'تنسيق السطح والحامل والقطع المعدنية',text:'شارك نوع الأثاث والأبعاد والمنتج والكمية. تحتاج الواجهات والطاولات والكونسولات إلى نقاط إسناد واتصال مختلفة. يجب أن تلائم الثقوب والمفصلات والحواف الحامل المختار وطريقة المناولة المتوقعة.'},{heading:'من العينة إلى الإنتاج المتكرر',text:'يفضل اعتماد عينة ونقش اللوح وأبعاد الاتصال ومعايير الجودة قبل دفعات الأثاث. يمكن دراسة التصفيح بالزجاج للمشروع. لا تُعد هذه الإمكانية موافقة على جميع المقاسات، ولا تستبدل مراجعة الوصلة الفعلية بالأثاث.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
 +  },
 +} satisfies Record<string,EditorialPage>;
+--- a/app/lib/catalog.ts
++++ b/app/lib/catalog.ts
+@@ -1,18 +1,19 @@
++import evidenceData from './surface-evidence.json' with {type:'json'};
+ import { collections } from '../../data/collections';
+-export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; verified?: string };
++export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; evidence:SurfaceEvidence };
+ const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+-const verified: Record<string, Partial<Surface>> = {
+- 'anatolia-ariel-bianco': { sizes:['1600x3200','1200x2800'], colors:['white'], verified:'2026-12-03' },
+- 'dekton-laurent': { thicknesses:[8,12,20], finishLabel:'Matte', finishes:['matte'], colors:['brown'], verified:'2026-12-03' },
+-};
++export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string};
++const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
+ export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
+  const id = `${c.id}-${slug(s.name)}`;
++ const evidence=evidenceRecords[id];
++ const finishLabel=evidence?.finishLabel||s.finish;
+  const finishes: string[] = [];
+- if (/matte|mat\b|natural/i.test(s.finish)) finishes.push('matte');
+- if (/polish|parlak|xgloss|lucidato/i.test(s.finish)) finishes.push('polished');
+- if (/honed|honlu|velvet|satin/i.test(s.finish)) finishes.push('satin');
+- if (/grip|textur|bocciard|struttur/i.test(s.finish)) finishes.push('textured');
+- return {id,brand:c.name,brandId:c.id,model:s.name,image:s.texture,source:s.detailUrl,finishLabel:s.finish,finishes,thicknesses:[...s.thickness.matchAll(/\d+(?:[.,]\d+)?/g)].map(m=>Number(m[0].replace(',','.'))),sizes:[],colors:[],applications:[],pattern:s.pattern,...verified[id]};
++ if (/matte|mat\b|natural/i.test(finishLabel)) finishes.push('matte');
++ if (/polish|parlak|xgloss|lucidato/i.test(finishLabel)) finishes.push('polished');
++ if (/honed|honlu|velvet|satin/i.test(finishLabel)) finishes.push('satin');
++ if (/grip|textur|bocciard|struttur/i.test(finishLabel)) finishes.push('textured');
++ return {id,brand:c.name,brandId:c.id,model:s.name,image:s.texture,source:s.detailUrl,finishLabel,finishes,thicknesses:[...s.thickness.matchAll(/\d+(?:[.,]\d+)?/g)].map(m=>Number(m[0].replace(',','.'))),sizes:[],colors:[],applications:[],pattern:s.pattern,evidence,...(evidence?.sizes?{sizes:evidence.sizes}:{}),...(evidence?.thicknesses?{thicknesses:evidence.thicknesses}:{}),...(id==='anatolia-ariel-bianco'?{colors:['white']}:id==='dekton-laurent'?{colors:['brown']}:{})};
+ }));
+ export const surfaceHref = (id:string, en=false) => `${en?'/en/products':'/urunler'}/${id}`;
+ export function enquiryHref(en=false, intent='quote', product?:string) {
+@@ -23,3 +24,15 @@
+  brand:{tr:'Marka',en:'Brand'}, thickness:{tr:'Kalınlık',en:'Thickness'}, finish:{tr:'Yüzey dokusu',en:'Finish'}, size:{tr:'Plaka ebadı',en:'Slab size'}, color:{tr:'Renk',en:'Colour'}, application:{tr:'Uygulama alanı',en:'Application'},
+  matte:{tr:'Mat',en:'Matte'},polished:{tr:'Parlak',en:'Polished'},satin:{tr:'Honlu / saten',en:'Honed / satin'},textured:{tr:'Dokulu',en:'Textured'},white:{tr:'Beyaz',en:'White'},brown:{tr:'Kahverengi',en:'Brown'},black:{tr:'Siyah',en:'Black'},'kitchen-countertop':{tr:'Mutfak tezgâhı',en:'Kitchen countertop'},outdoor:{tr:'Dış mekân',en:'Outdoor'}
+ };
++
++export function surfaceFinishLabel(s:Surface,en=false){
++ return en?s.finishLabel.replace(/Parlak/g,'Polished').replace(/Honlu/g,'Honed').replace(/Organik mat/g,'Organic matte'):s.finishLabel;
++}
++export function surfaceProductSchema(s:Surface,en=false){
++ const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
++ const properties=[];
++ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:s.thicknesses.join(' / '),unitText:'mm'});
++ if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
++ if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
++ return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':'WebPage',url:s.evidence.source,name:en?'Manufacturer product information':'Üretici ürün bilgileri'}}:{})};
++}
+--- a/app/lib/surface-evidence.json
++++ b/app/lib/surface-evidence.json
+@@ -0,0 +1,1170 @@
++{
++  "dekton-laurent": {
++    "source": "https://www.cosentino.com/colors/dekton/laurent/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      8,
++      12,
++      20
++    ],
++    "finishLabel": "Matte"
++  },
++  "dekton-rem": {
++    "source": "https://www.cosentino.com/colors/dekton/rem/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-nara": {
++    "source": "https://www.cosentino.com/colors/dekton/nara/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-ava": {
++    "source": "https://www.cosentino.com/colors/dekton/ava/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-trevi": {
++    "source": "https://www.cosentino.com/colors/dekton/trevi/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-sabbia": {
++    "source": "https://www.cosentino.com/colors/dekton/sabbia/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-neural": {
++    "source": "https://www.cosentino.com/colors/dekton/neural/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-awake": {
++    "source": "https://www.cosentino.com/colors/dekton/awake/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-somnia": {
++    "source": "https://www.cosentino.com/colors/dekton/somnia/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-trance": {
++    "source": "https://www.cosentino.com/colors/dekton/trance/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-lucid": {
++    "source": "https://www.cosentino.com/colors/dekton/lucid/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-morpheus": {
++    "source": "https://www.cosentino.com/colors/dekton/morpheus/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-bromo": {
++    "source": "https://www.cosentino.com/pt-pt/cores/dekton/bromo/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-aeris": {
++    "source": "https://www.cosentino.com/colors/dekton/aeris/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-laos": {
++    "source": "https://www.cosentino.com/colors/dekton/laos/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-kreta": {
++    "source": "https://www.cosentino.com/colors/dekton/kreta/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "dekton-helena": {
++    "source": "https://www.cosentino.com/colors/dekton/helena/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "anatolia-ariel-bianco": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-calacatta-borghini": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-borghini",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-calacatta-oro": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-oro",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-bianco-gioia": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/bianco-gioia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-statuario": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/statuario",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-calacatta-corchia": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-corchia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-bianco-stratura": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/bianco-stratura",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-calacatta-cremo": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-cremo",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-crystal-bianco": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/crystal-bianco",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-arabescato-corchia": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/arabescato-corchia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-gemma-bronze": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/gemma-bronze",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "anatolia-taj-mahal": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-french-vanilla": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/french-vanilla",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-travertino-classico": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/travertino-classico",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Honlu Plus / Organik mat / Grained"
++  },
++  "anatolia-foresta": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/foresta",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-macchia-vecchia": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/macchia-vecchia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-travertino-titanium": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/travertino-titanium",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Honlu Plus / Organik mat / Grained"
++  },
++  "anatolia-atlantic-ocean": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/atlantic-ocean",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "anatolia-ceppo-di-gre": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/ceppo-di-gre",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Honlu Plus / Organik mat"
++  },
++  "anatolia-pietra-imperiale": {
++    "source": "https://www.anatolia.com/tr/collections/majesto/pietra-imperiale",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1600x3200",
++      "1200x2800"
++    ],
++    "thicknesses": [
++      6.0
++    ],
++    "finishLabel": "Parlak / Honlu"
++  },
++  "florim-bianco-lasa": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/bianco-lasa",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-breach-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-breach-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-calacatta-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Matte Soft"
++  },
++  "florim-marble-calacatta-gold-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-calacatta-gold-b": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-b",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-apuano-oro": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/apuano-oro",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte Silk"
++  },
++  "florim-marble-statuario-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-statuario-b": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-b",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-eternal-gold-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror"
++  },
++  "florim-eternal-gold-b": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-b",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror"
++  },
++  "florim-marble-mahal": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-mahal",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Matte Silk"
++  },
++  "florim-yamuna": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/yamuna",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-yamuna-opal": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-yamuna-opal",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte Silk"
++  },
++  "florim-marble-capraia": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-capraia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-tundra": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/tundra",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-tundra-a": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/tundra-a",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      12,
++      20
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-tundra-b": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/tundra-b",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-marble-sequoia": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "florim-marfil": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/marfil",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      6,
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Glossy Mirror / Matte - Naturale"
++  },
++  "florim-bronze-fantasy": {
++    "source": "https://www.florim.com/en/products/all-collections/marble/bronze-fantasy",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": [
++      "thicknesses",
++      "sizes",
++      "finishLabel"
++    ],
++    "thicknesses": [
++      12
++    ],
++    "sizes": [
++      "1600x3200"
++    ],
++    "finishLabel": "Matte Leather / Matte Silk"
++  },
++  "t-one-alaska-white": {
++    "source": "https://www.kale.com.tr/alaska-white-parlak-kalesinterflex-porselen-plaka-160x320-310101109146",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-arabescato-oro": {
++    "source": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-arche": {
++    "source": "https://www.kale.com.tr/arche-mat-beyaz-kalesinterflex-porselen-plaka-100x300-310101108493",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-jasmine": {
++    "source": "https://www.kale.com.tr/jasmine-mat-kalesinterflex-porselen-plaka-160x320-310101109575",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-moondust": {
++    "source": "https://www.kale.com.tr/moondust-mat-kalesinterflex-porselen-plaka-160x320-310101109365",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-blue-blossoms": {
++    "source": "https://www.kale.com.tr/blue-blossoms-mat-kalesinterflex-porselen-plaka-160x320-310101109355",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-artwall-lace": {
++    "source": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-black-swan": {
++    "source": "https://www.kale.com.tr/black-swan-mat-kalesinterflex-porselen-plaka-160x320-310101111592",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-borgogna-stone-natural": {
++    "source": "https://www.kale.com.tr/borgogna-stone-natural-mat-porselen-plaka-160x320-310101111453",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "t-one-borgogna-stone-bone": {
++    "source": "https://www.kale.com.tr/borgogna-stone-mat-kemik-porselen-plaka-162x323-310101114094",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "t-one-bronze-line": {
++    "source": "https://www.kale.com.tr/bronze-line-parlak-kalesinterflex-porselen-plaka-162x323-310101108992",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-c-stone-anthracite": {
++    "source": "https://www.kale.com.tr/c-stone-mat-antrasit-porselen-plaka-60x360-310101105312",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-caldia": {
++    "source": "https://www.kale.com.tr/calacatta-caldia-mat-kalesinterflex-porselen-plaka-160x320-310101108715",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-capraia": {
++    "source": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-extra-vein": {
++    "source": "https://www.kale.com.tr/calacatta-extra-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110575",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-gold": {
++    "source": "https://www.kale.com.tr/calacatta-gold-mat-kalesinterflex-porselen-plaka-160x320-310101109056",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-macchia": {
++    "source": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-oro-vein": {
++    "source": "https://www.kale.com.tr/calacatta-oro-vein-mat-kalesinterflex-porselen-plaka-162x323-310101110560",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calacatta-unique": {
++    "source": "https://www.kale.com.tr/calacatta-unique-parlak-kalesinterflex-porselen-plaka-160x320-310101110205",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "t-one-calcario-light": {
++    "source": "https://www.kale.com.tr/calcario-light-mat-kalesinterflex-porselen-plaka-162x323-310101109567",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "generic-page",
++    "verifiedFields": []
++  },
++  "belenco-iceberg": {
++    "source": "https://www.belenco.com/tr/color/list#1685",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-kashmera-white": {
++    "source": "https://www.belenco.com/tr/color/list#1683",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-perla": {
++    "source": "https://www.belenco.com/tr/color/list#1669",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-carola": {
++    "source": "https://www.belenco.com/tr/color/list#1628",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-babilon": {
++    "source": "https://www.belenco.com/tr/color/list#1753",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-ashen": {
++    "source": "https://www.belenco.com/tr/color/list#1719",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-forza-fume": {
++    "source": "https://www.belenco.com/tr/color/list#1687",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-aizano": {
++    "source": "https://www.belenco.com/tr/color/list#1647",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-metropol-grey": {
++    "source": "https://www.belenco.com/tr/color/list#1618",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-montana": {
++    "source": "https://www.belenco.com/tr/color/list#1615",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-spa-black": {
++    "source": "https://www.belenco.com/tr/color/list#1605",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-alinda": {
++    "source": "https://www.belenco.com/tr/color/list#1723",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-anemon": {
++    "source": "https://www.belenco.com/tr/color/list#1720",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-fairy-white": {
++    "source": "https://www.belenco.com/tr/color/list#1688",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-boletus": {
++    "source": "https://www.belenco.com/tr/color/list#1638",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-polaris": {
++    "source": "https://www.belenco.com/tr/color/list#1610",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-calacatta-paletino": {
++    "source": "https://www.belenco.com/tr/color/list#1708",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-calacatta-veneto": {
++    "source": "https://www.belenco.com/tr/color/list#1705",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-marquina-tierra": {
++    "source": "https://www.belenco.com/tr/color/list#1680",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "belenco-statuario-crux": {
++    "source": "https://www.belenco.com/tr/color/list#1602",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "unavailable",
++    "verifiedFields": []
++  },
++  "laminam-calacatta-oro-venato": {
++    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-oro-venato/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-taj-mahal": {
++    "source": "https://www.laminam.com/en/products/taj-mahal/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-calacatta-michelangelo": {
++    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-invisible-white": {
++    "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-bianco-statuario-venato": {
++    "source": "https://www.laminam.com/en/products/bianco-statuario-venato/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-calacatta-viola": {
++    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-noir-desir": {
++    "source": "https://www.laminam.com/en/products/noir-desir-book-match/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-cristallo-macchia-vecchia": {
++    "source": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-bianco-lasa": {
++    "source": "https://www.laminam.com/en/products/bianco-lasa/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-verde-alpi": {
++    "source": "https://www.laminam.com/en/products/i-naturali-verde-alpi-book-match/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-travertino-navona": {
++    "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-hado-travertino-beige": {
++    "source": "https://www.laminam.com/en/products/hado-travertino-beige/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-pietra-di-savoia-avorio": {
++    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-avorio/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-pietra-di-savoia-perla": {
++    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-perla/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-fokos-sale": {
++    "source": "https://www.laminam.com/en/products/fokos-sale/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-fokos-talco": {
++    "source": "https://www.laminam.com/en/products/fokos-talco/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-ossido-verderame": {
++    "source": "https://www.laminam.com/en/products/ossido-verderame/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-ardesia-bianco": {
++    "source": "https://www.laminam.com/en/products/i-naturali-ardesia-bianco/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-diamond-cream": {
++    "source": "https://www.laminam.com/en/products/i-naturali-diamond-cream/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  },
++  "laminam-fusion-white": {
++    "source": "https://www.laminam.com/en/products/i-naturali-fusion-white/",
++    "checkedAt": "2026-12-10",
++    "sourceStatus": "product-page",
++    "verifiedFields": []
++  }
++}
+--- a/app/components/renewal/product.tsx
++++ b/app/components/renewal/product.tsx
+@@ -1,15 +1,15 @@
+ import SurfaceImage from './media';
+ import type { Surface } from '../../lib/catalog';
+-import { enquiryHref } from '../../lib/catalog';
++import { enquiryHref, surfaceFinishLabel } from '../../lib/catalog';
+ import RenewalShell from './shell';
+-export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const rows=[
++export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const field=(name:string,value:string)=>s.evidence.verifiedFields.includes(name)?value:`${value} — ${t('arşiv bilgisi; güncel teyit gerekli','archive information; current confirmation required')}`;const rows=[
+  [t('Marka / model','Brand / model'),`${s.brand} / ${s.model}`],
+  [t('Plaka ebadı','Slab size'),s.sizes.length?s.sizes.map(v=>v.replace('x',' × ')+' mm').join(' / '):unknown],
+- [t('Kalınlık seçenekleri','Thickness options'),s.thicknesses.join(' / ')+' mm'],
+- [t('Yüzey bitişi','Finish'),s.finishLabel],
++ [t('Kalınlık seçenekleri','Thickness options'),field('thicknesses',s.thicknesses.join(' / ')+' mm')],
++ [t('Yüzey bitişi','Finish'),field('finishLabel',surfaceFinishLabel(s,en))],
+  [t('Ağırlık','Weight'),unknown],
+  [t('Kesim ve kenar','Cutting and edges'),t('Ölçü, açıklık ve taşıyıcıya göre projelendirilir','Detailed for the dimensions, openings and support')],
+  [t('Montaj','Installation'),t('Saha koşulları ve üretici kılavuzuna göre planlanır','Planned for site conditions and manufacturer guidance')],
+  [t('Garanti kapsamı','Warranty scope'),t('Seçilen ürün ve yazılı teklif kapsamında netleştirilir','Confirmed for the selected product in the written proposal')],
+  [t('Sertifika / teknik föy / CAD–BIM','Certificate / datasheet / CAD–BIM'),t('Güncel üretici belgesi talep edin','Request current manufacturer documentation')],
+- ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {s.finishLabel}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici ürün sayfası','Manufacturer product page')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.verified?t(`Seçili verilerin kaynak kontrolü: ${s.verified}.`,`Selected fields checked against source: ${s.verified}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır. Sipariş öncesinde güncel üretici bilgisi esas alınır.','Options are carried over from the existing surface archive. Current manufacturer information governs the final specification.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
++ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
+--- a/app/components/renewal/catalog.tsx
++++ b/app/components/renewal/catalog.tsx
+@@ -1,7 +1,7 @@
+ 'use client';
+ import SurfaceImage from './media';
+ import { useEffect, useRef, useState } from 'react';
+-import { surfaces, surfaceHref, enquiryHref, facetLabels } from '../../lib/catalog';
++import { surfaces, surfaceHref, enquiryHref, facetLabels, surfaceFinishLabel } from '../../lib/catalog';
+ import { keys, fields, readFilters, matchSurface, writeFilters } from '../../lib/filter';
+ type Filters=Record<string,string[]>;
+ export default function Catalog({en=false}:{en?:boolean}) {
+@@ -20,10 +20,10 @@
+  <div className="rn-catalog-layout"><aside id="catalog-filters" className={panel?'rn-filters is-open':'rn-filters'} aria-label={t('Yüzey filtreleri','Surface filters')}>
+  <div className="rn-filter-head"><strong>{t('Seçiminizi daraltın','Refine your selection')}</strong><button onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Temizle','Clear')}</button></div>
+  {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?v+' mm':facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
+- <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Teknik uygunluk proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Technical suitability is reviewed for each project.')}</p></aside>
++ <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Kalınlık ve yüzey filtreleri teyit bekleyen arşiv seçeneklerini de içerir. Teknik uygunluk ve kesin kombinasyon proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Thickness and finish filters also include archive options awaiting confirmation. Technical suitability and the exact combination are reviewed for each project.')}</p></aside>
+  <section className="rn-products" aria-busy={busy} data-testid="product-results" aria-label={t('Yüzey sonuçları','Surface results')}>
+  {Object.entries(filters).some(([,v])=>v.length>0)&&<div className="rn-filter-chips">{Object.entries(filters).flatMap(([k,vs])=>vs.map(v=><button key={k+v} onClick={()=>toggle(k,v)}>{facetLabels[k]?.[language]}: {facetLabels[v]?.[language]||v} ×</button>))}</div>}
+- {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{s.thicknesses.join(' / ')} mm <span>·</span> {s.finishLabel}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
++ {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{s.thicknesses.join(' / ')} mm <span>·</span> {surfaceFinishLabel(s,en)}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
+  </section></div>
+  {selection.length>0&&<section className="rn-selection" aria-label={t('Proje seçkiniz','Project selection')}><strong>{t('Proje seçkim','My selection')} ({selection.length}/4)</strong><span>{chosen.map(s=>s.model).join(' · ')}</span><button onClick={()=>setOnlySelected(!onlySelected)} aria-pressed={onlySelected}>{onlySelected?t('Tümünü göster','Show all'):t('Seçkimi göster','Show selection')}</button><button onClick={share}>{t('Bağlantıyı kopyala','Copy link')}</button><a href={`${enquiryHref(en,'quote')}&${selection.map(id=>'selected='+encodeURIComponent(id)).join('&')}`}>{t('Seçkim için teklif al','Enquire about selection')} ↗</a></section>}
+  <p role="status" aria-live="polite">{notice}</p>
+--- a/app/urunler/[id]/page.tsx
++++ b/app/urunler/[id]/page.tsx
+@@ -1,6 +1,6 @@
+ import type { Metadata } from 'next';
+ import {notFound} from 'next/navigation';
+ import Product from '../../components/renewal/product';
+-import {surfaces,surfaceHref} from '../../lib/catalog';
+-export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)return {title:'Not found',robots:{index:false,follow:false}};return {title:`${s.brand} ${s.model} | Yüzey ve Teknik Bilgiler`,description:`${s.brand} ${s.model}: ${s.thicknesses.join(' / ')} mm. Yüzey seçeneklerini inceleyin, numune ve projeye özel üretim teklifi isteyin.`,alternates:{canonical:surfaceHref(id,false),languages:{'tr-TR':surfaceHref(id),en:surfaceHref(id,true),'x-default':surfaceHref(id)}},openGraph:{images:[s.image]}}}
+-export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[{'@context':'https://schema.org','@type':'Product','@id':`https://zenithporcelain.com${surfaceHref(id,false)}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url:`https://zenithporcelain.com${surfaceHref(id,false)}`,additionalProperty:[{'@type':'PropertyValue',name:'Thickness',value:s.thicknesses.join(' / '),unitText:'mm'},{'@type':'PropertyValue',name:'Finish',value:s.finishLabel}]},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Ana sayfa',item:'https://zenithporcelain.com/'},{'@type':'ListItem',position:2,name:'Yüzeyler',item:'https://zenithporcelain.com/koleksiyonlar'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,false)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} /></>}
++import {surfaces,surfaceHref,surfaceProductSchema} from '../../lib/catalog';
++export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)return {title:'Not found',robots:{index:false,follow:false}};return {title:`${s.brand} ${s.model} | Yüzey ve Teknik Bilgiler`,description:`${s.brand} ${s.model}: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.`,alternates:{canonical:surfaceHref(id,false),languages:{'tr-TR':surfaceHref(id),en:surfaceHref(id,true),'x-default':surfaceHref(id)}},openGraph:{images:[s.image]}}}
++export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[surfaceProductSchema(s,false),{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Ana sayfa',item:'https://zenithporcelain.com/'},{'@type':'ListItem',position:2,name:'Yüzeyler',item:'https://zenithporcelain.com/koleksiyonlar'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,false)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} /></>}
+--- a/app/en/products/[id]/page.tsx
++++ b/app/en/products/[id]/page.tsx
+@@ -1,6 +1,6 @@
+ import type { Metadata } from 'next';
+ import {notFound} from 'next/navigation';
+ import Product from '../../../components/renewal/product';
+-import {surfaces,surfaceHref} from '../../../lib/catalog';
+-export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)return {title:'Not found',robots:{index:false,follow:false}};return {title:`${s.brand} ${s.model} | Surface Details`,description:`${s.brand} ${s.model}: ${s.thicknesses.join(' / ')} mm. Explore finishes and request a sample or fabrication quote.`,alternates:{canonical:surfaceHref(id,true),languages:{'tr-TR':surfaceHref(id),en:surfaceHref(id,true),'x-default':surfaceHref(id)}},openGraph:{images:[s.image]}}}
+-export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[{'@context':'https://schema.org','@type':'Product','@id':`https://zenithporcelain.com${surfaceHref(id,true)}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url:`https://zenithporcelain.com${surfaceHref(id,true)}`,additionalProperty:[{'@type':'PropertyValue',name:'Thickness',value:s.thicknesses.join(' / '),unitText:'mm'},{'@type':'PropertyValue',name:'Finish',value:s.finishLabel}]},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://zenithporcelain.com/en'},{'@type':'ListItem',position:2,name:'Surfaces',item:'https://zenithporcelain.com/en/collections'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,true)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} en/></>}
++import {surfaces,surfaceHref,surfaceProductSchema} from '../../../lib/catalog';
++export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)return {title:'Not found',robots:{index:false,follow:false}};return {title:`${s.brand} ${s.model} | Surface Details`,description:`${s.brand} ${s.model}: review product options and request current manufacturer documentation, a sample or a fabrication quote.`,alternates:{canonical:surfaceHref(id,true),languages:{'tr-TR':surfaceHref(id),en:surfaceHref(id,true),'x-default':surfaceHref(id)}},openGraph:{images:[s.image]}}}
++export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[surfaceProductSchema(s,true),{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://zenithporcelain.com/en'},{'@type':'ListItem',position:2,name:'Surfaces',item:'https://zenithporcelain.com/en/collections'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,true)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} en/></>}
+--- a/tests/release/product-evidence.spec.ts
++++ b/tests/release/product-evidence.spec.ts
+@@ -0,0 +1,51 @@
++import {test,expect} from '@playwright/test';
++import {surfaces,surfaceHref} from '../../app/lib/catalog';
++import evidence from '../../app/lib/surface-evidence.json' with {type:'json'};
++
++test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğrulanan alanlar teknik şemaya girer',async({page,request})=>{
++ test.setTimeout(180000);
++ expect(surfaces).toHaveLength(117);
++ expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
++ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(39);
++ for(const en of [false,true])for(const s of surfaces){
++  expect(s.evidence.source,s.id).toBe(s.source);
++  const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
++  const parsed=await page.evaluate(html=>{
++   const doc=new DOMParser().parseFromString(html,'text/html');
++   const nodes=[...doc.querySelectorAll('script[type="application/ld+json"]')].flatMap(el=>{const v=JSON.parse(el.textContent||'{}');return Array.isArray(v)?v:v['@graph']||[v]});
++   return {product:nodes.find(x=>x['@type']==='Product'),text:doc.querySelector('#technical')?.textContent,canonical:doc.querySelector('link[rel=canonical]')?.getAttribute('href')};
++  },await response.text());
++  expect(parsed.canonical,path).toBe('https://zenithporcelain.com'+path);
++  expect(parsed.product.name,path).toBe(`${s.brand} ${s.model}`);
++  expect(parsed.product.offers,path).toBeUndefined();expect(parsed.product.aggregateRating,path).toBeUndefined();
++  const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
++  expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
++  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.source);expect(parsed.text,path).toContain('2026-12-10');}
++  else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
++ }
++});
++
++test('Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değiştirir; kombinasyonlar garanti edilmez',async({page})=>{
++ for(const [id,thickness] of [['florim-bianco-lasa','12 mm'],['florim-tundra','6 mm'],['dekton-laurent','8 / 12 / 20 mm']]){
++  await page.goto(surfaceHref(id));
++  const row=page.locator('tr').filter({has:page.getByRole('rowheader',{name:'Kalınlık seçenekleri',exact:true})});
++  await expect(row.getByRole('cell')).toHaveText(thickness);
++  await expect(page.locator('#technical')).toContainText('tüm kombinasyonların üretildiği anlamına gelmez');
++ }
++ await page.goto(surfaceHref('t-one-alaska-white',true));
++ await expect(page.locator('#technical')).toContainText('archive information; current confirmation required');
++});
++
++ test('12 marka rehberi mobilde taşmadan tüm yüzeyleri güncel ürün ayrıntılarına bağlar',async({page})=>{
++ test.setTimeout(90000);
++ await page.setViewportSize({width:390,height:844});
++ for(const en of [false,true])for(const brand of [...new Set(surfaces.map(s=>s.brandId))]){
++ await page.goto(`${en?'/en/brands':'/markalar'}/${brand}`);
++ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
++ const cards=page.locator('.brand-surfaces article');const models=surfaces.filter(s=>s.brandId===brand);await expect(cards).toHaveCount(models.length);
++ for(let i=0;i<models.length;i++){
++ await expect(cards.nth(i).locator('h3')).toHaveText(models[i].model+' ↗');
++ await expect(cards.nth(i).locator('a').first()).toHaveAttribute('href',surfaceHref(models[i].id,en));
++ }
++ }
++ });
+--- a/data/collections.js
++++ b/data/collections.js
+@@ -1,6 +1,7 @@
+ /**
+- * Every entry has a real slab visual and a verified official product-detail
+- * URL. A model is intentionally omitted when either is absent.
++ * Surface archive: manufacturer links and listed options may have changed.
++ * Current field-level checks are tracked in app/lib/surface-evidence.json.
++ * HTTP availability alone does not verify a model or its technical options.
+  */
+ const surface = (name, finish, thickness, texture, detailUrl, pattern = "stone") => ({
+   name, finish, thickness, texture, detailUrl, pattern,
+--- a/app/components/brand-pages.tsx
++++ b/app/components/brand-pages.tsx
+@@ -1,4 +1,5 @@
+ import type { Metadata } from 'next';
++import {surfaces as catalogSurfaces,surfaceHref,surfaceFinishLabel} from '../lib/catalog';
+ import type { ReactNode } from 'react';
+ import { brands, brandPath, brandWhatsApp, otherBrands, type BrandLocale } from '../brands-data';
+ import Navbar from './navbar';
+@@ -66,12 +67,12 @@
+ }
+ 
+ export function BrandDetail({ locale, brand }: { locale: BrandLocale; brand: Brand }) {
+-  const en = locale === 'en'; const copy = brand[locale]; const path = brandPath(locale, brand.id); const surfaces = brand.collection.surfaces;
++  const en = locale === 'en'; const copy = brand[locale]; const path = brandPath(locale, brand.id); const surfaces = catalogSurfaces.filter(surface=>surface.brandId===brand.id);
+   const schema = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': origin+path+'#page', url: origin+path, name: copy.title, description: copy.summary, inLanguage: locale, about: { '@type':'Brand', name:brand.name, url:brand.official }, publisher:{ '@id':origin+'/#organization' } };
+   return <Shell locale={locale} slug={brand.id}><JsonLd data={[schema,breadcrumbSchema([{name:en?'Home':'Ana sayfa',path:en?'/en':'/'},{name:en?'Brands':'Markalar',path:brandPath(locale)},{name:brand.name,path}])]} /><div className="brand-wrap"><Breadcrumbs locale={locale} brand={brand} /></div>
+-    <section className="brand-hero brand-wrap"><div><p className="brand-eyebrow">{brand.collection.manufacturer} / {copy.category}</p><h1>{copy.title}</h1><p>{copy.summary}</p><div className="brand-actions"><Cta locale={locale} brand={brand} /><a href="#surfaces">{en ? 'Explore colours' : 'Renkleri inceleyin'} ↓</a></div><a className="brand-language" href={brandPath(en?'tr':'en',brand.id)} lang={en?'tr':'en'}>{en?'Türkçe rehber':'Read in English'} →</a></div><figure className="brand-hero-image"><img src={surfaces[0].texture} alt={`${brand.name} ${surfaces[0].name} ${en ? 'slab pattern reference' : 'plaka desen referansı'}`} width="900" height="1050" fetchPriority="high"/><figcaption>{brand.name} / {surfaces[0].name} · {en?'Slab image, not an installed project.':'Plaka görseli, bitmiş proje değildir.'}</figcaption></figure></section>
++    <section className="brand-hero brand-wrap"><div><p className="brand-eyebrow">{brand.collection.manufacturer} / {copy.category}</p><h1>{copy.title}</h1><p>{copy.summary}</p><div className="brand-actions"><Cta locale={locale} brand={brand} /><a href="#surfaces">{en ? 'Explore colours' : 'Renkleri inceleyin'} ↓</a></div><a className="brand-language" href={brandPath(en?'tr':'en',brand.id)} lang={en?'tr':'en'}>{en?'Türkçe rehber':'Read in English'} →</a></div><figure className="brand-hero-image"><img src={surfaces[0].image} alt={`${brand.name} ${surfaces[0].model} ${en ? 'slab pattern reference' : 'plaka desen referansı'}`} width="900" height="1050" fetchPriority="high"/><figcaption>{brand.name} / {surfaces[0].model} · {en?'Slab image, not an installed project.':'Plaka görseli, bitmiş proje değildir.'}</figcaption></figure></section>
+     <section className="brand-wrap brand-section"><p className="brand-eyebrow">{en?'Design meets fabrication':'Tasarım ve üretim kararı'}</p><h2>{en?`Choosing ${brand.name} for your project`:`${brand.name} seçerken nelere bakmalısınız?`}</h2><p className="brand-lead">{copy.focus}</p><div className="brand-checks">{copy.checks.map(([title,body],i)=><article key={title}><span className="brand-number">0{i+1}</span><h3>{title}</h3><p>{body}</p></article>)}</div><p className="brand-small">{en?'Material reference: ':'Malzeme kaynağı: '}<a href={brand.official} target="_blank" rel="noopener noreferrer">{brand.name} {en?'official website':'resmî sitesi'} ↗</a>. {en?'The project guidance above is Zenith’s fabrication perspective.':'Yukarıdaki seçim notları Zenith’in uygulamacı üretici yaklaşımını anlatır.'}</p></section>
+-    <section className="brand-wrap brand-section" id="surfaces"><div className="brand-heading"><div><p className="brand-eyebrow">{en?'Surface archive':'Yüzey arşivi'}</p><h2>{brand.name} {en?'colours & patterns':'renkleri ve desenleri'}</h2></div><p>{en?'Compare full-slab patterns, then confirm the exact finish, thickness and current availability from the manufacturer’s product sheet. Images may differ from the physical sample.':'Plaka desenlerini karşılaştırın. Kesin bitiş, kalınlık ve güncel tedarik bilgisini üretici föyü üzerinden teyit edelim. Ekrandaki renk fiziksel numuneden farklı görünebilir.'}</p></div><div className="brand-surfaces">{surfaces.map(surface=><article key={surface.name}><a href={surface.detailUrl} target="_blank" rel="noopener noreferrer"><img src={surface.texture} alt={`${brand.name} ${surface.name} ${en?'surface pattern':'yüzey deseni'}`} width="640" height="420" loading="lazy"/><h3>{surface.name} ↗</h3></a><p>{surface.finish}</p><a className="brand-text-link" href={brandWhatsApp(locale,brand.name,surface.name)} target="_blank" rel="noopener noreferrer">{en?'Request project review':'Projeniz için değerlendirin'} ↗</a></article>)}</div><p className="brand-small">{en?'Product names link to manufacturer information. Appearance, specification and availability must be reconfirmed before ordering.':'Ürün adları üreticinin ürün bilgisine açılır. Görünüm, teknik özellik ve tedarik sipariş öncesinde yeniden teyit edilir.'}</p></section>
++    <section className="brand-wrap brand-section" id="surfaces"><div className="brand-heading"><div><p className="brand-eyebrow">{en?'Surface archive':'Yüzey arşivi'}</p><h2>{brand.name} {en?'colours & patterns':'renkleri ve desenleri'}</h2></div><p>{en?'Compare full-slab patterns, then confirm the exact finish, thickness and current availability from the manufacturer’s product sheet. Images may differ from the physical sample.':'Plaka desenlerini karşılaştırın. Kesin bitiş, kalınlık ve güncel tedarik bilgisini üretici föyü üzerinden teyit edelim. Ekrandaki renk fiziksel numuneden farklı görünebilir.'}</p></div><div className="brand-surfaces">{surfaces.map(surface=><article key={surface.model}><a href={surfaceHref(surface.id,en)}><img src={surface.image} alt={`${brand.name} ${surface.model} ${en?'surface pattern':'yüzey deseni'}`} width="640" height="420" loading="lazy"/><h3>{surface.model} ↗</h3></a><p>{surfaceFinishLabel(surface,en)}{!surface.evidence.verifiedFields.includes('finishLabel')&&<small> — {en?'archive; confirm current finish':'arşiv; güncel bitiş teyit edilmeli'}</small>}</p><a className="brand-text-link" href={surface.source} target="_blank" rel="noopener noreferrer">{en?'Manufacturer source':'Üretici kaynağı'} ↗</a><a className="brand-text-link" href={brandWhatsApp(locale,brand.name,surface.model)} target="_blank" rel="noopener noreferrer">{en?'Request project review':'Projeniz için değerlendirin'} ↗</a></article>)}</div><p className="brand-small">{en?'Product names open the product detail, including source status and documentation requests. Appearance, specification and availability must be reconfirmed before ordering.':'Ürün adları kaynak durumu ve belge talebi içeren ürün ayrıntısına açılır. Görünüm, teknik özellik ve tedarik sipariş öncesinde yeniden teyit edilir.'}</p></section>
+     <section className="brand-wrap brand-section"><p className="brand-eyebrow">{en?'The Zenith scope':'Zenith’in iş kapsamı'}</p><h2>{en?'From your selected slab to a resolved detail.':'Beğendiğiniz plakadan, çözülmüş bir detaya.'}</h2><p className="brand-lead">{en?'We purchase and process slabs; we do not manufacture the material. Digital measurement and project detailing inform CNC and waterjet cutting, edge processing and installation planning. The selected product must suit the proposed application.':'Hazır plakayı satın alır ve işleriz; malzemenin üreticisi değiliz. Dijital ölçüm ve teknik proje, CNC ve su jeti kesimden kenar işlemlerine ve montaj planına kadar sürecin temelidir. Seçilen ürünün uygulamaya uygunluğu ayrıca değerlendirilir.'}</p><div className="brand-actions"><a href={en?'/en/production-technologies':'/uretim-teknolojileri'}>{en?'Production capabilities':'Üretim teknolojileri'} →</a><a href={en?'/en/solutions':'/cozumler'}>{en?'Application options':'Kullanım alanları'} →</a><a href={en?'/en/export-oem':'/#contact'}>{en?'OEM enquiry':'Projenizi anlatın'} →</a></div></section>
+     {!en && brand.id === "laminam" && <section className="brand-wrap brand-section"><h2>Laminam ile mimari uygulamalar</h2><p>Zenith Porcelain’in mutfak, lavabo ve mobilya yüzeyi çalışmalarını fotoğraf ve detaylarıyla inceleyin.</p><a href="/projeler/laminam-porselen-uygulamalari">Laminam uygulama seçkisini açın →</a></section>}<Faq locale={locale} brand={brand} /><section className="brand-wrap brand-section"><h2>{en?'Continue your research':'Araştırmaya devam edin'}</h2><div className="brand-actions">{brands.filter(b=>b.id!==brand.id).map(b=><a href={brandPath(locale,b.id)} key={b.id}>{b.name} →</a>)}</div></section><Closing locale={locale} brand={brand}/>
+   </Shell>;

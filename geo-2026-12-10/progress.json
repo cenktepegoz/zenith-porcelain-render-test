@@ -64,7 +64,8 @@
     {
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
-      "status": "in_progress"
+      "status": "in_progress",
+      "product_source_review": "117 manufacturer-source records; 39 models have selected technical fields checked on 2026-12-10. 78 models still require technical verification."
     },
     {
       "id": "gallery",
@@ -79,12 +80,18 @@
     {
       "id": "product-data",
       "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
-      "status": "pending"
+      "status": "in_progress",
+      "source_records": 117,
+      "verified_technical_records": 39,
+      "remaining_technical_records": 78,
+      "local_implementation": "Product metadata no longer repeats unverified numeric specifications. Product JSON-LD includes only individually checked technical fields. Archive-only fields are identified in TR/EN technical tables. Confirm exact size/thickness/finish combinations and product codes before a written proposal.",
+      "remaining_acceptance": "For each of 78 remaining models, verify current manufacturer identity, size, nominal thickness, finish and exact available combinations from a model-specific source. For all 117, obtain requested weight, applicable installation guidance, certificates and warranty scope without claiming blanket suitability. A failed automated fetch is not proof of a broken public website."
     },
     {
       "id": "schema",
       "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
-      "status": "in_progress"
+      "status": "in_progress",
+      "product_local_change": "TR/EN Product JSON-LD omits unverified technical fields, unsupported offers and ratings; size options are included only when source checked."
     },
     {
       "id": "service-scope",
@@ -109,7 +116,8 @@
     {
       "id": "linking",
       "requirement": "Ürün–rehber–proje–teklif bağlantıları",
-      "status": "in_progress"
+      "status": "in_progress",
+      "product_local_change": "All 12 TR/EN brand guides now link their 117 models to the matching internal product page and retain a separate manufacturer-source link. Brand finish labels use the same source-checked catalog data as product pages."
     },
     {
       "id": "pdf",
@@ -183,10 +191,15 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 15,
+    "e2e_tests": 18,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 421,
-    "preview_only": true
+    "preview_only": true,
+    "product_response_pages": 234,
+    "product_source_records": 117,
+    "verified_product_technical_records": 39,
+    "brand_mobile_pages": 12,
+    "overlay_source_operations": 46
   }
 }
