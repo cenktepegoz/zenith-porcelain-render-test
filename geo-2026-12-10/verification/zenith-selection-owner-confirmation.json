@@ -1,0 +1,84 @@
+{
+  "confirmedOn": "2026-12-10",
+  "sourceType": "company-owner confirmation in current chat",
+  "projectRole": "Owner confirms displayed works belong to Zenith and are completed projects. Exact per-project fabrication/installation scope not separately supplied.",
+  "materialScope": "Some applications use Laminam; others use other slabs. No per-image brand or model mapping supplied.",
+  "photoCopyrightScope": "No separate photographer or reuse-license record established; retain existing published images without claiming a new license.",
+  "notInferred": [
+    "nine distinct projects",
+    "city",
+    "year",
+    "model",
+    "individual manufacturer",
+    "dimensions",
+    "project-specific technical approval"
+  ],
+  "legacyRoutePreserved": "/projeler/laminam-porselen-uygulamalari",
+  "imagesUnchangedFromPinnedBaseline": true,
+  "images": [
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+      "sha256": "9609f00c29b4adae3cfa79b40a11ff7e2b7269fb7668f05f48ab1e7d6d330527",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-ada-yuzeyi.jpg",
+      "sha256": "ba4554c4dac2ddf86b95728d9615ee3c45914058cb536dc224ffc8877a3566d7",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+      "sha256": "bb801b976e2dbc946b6e209d0ea10a70b00ac31074b28f15177b7c5c036e1038",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-banyo-yuzey-detay.jpg",
+      "sha256": "df890ddbfc31c30180eff5e7528018c991959d994dbbaeaa367c7c42e7f5910a",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-evye-cevresi.jpg",
+      "sha256": "6ac42d83dbaf5cdf2a638ad8a237a317e13047b396fe59083d896812cb158d77",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-lavabo-yan-gorunum.jpg",
+      "sha256": "90c20ea88a2939cc8f4d793c9205ff0007a61c4e444d8d95f7c3ff925bd8aa8f",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-mobilya-on-yuz.jpg",
+      "sha256": "03f7e437ccdaccc598673c8f2d557568cf0e44f02a2af13a98731db0b29fb7aa",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+      "sha256": "62fe67ae1918e09a5e3a0f0896757986373f4206e3bbed4c53bb63eac124b393",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    },
+    {
+      "path": "public/images/zenith-laminam/zenith-laminam-porselen-lavabo-geometri.jpg",
+      "sha256": "b621efb8b3194468a15894b6cb8b5dcbcc06267db4cfa01f8c77c341ed446f28",
+      "completedZenithWorkConfirmed": true,
+      "manufacturer": null,
+      "model": null
+    }
+  ],
+  "publicationStatus": "local_change_not_published"
+}

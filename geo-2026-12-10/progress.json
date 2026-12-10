@@ -2,7 +2,7 @@
   "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
   "status": "active",
   "date": "2026-12-10",
-  "publication_status": "live_verified_observation_in_progress",
+  "publication_status": "live_verified",
   "tasks": [
     {
       "id": "identity",
@@ -49,7 +49,7 @@
       "status": "access_required",
       "priority": "P0",
       "completion_criterion_tr": "Gerçek dört lokasyonun uygun profil türü, sahiplik/doğrulama durumu, yinelenen kayıtlar, adres/saatler ve kategori/hizmet kapsamı hesap içinden incelenir; kamuya açık sonuçla teyit edilir.",
-      "current_blocker": "Only GA4 is connected in Windsor; current Free account limit is 1/1, so an additional Search Console/Business Profile account cannot be saved. An alternative authorised access/export or user-managed capacity change is required."
+      "current_blocker": "Platform account not connected; reports are unavailable. Public pages/search snippets are being used only within their limited scope, not as Google indexing/account verification."
     },
     {
       "id": "languages",
@@ -103,7 +103,7 @@
       "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained.",
       "priority": "P1",
       "completion_criterion_tr": "Her teknik vaat için ürün, üretici belgesi, tarih/sürüm ve koşul kaydı bulunur; kaynaksız kesin dayanım/garanti ifadeleri yayınlanmaz; tüm rehberlerde iddia envanteri tamamlanır.",
-      "content_review": "Water-reuse zero-consumption and guaranteed streak-free claims qualified and published; mobile clipping corrected. Kitchen-detail generic low-silica, guaranteed no-site-cutting, joint-prevalence and blanket sink advice identified for source-scoped correction."
+      "content_review": "Water reuse claims and kitchen low-silica/no-site-cutting/one-piece/veining/sink/support assertions corrected live. Product-specific SDS, actual project approvals and complete technical claim inventory still require evidence."
     },
     {
       "id": "gallery",
@@ -116,14 +116,16 @@
         "Release and verify visible attribution and image loading on production."
       ],
       "priority": "P1",
-      "completion_criterion_tr": "47 görselin kaynak/rol envanteri var; her gerçek proje iddiası için fotoğraf kaynağı, kullanım izni, Zenith iş kapsamı ve tarih belgelendirilir; temsili görsel açıkça etiketlenir."
+      "completion_criterion_tr": "47 görselin kaynak/rol envanteri var; her gerçek proje iddiası için fotoğraf kaynağı, kullanım izni, Zenith iş kapsamı ve tarih belgelendirilir; temsili görsel açıkça etiketlenir.",
+      "owner_confirmed_selection": "Nine existing selection photos depict completed Zenith works; mixed manufacturers. Per-image brand/model and formal photo license not supplied; separate from 47-asset reference inventory."
     },
     {
       "id": "cases",
       "requirement": "3–5 belgeli gerçek proje",
       "status": "evidence_required",
       "priority": "P1",
-      "completion_criterion_tr": "Yayın izni olan 3–5 gerçek proje: şehir, yıl, malzeme/kod, kalınlık, Zenith rolü, teknik problem/çözüm, özgün görseller ve referans onayı; özel kişi bilgileri izin olmadan yayımlanmaz."
+      "completion_criterion_tr": "Yayın izni olan 3–5 gerçek proje: şehir, yıl, malzeme/kod, kalınlık, Zenith rolü, teknik problem/çözüm, özgün görseller ve referans onayı; özel kişi bilgileri izin olmadan yayımlanmaz.",
+      "incrementalEvidence": "Owner confirms nine portfolio images are completed Zenith works. This does not establish nine distinct projects, city/year, full scope, material codes or publication permission records for 3-5 formal cases."
     },
     {
       "id": "product-data",
@@ -183,7 +185,8 @@
       "requirement": "Satın alma ve teknik rehberler",
       "status": "in_progress",
       "priority": "P1",
-      "completion_criterion_tr": "Karar verme rehberleri özgün saha bilgisi, sorumlu editör, tarih ve kaynak içerir; uygun ürün/lokasyon/teklif sayfasına bağlanır; FAQ içeriği kullanıcı yararı içindir, Google FAQ zengin sonucu hedeflenmez."
+      "completion_criterion_tr": "Karar verme rehberleri özgün saha bilgisi, sorumlu editör, tarih ve kaynak içerir; uygun ürün/lokasyon/teklif sayfasına bağlanır; FAQ içeriği kullanıcı yararı içindir, Google FAQ zengin sonucu hedeflenmez.",
+      "live_validation": "Furniture guide resistance statement scoped to selected product/use, true revision date and full SEO title published; 13 FAQ answers across three changed pages match visible text. Full technical/editorial evidence requirements remain open."
     },
     {
       "id": "linking",
@@ -227,7 +230,7 @@
       "status": "access_required",
       "priority": "P0",
       "completion_criterion_tr": "Search Console alan adı mülkü ve URL denetimi erişimiyle örnek şablonlar ve kritik yeni lokasyonlar kontrol edilir; Google canonical, son tarama, robots ve indeks gerekçeleri kaydedilir.",
-      "current_blocker": "Only GA4 is connected in Windsor; current Free account limit is 1/1, so an additional Search Console/Business Profile account cannot be saved. An alternative authorised access/export or user-managed capacity change is required."
+      "current_blocker": "Platform account not connected; reports are unavailable. Public pages/search snippets are being used only within their limited scope, not as Google indexing/account verification."
     },
     {
       "id": "performance",
@@ -343,12 +346,11 @@
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "status": "live_verified_observation_in_progress",
-      "remaining_acceptance": [
-        "PR5 Render live, exact source tree/commit, five primary browser tests and four viewport checks passed. Fifteen-minute post-deploy observation and Render metric/error summary pending."
-      ],
+      "status": "live_verified",
+      "remaining_acceptance": [],
       "priority": "P0",
-      "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır."
+      "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır.",
+      "live_validation": "PR6 source tree, two-host source commit, 10 tests, three changed mobile pages/13 FAQ answers and 429 metadata pages verified; 31-round observation and Render error/metric review completed with explicit sampling gaps."
     }
   ],
   "confirmed_facts": {
@@ -363,7 +365,17 @@
   ],
   "access_findings": {
     "Windsor": "GA4 bağlı; GBP ve Search Console bağlı değil",
-    "Supermetrics": "GA4 bağlı fakat deneme lisansı 2026-12-03 tarihinde bitmiş; GW/GMB yetkisiz"
+    "Supermetrics": "GA4 bağlı fakat deneme lisansı 2026-12-03 tarihinde bitmiş; GW/GMB yetkisiz",
+    "latestGoogleAccessCheck": {
+      "checkedAt": "2026-12-10T14:41:24.625194+00:00",
+      "connectedAnalyticsAccount": "553062267",
+      "connectedAnalyticsName": "Zenith Porcelain Web",
+      "searchConsoleConnected": false,
+      "businessProfileConnected": false,
+      "ownerResponse": "Reports unavailable; owner requested continuation without reports",
+      "reportLocationProvided": false,
+      "accessOrReportContentsVerified": false
+    }
   },
   "scope_note": "Yerel testler yayın, indekslenme, dış kayıt düzeltmesi veya sıralama başarısı kanıtı değildir.",
   "evidence_search": {
@@ -456,32 +468,69 @@
     "evidence": "verification/laminam-designation-units-review.json"
   },
   "current_live_release": {
-    "checkedAt": "2026-12-10T13:59:51.833410+00:00",
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
-    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
-    "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
-    "deployId": "dep-dcdauek9v7es73ee5rk0",
+    "checkedAt": "2026-12-10T14:31:43.086947+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/6",
+    "mergeCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+    "sourceTree": "62b764742bb92dbd4530f597c4e9dcd1a72edd26",
+    "sourceTreeVerifiedFromGitHubCommitRecord": true,
+    "deployId": "dep-dcdb7l7f3r2c739atm60",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 5,
-    "waterPageResponsiveWidths": [
-      320,
-      390,
-      768,
-      1440
-    ],
-    "waterPageImageLoadAndClippingChecks": "passed",
+    "targetedLiveTests": 10,
+    "reviewedChangedMobilePages": 3,
+    "faqAnswersEqualBetweenVisibleAndJsonLd": 13,
+    "metadataPages": 429,
+    "metadataMissingMultipleOrRepeatedSeparatorIssues": 0,
+    "duplicateTitlesWithinLanguage": 0,
+    "duplicateDescriptionsWithinLanguage": 0,
     "modelsWithAtLeastOneCheckedBasicField": 93,
     "modelsWithoutCheckedBasicFields": 24,
     "pdfBackedModels": 17,
     "completeTechnicalDossiersClaimed": false,
-    "observationStatus": "in_progress",
-    "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
     "indexNow": {
-      "urlCount": 1,
+      "urlCount": 3,
       "receiptHttpStatus": 200,
       "searchIndexingConfirmed": false,
       "rankingEffectVerified": false
+    },
+    "observationStatus": "completed_with_sampling_gaps_no_probe_errors",
+    "scope": "Current kitchen/guide claims, metadata and primary flows. Not full technical-dossier, current supply, SDS-percentage, field-CWV, indexing, actual message/CRM delivery or ranking proof.",
+    "observationSummary": {
+      "complete": true,
+      "activeElapsedSeconds": 911,
+      "wallClockSpanSeconds": 1265.16,
+      "postMatchRounds": 31,
+      "healthDomainCount": 2,
+      "independentConnectivityControl": true,
+      "probeErrors": 0,
+      "sourceCommitMismatches": 0,
+      "samplingGapsAbove60Seconds": [
+        {
+          "from": "2026-12-10T14:21:27.927963+00:00",
+          "to": "2026-12-10T14:25:54.480834+00:00",
+          "seconds": 266.553
+        },
+        {
+          "from": "2026-12-10T14:26:24.858006+00:00",
+          "to": "2026-12-10T14:28:43.842559+00:00",
+          "seconds": 138.985
+        }
+      ],
+      "maximumSamplingGapSeconds": 266.552871,
+      "runtimeAppErrorLogs": 0,
+      "http5xxSeriesObserved": false,
+      "renderP95Metric": "unavailable",
+      "renderOtherStatuses": {
+        "301": 1,
+        "308": 0,
+        "404": 1,
+        "499": 1
+      },
+      "renderReviewPeriod": {
+        "start": "2026-12-10T14:18:02Z",
+        "end": "2026-12-10T14:41:40Z"
+      },
+      "scope": "31 sampled rounds over an active 911-second observation; wall-clock gaps explicitly retained. Not proof of uninterrupted reachability, field latency, real bot identity, indexing or ranking."
     }
   },
   "pendingProductExpansion": {
@@ -631,6 +680,54 @@
         },
         "scope": "Sampled post-deploy checks; no uninterrupted availability, field latency or indexing guarantee. 404 and client-aborted 499 responses remain visible in the metric summary."
       }
+    },
+    {
+      "checkedAt": "2026-12-10T13:59:51.833410+00:00",
+      "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
+      "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
+      "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
+      "deployId": "dep-dcdauek9v7es73ee5rk0",
+      "renderStatus": "live",
+      "domainCommitVerified": true,
+      "targetedLiveTests": 5,
+      "waterPageResponsiveWidths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "waterPageImageLoadAndClippingChecks": "passed",
+      "modelsWithAtLeastOneCheckedBasicField": 93,
+      "modelsWithoutCheckedBasicFields": 24,
+      "pdfBackedModels": 17,
+      "completeTechnicalDossiersClaimed": false,
+      "observationStatus": "completed_no_probe_errors",
+      "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
+      "indexNow": {
+        "urlCount": 1,
+        "receiptHttpStatus": 200,
+        "searchIndexingConfirmed": false,
+        "rankingEffectVerified": false
+      },
+      "observationSummary": {
+        "complete": true,
+        "postMatchSeconds": 911,
+        "postMatchRounds": 31,
+        "healthDomainCount": 2,
+        "independentConnectivityControl": true,
+        "probeErrors": 0,
+        "sourceCommitMismatches": 0,
+        "runtimeErrorLogs": 0,
+        "http5xxSeriesObserved": false,
+        "renderP95Metric": "unavailable",
+        "renderOtherStatuses": {
+          "301": 2,
+          "308": 1,
+          "404": 2,
+          "499": 0
+        },
+        "scope": "Sampled post-deploy checks and Render review, not an uninterrupted uptime, latency, field Core Web Vitals or indexing guarantee."
+      }
     }
   ],
   "nextDocumentReview": {
@@ -667,7 +764,7 @@
     }
   },
   "pendingContentClaims": {
-    "status": "live_verified_observation_in_progress",
+    "status": "live_verified",
     "route": "/yesil-enerji-ve-su-donusumu",
     "scope": "Qualify zero-consumption and guaranteed streak-free claims; distinguish RO concentrate stream; retain approved images and URL.",
     "validation": {
@@ -718,7 +815,7 @@
     "deployId": "dep-dcdauek9v7es73ee5rk0"
   },
   "pendingTechnicalClaims": {
-    "status": "locally_verified_not_published",
+    "status": "live_verified",
     "evidence": "verification/kitchen-claims-review.json",
     "validation": {
       "productionBuild": "passed",
@@ -741,6 +838,57 @@
       "Require appliance approved-material list and installation/accessory conditions, rather than thickness alone.",
       "Align furniture-guide resistance claim with selected product data and usage; real revision date updated.",
       "Use shared title helper to remove duplicated brand separator in English fallback metadata; add complete furniture-guide SEO title."
-    ]
-  }
+    ],
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/6",
+    "headCommit": "308e67c637cc97afb1903a02e01c117401fa059d",
+    "testedTree": "62b764742bb92dbd4530f597c4e9dcd1a72edd26",
+    "releaseGate": "PR5 observation completed; PR6 merged; verify Render live, exact source and targeted tests.",
+    "mergeCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+    "deployId": "dep-dcdb7l7f3r2c739atm60"
+  },
+  "remaining_evidence_acceptance": "verification/remaining-evidence-acceptance.json",
+  "next_required_input": "No reports available. Continue with public evidence and owner-confirmed facts; platform ownership/access and product-specific documents remain external dependencies.",
+  "owner_confirmed_project_selection": {
+    "confirmedOn": "2026-12-10",
+    "images": 9,
+    "completedZenithWork": true,
+    "materials": "Laminam and other slab brands; per-image mapping not supplied",
+    "notNineSeparateProjects": true,
+    "evidence": "verification/zenith-selection-owner-confirmation.json"
+  },
+  "pendingSelectionBrandCorrection": {
+    "status": "locally_verified_not_published",
+    "legacyRoutePreserved": "/projeler/laminam-porselen-uygulamalari",
+    "imagesUnchanged": 9,
+    "sourceOperations": 97,
+    "locales": [
+      "tr",
+      "de",
+      "es",
+      "it",
+      "ar"
+    ],
+    "machineProfiles": [
+      "llms.txt",
+      "llms-full.txt"
+    ],
+    "validation": {
+      "productionBuild": "passed",
+      "browserTests": 18,
+      "localizedPagesCovered": 92,
+      "specificProjectPagesReviewed": 5,
+      "primaryResponsiveWidths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "machineProfiles": 2,
+      "overlaySafetyTests": 5,
+      "sourceOperations": 97,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true
+    }
+  },
+  "lastUserDirection": "Continue without reports; owner confirms selected works are Zenith projects with mixed slab brands."
 }

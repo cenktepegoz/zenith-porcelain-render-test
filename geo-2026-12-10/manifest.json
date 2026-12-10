@@ -34,7 +34,7 @@
     {
       "path": "app/cozumler/[slug]/page.tsx",
       "before": "38ad7c8d49068b37c75424fb2574356999b81dfe982d840aea262fa2740d52ae",
-      "after": "e39105224f95d2a24a1f471f3be42534272029b2d727559a3ffdd67b5ef5952d"
+      "after": "b1f465492d53279c81a44f75e0f85668dea2f6b7f1d10e6b78634cd8a085044d"
     },
     {
       "path": "app/iletisim/page.tsx",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "96473373eefb5e06fef472ab20a04a4a8c4eaf45b71db166a0cd43b68a15ea67"
+      "after": "204b5918a02694378ff9b917ce239cffded64e42264930dfec3a67d7b347ba52"
     },
     {
       "path": "package.json",
@@ -74,12 +74,12 @@
     {
       "path": "public/llms.txt",
       "before": "c1090c5ddc0a1aca2828b049f44d257eb45860c72d0d081528ba53e6ef92b733",
-      "after": "0b38025a7a8db36e9f667207242452faa50181963af8236150df2484fa907dce"
+      "after": "34ba11c591bd122f89b0a22f06ba58fe3a5baea8579f9f85fabd6095388ec7e6"
     },
     {
       "path": "public/llms-full.txt",
       "before": "41b10e1ea094c7b6a608b635702a39efff1bd683135c7a44369d822b914201e1",
-      "after": "b58a2b9b8d82867684b810a7454d91d8f8a07a55af1b242b6911e8c0ae7ab9be"
+      "after": "7994efb86e931d91e9263836c89f072843d808783d3d7a25fe827944b49bb347"
     },
     {
       "path": "public/zenith-porcelain-company-profile.json",
@@ -99,7 +99,7 @@
     {
       "path": "scripts/generate-company-profile.mjs",
       "before": null,
-      "after": "d2861444447c62002302b8a81c2a650cb482c76e6c4b18cfb468c968e1e30ad7"
+      "after": "cf8581ea5b124e33b83dd8e5ee264070712c06b1ffb8233d17b73cb3e07b04c9"
     },
     {
       "path": "tests/release/geo.spec.ts",
@@ -129,7 +129,7 @@
     {
       "path": "app/components/localized-editorial-body.tsx",
       "before": null,
-      "after": "44d875e627449dc434861d5cc34372f0dcf542b656a38cddfe450981066d988b"
+      "after": "1c6aaab384df759a8203564d48b65df588ae30c5c46473c1d9777aeae165c8f6"
     },
     {
       "path": "app/localized-editorial/types.ts",
@@ -139,12 +139,12 @@
     {
       "path": "app/localized-editorial/de.ts",
       "before": null,
-      "after": "a00b646d1fa0b0fc6edf584b9bc1bae41eb92a88310d27db0d3c79f22349ced4"
+      "after": "41638da258febe47c1babeb242f2c7f65feaa0a6ad73d90601a5ca177c06db48"
     },
     {
       "path": "app/localized-editorial/es.ts",
       "before": null,
-      "after": "0d51fe853d6fe94d6f53f4f9772945ccd326e1dd8cc5831f32ba2f95e84d5c59"
+      "after": "a3ed0b02e7447b5524f166dc1fd7cd6c3e8d60a8d8b40043e520b98814eb2695"
     },
     {
       "path": "app/localized-editorial/index.ts",
@@ -179,12 +179,12 @@
     {
       "path": "app/localized-editorial/it.ts",
       "before": null,
-      "after": "a8e1f7d742f67c20f75602068867f184f5bea65a18f3c8d1c594387cfad22e98"
+      "after": "985dd3bc506d07ec8a45273fd8b8d585b6f56ae5d4469225a6a58c4ae21069e8"
     },
     {
       "path": "app/localized-editorial/ar.ts",
       "before": null,
-      "after": "c77b1f3c42790ae58f62c5847868efdb2d5e07c3af4128dc5dd8ec33e768f70b"
+      "after": "96017035e2a14d74b265440735a01105f2d8a10866cfb0c66077d0f257c60bab"
     },
     {
       "path": "app/lib/catalog.ts",
@@ -229,7 +229,7 @@
     {
       "path": "app/components/brand-pages.tsx",
       "before": "666937f7163780c2634edcaefb3f400eb0e5dbefd4f9fecefcd3172985256664",
-      "after": "7b9a8754914064811c4d82145ca572783d0de2ab28d7137a8b30fe4bea057c00"
+      "after": "077cbefc7e3dbbd86125d141af534ee98e9a0edc9bd5eb12e2d80f34f5a2a1ee"
     },
     {
       "path": "app/components/renewal/media.tsx",
@@ -379,7 +379,7 @@
     {
       "path": "app/projeler/page.tsx",
       "before": "36e134936877e252787ae4c2c40f3fd875d382042a6f5cd5ba489eb60b17ebba",
-      "after": "ca73e84e6e90600e601631ec7da6b4030c5c5079ab629bda181eceb7d701a057"
+      "after": "51923aa53d302834f5341f637ac949bd84f29f76a67b6f762ca82097aa765033"
     },
     {
       "path": "app/projeler/otel-cafe-restoran-porselen-projesi/page.tsx",
@@ -475,6 +475,16 @@
       "path": "app/globals.css",
       "before": "61479b47ef539454e6527ff3b8aea43ffbb39d64a4f2dd847dccf91f27a3db2d",
       "after": "0b51ab5b996cea737d7f6cea5fbed58fdd41f91d6f1a974b24349ea720659ec2"
+    },
+    {
+      "path": "app/projeler/laminam-porselen-uygulamalari/page.tsx",
+      "before": "6306cddf0b0ea48703ae329ed5e6d8c01425056ae6e06365d7c8a02b66fe7121",
+      "after": "1b903b668ae8ec24078097094ea63351a0c5f3d4fe4d0b2be32436fe158452dc"
+    },
+    {
+      "path": "app/profesyoneller/page.tsx",
+      "before": "f84512365b62160be68c8f72b966968a2bc0ed5f4ed4b7fa24a1135672b1d349",
+      "after": "21c8a7845ff3724f2d202dc331115be3e4377a83b8af13e6dbe0d0fa37101edd"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-10T14:06:15.669961+00:00",
+  "checkedAt": "2026-12-10T14:44:03.800709+00:00",
   "fullGoalComplete": false,
-  "scope": "All 27 requirements retained. PR4 observation completed; PR5 live, browser/viewport accepted, current observation pending. Kitchen technical-claim correction remains local and under verification.",
+  "scope": "All 27 requirements retained. Technical release acceptance complete with recorded sampling limits. Project, photo rights, official registry, account/report, current product, field-performance and actual delivery/sales evidence remain open.",
   "rankingGuarantee": "Cannot be provided; no search-engine or AI first-place result is claimed.",
   "requirements": [
     {
@@ -156,7 +156,7 @@
         "product-source-evidence.json",
         "laminam-designation-units-review.json"
       ],
-      "verificationLimit": "Water-reuse absolute claims corrected live. Kitchen claim-scope findings and incomplete product dossiers still prevent complete technical-claim verification.",
+      "verificationLimit": "Water and kitchen absolute claims corrected live; product-specific SDS, complete dossiers and technical claim-by-claim evidence remain incomplete.",
       "fullRequirementComplete": false,
       "evidenceExistence": [
         {
@@ -169,7 +169,8 @@
         }
       ],
       "currentEvidence": [
-        "water-reuse-claims-review.json"
+        "water-reuse-claims-review.json",
+        "kitchen-claims-live-release/release.json"
       ]
     },
     {
@@ -470,13 +471,13 @@
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "taskStatus": "live_verified_observation_in_progress",
+      "taskStatus": "live_verified",
       "evidenceFiles": [
         "laminam-live-release/laminam-live-health.json",
         "laminam-live-release/laminam-live-e2e-results.json"
       ],
-      "verificationLimit": "PR5 live, matching source on both hosts, five browser tests plus four viewport checks passed. PR4 completed 911-second observation; PR5 15-minute observation pending.",
-      "fullRequirementComplete": false,
+      "verificationLimit": "Technical publication acceptance complete: tested source tree, two-host commit, 10 tests, 429 metadata pages, 31 observation rounds and Render review; sampling gaps and missing p95 explicitly recorded. Not full GEO-outcome completion.",
+      "fullRequirementComplete": true,
       "evidenceExistence": [
         {
           "file": "laminam-live-release/laminam-live-health.json",
@@ -486,36 +487,112 @@
           "file": "laminam-live-release/laminam-live-e2e-results.json",
           "exists": true
         }
+      ],
+      "currentEvidence": [
+        "kitchen-claims-live-release/release.json",
+        "kitchen-claims-live-release/observation.json",
+        "kitchen-claims-live-release/render-review.json"
       ]
     }
   ],
   "currentLiveRelease": {
-    "checkedAt": "2026-12-10T13:59:51.833410+00:00",
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/5",
-    "mergeCommit": "426f471abde73fa7a917209082c3fa5c97031923",
-    "sourceTree": "dadb086e9c43731115568f6b9c96378243ad58f0",
-    "deployId": "dep-dcdauek9v7es73ee5rk0",
+    "checkedAt": "2026-12-10T14:31:43.086947+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/6",
+    "mergeCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+    "sourceTree": "62b764742bb92dbd4530f597c4e9dcd1a72edd26",
+    "sourceTreeVerifiedFromGitHubCommitRecord": true,
+    "deployId": "dep-dcdb7l7f3r2c739atm60",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 5,
-    "waterPageResponsiveWidths": [
-      320,
-      390,
-      768,
-      1440
-    ],
-    "waterPageImageLoadAndClippingChecks": "passed",
+    "targetedLiveTests": 10,
+    "reviewedChangedMobilePages": 3,
+    "faqAnswersEqualBetweenVisibleAndJsonLd": 13,
+    "metadataPages": 429,
+    "metadataMissingMultipleOrRepeatedSeparatorIssues": 0,
+    "duplicateTitlesWithinLanguage": 0,
+    "duplicateDescriptionsWithinLanguage": 0,
     "modelsWithAtLeastOneCheckedBasicField": 93,
     "modelsWithoutCheckedBasicFields": 24,
     "pdfBackedModels": 17,
     "completeTechnicalDossiersClaimed": false,
-    "observationStatus": "in_progress",
-    "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
     "indexNow": {
-      "urlCount": 1,
+      "urlCount": 3,
       "receiptHttpStatus": 200,
       "searchIndexingConfirmed": false,
       "rankingEffectVerified": false
+    },
+    "observationStatus": "completed_with_sampling_gaps_no_probe_errors",
+    "scope": "Current kitchen/guide claims, metadata and primary flows. Not full technical-dossier, current supply, SDS-percentage, field-CWV, indexing, actual message/CRM delivery or ranking proof.",
+    "observationSummary": {
+      "complete": true,
+      "activeElapsedSeconds": 911,
+      "wallClockSpanSeconds": 1265.16,
+      "postMatchRounds": 31,
+      "healthDomainCount": 2,
+      "independentConnectivityControl": true,
+      "probeErrors": 0,
+      "sourceCommitMismatches": 0,
+      "samplingGapsAbove60Seconds": [
+        {
+          "from": "2026-12-10T14:21:27.927963+00:00",
+          "to": "2026-12-10T14:25:54.480834+00:00",
+          "seconds": 266.553
+        },
+        {
+          "from": "2026-12-10T14:26:24.858006+00:00",
+          "to": "2026-12-10T14:28:43.842559+00:00",
+          "seconds": 138.985
+        }
+      ],
+      "maximumSamplingGapSeconds": 266.552871,
+      "runtimeAppErrorLogs": 0,
+      "http5xxSeriesObserved": false,
+      "renderP95Metric": "unavailable",
+      "renderOtherStatuses": {
+        "301": 1,
+        "308": 0,
+        "404": 1,
+        "499": 1
+      },
+      "renderReviewPeriod": {
+        "start": "2026-12-10T14:18:02Z",
+        "end": "2026-12-10T14:41:40Z"
+      },
+      "scope": "31 sampled rounds over an active 911-second observation; wall-clock gaps explicitly retained. Not proof of uninterrupted reachability, field latency, real bot identity, indexing or ranking."
     }
-  }
+  },
+  "pendingTechnicalClaims": {
+    "status": "live_verified_observation_in_progress",
+    "evidence": "verification/kitchen-claims-review.json",
+    "validation": {
+      "productionBuild": "passed",
+      "targetedLocalTests": 10,
+      "overlaySafetyTests": 5,
+      "sourceOperations": 95,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true,
+      "reviewedMobilePages": 3,
+      "faqSchemaAnswersMatchedVisible": 13,
+      "canonicalAndOneH1": "passed",
+      "duplicatedBrandSeparator": "absent in reviewed pages",
+      "status": "local_preview_only"
+    },
+    "scope": [
+      "Require product-specific SDS and specified silica threshold; porcelain label alone is not low-silica approval.",
+      "Qualify no-site-cutting, one-piece prevalence and automatic book-match statements.",
+      "Replace blanket porcelain/steel sink recommendations; preserve joint, waterproofing and support requirements.",
+      "Separate nominal thickness, body colour and through-body veining; no universal 20 mm cantilever load claim.",
+      "Require appliance approved-material list and installation/accessory conditions, rather than thickness alone.",
+      "Align furniture-guide resistance claim with selected product data and usage; real revision date updated.",
+      "Use shared title helper to remove duplicated brand separator in English fallback metadata; add complete furniture-guide SEO title."
+    ],
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/6",
+    "headCommit": "308e67c637cc97afb1903a02e01c117401fa059d",
+    "testedTree": "62b764742bb92dbd4530f597c4e9dcd1a72edd26",
+    "releaseGate": "PR5 observation completed; PR6 merged; verify Render live, exact source and targeted tests.",
+    "mergeCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+    "deployId": "dep-dcdb7l7f3r2c739atm60"
+  },
+  "remainingEvidenceAcceptance": "remaining-evidence-acceptance.json",
+  "missingEvidenceReferences": []
 }

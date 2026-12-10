@@ -1,0 +1,3873 @@
+{
+  "checkedAt": "2026-12-10T14:21:15.818367+00:00",
+  "origin": "https://zenithporcelain.com",
+  "pages": 429,
+  "issues": [],
+  "duplicateTitlesWithinLanguage": [],
+  "scope": "Current live production release metadata inventory; duplicates need editorial review, not an automatic penalty. No fixed character count treated as a Google ranking requirement. No Google title rewrite or indexing claim.",
+  "records": [
+    {
+      "path": "/lokasyonlar/istanbul-merkez-ofis",
+      "status": 200,
+      "lang": "tr",
+      "title": "İstanbul merkez ofis | Zenith Porcelain",
+      "titleCharacters": 39,
+      "description": "Zenith Porcelain’in İstanbul merkez ofisi Şişli, Esentepe’de bulunur. Ziyaretinizi planlarken ofis adresini fabrika ve showroom adreslerinden ayrı değerlendirin.",
+      "issues": []
+    },
+    {
+      "path": "/en/locations/istanbul-office",
+      "status": 200,
+      "lang": "en",
+      "title": "İstanbul head office | Zenith Porcelain",
+      "titleCharacters": 39,
+      "description": "Zenith Porcelain’s İstanbul head office is in Esentepe, Şişli. Use the office address when planning an office visit; the factory and showrooms have separate addresses.",
+      "issues": []
+    },
+    {
+      "path": "/lokasyonlar/eskisehir-fabrika",
+      "status": 200,
+      "lang": "tr",
+      "title": "Eskişehir fabrika | Zenith Porcelain",
+      "titleCharacters": 36,
+      "description": "Eskişehir’deki güncel üretim tesisi Odunpazarı, 75. Yıl OSB’de Osmangazi Caddesi No:48 adresindedir. Teksan / Adahisar’daki eski fabrika adresi tamamen kapalıdır.",
+      "issues": []
+    },
+    {
+      "path": "/en/locations/eskisehir-factory",
+      "status": 200,
+      "lang": "en",
+      "title": "Eskişehir factory | Zenith Porcelain",
+      "titleCharacters": 36,
+      "description": "The current Eskişehir production facility is at Osmangazi Caddesi No:48 in 75. Yıl OSB, Odunpazarı. The former Teksan / Adahisar factory location is permanently closed.",
+      "issues": []
+    },
+    {
+      "path": "/lokasyonlar/ankara-showroom",
+      "status": 200,
+      "lang": "tr",
+      "title": "Ankara showroom | Zenith Porcelain",
+      "titleCharacters": 34,
+      "description": "Ankara showroom adresimiz Altındağ, Siteler’dedir. Görmek istediğiniz marka, model ve yüzey numunesinin burada bulunup bulunmadığını gelmeden önce teyit edin.",
+      "issues": []
+    },
+    {
+      "path": "/en/locations/ankara-showroom",
+      "status": 200,
+      "lang": "en",
+      "title": "Ankara showroom | Zenith Porcelain",
+      "titleCharacters": 34,
+      "description": "The Ankara showroom is in Siteler, Altındağ. Before travelling, confirm whether the brand, model and finish sample you wish to see is available at this location.",
+      "issues": []
+    },
+    {
+      "path": "/lokasyonlar/eskisehir-showroom",
+      "status": 200,
+      "lang": "tr",
+      "title": "Eskişehir showroom | Zenith Porcelain",
+      "titleCharacters": 37,
+      "description": "Eskişehir showroom Tepebaşı, Batıkent’te Bülent Ecevit Bulvarı üzerindedir. Showroom ile Odunpazarı’ndaki fabrika ayrı lokasyonlardır; ziyaret adresini buna göre seçin.",
+      "issues": []
+    },
+    {
+      "path": "/en/locations/eskisehir-showroom",
+      "status": 200,
+      "lang": "en",
+      "title": "Eskişehir showroom | Zenith Porcelain",
+      "titleCharacters": 37,
+      "description": "The Eskişehir showroom is on Bülent Ecevit Bulvarı in Batıkent, Tepebaşı. It is separate from the factory in Odunpazarı; choose the address that matches your visit.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-laurent",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Laurent | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Dekton Laurent: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-laurent",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Laurent | Surface Details | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Dekton Laurent: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-rem",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Rem | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Dekton Rem: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-rem",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Rem | Surface Details | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Dekton Rem: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-nara",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Nara | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 57,
+      "description": "Dekton Nara: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-nara",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Nara | Surface Details | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Dekton Nara: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-ava",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Ava | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Dekton Ava: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-ava",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Ava | Surface Details | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Dekton Ava: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-trevi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Trevi | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Trevi: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-trevi",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Trevi | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Trevi: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-sabbia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Sabbia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Dekton Sabbia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-sabbia",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Sabbia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Dekton Sabbia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-neural",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Neural | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Dekton Neural: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-neural",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Neural | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Dekton Neural: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-awake",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Awake | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Awake: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-awake",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Awake | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Awake: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-somnia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Somnia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Dekton Somnia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-somnia",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Somnia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Dekton Somnia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-trance",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Trance | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Dekton Trance: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-trance",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Trance | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Dekton Trance: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-lucid",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Lucid | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Lucid: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-lucid",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Lucid | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Lucid: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-morpheus",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Morpheus | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Dekton Morpheus: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-morpheus",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Morpheus | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Dekton Morpheus: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-bromo",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Bromo | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Bromo: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-bromo",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Bromo | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Bromo: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-aeris",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Aeris | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Aeris: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-aeris",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Aeris | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Aeris: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-laos",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Laos | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 57,
+      "description": "Dekton Laos: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-laos",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Laos | Surface Details | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Dekton Laos: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-kreta",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Kreta | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Dekton Kreta: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-kreta",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Kreta | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Dekton Kreta: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/dekton-helena",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Helena | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Dekton Helena: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/dekton-helena",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Helena | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Dekton Helena: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-ariel-bianco",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Ariel Bianco | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Anatolia Ariel Bianco: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-ariel-bianco",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Ariel Bianco | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Anatolia Ariel Bianco: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-calacatta-borghini",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Calacatta Borghini | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 73,
+      "description": "Anatolia Calacatta Borghini: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-calacatta-borghini",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Calacatta Borghini | Surface Details | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Anatolia Calacatta Borghini: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-calacatta-oro",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Calacatta Oro | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Anatolia Calacatta Oro: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-calacatta-oro",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Calacatta Oro | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Anatolia Calacatta Oro: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-bianco-gioia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Bianco Gioia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Anatolia Bianco Gioia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-bianco-gioia",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Bianco Gioia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Anatolia Bianco Gioia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-statuario",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Statuario | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Anatolia Statuario: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-statuario",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Statuario | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Anatolia Statuario: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-calacatta-corchia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Calacatta Corchia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 72,
+      "description": "Anatolia Calacatta Corchia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-calacatta-corchia",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Calacatta Corchia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Anatolia Calacatta Corchia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-bianco-stratura",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Bianco Stratura | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Anatolia Bianco Stratura: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-bianco-stratura",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Bianco Stratura | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Anatolia Bianco Stratura: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-calacatta-cremo",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Calacatta Cremo | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Anatolia Calacatta Cremo: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-calacatta-cremo",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Calacatta Cremo | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Anatolia Calacatta Cremo: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-crystal-bianco",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Crystal Bianco | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Anatolia Crystal Bianco: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-crystal-bianco",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Crystal Bianco | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Anatolia Crystal Bianco: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-arabescato-corchia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Arabescato Corchia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 73,
+      "description": "Anatolia Arabescato Corchia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-arabescato-corchia",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Arabescato Corchia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Anatolia Arabescato Corchia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-gemma-bronze",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Gemma Bronze | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Anatolia Gemma Bronze: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-gemma-bronze",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Gemma Bronze | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Anatolia Gemma Bronze: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-taj-mahal",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Taj Mahal | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Anatolia Taj Mahal: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-taj-mahal",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Taj Mahal | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Anatolia Taj Mahal: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-french-vanilla",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia French Vanilla | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Anatolia French Vanilla: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-french-vanilla",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia French Vanilla | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Anatolia French Vanilla: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-travertino-classico",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Travertino Classico | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 74,
+      "description": "Anatolia Travertino Classico: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-travertino-classico",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Travertino Classico | Surface Details | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Anatolia Travertino Classico: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-foresta",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Foresta | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Anatolia Foresta: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-foresta",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Foresta | Surface Details | Zenith Porcelain",
+      "titleCharacters": 53,
+      "description": "Anatolia Foresta: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-macchia-vecchia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Macchia Vecchia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Anatolia Macchia Vecchia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-macchia-vecchia",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Macchia Vecchia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Anatolia Macchia Vecchia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-travertino-titanium",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Travertino Titanium | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 74,
+      "description": "Anatolia Travertino Titanium: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-travertino-titanium",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Travertino Titanium | Surface Details | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Anatolia Travertino Titanium: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-atlantic-ocean",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Atlantic Ocean | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Anatolia Atlantic Ocean: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-atlantic-ocean",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Atlantic Ocean | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Anatolia Atlantic Ocean: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-ceppo-di-gre",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Ceppo di Gré | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Anatolia Ceppo di Gré: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-ceppo-di-gre",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Ceppo di Gré | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Anatolia Ceppo di Gré: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/anatolia-pietra-imperiale",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Pietra Imperiale | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Anatolia Pietra Imperiale: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/anatolia-pietra-imperiale",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Pietra Imperiale | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Anatolia Pietra Imperiale: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-bianco-lasa",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Bianco Lasa | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Florim Bianco Lasa: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-bianco-lasa",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Bianco Lasa | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Florim Bianco Lasa: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-breach-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Breach A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Florim Marble Breach A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-breach-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Breach A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Florim Marble Breach A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-calacatta-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Calacatta A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Florim Marble Calacatta A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-calacatta-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Calacatta A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Florim Marble Calacatta A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-calacatta-gold-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Calacatta Gold A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 76,
+      "description": "Florim Marble Calacatta Gold A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-calacatta-gold-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Calacatta Gold A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Marble Calacatta Gold A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-calacatta-gold-b",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Calacatta Gold B | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 76,
+      "description": "Florim Marble Calacatta Gold B: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-calacatta-gold-b",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Calacatta Gold B | Surface Details | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Marble Calacatta Gold B: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-apuano-oro",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Apuano Oro | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Florim Apuano Oro: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-apuano-oro",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Apuano Oro | Surface Details | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Florim Apuano Oro: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-statuario-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Statuario A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Florim Marble Statuario A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-statuario-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Statuario A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Florim Marble Statuario A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-statuario-b",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Statuario B | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Florim Marble Statuario B: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-statuario-b",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Statuario B | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Florim Marble Statuario B: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-eternal-gold-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Eternal Gold A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Eternal Gold A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-eternal-gold-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Eternal Gold A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Florim Eternal Gold A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-eternal-gold-b",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Eternal Gold B | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Eternal Gold B: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-eternal-gold-b",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Eternal Gold B | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Florim Eternal Gold B: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-mahal",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Mahal | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Florim Marble Mahal: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-mahal",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Mahal | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Florim Marble Mahal: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-yamuna",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Yamuna | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Florim Yamuna: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-yamuna",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Yamuna | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Florim Yamuna: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-yamuna-opal",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Yamuna Opal | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Florim Marble Yamuna Opal: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-yamuna-opal",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Yamuna Opal | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Florim Marble Yamuna Opal: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-capraia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Capraia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Marble Capraia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-capraia",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Capraia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Florim Marble Capraia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-tundra",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Tundra | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Florim Tundra: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-tundra",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Tundra | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Florim Tundra: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-tundra-a",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Tundra A | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Florim Tundra A: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-tundra-a",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Tundra A | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Florim Tundra A: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-tundra-b",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Tundra B | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Florim Tundra B: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-tundra-b",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Tundra B | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Florim Tundra B: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marble-sequoia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marble Sequoia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Marble Sequoia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marble-sequoia",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marble Sequoia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Florim Marble Sequoia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-marfil",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Marfil | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Florim Marfil: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-marfil",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Marfil | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Florim Marfil: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/florim-bronze-fantasy",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Bronze Fantasy | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Florim Bronze Fantasy: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/florim-bronze-fantasy",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Bronze Fantasy | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Florim Bronze Fantasy: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-alaska-white",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Alaska White | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Kale Alaska White: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-alaska-white",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Alaska White | Surface Details | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Kale Alaska White: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-arabescato-oro",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Arabescato Oro | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Kale Arabescato Oro: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-arabescato-oro",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Arabescato Oro | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Kale Arabescato Oro: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-arche",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Arche | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Kale Arche: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-arche",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Arche | Surface Details | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Kale Arche: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-jasmine",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Jasmine | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Kale Jasmine: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-jasmine",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Jasmine | Surface Details | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Kale Jasmine: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-moondust",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Moondust | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Kale Moondust: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-moondust",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Moondust | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Kale Moondust: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-blue-blossoms",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Blue Blossoms | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Kale Blue Blossoms: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-blue-blossoms",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Blue Blossoms | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Kale Blue Blossoms: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-artwall-lace",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Artwall Lace | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Kale Artwall Lace: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-artwall-lace",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Artwall Lace | Surface Details | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Kale Artwall Lace: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-black-swan",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Black Swan | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Kale Black Swan: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-black-swan",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Black Swan | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Kale Black Swan: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-borgogna-stone-natural",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Borgogna Stone Natural | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 73,
+      "description": "Kale Borgogna Stone Natural: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-borgogna-stone-natural",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Borgogna Stone Natural | Surface Details | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Kale Borgogna Stone Natural: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-borgogna-stone-bone",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Borgogna Stone Bone | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Kale Borgogna Stone Bone: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-borgogna-stone-bone",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Borgogna Stone Bone | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Kale Borgogna Stone Bone: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-bronze-line",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Bronze Line | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Kale Bronze Line: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-bronze-line",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Bronze Line | Surface Details | Zenith Porcelain",
+      "titleCharacters": 53,
+      "description": "Kale Bronze Line: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-c-stone-anthracite",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale C-Stone Anthracite | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Kale C-Stone Anthracite: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-c-stone-anthracite",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale C-Stone Anthracite | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Kale C-Stone Anthracite: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-caldia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Caldia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Kale Calacatta Caldia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-caldia",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Caldia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Kale Calacatta Caldia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-capraia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Capraia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Kale Calacatta Capraia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-capraia",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Capraia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Kale Calacatta Capraia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-extra-vein",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Extra Vein | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Kale Calacatta Extra Vein: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-extra-vein",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Extra Vein | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Kale Calacatta Extra Vein: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-gold",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Gold | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Kale Calacatta Gold: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-gold",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Gold | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Kale Calacatta Gold: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-macchia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Macchia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Kale Calacatta Macchia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-macchia",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Macchia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Kale Calacatta Macchia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-oro-vein",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Oro Vein | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Kale Calacatta Oro Vein: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-oro-vein",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Oro Vein | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Kale Calacatta Oro Vein: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calacatta-unique",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calacatta Unique | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Kale Calacatta Unique: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calacatta-unique",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calacatta Unique | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Kale Calacatta Unique: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/t-one-calcario-light",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Calcario Light | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Kale Calcario Light: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/t-one-calcario-light",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Calcario Light | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Kale Calcario Light: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-iceberg",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Iceberg | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Iceberg: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-iceberg",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Iceberg | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Belenco Iceberg: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-kashmera-white",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Kashmera White | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Belenco Kashmera White: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-kashmera-white",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Kashmera White | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Belenco Kashmera White: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-perla",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Perla | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Belenco Perla: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-perla",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Perla | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Belenco Perla: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-carola",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Carola | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Belenco Carola: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-carola",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Carola | Surface Details | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Belenco Carola: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-babilon",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Babilon | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Babilon: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-babilon",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Babilon | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Belenco Babilon: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-ashen",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Ashen | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Belenco Ashen: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-ashen",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Ashen | Surface Details | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Belenco Ashen: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-forza-fume",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Forza Fume | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Belenco Forza Fume: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-forza-fume",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Forza Fume | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Belenco Forza Fume: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-aizano",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Aizano | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Belenco Aizano: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-aizano",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Aizano | Surface Details | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Belenco Aizano: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-metropol-grey",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Metropol Grey | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Belenco Metropol Grey: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-metropol-grey",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Metropol Grey | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Belenco Metropol Grey: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-montana",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Montana | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Montana: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-montana",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Montana | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Belenco Montana: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-spa-black",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Spa Black | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Belenco Spa Black: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-spa-black",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Spa Black | Surface Details | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Belenco Spa Black: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-alinda",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Alinda | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Belenco Alinda: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-alinda",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Alinda | Surface Details | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Belenco Alinda: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-anemon",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Anemon | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Belenco Anemon: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-anemon",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Anemon | Surface Details | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Belenco Anemon: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-fairy-white",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Fairy White | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Belenco Fairy White: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-fairy-white",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Fairy White | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Belenco Fairy White: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-boletus",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Boletus | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Boletus: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-boletus",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Boletus | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Belenco Boletus: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-polaris",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Polaris | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Polaris: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-polaris",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Polaris | Surface Details | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Belenco Polaris: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-calacatta-paletino",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Calacatta Paletino | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 72,
+      "description": "Belenco Calacatta Paletino: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-calacatta-paletino",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Calacatta Paletino | Surface Details | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Belenco Calacatta Paletino: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-calacatta-veneto",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Calacatta Veneto | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Belenco Calacatta Veneto: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-calacatta-veneto",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Calacatta Veneto | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Belenco Calacatta Veneto: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-marquina-tierra",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Marquina Tierra | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Belenco Marquina Tierra: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-marquina-tierra",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Marquina Tierra | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Belenco Marquina Tierra: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/belenco-statuario-crux",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Statuario Crux | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Belenco Statuario Crux: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/belenco-statuario-crux",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Statuario Crux | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Belenco Statuario Crux: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-calacatta-oro-venato",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Calacatta Oro Venato | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 74,
+      "description": "Laminam Calacatta Oro Venato: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-calacatta-oro-venato",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Calacatta Oro Venato | Surface Details | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Laminam Calacatta Oro Venato: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-taj-mahal",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Taj Mahal | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 63,
+      "description": "Laminam Taj Mahal: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-taj-mahal",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Taj Mahal | Surface Details | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Laminam Taj Mahal: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-calacatta-michelangelo",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Calacatta Michelangelo | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 76,
+      "description": "Laminam Calacatta Michelangelo: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-calacatta-michelangelo",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Calacatta Michelangelo | Surface Details | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Laminam Calacatta Michelangelo: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-invisible-white",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Invisible White | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Laminam Invisible White: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-invisible-white",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Invisible White | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Laminam Invisible White: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-bianco-statuario-venato",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Bianco Statuario Venato | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 77,
+      "description": "Laminam Bianco Statuario Venato: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-bianco-statuario-venato",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Bianco Statuario Venato | Surface Details | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Laminam Bianco Statuario Venato: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-calacatta-viola",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Calacatta Viola | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 69,
+      "description": "Laminam Calacatta Viola: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-calacatta-viola",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Calacatta Viola | Surface Details | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Laminam Calacatta Viola: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-noir-desir",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Noir Désir | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Laminam Noir Désir: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-noir-desir",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Noir Désir | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Laminam Noir Désir: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-cristallo-macchia-vecchia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Cristallo Macchia Vecchia | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 79,
+      "description": "Laminam Cristallo Macchia Vecchia: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-cristallo-macchia-vecchia",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Cristallo Macchia Vecchia | Surface Details | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Laminam Cristallo Macchia Vecchia: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-bianco-lasa",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Bianco Lasa | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Laminam Bianco Lasa: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-bianco-lasa",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Bianco Lasa | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Laminam Bianco Lasa: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-verde-alpi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Verde Alpi | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Laminam Verde Alpi: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-verde-alpi",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Verde Alpi | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Laminam Verde Alpi: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-travertino-navona",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Travertino Navona | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 71,
+      "description": "Laminam Travertino Navona: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-travertino-navona",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Travertino Navona | Surface Details | Zenith Porcelain",
+      "titleCharacters": 62,
+      "description": "Laminam Travertino Navona: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-hado-travertino-beige",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Hado Travertino Beige | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 75,
+      "description": "Laminam Hado Travertino Beige: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-hado-travertino-beige",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Hado Travertino Beige | Surface Details | Zenith Porcelain",
+      "titleCharacters": 66,
+      "description": "Laminam Hado Travertino Beige: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-pietra-di-savoia-avorio",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Pietra di Savoia Avorio | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 77,
+      "description": "Laminam Pietra di Savoia Avorio: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-pietra-di-savoia-avorio",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Pietra di Savoia Avorio | Surface Details | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Laminam Pietra di Savoia Avorio: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-pietra-di-savoia-perla",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Pietra di Savoia Perla | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 76,
+      "description": "Laminam Pietra di Savoia Perla: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-pietra-di-savoia-perla",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Pietra di Savoia Perla | Surface Details | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Laminam Pietra di Savoia Perla: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-fokos-sale",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Fokos Sale | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 64,
+      "description": "Laminam Fokos Sale: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-fokos-sale",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Fokos Sale | Surface Details | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Laminam Fokos Sale: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-fokos-talco",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Fokos Talco | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 65,
+      "description": "Laminam Fokos Talco: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-fokos-talco",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Fokos Talco | Surface Details | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Laminam Fokos Talco: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-ossido-verderame",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Ossido Verderame | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Laminam Ossido Verderame: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-ossido-verderame",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Ossido Verderame | Surface Details | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Laminam Ossido Verderame: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-ardesia-bianco",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Ardesia Bianco | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Laminam Ardesia Bianco: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-ardesia-bianco",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Ardesia Bianco | Surface Details | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Laminam Ardesia Bianco: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-diamond-cream",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Diamond Cream | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Laminam Diamond Cream: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-diamond-cream",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Diamond Cream | Surface Details | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Laminam Diamond Cream: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/urunler/laminam-fusion-white",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Fusion White | Yüzey ve Teknik Bilgiler | Zenith Porcelain",
+      "titleCharacters": 66,
+      "description": "Laminam Fusion White: ürün seçeneklerini inceleyin, güncel üretici belgesi, numune ve projeye özel üretim teklifi isteyin.",
+      "issues": []
+    },
+    {
+      "path": "/en/products/laminam-fusion-white",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Fusion White | Surface Details | Zenith Porcelain",
+      "titleCharacters": 57,
+      "description": "Laminam Fusion White: review product options and request current manufacturer documentation, a sample or a fabrication quote.",
+      "issues": []
+    },
+    {
+      "path": "/talep",
+      "status": 200,
+      "lang": "tr",
+      "title": "Proje Teklifi, Numune ve Bayi Başvurusu | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Porselen mutfak ve banyo tezgâhı, masa, lavabo, mimari yüzey, CNC, su jeti ve cam-porselen laminasyonu. Dijital ölçümden montaja tek teknik ekip.",
+      "issues": []
+    },
+    {
+      "path": "/en/enquiry",
+      "status": 200,
+      "lang": "en",
+      "title": "Project Quote, Sample & Dealer Enquiry | Zenith Porcelain",
+      "titleCharacters": 57,
+      "description": "Porselen mutfak ve banyo tezgâhı, masa, lavabo, mimari yüzey, CNC, su jeti ve cam-porselen laminasyonu. Dijital ölçümden montaja tek teknik ekip.",
+      "issues": []
+    },
+    {
+      "path": "/teknik-kaynaklar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Teknik Kaynaklar ve PDF İndirme | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Ölçü, montaj ve paketleme rehberleri. Ücretsiz PDF indirme.",
+      "issues": []
+    },
+    {
+      "path": "/en/resources",
+      "status": 200,
+      "lang": "en",
+      "title": "Technical Resources & PDF Downloads | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Installation, measurement and packaging guides.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/montaj-servis-organizasyonu",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Montaj ve Servis Planlaması | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Porselen montajında ölçüm, saha hazırlığı, sevkiyat ve teslimi birlikte planlayın. Zenith Montaj Servis organizasyonu ve teknik desteğini keşfedin.",
+      "issues": []
+    },
+    {
+      "path": "/en/installation-planning-support",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Installation Planning & Support | Zenith",
+      "titleCharacters": 50,
+      "description": "Plan porcelain installation from digital measurement to site readiness, shipping and handover. Discover Zenith’s coordination and technical support.",
+      "issues": []
+    },
+    {
+      "path": "/markalar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen ve Kuvars Tezgâh Markaları | Zenith Porcelain",
+      "titleCharacters": 54,
+      "description": "Dekton, Laminam, Anatolia, Florim, T-One ve Belenco markalarını keşfedin. Porselen ve kuvars tezgâh seçimi, renkler ve projeye özel üretim.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands",
+      "status": 200,
+      "lang": "en",
+      "title": "Worktop & Porcelain Surface Brands | Zenith Porcelain",
+      "titleCharacters": 53,
+      "description": "Compare Dekton, Laminam, Anatolia, Florim, T-One and Belenco. Explore colours, material differences and project-specific fabrication in Türkiye.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/dekton",
+      "status": 200,
+      "lang": "tr",
+      "title": "Dekton Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Cosentino’nun ultrakompakt yüzey markası Dekton’u mutfak adası, tezgâh ve mobilya detayları için inceleyin. Renk kadar kenar, birleşim ve kullanım.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/dekton",
+      "status": 200,
+      "lang": "en",
+      "title": "Dekton Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 45,
+      "description": "Explore Cosentino’s Dekton ultracompact surfaces for kitchen islands, worktops and furniture details. Consider edges, joints and use alongside colour.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/laminam",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Laminam’ın büyük ebat seramik yüzeylerini tezgâh, masa ve mobilya kaplamaları için keşfedin. İnce görünümü, doğru taşıyıcı ve kenar detayıyla birlikte.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/laminam",
+      "status": 200,
+      "lang": "en",
+      "title": "Laminam Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 46,
+      "description": "Explore Laminam ceramic surfaces for worktops, tables and furniture cladding. Plan the slim appearance together with the supporting structure and edge.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/anatolia",
+      "status": 200,
+      "lang": "tr",
+      "title": "Anatolia Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Anatolia Majesto Colorsync porselen yüzeylerini renk, desen ve görünür kenar ilişkisiyle inceleyin. Tezgâh ve kaplama kararını aynı proje çiziminde.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/anatolia",
+      "status": 200,
+      "lang": "en",
+      "title": "Anatolia Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Explore Anatolia Majesto Colorsync porcelain through colour, pattern and exposed-edge details. Coordinate worktops and cladding in one project drawing.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/florim",
+      "status": 200,
+      "lang": "tr",
+      "title": "Florim Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Florim porselen plakaları mutfak, mobilya ve iç mekân yüzeyleri için inceleyin. Büyük desenleri plaka yerleşimi ve birleşim çizgileriyle birlikte.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/florim",
+      "status": 200,
+      "lang": "en",
+      "title": "Florim Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 45,
+      "description": "Review Florim porcelain slabs for kitchens, furniture and interior surfaces. Consider large patterns together with slab layouts and joint positions.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/t-one",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kale Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Kale grubunun T-One, Kalesinterflex ve Kalebodur plaka kayıtlarını ürün kodu bazında inceleyin. Aynı desen adı, aynı ürün veya uygulama uygunluğu.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/t-one",
+      "status": 200,
+      "lang": "en",
+      "title": "Kale Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 43,
+      "description": "Compare code-specific T-One, Kalesinterflex and Kalebodur records within the Kale group. Explore Kaleseramik T-One porcelain for kitchen worktops and.",
+      "issues": []
+    },
+    {
+      "path": "/markalar/belenco",
+      "status": 200,
+      "lang": "tr",
+      "title": "Belenco Tezgâh ve Yüzey Rehberi | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Belenco kuvars tezgâh renklerini inceleyin; porselenle malzeme farkını, günlük bakım beklentisini ve mutfak kullanımını birlikte değerlendirin.",
+      "issues": []
+    },
+    {
+      "path": "/en/brands/belenco",
+      "status": 200,
+      "lang": "en",
+      "title": "Belenco Worktops & Surfaces | Zenith Porcelain",
+      "titleCharacters": 46,
+      "description": "Explore Belenco quartz worktop colours and understand how quartz differs from porcelain. Compare care requirements and everyday kitchen use.",
+      "issues": []
+    },
+    {
+      "path": "/en/resources/porcelain-packaging-handling-standard",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Packaging & Handling Guide | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Download Zenith Porcelain’s packaging and handling guide: vertical protection, pack identification and receiving checks for fabricated porcelain exports.",
+      "issues": []
+    },
+    {
+      "path": "/en/export-oem",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Export & OEM Fabrication | Zenith Porcelain",
+      "titleCharacters": 53,
+      "description": "Porcelain components for furniture, kitchen and bathroom manufacturers. Discuss OEM fabrication, samples and your export project with Zenith Porcelain.",
+      "issues": []
+    },
+    {
+      "path": "/en/guides/porcelain-countertop-cost-factors",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Countertop Cost: What Shapes Your Quote? | Zenith",
+      "titleCharacters": 59,
+      "description": "Understand how slabs, thickness, cutting, edge details, transport and installation affect the total cost of a porcelain countertop.",
+      "issues": []
+    },
+    {
+      "path": "/en/guides/porcelain-quartz-granite-comparison",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain, Quartz or Granite: A Countertop | Zenith",
+      "titleCharacters": 51,
+      "description": "Compare porcelain, quartz and granite countertop proposals by product specifications, detailing, maintenance and total project scope.",
+      "issues": []
+    },
+    {
+      "path": "",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Tezgâh, Lavabo ve Mimari Yüzey Üretimi",
+      "titleCharacters": 47,
+      "description": "Büyük ebat porselen plakadan projeye özel tezgâh, lavabo, masa ve mimari yüzey. Zenith Porcelain ile dijital ölçüm, CNC işleme ve montaj planlaması.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Çözümleri | Zenith Porcelain",
+      "titleCharacters": 37,
+      "description": "Otel restorasyonu, mutfak ve banyo tezgâhı, 3 mm porselen mobilya kaplama, masa, lavabo, CNC, su jeti ve laminasyon çözümleri.",
+      "issues": []
+    },
+    {
+      "path": "/projeler",
+      "status": 200,
+      "lang": "tr",
+      "title": "Yüzey Uygulamaları ve Tasarım Referansları | Zenith Porcelain",
+      "titleCharacters": 61,
+      "description": "Mutfak, banyo, masa ve mimari yüzeylerde uygulama ve ilham görselleri. Malzeme, birleşim ve kullanım detaylarını Zenith Porcelain ile değerlendirin.",
+      "issues": []
+    },
+    {
+      "path": "/koleksiyonlar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Yüzey Kütüphanesi | Marka, Kalınlık ve Yüzey Seçimi | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Porselen, ultrakompakt ve kuvars yüzeyleri marka, kalınlık ve yüzeye göre inceleyin. Proje seçkinizi oluşturup teklif veya numune talebine ekleyin.",
+      "issues": []
+    },
+    {
+      "path": "/collections/endustriyel-beton",
+      "status": 200,
+      "lang": "tr",
+      "title": "Endüstriyel Beton Yüzey Tasarımı | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Endüstriyel Beton yüzeyinin kalınlık, kenar bitişi ve uygulama seçeneklerini inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/collections/statuario-mermer",
+      "status": 200,
+      "lang": "tr",
+      "title": "Statuario Mermer Yüzey Tasarımı | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Statuario Mermer yüzeyinin kalınlık, kenar bitişi ve uygulama seçeneklerini inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/collections/antrasit-tas",
+      "status": 200,
+      "lang": "tr",
+      "title": "Antrasit Taş Yüzey Tasarımı | Zenith Porcelain",
+      "titleCharacters": 46,
+      "description": "Antrasit Taş yüzeyinin kalınlık, kenar bitişi ve uygulama seçeneklerini inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/profesyoneller",
+      "status": 200,
+      "lang": "tr",
+      "title": "Mimarlar İçin Porselen Teknik Kaynakları | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Mimarlar, proje ekipleri ve üreticiler için porselen malzeme seçimi, numune desteği, özel ölçü üretim ve projeye özel teknik değerlendirme.",
+      "issues": []
+    },
+    {
+      "path": "/uretim-teknolojileri",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Üretim Teknolojileri | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Leica iCON iCS50 3D dijital ölçüm, Dry Cut CNC cam kesim, su jeti, CNC ve cam-porselen laminasyonuyla entegre üretim.",
+      "issues": []
+    },
+    {
+      "path": "/yesil-enerji-ve-su-donusumu",
+      "status": 200,
+      "lang": "tr",
+      "title": "Su Geri Kazanımı ve Üretim Yaklaşımı | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Zenith Porcelain’in üretimde su arıtma ve yeniden kullanım yaklaşımı: reverse ozmoz, proses suyu geri kazanımı ve projeye özel veri talepleri.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Tezgâh ve Yüzey Bilgi Merkezi | Zenith Porcelain",
+      "titleCharacters": 57,
+      "description": "Porselen tezgâh, lavabo, masa ve mimari yüzey seçimi; kalınlık, fiyat, üretim, montaj, bakım ve karşılaştırma rehberleri.",
+      "issues": []
+    },
+    {
+      "path": "/hakkimizda",
+      "status": 200,
+      "lang": "tr",
+      "title": "Hakkımızda | Zenith Porcelain",
+      "titleCharacters": 29,
+      "description": "Zenith Porcelain'ın dijital ölçüm, teknik projelendirme, ileri üretim ve profesyonel uygulamayı birleştiren üretim modeli.",
+      "issues": []
+    },
+    {
+      "path": "/kurumsal-profil",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kurumsal Profil ve Üretim Yetkinlikleri | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Zenith Porcelain şirket bilgileri, üretim altyapısı, uygulama alanları, lokasyonları ve uluslararası proje yetkinlikleri.",
+      "issues": []
+    },
+    {
+      "path": "/iletisim",
+      "status": 200,
+      "lang": "tr",
+      "title": "İletişim, Merkez, Fabrika ve Showroomlar | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Zenith Porcelain İstanbul merkez ofis, Eskişehir fabrika, Ankara ve Eskişehir showroom adresleri; telefon, WhatsApp ve proje iletişimi.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/porselen-kahve-kosesi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Kahve Köşesi Tasarımı | Zenith",
+      "titleCharacters": 39,
+      "description": "Porselen kahve köşesi için tezgâh, raf ve duvar paneli fikirleri. Özel ölçü, priz, evye ve aydınlatma detaylarını Zenith Porcelain ile birlikte planlayın.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/porselen-kitaplik-ve-dekoratif-paneller",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Kitaplık ve Dekoratif Panel | Zenith",
+      "titleCharacters": 45,
+      "description": "Porselen kitaplık, raf arkası panel ve mobilya kaplama fikirleri. Desen, aydınlatma, taşıyıcı ve montaj detaylarını Zenith Porcelain ile projelendirin.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/mutfak-tezgahlari",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen mutfak tezgâhları | Zenith",
+      "titleCharacters": 35,
+      "description": "Mutfağı yalnızca bir yüzey olarak değil; dolap, evye, ocak, armatür, duvar ve kullanım alışkanlıklarının birlikte çalıştığı teknik bir bütün olarak ele.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/banyo-tezgahlari-ve-lavabolar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Banyo tezgâhları ve lavabo yüzeyleri | Zenith",
+      "titleCharacters": 45,
+      "description": "Banyo tezgâhını lavabo, armatür, gider, mobilya ve su akışıyla birlikte projelendiriyoruz. Böylece estetik kadar kullanım konforu ve mobilya güvenliği de.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/porselen-masa-ve-sehpalar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Masa ve Masa Tablası Üretimi | Zenith",
+      "titleCharacters": 46,
+      "description": "Özel ölçü porselen masa, masa tablası ve açılır masa üretimi. Yaklaşık 3 hafta üretim, Türkiye geneline teslimat. Projeniz için teklif alın.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/porselen-lavabo-cozumleri",
+      "status": 200,
+      "lang": "tr",
+      "title": "Projeye özel porselen lavabolar | Zenith",
+      "titleCharacters": 40,
+      "description": "Tezgâhla bütünleşen veya bağımsız tasarlanan porselen lavaboları, yalnızca estetik bir obje olarak değil; doğru su akışı ve uzun süreli kullanım.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar",
+      "status": 200,
+      "lang": "tr",
+      "title": "Marmox destekli porselen lavabo ve tezgâhlar | Zenith",
+      "titleCharacters": 53,
+      "description": "Porselen lavabo ve tezgâhların altında Marmox ile sürekli bir taşıyıcı gövde oluşturuyoruz. Boşlukları azaltan bu uygulama; yükün daha dengeli.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/mimari-ve-ozel-projeler",
+      "status": 200,
+      "lang": "tr",
+      "title": "Mimari yüzeyler ve özel projeler | Zenith",
+      "titleCharacters": 41,
+      "description": "Standart ürünlerin yetmediği projelerde mimarın fikrini üretilebilir, sevk edilebilir ve uygulanabilir parçalar haline getiriyoruz. Detay çözümünden saha.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/yeni-nesil-mutfak-tezgahi-detaylari",
+      "status": 200,
+      "lang": "tr",
+      "title": "Yeni nesil mutfak tezgâhı detayları | Zenith",
+      "titleCharacters": 44,
+      "description": "Görünmez ocak, tam gövde 20 mm plaka, entegre evye ve şelale ada. Mimar ve müteahhitlerin tezgâh sorunlarını dijital ölçüm ve CNC üretimle çözüyoruz.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/cnc-su-jeti-fason-uretim",
+      "status": 200,
+      "lang": "tr",
+      "title": "CNC, su jeti ve fason üretim | Zenith",
+      "titleCharacters": 37,
+      "description": "Porselen, cam ve uygun yüzey malzemelerinde kesim, delik, kanal, rodaj ve özel form işlemlerini; müşteri malzemesi veya Zenith tedarikli modelle.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/cam-porselen-laminasyonu",
+      "status": 200,
+      "lang": "tr",
+      "title": "Cam-porselen laminasyonu | Zenith",
+      "titleCharacters": 33,
+      "description": "İnce porselen ile camı kontrollü proses altında birleştirerek masa, sehpa, mobilya ve mimari panel uygulamalarına uygun kompozit yüzeyler üretiyoruz.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/3-mm-porselen-mobilya-kaplama",
+      "status": 200,
+      "lang": "tr",
+      "title": "3 mm Porselen Mobilya Kaplama | Zenith",
+      "titleCharacters": 38,
+      "description": "3 mm porselenin camla laminasyonu ile masa, sehpa, TV ünitesi ve özel mobilyalara ince, güvenli ve projeye özel yüzey çözümleri.",
+      "issues": []
+    },
+    {
+      "path": "/cozumler/otel-restorasyonunda-porselen-plaka",
+      "status": 200,
+      "lang": "tr",
+      "title": "Otel Restorasyonunda Porselen Plaka | Zenith",
+      "titleCharacters": 44,
+      "description": "Otel banyosu, lobi, bar ve mobilyalarda porselen plaka; fazlı üretim, dijital ölçüm ve kontrollü montajla yenileme süresini yönetin.",
+      "issues": []
+    },
+    {
+      "path": "/en",
+      "status": 200,
+      "lang": "en",
+      "title": "Bespoke Porcelain Countertops, Sinks & Surfaces | Zenith Porcelain",
+      "titleCharacters": 66,
+      "description": "Porcelain slab fabrication from Türkiye. Bespoke countertops, sinks, tables and architectural components with CNC machining and export project coordination.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions",
+      "status": 200,
+      "lang": "en",
+      "title": "Custom Porcelain Solutions | Zenith Porcelain",
+      "titleCharacters": 45,
+      "description": "Explore porcelain kitchen tops, bathroom basins, furniture surfaces, tables, glass lamination and CNC waterjet fabrication from Türkiye.",
+      "issues": []
+    },
+    {
+      "path": "/en/projects",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Application References | Zenith Porcelain",
+      "titleCharacters": 51,
+      "description": "Explore kitchen, bathroom and furniture surface applications, including Saloni furniture imagery, to prepare a project-specific porcelain fabrication brief.",
+      "issues": []
+    },
+    {
+      "path": "/en/collections",
+      "status": 200,
+      "lang": "en",
+      "title": "Surface Library | Brands, Finishes & Thicknesses | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Explore porcelain and quartz surfaces by brand, thickness and finish. Create a project selection and prepare your sample or quotation enquiry.",
+      "issues": []
+    },
+    {
+      "path": "/en/collections/industrial-concrete",
+      "status": 200,
+      "lang": "en",
+      "title": "Industrial Concrete | Zenith",
+      "titleCharacters": 28,
+      "description": "Industrial Concrete. Digital measurement, controlled fabrication and planned installation.",
+      "issues": []
+    },
+    {
+      "path": "/en/collections/statuario-marble",
+      "status": 200,
+      "lang": "en",
+      "title": "Statuario Marble | Zenith",
+      "titleCharacters": 25,
+      "description": "Statuario Marble. Digital measurement, controlled fabrication and planned installation.",
+      "issues": []
+    },
+    {
+      "path": "/en/collections/anthracite-stone",
+      "status": 200,
+      "lang": "en",
+      "title": "Anthracite Stone | Zenith",
+      "titleCharacters": 25,
+      "description": "Anthracite Stone. Digital measurement, controlled fabrication and planned installation.",
+      "issues": []
+    },
+    {
+      "path": "/en/professionals",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Fabrication for Professionals | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Technical fabrication support for architects, furniture makers and kitchen manufacturers. Request drawing review, samples and product-specific documentation.",
+      "issues": []
+    },
+    {
+      "path": "/en/production-technologies",
+      "status": 200,
+      "lang": "en",
+      "title": "CNC, Waterjet & Porcelain Fabrication | Zenith Porcelain",
+      "titleCharacters": 56,
+      "description": "Explore Leica digital measurement, GMM 5-axis CNC, waterjet, DRY CUT glass cutting and porcelain-glass lamination at Zenith Porcelain.",
+      "issues": []
+    },
+    {
+      "path": "/en/sustainability",
+      "status": 200,
+      "lang": "en",
+      "title": "Water stays in the cycle. | Zenith",
+      "titleCharacters": 34,
+      "description": "Water stays in the cycle. Digital measurement, controlled fabrication and planned installation.",
+      "issues": []
+    },
+    {
+      "path": "/en/knowledge-centre",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain knowledge centre. | Zenith",
+      "titleCharacters": 36,
+      "description": "Porcelain knowledge centre. Digital measurement, controlled fabrication and planned installation.",
+      "issues": []
+    },
+    {
+      "path": "/en/about",
+      "status": 200,
+      "lang": "en",
+      "title": "About Our Porcelain Fabrication Team | Zenith Porcelain",
+      "titleCharacters": 55,
+      "description": "Meet Zenith Porcelain, a Turkish slab fabricator combining digital measurement, CNC cutting, waterjet and glass lamination in Eskişehir.",
+      "issues": []
+    },
+    {
+      "path": "/en/company-profile",
+      "status": 200,
+      "lang": "en",
+      "title": "Company Profile & Capabilities | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Verified company identity, factory address and fabrication capabilities for Zenith Porcelain. Information for international buyers and procurement teams.",
+      "issues": []
+    },
+    {
+      "path": "/en/contact",
+      "status": 200,
+      "lang": "en",
+      "title": "Export & OEM Project Enquiry | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Send your porcelain fabrication brief to Zenith Porcelain via WhatsApp. Include destination, component type, quantity and dimensions for technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/kitchen-countertops",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain kitchen countertops | Zenith",
+      "titleCharacters": 38,
+      "description": "Explore porcelain kitchen countertops from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/bathroom-countertops-and-basins",
+      "status": 200,
+      "lang": "en",
+      "title": "Bathroom countertops and basins | Zenith",
+      "titleCharacters": 40,
+      "description": "Explore bathroom countertops and basins from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/porcelain-tables-and-tabletops",
+      "status": 200,
+      "lang": "en",
+      "title": "Porcelain Table Manufacturer in Türkiye | Zenith Porcelain",
+      "titleCharacters": 58,
+      "description": "Custom porcelain tables, tabletops and extendable tables made in Türkiye. Send dimensions, quantities and destination for a project-specific quotation.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/bespoke-porcelain-basins",
+      "status": 200,
+      "lang": "en",
+      "title": "Bespoke porcelain basins | Zenith",
+      "titleCharacters": 33,
+      "description": "Explore bespoke porcelain basins from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/marmox-supported-porcelain-basins-and-countertops",
+      "status": 200,
+      "lang": "en",
+      "title": "Marmox-supported porcelain surfaces | Zenith",
+      "titleCharacters": 44,
+      "description": "Explore marmox-supported porcelain surfaces from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/architectural-and-bespoke-projects",
+      "status": 200,
+      "lang": "en",
+      "title": "Architectural and bespoke porcelain interiors | Zenith",
+      "titleCharacters": 54,
+      "description": "Explore architectural and bespoke porcelain interiors from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/next-generation-kitchen-countertop-details",
+      "status": 200,
+      "lang": "en",
+      "title": "Next-generation kitchen countertop details | Zenith",
+      "titleCharacters": 51,
+      "description": "Invisible induction hob, 20 mm full-body slab, integrated sink and waterfall island, engineered through digital measurement and CNC production.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/cnc-waterjet-contract-manufacturing",
+      "status": 200,
+      "lang": "en",
+      "title": "CNC and waterjet contract fabrication | Zenith",
+      "titleCharacters": 46,
+      "description": "Explore cnc and waterjet contract fabrication from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/glass-porcelain-lamination",
+      "status": 200,
+      "lang": "en",
+      "title": "Glass-porcelain lamination | Zenith",
+      "titleCharacters": 35,
+      "description": "Explore glass-porcelain lamination from Türkiye. Send drawings, material choices and quantities to Zenith for a technical review.",
+      "issues": []
+    },
+    {
+      "path": "/en/solutions/3-mm-porcelain-furniture-surfaces",
+      "status": 200,
+      "lang": "en",
+      "title": "3 mm Porcelain Furniture Surfaces | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Project-specific 3 mm porcelain furniture surfaces with glass lamination. Technical fabrication for tables, TV units, consoles and cabinetry.",
+      "issues": []
+    },
+    {
+      "path": "/es",
+      "status": 200,
+      "lang": "es",
+      "title": "Fabricación de porcelánico en Turquía | Zenith",
+      "titleCharacters": 46,
+      "description": "Encimeras, lavabos, mesas y componentes de porcelánico fabricados en Turquía. Zenith combina planos técnicos, CNC, chorro de agua y laminación con vidrio.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones",
+      "status": 200,
+      "lang": "es",
+      "title": "Soluciones de porcelánico a medida | Zenith",
+      "titleCharacters": 43,
+      "description": "Explore encimeras, lavabos, mesas y revestimientos de muebles, además de corte CNC, chorro de agua y laminación vidrio–porcelánico.",
+      "issues": []
+    },
+    {
+      "path": "/es/proyectos",
+      "status": 200,
+      "lang": "es",
+      "title": "Aplicaciones Laminam y detalles de fabricación | Zenith",
+      "titleCharacters": 55,
+      "description": "Vea las aplicaciones de Laminam realizadas por Zenith y distinga trabajos ejecutados de referencias visuales para cocinas, baños y muebles.",
+      "issues": []
+    },
+    {
+      "path": "/es/colecciones",
+      "status": 200,
+      "lang": "es",
+      "title": "Elegir superficies de porcelánico | Zenith",
+      "titleCharacters": 42,
+      "description": "Explore aspectos de hormigón, mármol y piedra para componentes de porcelánico. Confirme muestras, producto y disponibilidad antes de fabricar.",
+      "issues": []
+    },
+    {
+      "path": "/es/colecciones/hormigon-industrial",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico de aspecto hormigón | Zenith",
+      "titleCharacters": 40,
+      "description": "Planifique porcelánico de aspecto hormigón: tono, textura, muestra, acabado y cantos. Confirme el producto concreto antes de fabricar.",
+      "issues": []
+    },
+    {
+      "path": "/es/colecciones/marmol-statuario",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico de aspecto mármol Statuario | Zenith",
+      "titleCharacters": 48,
+      "description": "Coordine las vetas, juntas, cantos y el despiece del porcelánico de aspecto Statuario antes de aprobar la fabricación.",
+      "issues": []
+    },
+    {
+      "path": "/es/colecciones/piedra-antracita",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico oscuro y aspecto antracita | Zenith",
+      "titleCharacters": 47,
+      "description": "Elija superficies oscuras de porcelánico para cocina, baño y muebles. Revise acabado, luz, muestra, cantos y mantenimiento del producto.",
+      "issues": []
+    },
+    {
+      "path": "/es/profesionales",
+      "status": 200,
+      "lang": "es",
+      "title": "Fabricación de porcelánico para profesionales | Zenith",
+      "titleCharacters": 54,
+      "description": "Revisión técnica de componentes para arquitectos y fabricantes. Comparta planos, material, apoyos, conexiones y cantidades con Zenith Porcelain.",
+      "issues": []
+    },
+    {
+      "path": "/es/tecnologias-de-produccion",
+      "status": 200,
+      "lang": "es",
+      "title": "CNC, chorro de agua y laminación | Zenith",
+      "titleCharacters": 41,
+      "description": "Conozca la medición Leica iCON iCS50, el CNC GMM de cinco ejes, el chorro de agua, el corte de vidrio DRY CUT y la laminación de Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/es/sostenibilidad",
+      "status": 200,
+      "lang": "es",
+      "title": "Tratamiento y reutilización del agua | Zenith",
+      "titleCharacters": 45,
+      "description": "Conozca el enfoque de Zenith sobre el agua de proceso. Solicite datos y documentación ambiental correspondientes al producto y período de su proyecto.",
+      "issues": []
+    },
+    {
+      "path": "/es/centro-de-conocimiento",
+      "status": 200,
+      "lang": "es",
+      "title": "Guías técnicas de porcelánico y montaje | Zenith",
+      "titleCharacters": 48,
+      "description": "Recursos sobre medición, montaje, comparación de materiales y embalaje. Consulte las guías de Zenith en turco o inglés con el idioma indicado.",
+      "issues": []
+    },
+    {
+      "path": "/es/nosotros",
+      "status": 200,
+      "lang": "es",
+      "title": "Sobre Zenith Porcelain | Fabricación en Turquía",
+      "titleCharacters": 47,
+      "description": "Zenith transforma tablas adquiridas de porcelánico, cuarzo y piedra natural. Conozca nuestra función de fabricación y los puntos de contacto.",
+      "issues": []
+    },
+    {
+      "path": "/es/perfil-de-empresa",
+      "status": 200,
+      "lang": "es",
+      "title": "Perfil de empresa y capacidades | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Identidad jurídica, ubicaciones y actividades de Zenith Porcelain. Información para arquitectura, compras y evaluación de proveedores.",
+      "issues": []
+    },
+    {
+      "path": "/es/contacto",
+      "status": 200,
+      "lang": "es",
+      "title": "Contacto, fábrica y showrooms | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Contacte con Zenith en İstanbul, Eskişehir y Ankara. Consulte direcciones y horarios y prepare los datos necesarios para revisar su proyecto.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/encimeras-de-cocina",
+      "status": 200,
+      "lang": "es",
+      "title": "Encimeras de porcelánico a medida | Zenith Porcelain",
+      "titleCharacters": 52,
+      "description": "Zenith fabrica encimeras, islas y frentes de cocina con tablas seleccionadas. Planifique huecos, cantos, apoyos y el alcance de la entrega.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/encimeras-y-lavabos-de-bano",
+      "status": 200,
+      "lang": "es",
+      "title": "Encimeras y superficies de baño | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Coordine encimera, lavabo, grifería, desagüe y mueble. Defina apoyos y fijaciones antes de fabricar las superficies de baño.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/mesas-y-tableros-de-porcelanico",
+      "status": 200,
+      "lang": "es",
+      "title": "Mesas y tableros de porcelánico | Zenith",
+      "titleCharacters": 40,
+      "description": "Solicite mesas completas o tableros fabricados en Eskişehir. Coordine forma, bastidor, apoyos, cantos, mecanismos y cantidades con Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/lavabos-de-porcelanico-a-medida",
+      "status": 200,
+      "lang": "es",
+      "title": "Lavabos de porcelánico a medida | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Defina geometría, pendientes, desagüe, grifo, apoyos y conexiones de un lavabo de porcelánico. Solicite revisión técnica antes de fabricar.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/lavabos-y-encimeras-con-marmox",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico con soporte Marmox | Zenith",
+      "titleCharacters": 39,
+      "description": "Estudie lavabos y encimeras con soporte Marmox: producto portante, juntas, fijaciones, apoyos y sellado para cada aplicación.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/proyectos-arquitectonicos-y-especiales",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico para interiorismo y piezas especiales | Zenith",
+      "titleCharacters": 58,
+      "description": "Planifique mostradores, paredes, suelos, escaleras y muebles con planos y fijaciones definidos. Zenith revisa la aplicación concreta.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/corte-cnc-y-chorro-de-agua",
+      "status": 200,
+      "lang": "es",
+      "title": "Mecanizado CNC y chorro de agua a terceros | Zenith",
+      "titleCharacters": 51,
+      "description": "Solicite mecanizado según plano. Defina material, espesor, huecos, cantos, cotas de control y responsabilidades de suministro y transporte.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/laminacion-vidrio-porcelanico",
+      "status": 200,
+      "lang": "es",
+      "title": "Laminación vidrio–porcelánico para muebles | Zenith",
+      "titleCharacters": 51,
+      "description": "Revise un conjunto de porcelánico y respaldo de vidrio: capas, unión, canto, apoyos y conexiones adecuados para el componente solicitado.",
+      "issues": []
+    },
+    {
+      "path": "/es/soluciones/superficies-de-porcelanico-de-3-mm-para-mobiliario",
+      "status": 200,
+      "lang": "es",
+      "title": "Porcelánico de 3 mm para mobiliario | Zenith",
+      "titleCharacters": 44,
+      "description": "Diseñe porcelánico fino con su soporte, cantos, herrajes y conexiones. Solicite a Zenith una revisión del componente de mobiliario completo.",
+      "issues": []
+    },
+    {
+      "path": "/de",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug-Fertigung in der Türkei | Zenith",
+      "titleCharacters": 46,
+      "description": "Feinsteinzeug-Arbeitsplatten, Waschbecken, Tische und Möbelbauteile aus der Türkei. Zenith verbindet technische Planung mit CNC, Wasserstrahl und Laminierung.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug-Lösungen nach Maß | Zenith",
+      "titleCharacters": 40,
+      "description": "Finden Sie die passende Fertigungsleistung: Keramikarbeitsplatten, Waschbecken, Tischplatten, Möbeloberflächen, CNC-Schnitt und Glas-Keramik-Laminierung.",
+      "issues": []
+    },
+    {
+      "path": "/de/projekte",
+      "status": 200,
+      "lang": "de",
+      "title": "Laminam-Anwendungen und Fertigungsdetails | Zenith",
+      "titleCharacters": 50,
+      "description": "Sehen Sie Zeniths Laminam-Anwendungsfotos und unterscheiden Sie ausgeführte Arbeiten von gestalterischen Referenzen für Küche, Bad und Möbel.",
+      "issues": []
+    },
+    {
+      "path": "/de/kollektionen",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug-Oberflächen auswählen | Zenith",
+      "titleCharacters": 44,
+      "description": "Entdecken Sie Beton-, Marmor- und Steinoptiken für Feinsteinzeugbauteile. Prüfen Sie Muster, Oberflächen und Produktdaten vor der Fertigungsfreigabe.",
+      "issues": []
+    },
+    {
+      "path": "/de/kollektionen/industriebeton",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug in Betonoptik | Zenith Porcelain",
+      "titleCharacters": 46,
+      "description": "Planen Sie Feinsteinzeug in Betonoptik: Farbton, Textur, Muster und Kanten für Küchen, Tische und Möbel. Konkretes Produkt und Verfügbarkeit prüfen.",
+      "issues": []
+    },
+    {
+      "path": "/de/kollektionen/statuario-marmor",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug in Statuario-Marmoroptik | Zenith",
+      "titleCharacters": 47,
+      "description": "Feinsteinzeug in Statuario-Marmoroptik: Maserung, Plattenaufteilung, Fugen und sichtbare Kanten vor der Fertigung gemeinsam abstimmen.",
+      "issues": []
+    },
+    {
+      "path": "/de/kollektionen/anthrazitstein",
+      "status": 200,
+      "lang": "de",
+      "title": "Dunkles Feinsteinzeug in Anthrazit | Zenith",
+      "titleCharacters": 43,
+      "description": "Dunkle Feinsteinzeugoberflächen für Küche, Bad und Möbel auswählen. Muster, Finish, Licht und sichtbare Kanten in die technische Planung einbeziehen.",
+      "issues": []
+    },
+    {
+      "path": "/de/profis",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug-Fertigung für Profis | Zenith",
+      "titleCharacters": 43,
+      "description": "Technische Bauteilprüfung für Architekten, Möbelhersteller und Projektteams. Senden Sie Zeichnungen, Materialwahl, Schnittstellen und Stückzahlen an Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/de/fertigungstechnologien",
+      "status": 200,
+      "lang": "de",
+      "title": "CNC, Wasserstrahl und Laminierung | Zenith",
+      "titleCharacters": 42,
+      "description": "Zeniths Fertigungsablauf: Leica iCON iCS50, GMM 5-Achs-CNC, Wasserstrahl, DRY CUT CNC-Glaszuschnitt und Glas-Keramik-Laminierung in Eskişehir.",
+      "issues": []
+    },
+    {
+      "path": "/de/nachhaltigkeit",
+      "status": 200,
+      "lang": "de",
+      "title": "Wasseraufbereitung und Wiederverwendung | Zenith",
+      "titleCharacters": 48,
+      "description": "Erfahren Sie, wie Zenith Prozesswasser aufbereitet und wiederverwendet. Umweltkennzahlen und Nachweise werden für die konkrete Anfrage geprüft.",
+      "issues": []
+    },
+    {
+      "path": "/de/wissenszentrum",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug: Planung und technische Leitfäden | Zenith",
+      "titleCharacters": 56,
+      "description": "Planungshilfen zu Aufmaß, Montage, Materialvergleich und Verpackung. Öffnen Sie Zeniths türkische und englische Fachinformationen mit Sprachhinweis.",
+      "issues": []
+    },
+    {
+      "path": "/de/ueber-uns",
+      "status": 200,
+      "lang": "de",
+      "title": "Über Zenith Porcelain | Plattenbearbeitung in der Türkei",
+      "titleCharacters": 56,
+      "description": "Zenith verarbeitet zugekaufte Feinsteinzeug-, Quarz- und Natursteinplatten. Lernen Sie Fertigungsrolle, Standort und technische Zusammenarbeit kennen.",
+      "issues": []
+    },
+    {
+      "path": "/de/unternehmensprofil",
+      "status": 200,
+      "lang": "de",
+      "title": "Unternehmensprofil und Kompetenzen | Zenith Porcelain",
+      "titleCharacters": 53,
+      "description": "Rechtliche Identität, Standorte und Bearbeitungsleistungen von Zenith Porcelain. Informationen für Einkauf, Architektur und die Lieferantenprüfung.",
+      "issues": []
+    },
+    {
+      "path": "/de/kontakt",
+      "status": 200,
+      "lang": "de",
+      "title": "Kontakt: Werk, Hauptbüro und Showrooms | Zenith",
+      "titleCharacters": 47,
+      "description": "Kontaktieren Sie Zenith in İstanbul, Eskişehir und Ankara. Aktuelle Adressen, Besuchszeiten und Angaben für Ihre technische Projektanfrage.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/porzellan-kuechenarbeitsplatten",
+      "status": 200,
+      "lang": "de",
+      "title": "Keramikarbeitsplatten nach Maß | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Zenith fertigt Küchenarbeitsplatten, Inseln und Rückwände aus ausgewählten Platten. Ausschnitte, Kanten, Auflager und Lieferumfang werden gemeinsam geplant.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/badarbeitsplatten-und-waschbecken",
+      "status": 200,
+      "lang": "de",
+      "title": "Badarbeitsplatten aus Feinsteinzeug | Zenith",
+      "titleCharacters": 44,
+      "description": "Badoberflächen mit passenden Waschbecken planen: Aufmaß, Armaturen, Abläufe, Möbelanschlüsse und Befestigung vor der Fertigung klären.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/porzellantische-und-tischplatten",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeugtische und Tischplatten | Zenith",
+      "titleCharacters": 45,
+      "description": "Komplette Tische oder einzelne Feinsteinzeug-Tischplatten aus Eskişehir. Stimmen Sie Form, Gestell, Auflager, Kante und Stückzahl mit Zenith ab.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/porzellanwaschbecken-nach-mass",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug-Waschbecken nach Maß | Zenith",
+      "titleCharacters": 43,
+      "description": "Feinsteinzeug-Waschbecken mit projektspezifischer Geometrie: Becken, Gefälle, Ablauf, Armaturenöffnung, Auflager und Anschlussumfang vorab abstimmen.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/marmox-porzellanwaschbecken-und-arbeitsplatten",
+      "status": 200,
+      "lang": "de",
+      "title": "Marmox-gestützte Feinsteinzeugbauteile | Zenith",
+      "titleCharacters": 47,
+      "description": "Marmox-gestützte Waschbecken und Arbeitsplatten als Aufbau prüfen: Platte, Fugen, Befestigung, Auflager und Abdichtung für die konkrete Anwendung.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/architektur-und-sonderprojekte",
+      "status": 200,
+      "lang": "de",
+      "title": "Feinsteinzeug für Innenausbau und Sonderteile | Zenith",
+      "titleCharacters": 54,
+      "description": "Projektspezifische Innenraumoberflächen: Empfangstheken, Wand-, Boden-, Treppen- und Möbelbauteile mit Zeichnung und definierter Befestigung planen.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/cnc-und-wasserstrahlschneiden",
+      "status": 200,
+      "lang": "de",
+      "title": "CNC- und Wasserstrahl-Lohnbearbeitung | Zenith",
+      "titleCharacters": 46,
+      "description": "Zeichnungsgebundene Plattenbearbeitung mit CNC und Wasserstrahl. Material, Dicke, Ausschnitte, Kanten, Prüfmaße und Zuständigkeiten vor Auftrag klären.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/glas-porzellan-laminierung",
+      "status": 200,
+      "lang": "de",
+      "title": "Glas-Keramik-Laminierung für Möbel | Zenith",
+      "titleCharacters": 43,
+      "description": "Dünnes Feinsteinzeug mit projektspezifischer Glasrückseite kombinieren. Schichtaufbau, Verbindung, Kante und Auflager als gesamtes Bauteil prüfen.",
+      "issues": []
+    },
+    {
+      "path": "/de/loesungen/3-mm-porzellanoberflaechen-fuer-moebel",
+      "status": 200,
+      "lang": "de",
+      "title": "3-mm-Feinsteinzeug für Möbel | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "Dünnes Feinsteinzeug für Möbeloberflächen: Träger, Kante, Beschläge, Bohrungen und Verbindung als Bauteil planen. Technische Prüfung bei Zenith anfragen.",
+      "issues": []
+    },
+    {
+      "path": "/ar",
+      "status": 200,
+      "lang": "ar",
+      "title": "تصنيع مكونات البورسلان في تركيا | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "أسطح مطابخ وأحواض وطاولات ومكونات أثاث تُصنع في تركيا من ألواح مختارة. تخطيط فني وقص CNC ونفث ماء وتصفيح زجاج وبورسلان.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions",
+      "status": 200,
+      "lang": "ar",
+      "title": "حلول بورسلان حسب المشروع | Zenith Porcelain",
+      "titleCharacters": 43,
+      "description": "استعرض أسطح المطابخ والأحواض والطاولات ومكونات الأثاث وخدمات القص CNC ونفث الماء وتصفيح الزجاج والبورسلان.",
+      "issues": []
+    },
+    {
+      "path": "/ar/projects",
+      "status": 200,
+      "lang": "ar",
+      "title": "تطبيقات Laminam وتفاصيل التصنيع | Zenith",
+      "titleCharacters": 40,
+      "description": "شاهد تطبيقات Laminam التي نفذتها Zenith، وميّز الأعمال المنفذة عن المراجع البصرية للمطابخ والحمامات والأثاث.",
+      "issues": []
+    },
+    {
+      "path": "/ar/collections",
+      "status": 200,
+      "lang": "ar",
+      "title": "اختيار أسطح البورسلان وتشطيباتها | Zenith",
+      "titleCharacters": 41,
+      "description": "استكشف المظهر الخرساني والرخامي والحجري لمكونات البورسلان. تحقق من العينة والمنتج والتشطيب والتوفر قبل التصنيع.",
+      "issues": []
+    },
+    {
+      "path": "/ar/collections/industrial-concrete",
+      "status": 200,
+      "lang": "ar",
+      "title": "بورسلان بمظهر خرساني للأسطح والأثاث | Zenith",
+      "titleCharacters": 44,
+      "description": "خطط لاستخدام البورسلان بالمظهر الخرساني: اللون والملمس والعينة والتشطيب والحواف. أكد المنتج المحدد قبل التشغيل.",
+      "issues": []
+    },
+    {
+      "path": "/ar/collections/statuario-marble",
+      "status": 200,
+      "lang": "ar",
+      "title": "بورسلان بمظهر رخام Statuario | Zenith",
+      "titleCharacters": 37,
+      "description": "نسّق العروق والفواصل والحواف وتوزيع ألواح البورسلان بمظهر Statuario قبل اعتماد التصنيع.",
+      "issues": []
+    },
+    {
+      "path": "/ar/collections/anthracite-stone",
+      "status": 200,
+      "lang": "ar",
+      "title": "البورسلان الداكن ومظهر الأنثراسيت | Zenith",
+      "titleCharacters": 42,
+      "description": "اختر أسطح بورسلان داكنة للمطبخ والحمام والأثاث. راجع العينة والتشطيب والإضاءة والحواف وتعليمات العناية.",
+      "issues": []
+    },
+    {
+      "path": "/ar/professionals",
+      "status": 200,
+      "lang": "ar",
+      "title": "تصنيع البورسلان للمهنيين والمصنّعين | Zenith",
+      "titleCharacters": 44,
+      "description": "مراجعة فنية للمكونات لفرق العمارة والتصنيع. شارك الرسومات والمادة والدعامات والوصلات والكميات مع Zenith Porcelain.",
+      "issues": []
+    },
+    {
+      "path": "/ar/production-technologies",
+      "status": 200,
+      "lang": "ar",
+      "title": "تقنيات CNC ونفث الماء والتصفيح | Zenith",
+      "titleCharacters": 39,
+      "description": "تعرف على قياس Leica iCON iCS50 وCNC GMM بخمسة محاور وقص الماء وقص الزجاج DRY CUT وتصفيح الزجاج والبورسلان لدى Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/ar/sustainability",
+      "status": 200,
+      "lang": "ar",
+      "title": "معالجة المياه وإعادة الاستخدام في الإنتاج | Zenith",
+      "titleCharacters": 50,
+      "description": "تعرف على نهج Zenith في مياه التشغيل. اطلب بيانات ووثائق بيئية تخص المنتج والفترة والاستخدام المرتبط بمشروعك.",
+      "issues": []
+    },
+    {
+      "path": "/ar/knowledge-centre",
+      "status": 200,
+      "lang": "ar",
+      "title": "أدلة البورسلان والقياس والتركيب | Zenith",
+      "titleCharacters": 40,
+      "description": "مصادر للقياس والتركيب ومقارنة المواد والتغليف. افتح أدلة Zenith بالتركية أو الإنجليزية مع توضيح لغة كل مورد.",
+      "issues": []
+    },
+    {
+      "path": "/ar/about",
+      "status": 200,
+      "lang": "ar",
+      "title": "عن Zenith Porcelain | تشغيل الألواح في تركيا",
+      "titleCharacters": 44,
+      "description": "تحوّل Zenith ألواح البورسلان والكوارتز والحجر الطبيعي المشتراة إلى مكونات نهائية. تعرف على دور التصنيع ومواقع التواصل.",
+      "issues": []
+    },
+    {
+      "path": "/ar/company-profile",
+      "status": 200,
+      "lang": "ar",
+      "title": "الملف المؤسسي وقدرات التصنيع | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "الهوية القانونية والمواقع وأنشطة Zenith Porcelain. معلومات لفرق العمارة والمشتريات وتقييم الموردين.",
+      "issues": []
+    },
+    {
+      "path": "/ar/contact",
+      "status": 200,
+      "lang": "ar",
+      "title": "الاتصال والمصنع وصالات العرض | Zenith Porcelain",
+      "titleCharacters": 47,
+      "description": "تواصل مع Zenith في إسطنبول وإسكي شهير وأنقرة. اطلع على العناوين وساعات الزيارة وجهّز بيانات مشروعك للمراجعة الفنية.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/kitchen-countertops",
+      "status": 200,
+      "lang": "ar",
+      "title": "أسطح مطابخ بورسلان حسب المقاس | Zenith",
+      "titleCharacters": 38,
+      "description": "تصنع Zenith أسطح المطابخ والجزر والخلفيات من ألواح مختارة. خطط للفتحات والحواف والدعامات ونطاق التسليم قبل القص.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/bathroom-countertops-and-basins",
+      "status": 200,
+      "lang": "ar",
+      "title": "أسطح حمامات بورسلان وتجهيزات أحواض | Zenith",
+      "titleCharacters": 43,
+      "description": "نسّق سطح الحمام والحوض والحنفية والتصريف والخزانة. حدد الدعامات والتثبيت قبل تصنيع الأسطح.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/porcelain-tables-and-tabletops",
+      "status": 200,
+      "lang": "ar",
+      "title": "طاولات وأسطح طاولات بورسلان | Zenith Porcelain",
+      "titleCharacters": 46,
+      "description": "اطلب طاولة مكتملة أو سطحًا مستقلًا من إنتاج إسكي شهير. نسق الشكل والقاعدة والدعامات والحواف والآلية والكمية مع Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/bespoke-porcelain-basins",
+      "status": 200,
+      "lang": "ar",
+      "title": "أحواض بورسلان حسب المقاس | Zenith Porcelain",
+      "titleCharacters": 43,
+      "description": "حدد شكل الحوض وميله ومصرفه والحنفية والدعامات والوصلات. اطلب مراجعة فنية قبل تصنيع حوض البورسلان.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/marmox-supported-porcelain-basins-and-countertops",
+      "status": 200,
+      "lang": "ar",
+      "title": "مكونات بورسلان بدعامة Marmox | Zenith",
+      "titleCharacters": 37,
+      "description": "ادرس الأحواض والأسطح المدعومة بـMarmox: اللوح الحامل والفواصل والتثبيت والدعامات والعزل لكل تطبيق.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/architectural-and-bespoke-projects",
+      "status": 200,
+      "lang": "ar",
+      "title": "بورسلان للتجهيزات الداخلية والقطع الخاصة | Zenith",
+      "titleCharacters": 49,
+      "description": "خطط لكونترات استقبال وجدران وأرضيات وسلالم وأثاث برسومات وتثبيت محددين. تراجع Zenith التطبيق المطلوب لكل جزء.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/cnc-waterjet-contract-manufacturing",
+      "status": 200,
+      "lang": "ar",
+      "title": "تشغيل CNC وقص بنفث الماء للغير | Zenith",
+      "titleCharacters": 39,
+      "description": "اطلب تشغيلًا حسب الرسم مع تحديد المادة والسماكة والفتحات والحواف وأبعاد الفحص ومسؤوليات التوريد والنقل.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/glass-porcelain-lamination",
+      "status": 200,
+      "lang": "ar",
+      "title": "تصفيح الزجاج والبورسلان للأثاث | Zenith",
+      "titleCharacters": 39,
+      "description": "ادرس مكوّنًا من البورسلان ودعامة زجاجية: الطبقات والربط والحواف والدعامات والوصلات المناسبة للتطبيق المطلوب.",
+      "issues": []
+    },
+    {
+      "path": "/ar/solutions/3-mm-porcelain-furniture-surfaces",
+      "status": 200,
+      "lang": "ar",
+      "title": "بورسلان بسماكة 3 مم للأثاث | Zenith Porcelain",
+      "titleCharacters": 45,
+      "description": "خطط للبورسلان الرقيق مع الحامل والحواف والمفصلات والوصلات. اطلب من Zenith مراجعة مكوّن الأثاث كاملًا.",
+      "issues": []
+    },
+    {
+      "path": "/it",
+      "status": 200,
+      "lang": "it",
+      "title": "Lavorazione del gres porcellanato in Turchia | Zenith",
+      "titleCharacters": 53,
+      "description": "Piani cucina, lavabi, tavoli e componenti in gres porcellanato realizzati in Turchia. Progettazione tecnica, CNC, waterjet e laminazione vetro–gres.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni",
+      "status": 200,
+      "lang": "it",
+      "title": "Soluzioni in gres porcellanato su misura | Zenith",
+      "titleCharacters": 49,
+      "description": "Scoprite piani cucina, lavabi, tavoli e superfici per mobili, oltre a taglio CNC, waterjet e laminazione vetro–gres per il vostro progetto.",
+      "issues": []
+    },
+    {
+      "path": "/it/progetti",
+      "status": 200,
+      "lang": "it",
+      "title": "Applicazioni Laminam e dettagli di produzione | Zenith",
+      "titleCharacters": 54,
+      "description": "Consultate le applicazioni Laminam realizzate da Zenith e distinguete lavori eseguiti da riferimenti di design per cucina, bagno e mobili.",
+      "issues": []
+    },
+    {
+      "path": "/it/collezioni",
+      "status": 200,
+      "lang": "it",
+      "title": "Superfici in gres porcellanato: scelta e finiture | Zenith",
+      "titleCharacters": 58,
+      "description": "Esplorate effetti cemento, marmo e pietra per componenti in gres. Verificate campione, prodotto, finitura e disponibilità prima della produzione.",
+      "issues": []
+    },
+    {
+      "path": "/it/collezioni/cemento-industriale",
+      "status": 200,
+      "lang": "it",
+      "title": "Gres porcellanato effetto cemento | Zenith",
+      "titleCharacters": 42,
+      "description": "Progettate superfici in gres effetto cemento: tono, texture, campione, finitura e bordi. Confermate il prodotto prima della lavorazione.",
+      "issues": []
+    },
+    {
+      "path": "/it/collezioni/marmo-statuario",
+      "status": 200,
+      "lang": "it",
+      "title": "Gres porcellanato effetto marmo Statuario | Zenith",
+      "titleCharacters": 50,
+      "description": "Coordinate venature, giunti, bordi e disposizione delle lastre effetto Statuario prima di approvare la produzione.",
+      "issues": []
+    },
+    {
+      "path": "/it/collezioni/pietra-antracite",
+      "status": 200,
+      "lang": "it",
+      "title": "Gres scuro ed effetto antracite | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Scegliete gres scuro per cucina, bagno e mobili. Valutate campione, finitura, luce, bordi e istruzioni di manutenzione del prodotto.",
+      "issues": []
+    },
+    {
+      "path": "/it/professionisti",
+      "status": 200,
+      "lang": "it",
+      "title": "Lavorazione del gres per professionisti | Zenith",
+      "titleCharacters": 48,
+      "description": "Verifica tecnica di componenti per architetti e produttori. Inviate disegni, materiali, appoggi, collegamenti e quantità a Zenith Porcelain.",
+      "issues": []
+    },
+    {
+      "path": "/it/tecnologie-di-produzione",
+      "status": 200,
+      "lang": "it",
+      "title": "CNC, waterjet e laminazione del gres | Zenith",
+      "titleCharacters": 45,
+      "description": "Il flusso Zenith comprende Leica iCON iCS50, CNC GMM a cinque assi, waterjet, taglio vetro DRY CUT e laminazione vetro–gres a Eskişehir.",
+      "issues": []
+    },
+    {
+      "path": "/it/sostenibilita",
+      "status": 200,
+      "lang": "it",
+      "title": "Trattamento e riutilizzo dell’acqua | Zenith",
+      "titleCharacters": 44,
+      "description": "Conoscete l’approccio Zenith all’acqua di processo. Richiedete dati e documentazione ambientale pertinenti al prodotto e al periodo del progetto.",
+      "issues": []
+    },
+    {
+      "path": "/it/centro-conoscenza",
+      "status": 200,
+      "lang": "it",
+      "title": "Guide tecniche per gres, rilievo e posa | Zenith",
+      "titleCharacters": 48,
+      "description": "Risorse su rilievo, posa, confronto dei materiali e imballaggio. Consultate le guide Zenith in turco o inglese con la lingua indicata.",
+      "issues": []
+    },
+    {
+      "path": "/it/chi-siamo",
+      "status": 200,
+      "lang": "it",
+      "title": "Zenith Porcelain | Lavorazione di lastre in Turchia",
+      "titleCharacters": 51,
+      "description": "Zenith trasforma lastre acquistate di gres porcellanato, quarzo e pietra naturale. Scoprite il ruolo produttivo e i punti di contatto.",
+      "issues": []
+    },
+    {
+      "path": "/it/profilo-aziendale",
+      "status": 200,
+      "lang": "it",
+      "title": "Profilo aziendale e competenze | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Identità giuridica, sedi e attività di Zenith Porcelain. Informazioni per architetti, acquisti e valutazione del fornitore.",
+      "issues": []
+    },
+    {
+      "path": "/it/contatti",
+      "status": 200,
+      "lang": "it",
+      "title": "Contatti, fabbrica e showroom | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Contattate Zenith a İstanbul, Eskişehir e Ankara. Consultate indirizzi e orari e preparate i dati per la verifica del vostro progetto.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/piani-cucina-in-porcellana",
+      "status": 200,
+      "lang": "it",
+      "title": "Piani cucina in gres su misura | Zenith Porcelain",
+      "titleCharacters": 49,
+      "description": "Zenith realizza piani, isole e alzate con lastre selezionate. Progettate aperture, bordi, appoggi e ambito della consegna prima del taglio.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/piani-bagno-e-lavabi",
+      "status": 200,
+      "lang": "it",
+      "title": "Piani e superfici bagno in gres | Zenith Porcelain",
+      "titleCharacters": 50,
+      "description": "Coordinate piano, lavabo, rubinetto, scarico e mobile. Definite appoggi e fissaggi prima di lavorare le superfici del bagno.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/tavoli-e-piani-in-porcellana",
+      "status": 200,
+      "lang": "it",
+      "title": "Tavoli e piani in gres porcellanato | Zenith",
+      "titleCharacters": 44,
+      "description": "Richiedete tavoli completi o piani prodotti a Eskişehir. Coordinate forma, telaio, appoggi, bordi, meccanismi e quantità con Zenith.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/lavabi-in-porcellana-su-misura",
+      "status": 200,
+      "lang": "it",
+      "title": "Lavabi in gres su misura | Zenith Porcelain",
+      "titleCharacters": 43,
+      "description": "Definite geometria, pendenza, scarico, rubinetto, appoggi e connessioni del lavabo in gres. Richiedete una verifica prima della produzione.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/lavabi-e-piani-in-porcellana-con-marmox",
+      "status": 200,
+      "lang": "it",
+      "title": "Componenti in gres con supporto Marmox | Zenith",
+      "titleCharacters": 47,
+      "description": "Valutate lavabi e piani con supporto Marmox: pannello portante, giunti, fissaggi, appoggi e sigillatura per la specifica applicazione.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/progetti-architettonici-e-speciali",
+      "status": 200,
+      "lang": "it",
+      "title": "Gres per interni e componenti speciali | Zenith",
+      "titleCharacters": 47,
+      "description": "Progettate reception, pareti, pavimenti, scale e mobili con disegni e fissaggi definiti. Zenith valuta la specifica applicazione.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/taglio-cnc-e-waterjet",
+      "status": 200,
+      "lang": "it",
+      "title": "CNC e taglio waterjet conto terzi | Zenith",
+      "titleCharacters": 42,
+      "description": "Richiedete lavorazioni a disegno definendo materiale, spessore, aperture, bordi, quote di controllo e responsabilità di fornitura e trasporto.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/laminazione-vetro-porcellana",
+      "status": 200,
+      "lang": "it",
+      "title": "Laminazione vetro–gres per mobili | Zenith",
+      "titleCharacters": 42,
+      "description": "Valutate un componente con gres e supporto in vetro: strati, adesione, bordi, appoggi e connessioni adeguati all’applicazione richiesta.",
+      "issues": []
+    },
+    {
+      "path": "/it/soluzioni/superfici-in-porcellana-3-mm-per-mobili",
+      "status": 200,
+      "lang": "it",
+      "title": "Gres porcellanato da 3 mm per mobili | Zenith",
+      "titleCharacters": 45,
+      "description": "Progettate gres sottile insieme a supporto, bordi, ferramenta e connessioni. Richiedete a Zenith la verifica dell’intero componente d’arredo.",
+      "issues": []
+    },
+    {
+      "path": "/projeler/otel-cafe-restoran-porselen-projesi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Otel, Kafe ve Restoran Porselen Projeleri | Zenith Porcelain",
+      "titleCharacters": 60,
+      "description": "Otel, kafe ve restoran projelerinde porselen masa, servis bankosu, bar, duvar ve özel mobilya yüzeyleri için Zenith Porcelain yaklaşımı.",
+      "issues": []
+    },
+    {
+      "path": "/projeler/laminam-porselen-uygulamalari",
+      "status": 200,
+      "lang": "tr",
+      "title": "Laminam Porselen Uygulamaları | Zenith Porcelain",
+      "titleCharacters": 48,
+      "description": "Zenith Porcelain’in Laminam porselen uygulamalarını inceleyin: mutfak tezgâhı, lavabo ve mobilya yüzeylerinde mimari bütünlük ve üretim detayları.",
+      "issues": []
+    },
+    {
+      "path": "/bolge",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Mutfak Tezgâhı Hizmet Bölgeleri | Zenith Porcelain",
+      "titleCharacters": 59,
+      "description": "Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova ve Afyonkarahisar’da porselen mutfak tezgâhı için yerinde ölçü ve montaj hizmeti.",
+      "issues": []
+    },
+    {
+      "path": "/bolge/ankara-porselen-mutfak-tezgahi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Ankara Mutfak Tezgâhı | Porselen, Ölçü ve Montaj | Zenith Porcelain",
+      "titleCharacters": 67,
+      "description": "Ankara’da porselen mutfak tezgâhı için yerinde ölçü, özel üretim ve montaj. Siteler showroomunda yüzey seçimi ve proje görüşmesi için Zenith’e ulaşın.",
+      "issues": []
+    },
+    {
+      "path": "/bolge/bursa-porselen-mutfak-tezgahi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Bursa Mutfak Tezgâhı | Porselen, Ölçü ve Montaj | Zenith Porcelain",
+      "titleCharacters": 66,
+      "description": "Bursa’da konut, villa ve projeler için porselen mutfak tezgâhı. Yerinde ölçü, Eskişehir’de özel üretim, Bursa’ya teslimat ve montaj hizmetini inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/bolge/eskisehir-porselen-mutfak-tezgahi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Eskişehir Mutfak Tezgâhı | Porselen, Ölçü ve Montaj | Zenith Porcelain",
+      "titleCharacters": 70,
+      "description": "Eskişehir’de fabrikadan porselen mutfak tezgâhı: yerinde ölçü, özel üretim ve montaj. 75. Yıl OSB’deki Zenith Porcelain tesisinden projenize çözüm.",
+      "issues": []
+    },
+    {
+      "path": "/bolge/kutahya-porselen-mutfak-tezgahi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Kütahya Mutfak Tezgâhı | Porselen, Ölçü ve Montaj | Zenith Porcelain",
+      "titleCharacters": 68,
+      "description": "Kütahya’da porselen mutfak tezgâhı için yerinde ölçü ve montaj. Eskişehir tesisinde özel üretim, kontrollü teslimat ve proje planlamasını inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Tezgâh Ölçü ve Montaj Rehberi | PDF İndir | Zenith",
+      "titleCharacters": 59,
+      "description": "Porselen tezgâh ölçüsü, saha krokisi ve montaj kontrolleri için Zenith Porcelain'in 31 sayfalık teknik el kitabını ücretsiz PDF olarak indirin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/cam-laminasyonlu-dusakabin-guvenligi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Cam Laminasyonlu Duşakabin Neden Daha Güvenlidir? | Zenith",
+      "titleCharacters": 58,
+      "description": "Cam laminasyonlu duşakabinde kırılma sonrası parça tutma avantajını, temperli cam farkını ve yarı transparan mesh tasarımını keşfedin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/cam-laminasyonlu-porselen-ve-ahsap-altlik-farklari",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen Masalarda Cam Laminasyon Neden Önemlidir? | Zenith",
+      "titleCharacters": 59,
+      "description": "Cam laminasyonun porselen masa tablasında rijitlik, düzlemsellik, güvenli bağlantı ve ince kenar görünümüne nasıl katkı sağladığını öğrenin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/porselen-tezgah-mi-kuvars-mi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen mi Kuvars mı? Kaynaklı Tezgâh Rehberi | Zenith",
+      "titleCharacters": 55,
+      "description": "Porselen ve kuvars tezgâhları ısı, dış mekân, bakım, kenar ve montaj koşullarıyla değerlendirin. Üretici kaynakları ve teklif kontrol listesi.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/porselen-tezgah-fiyatlari",
+      "status": 200,
+      "lang": "tr",
+      "title": "Porselen tezgâh fiyatını belirleyen 9 unsur | Zenith",
+      "titleCharacters": 52,
+      "description": "Porselen tezgâh fiyatını plaka, kalınlık, metraj, fire, kenar, kesim, ölçüm, sevkiyat ve montajın nasıl etkilediğini öğrenin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/porselen-kalinlik-secimi",
+      "status": 200,
+      "lang": "tr",
+      "title": "6, 12 ve 20 mm porselen: kalınlık seçim rehberi | Zenith",
+      "titleCharacters": 56,
+      "description": "6, 12 ve 20 mm porselen yüzeyleri tezgâh, masa, duvar ve mobilya uygulamalarında taşıyıcı, kenar ve kullanım açısından karşılaştırın.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/3-mm-porselenden-mobilyaya",
+      "status": 200,
+      "lang": "tr",
+      "title": "3 mm Porselen Mobilya ve Cam Laminasyonu | Zenith",
+      "titleCharacters": 49,
+      "description": "3 mm porselen ve cam laminasyonunun masa, sehpa ve mobilyalara kattığı estetik, dayanıklılık ve uzun ömürlü kullanım avantajlarını keşfedin.",
+      "issues": []
+    },
+    {
+      "path": "/bilgi-merkezi/showroom-ve-magaza-tasariminda-porselen",
+      "status": 200,
+      "lang": "tr",
+      "title": "Showroom ve Mağaza Tasarımında Porselen | Zenith",
+      "titleCharacters": 48,
+      "description": "Showroom ve mağazalarda porselenin zemin, duvar, teşhir ünitesi ve mobilyalarda marka dili, dayanım ve bakım avantajlarını inceleyin.",
+      "issues": []
+    },
+    {
+      "path": "/hukuki/kvkk-aydinlatma-metni",
+      "status": 200,
+      "lang": "tr",
+      "title": "İnternet Sitesi ve Teklif Formu KVKK Aydınlatma | Zenith",
+      "titleCharacters": 56,
+      "description": "Zenith Porcelain internet sitesi ve proje teklif formunda işlenen kişisel verilere ilişkin aydınlatma metni.",
+      "issues": []
+    },
+    {
+      "path": "/hukuki/acik-riza-metni",
+      "status": 200,
+      "lang": "tr",
+      "title": "Ticari İletişim Açık Rıza Metni | Zenith",
+      "titleCharacters": 40,
+      "description": "Zenith Porcelain kampanya ve bilgilendirme iletişimleri için isteğe bağlı açık rıza metni.",
+      "issues": []
+    },
+    {
+      "path": "/hukuki/cerez-politikasi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Çerez Politikası | Zenith",
+      "titleCharacters": 25,
+      "description": "Zenith Porcelain internet sitesinde kullanılan çerez ve benzeri teknolojilere ilişkin politika.",
+      "issues": []
+    },
+    {
+      "path": "/hukuki/gizlilik-politikasi",
+      "status": 200,
+      "lang": "tr",
+      "title": "Gizlilik Politikası | Zenith",
+      "titleCharacters": 28,
+      "description": "Zenith Porcelain internet sitesinde bilgi güvenliği ve gizlilik yaklaşımı.",
+      "issues": []
+    },
+    {
+      "path": "/hukuki/kullanim-kosullari",
+      "status": 200,
+      "lang": "tr",
+      "title": "İnternet Sitesi Kullanım Koşulları | Zenith",
+      "titleCharacters": 43,
+      "description": "Zenith Porcelain internet sitesinin kullanımına ilişkin koşullar.",
+      "issues": []
+    }
+  ],
+  "duplicateDescriptionsWithinLanguage": [],
+  "sourceCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67"
+}

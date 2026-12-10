@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-10T15:28:26.745846+00:00",
+  "status": "locally_verified_not_published",
+  "ownerConfirmedCompletedWorks": true,
+  "ownerConfirmedMixedSlabBrands": true,
+  "nineImagesUnchangedFromPinnedBaseline": true,
+  "noPerImageManufacturerAssigned": true,
+  "noNewProjectCountCityYearOrCopyrightClaim": true,
+  "legacyUrlPreserved": true,
+  "validation": {
+    "productionBuild": "passed",
+    "browserTests": 18,
+    "localizedPagesCovered": 92,
+    "specificProjectPagesReviewed": 5,
+    "primaryResponsiveWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "machineProfiles": 2,
+    "overlaySafetyTests": 5,
+    "sourceOperations": 97,
+    "realBaselineReplay": "passed",
+    "secondApplyIdempotent": true
+  },
+  "limits": [
+    "Exact per-project manufacturing or installation scope not supplied.",
+    "Per-image manufacturer/model and formal photo license not independently established.",
+    "No Google index or ranking claim."
+  ]
+}
