@@ -4,7 +4,7 @@
     {
       "path": "app/[locale]/[[...path]]/page.tsx",
       "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
-      "after": "838efeaf31c861b454aac4972caa27b369379f648e53f93f5c91696e33a1cbda"
+      "after": "5c816ef9fccecdcaff847ba2ad8c14e4a3058c042001ad96f646bcad58d2d225"
     },
     {
       "path": "app/boffi-interface.css",
@@ -34,7 +34,7 @@
     {
       "path": "app/cozumler/[slug]/page.tsx",
       "before": "38ad7c8d49068b37c75424fb2574356999b81dfe982d840aea262fa2740d52ae",
-      "after": "205c9753c95bedfe08e03181b5bbcddace6fd6a0f5c969235cef3fc6f89cfdf9"
+      "after": "e39105224f95d2a24a1f471f3be42534272029b2d727559a3ffdd67b5ef5952d"
     },
     {
       "path": "app/iletisim/page.tsx",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "97162e7d1818876ea181ba4707892daa125aa1e24c712d9783ef48f75b4276e5"
+      "after": "f359da9b477b5ed12a7f4d3ff045caf4c6cf431127f2fa60eaa0eef1f67b444d"
     },
     {
       "path": "package.json",
@@ -229,7 +229,7 @@
     {
       "path": "app/components/brand-pages.tsx",
       "before": "666937f7163780c2634edcaefb3f400eb0e5dbefd4f9fecefcd3172985256664",
-      "after": "d035bb15cc423acd393dcf9e37393bcbdd345e3f1e39dd107047a330e571901f"
+      "after": "7b9a8754914064811c4d82145ca572783d0de2ab28d7137a8b30fe4bea057c00"
     },
     {
       "path": "app/components/renewal/media.tsx",
@@ -299,7 +299,7 @@
     {
       "path": "app/components/english-export-site.tsx",
       "before": "f818ed441a0104dbeca398e02a45bd20182025bc0605195a16a52ab70f505193",
-      "after": "d33240a0ed9eeb9e39a3f423f65715edac22b139fb04d631d33a4f55cdf71fc4"
+      "after": "8dd7747438a7670e6c3aa6ebbd2e99b4a638d76d6a130673018b3112742c990a"
     },
     {
       "path": "tests/release/locations.spec.ts",
@@ -355,6 +355,66 @@
       "path": "app/components/renewal/resources.tsx",
       "before": "f01b20cc4d81669d55731c23205bd437a2df238034e5ef2d8cea240d0fe7c98b",
       "after": "61995b7017c28c25dcf0c63b828c439e411fee6b6bebbd353dbcbd8d17458764"
+    },
+    {
+      "path": "app/project-media.ts",
+      "before": "a96f56b2e6902fe7e486dae7433f8ee7a796ad7bbb7010aea3521634f0f8dce9",
+      "after": "e2bdfe7b8fa3242b4ba4f7ddf891235db62ad658875c9088d9efd243d28e62bf"
+    },
+    {
+      "path": "app/lib/project-media-evidence.json",
+      "before": null,
+      "after": "55eb2ad3a754da22d5a3db511b2762ee78728a9debb2f12abe6fbdfc7034489a"
+    },
+    {
+      "path": "app/components/media-attribution.tsx",
+      "before": null,
+      "after": "a39e149a24cc331606b772dfddfcd6976f26c4cd5d857e5a94da0fc7ddd86430"
+    },
+    {
+      "path": "app/components/media-attribution.css",
+      "before": null,
+      "after": "dc96f79d66b39806ecebb70657f14876fe249b2438d996a88d4cfdc234117186"
+    },
+    {
+      "path": "app/projeler/page.tsx",
+      "before": "36e134936877e252787ae4c2c40f3fd875d382042a6f5cd5ba489eb60b17ebba",
+      "after": "ca73e84e6e90600e601631ec7da6b4030c5c5079ab629bda181eceb7d701a057"
+    },
+    {
+      "path": "app/projeler/otel-cafe-restoran-porselen-projesi/page.tsx",
+      "before": "32199e70556158b06894fe47a7d9ba89dc82021ff775356a042c6a50286291a6",
+      "after": "f260e72e78eb7d29659816e106e2cbbbed20c4b69a93f1ebcedebc41a6767561"
+    },
+    {
+      "path": "tests/release/gallery-evidence.spec.ts",
+      "before": null,
+      "after": "645fc7eb9c87586de54d60aa1e386658ebb2b43323fec766afb703201b8c35be"
+    },
+    {
+      "path": "app/localized-routes.ts",
+      "before": "09729456ffc9834e66696fd1e204c33ae711d2d84c5cc469e2b49049c3d121a3",
+      "after": "aac7504004cd4b2733a3b7c5149b0dae0a0ba34766e4011f63d466e2e0b7b5d4"
+    },
+    {
+      "path": "app/site-data.ts",
+      "before": "a83e6c4699671f88efee15d651071e3543b7508a85302847dfb919d7e46df699",
+      "after": "8b6152862fd71b5cdecd34a85236b0233eb3ceb149bec31d9eca7e9366912380"
+    },
+    {
+      "path": "app/components/editorial-navigation.tsx",
+      "before": "b00cfed6703a7bd2d7670243971de2358d8997ac8dd5aa18ca1a2a5b6c2b4657",
+      "after": "349406361e7239dfd10c5dbe677416b57668fced274a84df8a68897f62a7b971"
+    },
+    {
+      "path": "scripts/audit-internal-links.mjs",
+      "before": null,
+      "after": "048b3bd83e7378fede312314916ecf759f40d039bd79c321b1b1c135e0fdfba6"
+    },
+    {
+      "path": "tests/release/navigation-links.spec.ts",
+      "before": null,
+      "after": "b480a824cc23f6f397f75a5541de9929a61d5896581d11007c28516c70461bb4"
     }
   ]
 }

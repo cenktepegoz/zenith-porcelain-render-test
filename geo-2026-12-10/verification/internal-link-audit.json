@@ -1,0 +1,7 @@
+{
+  "pages": 429,
+  "uniqueInternalHrefs": 2606,
+  "httpFailures": [],
+  "missingStaticAnchors": [],
+  "scope": "Local preview SSR anchor/href audit. Missing anchors require runtime review before treating as broken. Not a production crawl."
+}

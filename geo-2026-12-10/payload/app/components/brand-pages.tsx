@@ -24,7 +24,7 @@ export function brandMetadata(locale: BrandLocale, brand?: Brand): Metadata {
 
 function JsonLd({ data }: { data: unknown }) { return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />; }
 function Shell({ locale, slug, children }: { locale: BrandLocale; slug?: string; children: ReactNode }) {
-  return <div className="zp-site brand-site">{locale === 'tr' ? <Navbar brandEnglishHref={brandPath('en', slug)} /> : <EnglishHeader turkishHref={brandPath('tr', slug)} />}<main data-analytics-page="ready" className="brand-main" id="brand-content" data-pagefind-body>{children}</main>{locale === 'tr' ? <Footer /> : <EnglishFooter />}</div>;
+  return <div className="zp-site brand-site">{locale === 'tr' ? <Navbar brandEnglishHref={brandPath('en', slug)} /> : <EnglishHeader turkishHref={brandPath('tr', slug)} />}<main data-analytics-page="ready" className="brand-main" id="main-content" tabIndex={-1} data-pagefind-body>{children}</main>{locale === 'tr' ? <Footer /> : <EnglishFooter />}</div>;
 }
 function Breadcrumbs({ locale, brand }: { locale: BrandLocale; brand?: Brand }) {
   const en = locale === 'en';

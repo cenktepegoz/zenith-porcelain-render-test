@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+const origin=process.env.GEO_PREVIEW_ORIGIN||'http://127.0.0.1:4390',canonical='https://zenithporcelain.com';
+const xml=await(await fetch(origin+'/sitemap.xml')).text(),paths=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname);
+const cache=new Map(),links=new Map();
+async function get(path){if(!cache.has(path))cache.set(path,fetch(origin+path).then(async response=>({status:response.status,url:response.url,type:response.headers.get('content-type')||'',html:(response.headers.get('content-type')||'').includes('text/html')?await response.text():''})));return cache.get(path);}
+for(let i=0;i<paths.length;i+=8)await Promise.all(paths.slice(i,i+8).map(async path=>{const {html}=await get(path);for(const m of html.matchAll(/<a\b[^>]*\bhref=["']([^"']*)["']/gi)){let url;try{url=new URL(m[1].replaceAll('&amp;','&'),canonical+path);}catch{continue;}if(url.origin!==canonical)continue;const key=url.pathname+url.search+url.hash;if(!links.has(key))links.set(key,new Set());links.get(key).add(path);}}));
+const failures=[],anchors=[];const entries=[...links];
+for(let i=0;i<entries.length;i+=8)await Promise.all(entries.slice(i,i+8).map(async([href,sources])=>{const url=new URL(href,canonical),key=url.pathname+url.search;const response=await get(key);if(response.status>=400)failures.push({href,status:response.status,sources:[...sources]});if(url.hash&&url.hash.toLowerCase()!=='#top'&&response.status===200&&response.type.includes('text/html')&&!/\.(pdf|png|jpg|webp)$/i.test(url.pathname)){let id;try{id=decodeURIComponent(url.hash.slice(1));}catch{id=url.hash.slice(1);}const safe=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(!new RegExp(`(?:id|name)=["']${safe}["']`).test(response.html))anchors.push({href,target:id,sources:[...sources]});}}));
+const report={pages:paths.length,uniqueInternalHrefs:links.size,httpFailures:failures,missingStaticAnchors:anchors,scope:'Local preview SSR anchor/href audit. Missing anchors require runtime review before treating as broken. Not a production crawl.'};await fs.writeFile('../internal-link-audit.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({pages:paths.length,hrefs:links.size,httpFailures:failures.length,missingStaticAnchors:anchors.length}));
+
+if(failures.length||anchors.length)process.exitCode=1;

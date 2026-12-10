@@ -1,6 +1,7 @@
 --- a/app/[locale]/[[...path]]/page.tsx
 +++ b/app/[locale]/[[...path]]/page.tsx
-@@ -1,5 +1,10 @@
+@@ -1,5 +1,11 @@
++import MediaAttribution from "../../components/media-attribution";
 +import {localizedEditorial} from "../../localized-editorial";
 +import LocalizedEditorialBody from "../../components/localized-editorial-body";
 +import { serviceArea } from "../../company-schema";
@@ -11,7 +12,7 @@
  import ResilientImage from "../../components/resilient-image";
  import { recoveredGuides } from "../../en/guides/guide-data";
  import {
-@@ -54,32 +59,7 @@
+@@ -54,32 +60,7 @@
    return `${shortened}${brand}`;
  }
  
@@ -45,7 +46,7 @@
  
  const titleKeys: Record<string, string> = {
    "": "home", cozumler: "solutions", projeler: "projects", koleksiyonlar: "collections", profesyoneller: "professionals",
-@@ -105,22 +85,22 @@
+@@ -105,22 +86,22 @@
    es: {
      dir:"ltr",language:"Español",nav:["Soluciones","Proyectos","Colecciones","Profesionales","Tecnología","Sostenibilidad","Nosotros","Contacto"],
      title:{home:"Ingeniería del porcelánico, de la superficie al producto.",solutions:"Soluciones de porcelánico para cada proyecto.",projects:"Proyectos y aplicaciones de porcelánico.",collections:"Colecciones de porcelánico seleccionadas.",professionals:"Un socio técnico para profesionales.",technology:"Producción integrada bajo un mismo techo.",green:"El agua permanece en el ciclo.",knowledge:"Centro de conocimiento del porcelánico.",about:"Ingeniería, oficio y responsabilidad.",companyProfile:"Perfil y capacidades de Zenith Porcelain.",contact:"Demos forma a su proyecto.",concrete:"Hormigón Industrial",statuario:"Mármol Statuario",anthracite:"Piedra Antracita",kitchen:"Encimeras de cocina de porcelánico",bathroom:"Superficies y encimeras de baño",tables:"Mesas y tableros de porcelánico",basins:"Lavabos de porcelánico a medida",bespoke:"Proyectos arquitectónicos y especiales",waterjet:"Servicios CNC y corte por chorro de agua",lamination:"Laminación vidrio–porcelánico",marmox:"Lavabos y encimeras de porcelánico con soporte Marmox",furniture:"Superficies de porcelánico de 3 mm para mobiliario"},
@@ -72,7 +73,7 @@
    }
  } as const;
  
-@@ -175,10 +155,12 @@
+@@ -175,10 +156,12 @@
        twitter: { card: "summary_large_image", title, description, images: [nextGenerationKitchenEn.image] },
      };
    }
@@ -88,7 +89,7 @@
  }
  
  export default async function LocalizedPage({params}:{params:Promise<{locale:string;path?:string[]}>}){
-@@ -210,7 +192,7 @@
+@@ -210,7 +193,7 @@
          {"@type":"Audience",audienceType:"Contractors and project companies"},
          {"@type":"Audience",audienceType:"Kitchen manufacturers"},
        ],
@@ -97,7 +98,20 @@
        serviceType:solution.eyebrow,
        hasOfferCatalog:{
          "@type":"OfferCatalog",
-@@ -241,14 +223,14 @@
+@@ -229,10 +212,10 @@
+         <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify([serviceSchema,faqSchema,breadcrumb])}}/>
+         <section className="detail-hero"><ResilientImage src={solution.image} alt={solution.imageAlt??solution.title} loading="eager" fetchPriority="high"/><div className="detail-overlay"/><div><p className="eyebrow light">{solution.eyebrow}</p><h1>{solution.title}</h1><p>{solution.intro}</p><a className="button button-light" href={whatsappProjectHref}>{solution.primaryCta}</a></div></section>
+         <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Why this solution?</p><h2>{why.heading[0]}<br/><em>{why.heading[1]}</em></h2></div><p>{why.text}</p></div><div className="benefit-grid">{solution.benefits.map((benefit,index)=><div key={benefit.title}><span>0{index+1}</span><h2>{benefit.title}</h2><p>{benefit.text}</p></div>)}</div></section>
+-        {solution.featureMedia&&<section className="solution-feature-media detail-section section-shell" aria-labelledby="en-solution-feature-media-title"><div className="section-heading"><div><p className="eyebrow">{solution.featureMedia.eyebrow}</p><h2 id="en-solution-feature-media-title">{solution.featureMedia.heading[0]}<br/><em>{solution.featureMedia.heading[1]}</em></h2></div><p>{solution.featureMedia.description}</p></div><div className="project-grid solution-detail-media">{solution.featureMedia.items.map(item=><figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy"/><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div></section>}
++        {solution.featureMedia&&<section className="solution-feature-media detail-section section-shell" aria-labelledby="en-solution-feature-media-title"><div className="section-heading"><div><p className="eyebrow">{solution.featureMedia.eyebrow}</p><h2 id="en-solution-feature-media-title">{solution.featureMedia.heading[0]}<br/><em>{solution.featureMedia.heading[1]}</em></h2></div><p>{solution.featureMedia.description}</p></div><div className="project-grid solution-detail-media">{solution.featureMedia.items.map(item=><figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy"/><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src} en/></figcaption></figure>)}</div></section>}
+         <section className="application-band"><div className="section-shell two-col"><div><p className="eyebrow light">Applications</p><h2>{solution.applicationsHeading?.[0]}<br/><em>{solution.applicationsHeading?.[1]}</em></h2></div><ul>{solution.applications.map(item=><li key={item}>{item}</li>)}</ul></div></section>
+         <section className="detail-section section-shell" aria-labelledby="en-design-possibilities-title"><div className="section-heading"><div><p className="eyebrow">{design.eyebrow}</p><h2 id="en-design-possibilities-title">{design.heading[0]}<br/><em>{design.heading[1]}</em></h2></div></div><div className="decision-grid solution-design-grid">{design.items.map((item,index)=><article key={item.title}><span>{String(index+1).padStart(2,"0")}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>{solution.internalLinks&&<div className="solution-context-links">{solution.internalLinks.map(link=><p key={link.href}>{link.before}<a href={englishInternalHref(link.href)}>{link.label}</a>{link.after}</p>)}</div>}</section>
+-        <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Application gallery</p><h2>{solution.gallery?.title}</h2></div><p>{solution.gallery?.description}</p></div><div className="project-grid solution-gallery">{nextGenerationKitchenEnMedia.map(item=><figure key={item.src}><ResilientImage src={item.src} alt={item.alt??`${item.title}: ${item.use}`} loading="lazy"/><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div></section>
++        <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Application gallery</p><h2>{solution.gallery?.title}</h2></div><p>{solution.gallery?.description}</p></div><div className="project-grid solution-gallery">{nextGenerationKitchenEnMedia.map(item=><figure key={item.src}><ResilientImage src={item.src} alt={item.alt??`${item.title}: ${item.use}`} loading="lazy"/><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src} en/></figcaption></figure>)}</div></section>
+         <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Technical decision points</p><h2>What must be resolved before quotation.</h2></div></div><div className="decision-grid">{solution.decisions?.map(decision=><article key={decision.number}><span>{decision.number}</span><h3>{decision.title}</h3><p>{decision.text}</p></article>)}</div></section>
+         <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Production path</p><h2>Your project moves through controlled stages.</h2></div></div><ol className="detail-process">{solution.process.map((item,index)=><li key={item}><span>{String(index+1).padStart(2,"0")}</span><p>{item}</p></li>)}</ol></section>
+         <section className="faq section-shell"><div><p className="eyebrow">Frequently asked questions</p><h2>Before you decide.</h2></div><div>{solution.faqs.map(item=><details key={item.q}><summary>{item.q}<span>+</span></summary><p>{item.a}</p></details>)}</div></section>
+@@ -241,14 +224,14 @@
        <EnglishFooter/>
      </div>;
    }
@@ -572,7 +586,12 @@
        </div>
 --- a/app/cozumler/[slug]/page.tsx
 +++ b/app/cozumler/[slug]/page.tsx
-@@ -5,7 +5,7 @@
+@@ -1,3 +1,4 @@
++import MediaAttribution from "../../components/media-attribution";
+ import type { Metadata } from "next";
+ import TableCatalog from "../../components/table-catalog";
+ import InspirationDetails from "../../components/inspiration-details";
+@@ -5,7 +6,7 @@
  import SubpageShell from "../../components/subpage-shell";
  import ResilientImage from "../../components/resilient-image";
  import { solutions } from "../../site-data";
@@ -581,7 +600,7 @@
  import { solutionMedia } from "../../project-media";
  import { localizedAlternates, breadcrumbSchema, compactMetaDescription, compactMetaTitle } from "../../seo";
  
-@@ -67,9 +67,7 @@
+@@ -67,9 +68,7 @@
        { "@type": "Audience", audienceType: "Müteahhitler ve proje firmaları" },
        { "@type": "Audience", audienceType: "Mutfak üreticileri" },
      ] : undefined,
@@ -592,7 +611,16 @@
      serviceType: solution.eyebrow,
      hasOfferCatalog: {
        "@type": "OfferCatalog",
-@@ -130,7 +128,7 @@
+@@ -115,7 +114,7 @@
+     </section>
+     {solution.featureMedia && <section className="solution-feature-media detail-section section-shell" aria-labelledby="solution-feature-media-title">
+       <div className="section-heading"><div><p className="eyebrow">{solution.featureMedia.eyebrow}</p><h2 id="solution-feature-media-title">{solution.featureMedia.heading[0]}<br /><em>{solution.featureMedia.heading[1]}</em></h2></div><p>{solution.featureMedia.description}</p></div>
+-      <div className="project-grid solution-detail-media">{solution.featureMedia.items.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div>
++      <div className="project-grid solution-detail-media">{solution.featureMedia.items.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src}/></figcaption></figure>)}</div>
+     </section>}
+     {solution.video && <section className="solution-video section-shell" id="uygulama-videosu" aria-labelledby="solution-video-title">
+       <div className="section-heading"><div><p className="eyebrow">Uygulama videosu</p><h2 id="solution-video-title">{solution.video.title}</h2></div><p>{solution.video.description}</p></div>
+@@ -130,7 +129,7 @@
        <p className="solution-video-note"><strong>Teknik not:</strong> Marmox porseleni kırılmaz hâle getirmez. Doğru projelendirilmiş sürekli destek; boşluk ve esnemeyi azaltarak sistemin darbe ve kullanım yükleri karşısındaki dayanımını artırmaya yardımcı olur.</p>
      </section>}
      {slug === "cam-porselen-laminasyonu" && <section className="related-guide section-shell"><a href="/bilgi-merkezi/cam-laminasyonlu-porselen-ve-ahsap-altlik-farklari"><div><p className="eyebrow">Yeni teknik rehber</p><h2>Cam laminasyonlu porselen ile ahşap altlık arasındaki farkları inceleyin.</h2></div><span>Rehberi okuyun ↗</span></a></section>}
@@ -601,6 +629,15 @@
      {slug === "mutfak-tezgahlari" && <section className="related-guide section-shell"><a href="/bolge"><div><p className="eyebrow">Bölgesel proje planı</p><h2>Yedi ilde yerinde ölçü ve montaj hizmet kapsamını inceleyin.</h2></div><span>Hizmet bölgelerini açın ↗</span></a></section>}
      {["mutfak-tezgahlari","porselen-lavabo-cozumleri","3-mm-porselen-mobilya-kaplama","mimari-ve-ozel-projeler"].includes(slug) && <section className="related-guide section-shell"><a href="/projeler/laminam-porselen-uygulamalari"><div><p className="eyebrow">Laminam uygulama seçkisi</p><h2>Mutfak, lavabo ve mobilyada malzemeden detaya.</h2><p>Zenith Porcelain’in üretim ve uygulama çalışmalarını gerçek fotoğraflarla inceleyin.</p></div><span>Uygulamaları inceleyin ↗</span></a></section>}<section className="application-band"><div className="section-shell two-col"><div><p className="eyebrow light">Uygulama alanları</p><h2>{solution.applicationsHeading ? <>{solution.applicationsHeading[0]}<br /><em>{solution.applicationsHeading[1]}</em></> : <>Tek çözüm,<br />farklı kullanım senaryoları.</>}</h2></div><ul>{solution.applications.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
      <InspirationDetails slug={slug} />
+@@ -156,7 +155,7 @@
+       </div>
+       <p className="solution-comparison-note">{solution.comparisonTable.note}</p>
+     </section>}
+-    {media.length > 0 && <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Uygulama galerisi</p><h2>{solution.gallery?.title ?? "Malzemenin mekândaki karşılığı."}</h2></div><p>{solution.gallery?.description ?? "Farklı kullanım senaryoları; desen, birleşim ve uygulama kararlarının mekândaki etkisini gösterir."}</p></div><div className={`project-grid solution-gallery ${solution.slug === "3-mm-porselen-mobilya-kaplama" ? "solution-gallery--furniture" : ""}`}>{media.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt ?? `${item.title}: ${item.use}`} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div></section>}
++    {media.length > 0 && <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Uygulama galerisi</p><h2>{solution.gallery?.title ?? "Malzemenin mekândaki karşılığı."}</h2></div><p>{solution.gallery?.description ?? "Farklı kullanım senaryoları; desen, birleşim ve uygulama kararlarının mekândaki etkisini gösterir."}</p></div><div className={`project-grid solution-gallery ${solution.slug === "3-mm-porselen-mobilya-kaplama" ? "solution-gallery--furniture" : ""}`}>{media.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt ?? `${item.title}: ${item.use}`} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src}/></figcaption></figure>)}</div></section>}
+     <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Teknik karar noktaları</p><h2>Tekliften önce netleşmesi gerekenler.</h2></div></div><div className="decision-grid">{decisions.map((decision) => <article key={decision.number}><span>{decision.number}</span><h3>{decision.title}</h3><p>{decision.text}</p></article>)}</div></section>
+     <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Üretim yolu</p><h2>Projeniz kontrollü adımlarla ilerler.</h2></div></div><ol className="detail-process">{solution.process.map((item, index) => <li key={item}><span>{String(index + 1).padStart(2, "0")}</span><p>{item}</p></li>)}</ol></section>
+     {solution.relatedLinks && solution.relatedLinks.length > 0 && <section className="related-solutions section-shell">
 --- a/app/iletisim/page.tsx
 +++ b/app/iletisim/page.tsx
 @@ -1,3 +1,4 @@
@@ -861,22 +898,23 @@
    {
 --- a/app/sitemap.ts
 +++ b/app/sitemap.ts
-@@ -1,3 +1,5 @@
+@@ -1,3 +1,6 @@
++import {solutionMedia} from './project-media';
 +import {locationIds,locationHref,locationAlternates} from './location-pages';
 +import {editorialLocales} from './localized-editorial';
  import {surfaces, surfaceHref} from './lib/catalog';
  import type { MetadataRoute } from "next";
  import { solutions } from "./site-data";
-@@ -13,6 +15,8 @@
+@@ -13,6 +16,8 @@
  
  export default function sitemap(): MetadataRoute.Sitemap {
    const base = "https://zenithporcelain.com";
-+  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim"]);
++  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
 +  const geoModified = new Date("2026-12-10");
    const lastModified = new Date("2026-09-16");
    const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
    const projectPages = ["/projeler/otel-cafe-restoran-porselen-projesi", "/projeler/laminam-porselen-uygulamalari"];
-@@ -36,26 +40,26 @@
+@@ -36,28 +41,28 @@
    const languages = (path: string) => ({
      "x-default": `${base}${path}`,
      "tr-TR": `${base}${path}`,
@@ -906,10 +944,13 @@
      ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
        const pageKey = pageKeyForPath(path);
 -      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
-+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
++      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
      })),
-     ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
+-    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
++    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
      ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),
+     ...knowledgeArticles.map(({ slug, updated }) => ({ url: `${base}/bilgi-merkezi/${slug}`, lastModified: new Date(updated), changeFrequency: "monthly" as const, priority: .8 })),
+     ...legalDocuments.map(({ slug }) => ({ url: `${base}/hukuki/${slug}`, lastModified, changeFrequency: "yearly" as const, priority: .3 })),
 --- a/package.json
 +++ b/package.json
 @@ -8,7 +8,7 @@
@@ -5673,6 +5714,15 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  import type { ReactNode } from 'react';
  import { brands, brandPath, brandWhatsApp, otherBrands, type BrandLocale } from '../brands-data';
  import Navbar from './navbar';
+@@ -23,7 +24,7 @@
+ 
+ function JsonLd({ data }: { data: unknown }) { return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />; }
+ function Shell({ locale, slug, children }: { locale: BrandLocale; slug?: string; children: ReactNode }) {
+-  return <div className="zp-site brand-site">{locale === 'tr' ? <Navbar brandEnglishHref={brandPath('en', slug)} /> : <EnglishHeader turkishHref={brandPath('tr', slug)} />}<main data-analytics-page="ready" className="brand-main" id="brand-content" data-pagefind-body>{children}</main>{locale === 'tr' ? <Footer /> : <EnglishFooter />}</div>;
++  return <div className="zp-site brand-site">{locale === 'tr' ? <Navbar brandEnglishHref={brandPath('en', slug)} /> : <EnglishHeader turkishHref={brandPath('tr', slug)} />}<main data-analytics-page="ready" className="brand-main" id="main-content" tabIndex={-1} data-pagefind-body>{children}</main>{locale === 'tr' ? <Footer /> : <EnglishFooter />}</div>;
+ }
+ function Breadcrumbs({ locale, brand }: { locale: BrandLocale; brand?: Brand }) {
+   const en = locale === 'en';
 @@ -66,12 +67,12 @@
  }
  
@@ -5997,13 +6047,23 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export default function Page(){permanentRedirect('/en/contact#showrooms');}
 --- a/app/components/english-export-site.tsx
 +++ b/app/components/english-export-site.tsx
-@@ -1,3 +1,5 @@
+@@ -1,3 +1,6 @@
++import MediaAttribution from "./media-attribution";
 +import {capabilityResource} from '../capability-resource';
 +import {LocationDirectory} from './location-directory';
  import EditorialNavigation from "./editorial-navigation";
  import type { ReactNode } from 'react';
  import TableCatalog from './table-catalog';
-@@ -43,7 +45,8 @@
+@@ -35,7 +38,7 @@
+     ['/images/projects/3mm-porselen-mobilya-saloni.jpg','Saloni furniture','Saloni furniture imagery showing coordinated surfaces and furniture proportions.'],
+     ['/images/zenith-hero-kitchen-1800.jpg','Kitchen surfaces','A kitchen application reference for island, worktop and visible edge discussions.'],
+     ['/images/zenith-porcelain-bathroom-1400.jpg','Bathroom surfaces','A bathroom application reference for countertop, basin and cabinetry coordination.'],
+-  ].map(([src,title,caption]) => <figure className="export-card" key={src}><img src={src} alt={caption} width="640" height="420" loading="lazy"/><figcaption><h3>{title}</h3><p>{caption}</p></figcaption></figure>)}</div></section>;
++  ].map(([src,title,caption]) => <figure className="export-card" key={src}><img src={src} alt={caption} width="640" height="420" loading="lazy"/><figcaption><h3>{title}</h3><p>{caption}</p><MediaAttribution src={src} en/></figcaption></figure>)}</div></section>;
+ }
+ 
+ export default function EnglishExportSite({ page, pageKey, exportCenter = false }: { page: ExportPage; pageKey?: LocalizedPageKey; exportCenter?: boolean }) {
+@@ -43,7 +46,8 @@
    const showCards = exportCenter || pageKey === '' || pageKey === 'cozumler';
    const showForm = exportCenter || pageKey === 'iletisim';
    const product = pageKey?.startsWith('cozumler/');
@@ -6013,7 +6073,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
    let additional: ReactNode = null;
    if (pageKey === 'kurumsal-profil' || pageKey === 'hakkimizda') additional = <section className="export-section"><h2>Independent company coverage.</h2><p>Read the reporting from the Eskişehir Chamber of Industry and Ekonomim about Zenith Porcelain’s European market ambitions. These articles describe company plans; they are not a substitute for project references or product certification.</p><div className="export-actions"><a href="https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor" target="_blank" rel="noopener noreferrer">Eskişehir Chamber of Industry (Turkish) ↗</a><a href="https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744" target="_blank" rel="noopener noreferrer">Ekonomim (Turkish) ↗</a></div></section>;
    return <div className="locale-site export-site" lang="en"><EnglishHeader turkishHref={exportCenter ? '/profesyoneller' : `/${pageKey ?? ''}`}/><main data-analytics-page="ready" id="main-content" data-pagefind-body>
-@@ -57,7 +60,8 @@
+@@ -57,7 +61,8 @@
      {(pageKey === 'projeler' || pageKey === 'cozumler/3-mm-porselen-mobilya-kaplama') && <ReferenceGallery/>}
      {pageKey === 'cozumler/porselen-masa-ve-sehpalar' && <EnglishTableDetails/>}
      {additional}
@@ -6347,3 +6407,577 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  ];
 -export default function Resources({en=false}:{en?:boolean}) {const t=(a:string,b:string)=>en?b:a;return <RenewalShell en={en}><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('TEKNİK KAYNAKLAR','TECHNICAL RESOURCES')}</p><h1>{t('Doğru karar,','Better decisions.')}<br/><em>{t('erişilebilir bilgi.','Accessible information.')}</em></h1><p>{t('Projenin başından teslimine kadar kullanabileceğiniz rehberler. PDF dosyalarını üyelik veya form doldurmadan indirin.','Practical references from project planning to handover. Download the PDFs without registration or a form.')}</p></section><section className="rn-container rn-document-grid">{documents.map(d=><article key={d.id}><img src={d.cover} alt="" width="440" height="550" loading="lazy"/><p className="rn-eyebrow">{d.lang} / PDF</p><h2>{en?d.en:d.tr}</h2><p>{en?d.enText:d.trText}</p><a className="rn-button" href={d.file} download data-ga-event="teknik_foy_indir" data-document-id={d.id} data-file-extension="pdf" data-document-language={d.lang.toLowerCase()} data-cta-location="resource_library">{t('PDF indir','Download PDF')} ↓</a></article>)}</section><section className="rn-container rn-section rn-resource-strip"><div><p className="rn-eyebrow">{t('ÜRÜNE ÖZEL BELGELER','PRODUCT-SPECIFIC DOCUMENTATION')}</p><h2>{t('Teknik föy, CAD/BIM veya sertifika mı gerekiyor?','Need a datasheet, CAD/BIM file or certificate?')}</h2><p>{t('Marka, model, kalınlık ve ihtiyaç duyduğunuz belgeyi belirtin. Mevcut dosyalar ve üreticiden teyit edilmesi gereken bilgiler teknik görüşmede ayrılır. Genel rehberler ürün sertifikası veya garanti belgesi değildir.','Specify the brand, model, thickness and required document. We distinguish available files from information requiring manufacturer confirmation. General guides are not product certificates or warranties.')}</p></div><a className="rn-button" href={enquiryHref(en,'technical')}>{t('Teknik ekibe danış','Ask the technical team')} ↗</a></section></RenewalShell>}
 +export default function Resources({en=false}:{en?:boolean}) {const t=(a:string,b:string)=>en?b:a;return <RenewalShell en={en}><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('TEKNİK KAYNAKLAR','TECHNICAL RESOURCES')}</p><h1>{t('Doğru karar,','Better decisions.')}<br/><em>{t('erişilebilir bilgi.','Accessible information.')}</em></h1><p>{t('Projenin başından teslimine kadar kullanabileceğiniz rehberler. PDF dosyalarını üyelik veya form doldurmadan indirin.','Practical references from project planning to handover. Download the PDFs without registration or a form.')}</p></section><section className="rn-container rn-document-grid">{documents.map(d=><article key={d.id}><img src={d.cover} alt="" width="440" height="550" loading="lazy"/><p className="rn-eyebrow">{d.lang} / PDF</p><h2>{en?d.en:d.tr}</h2><p>{en?d.enText:d.trText}</p>{d.id==='export-capabilities'&&<p className="rn-fine">{capabilityResource.code} · Rev. {capabilityResource.version} · {t('Bilgi kontrolü','Facts reviewed')}: {capabilityResource.reviewed}</p>}<a className="rn-button" href={d.file} download data-ga-event="teknik_foy_indir" data-document-id={d.id} data-file-extension="pdf" data-document-language={d.lang.toLowerCase()} data-cta-location="resource_library">{t('PDF indir','Download PDF')} ↓</a></article>)}</section><section className="rn-container rn-section rn-resource-strip"><div><p className="rn-eyebrow">{t('ÜRÜNE ÖZEL BELGELER','PRODUCT-SPECIFIC DOCUMENTATION')}</p><h2>{t('Teknik föy, CAD/BIM veya sertifika mı gerekiyor?','Need a datasheet, CAD/BIM file or certificate?')}</h2><p>{t('Marka, model, kalınlık ve ihtiyaç duyduğunuz belgeyi belirtin. Mevcut dosyalar ve üreticiden teyit edilmesi gereken bilgiler teknik görüşmede ayrılır. Genel rehberler ürün sertifikası veya garanti belgesi değildir.','Specify the brand, model, thickness and required document. We distinguish available files from information requiring manufacturer confirmation. General guides are not product certificates or warranties.')}</p></div><a className="rn-button" href={enquiryHref(en,'technical')}>{t('Teknik ekibe danış','Ask the technical team')} ↗</a></section></RenewalShell>}
+--- a/app/project-media.ts
++++ b/app/project-media.ts
+@@ -4,7 +4,7 @@
+ {src:"/images/projects/villa-tigertail-kitchen-wide.jpg",title:"Villa Tigertail mutfak adası",category:"Mutfak",description:"Koyu taş görünümünde geniş porselen ada ve çağdaş konut mutfağı.",use:"Mutfak tezgâhları ve ada çözümleri",featured:true},
+ {src:"/images/projects/villa-tigertail-kitchen-front.jpg",title:"Villa Tigertail ön görünüş",category:"Mutfak",description:"Porselen kaplı ada cephesi, tezgâh ve ahşap dolap bütünlüğü.",use:"Mutfak tezgâhları"},
+ {src:"/images/projects/boreal-tower-kitchen.avif",title:"Boreal Tower açık mutfak",category:"Mutfak",description:"Aydınlık hacimde tezgâh, ada ve duvar yüzeylerinin kesintisiz kullanımı.",use:"Mutfak tezgâhları"},
+-{src:"/images/projects/le-chic-kitchen.avif",title:"Le Chic mutfak uygulaması",category:"Mutfak",description:"Desen devamlılığı öne çıkan mutfak yüzey uygulaması.",use:"Mutfak tezgâhları"},
++{src:"/images/projects/le-chic-kitchen.avif",title:"Silestone Le Chic mutfak referansı",category:"Mutfak",description:"Desen devamlılığı öne çıkan mutfak yüzey uygulaması.",use:"Mutfak tezgâhları"},
+ {src:"/images/projects/north-london-kitchen.avif",title:"North London mutfağı",category:"Mutfak",description:"Konut mutfağında tezgâh, ada ve tezgâh arası yüzey kurgusu.",use:"Mutfak tezgâhları"},
+ {src:"/images/projects/rosso-elazig-kitchen-paris.webp",title:"Rosso Elazığ Vişne mutfak adası",category:"Mutfak",description:"Bordo-siyah damarlı yüzeyle güçlü ada cephesi ve plaka sergisi.",use:"Mutfak ve koleksiyon ilhamı",featured:true},
+ {src:"/images/projects/rosso-elazig-kitchen-interior.webp",title:"Rosso Elazığ Vişne iç mekân",category:"Mutfak",description:"Ada, tezgâh ve düşey yüzeyde dramatik taş deseni.",use:"Mutfak ve mimari yüzeyler"},
+@@ -65,33 +65,21 @@
+   "/images/projects/verde-france-table.webp",
+   "/images/projects/travertino-trilogy-bathroom.webp",
+  ].includes(x.src)),
+- "yeni-nesil-mutfak-tezgahi-detaylari":[
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/villa-tigertail-kitchen-wide.jpg",title:"Görünmez ocaklı porselen ada",category:"Mutfak",description:"Tencere doğrudan plaka üzerinde; çerçevesiz, kesintisiz yüzey.",use:"Yeni nesil tezgâh detayları",alt:"Görünmez ocaklı porselen ada: Tencere doğrudan plaka üzerinde; çerçevesiz, kesintisiz yüzey."},
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/villa-tigertail-kitchen-front.jpg",title:"Şelale ada gönye detayı",category:"Mutfak",description:"12 mm plakada 45° birleşim, 40 mm görünüm.",use:"Yeni nesil tezgâh detayları",alt:"Şelale ada gönye detayı: 12 mm plakada 45° birleşim, 40 mm görünüm."},
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/boreal-tower-kitchen.avif",title:"Tam gövde 20 mm açık raf",category:"Mutfak",description:"Kesilen kenarda üst yüzeyle aynı damar.",use:"Yeni nesil tezgâh detayları",alt:"Tam gövde 20 mm açık raf: Kesilen kenarda üst yüzeyle aynı damar."},
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/le-chic-kitchen.avif",title:"Entegre evye ve damlalık kanalları",category:"Mutfak",description:"Tek plakadan hazne ve eğimli kanal.",use:"Yeni nesil tezgâh detayları",alt:"Entegre evye ve damlalık kanalları: Tek plakadan hazne ve eğimli kanal."},
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/north-london-kitchen.avif",title:"Kitap eşlemeli ek",category:"Mutfak",description:"Aynada karşılaşan damar, planlı ek yeri.",use:"Yeni nesil tezgâh detayları",alt:"Kitap eşlemeli ek: Aynada karşılaşan damar, planlı ek yeri."},
+-  // TODO: gerçek görsel
+-  {src:"/images/projects/travertino-trilogy-kitchen.webp",title:"6 mm dolap kapağı kaplaması",category:"Mutfak",description:"Tezgâhtan tavana tek malzeme.",use:"Yeni nesil tezgâh detayları",alt:"6 mm dolap kapağı kaplaması: Tezgâhtan tavana tek malzeme."},
+- ],
++ "yeni-nesil-mutfak-tezgahi-detaylari":projectMedia.filter(x=>[
++  '/images/projects/villa-tigertail-kitchen-wide.jpg',
++  '/images/projects/villa-tigertail-kitchen-front.jpg',
++  '/images/projects/boreal-tower-kitchen.avif',
++  '/images/projects/le-chic-kitchen.avif',
++  '/images/projects/north-london-kitchen.avif',
++  '/images/projects/travertino-trilogy-kitchen.webp',
++ ].includes(x.src)),
+ };
+ 
+ export const nextGenerationKitchenEnMedia:ProjectMedia[]=[
+- // TODO: replace with a real invisible-hob project image
+- {src:"/images/projects/villa-tigertail-kitchen-wide.jpg",title:"Porcelain island with an invisible induction hob",category:"Kitchen",description:"Cookware sits directly on the slab; the surface remains frameless and uninterrupted.",use:"Next-generation countertop details",alt:"Porcelain island with an invisible induction hob: cookware sits directly on the frameless, uninterrupted slab."},
+- // TODO: replace with a real mitred-waterfall detail image
+- {src:"/images/projects/villa-tigertail-kitchen-front.jpg",title:"Mitred waterfall island detail",category:"Kitchen",description:"A 45° joint on a 12 mm slab creates a 40 mm visual profile.",use:"Next-generation countertop details",alt:"Mitred waterfall island detail: a 45 degree joint on a 12 mm slab creates a 40 mm visual profile."},
+- // TODO: replace with a real 20 mm full-body shelf image
+- {src:"/images/projects/boreal-tower-kitchen.avif",title:"20 mm full-body open shelf",category:"Kitchen",description:"The cut edge carries the same body and veining as the top surface.",use:"Next-generation countertop details",alt:"20 mm full-body open porcelain shelf with a cut edge matching the top surface."},
+- // TODO: replace with a real integrated-sink and drainboard image
+- {src:"/images/projects/le-chic-kitchen.avif",title:"Integrated sink and drainboard channels",category:"Kitchen",description:"A basin and sloped channels formed from the same slab.",use:"Next-generation countertop details",alt:"Integrated porcelain sink and drainboard channels formed from the same slab."},
+- // TODO: replace with a real book-matched joint image
+- {src:"/images/projects/north-london-kitchen.avif",title:"Book-matched joint",category:"Kitchen",description:"Mirrored veining turns the planned joint into part of the design.",use:"Next-generation countertop details",alt:"Book-matched porcelain joint with mirrored veining at the planned seam."},
+- // TODO: replace with a real 6 mm cabinet-cladding image
+- {src:"/images/projects/travertino-trilogy-kitchen.webp",title:"6 mm cabinet-door cladding",category:"Kitchen",description:"One material continues from the countertop to the ceiling.",use:"Next-generation countertop details",alt:"6 mm porcelain cabinet-door cladding continuing from the countertop to the ceiling."},
++ {src:'/images/projects/villa-tigertail-kitchen-wide.jpg',title:'Villa Tigertail kitchen island',category:'Kitchen',description:'A dark-surfaced island in a residential kitchen.',use:'Kitchen design reference'},
++ {src:'/images/projects/villa-tigertail-kitchen-front.jpg',title:'Villa Tigertail kitchen front view',category:'Kitchen',description:'An island front viewed with the surrounding cabinetry.',use:'Kitchen design reference'},
++ {src:'/images/projects/boreal-tower-kitchen.avif',title:'Boreal Tower kitchen',category:'Kitchen',description:'An open kitchen layout with worktop and island surfaces.',use:'Kitchen design reference'},
++ {src:'/images/projects/le-chic-kitchen.avif',title:'Kitchen with Silestone Le Chic',category:'Kitchen',description:'A kitchen surface reference published by Cosentino.',use:'Kitchen design reference'},
++ {src:'/images/projects/north-london-kitchen.avif',title:'North London Kitchen',category:'Kitchen',description:'A residential kitchen reference published by Cosentino.',use:'Kitchen design reference'},
++ {src:'/images/projects/travertino-trilogy-kitchen.webp',title:'Travertino Trilogy kitchen',category:'Kitchen',description:'A kitchen composition with a travertine-look surface.',use:'Kitchen design reference'},
+ ];
+--- a/app/lib/project-media-evidence.json
++++ b/app/lib/project-media-evidence.json
+@@ -0,0 +1,361 @@
++{
++  "/images/projects/3mm-porselen-mobilya-saloni.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/boreal-tower-kitchen.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Cosentino · Boreal Tower",
++      "url": "https://www.cosentino.com/en-au/inspiration/projects/boreal-tower/",
++      "projectDesignCredit": "Michelaine Schmidt (FG Empreendimentos) · Maria Fernanda Wiethorn Aliano (we.arch)",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/projects/bronze-fireplace.jpeg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/calacatta-hermitage-table.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/calacatta-viola-basin.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/calacatta-viola-table.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/casa-n-bathroom.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/ceppo-bathroom.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/charm-tv-unit-porcelain.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/cici-bathroom.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/danver-outdoor-kitchen.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/doncaster-bathroom-alt.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/doncaster-bathroom.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/gama-tv-unit-porcelain.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/gama-tv-unit-surface-detail-1.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/gama-tv-unit-surface-detail-2.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/horeca-hijyenik-siklik.jpg": {
++    "classification": "communication_visual",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/imperfection-of-matter.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/kitchen-durability-campaign.jpg": {
++    "classification": "communication_visual",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/laura-wontorra-home-1.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/laura-wontorra-home-2.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/le-chic-kitchen.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Cosentino · Kitchen with Silestone Le Chic",
++      "url": "https://www.cosentino.com/inspiration/projects/kitchen-with-silestone-le-chic/",
++      "projectDesignCredit": "Wilson Hill Architects (Adrian Hill)",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/projects/magellano-patagonia-table.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/matosinhos-house-1.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/matosinhos-house-2.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/minimal-bathroom-front.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/minimal-bathroom-top.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/montenegro-interior.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/north-london-kitchen.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Cosentino · North London Kitchen",
++      "url": "https://www.cosentino.com/en-id/inspiration/projects/north-london-kitchen/",
++      "projectDesignCredit": "Sheraton Interiors",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/projects/otel-cafe-restoran-porselen-projesi.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/rocco-place.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/rosso-elazig-feature-wall.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/rosso-elazig-kitchen-interior.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/rosso-elazig-kitchen-paris.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/travertino-trilogy-bathroom.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/travertino-trilogy-kitchen.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/verde-alpi-fireplace-detail.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/verde-alpi-fireplace-front.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/verde-alpi-fireplace-side.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/verde-france-table.webp": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/villa-d25.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/villa-noehmer.avif": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/projects/villa-tigertail-bathroom.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Laminam · Villa Tigertail",
++      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
++      "projectDesignCredit": "Jamie Rezaie · Di Group",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/projects/villa-tigertail-kitchen-front.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Laminam · Villa Tigertail",
++      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
++      "projectDesignCredit": "Jamie Rezaie · Di Group",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/projects/villa-tigertail-kitchen-wide.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": {
++      "label": "Laminam · Villa Tigertail",
++      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
++      "projectDesignCredit": "Jamie Rezaie · Di Group",
++      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
++    }
++  },
++  "/images/zenith-hero-kitchen-1800.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  },
++  "/images/zenith-porcelain-bathroom-1400.jpg": {
++    "classification": "design_reference",
++    "zenithRole": "not_documented",
++    "publicationRights": "not_verified",
++    "reviewed": "2026-12-10",
++    "source": null
++  }
++}
+--- a/app/components/media-attribution.tsx
++++ b/app/components/media-attribution.tsx
+@@ -0,0 +1,11 @@
++import "./media-attribution.css";
++import evidence from '../lib/project-media-evidence.json';
++export default function MediaAttribution({src,en=false}:{src:string;en?:boolean}){
++ const record=evidence[src as keyof typeof evidence];
++ if(!record)return null;
++ const source=record.source;
++ return <small className="media-attribution" data-media-attribution={src}>
++  <span>{record.classification==='communication_visual'?(en?'Communication visual · not a documented installation photograph.':'İletişim görseli · belgeli bir uygulama fotoğrafı değildir.'):(en?'Design reference · Zenith fabrication or installation role is not documented.':'Tasarım referansı · Zenith’in üretim veya montaj rolü belgelenmemiştir.')}</span>
++  {source?<><a href={source.url} target="_blank" rel="noopener noreferrer">{en?'Project source: ':'Proje kaynağı: '}{source.label} ↗</a><span>{en?'Project design credit: ':'Proje tasarım künyesi: '}{source.projectDesignCredit}</span></>:<span>{en?'Archive image · original source is awaiting confirmation.':'Arşiv görseli · özgün kaynak teyit bekliyor.'}</span>}
++ </small>;
++}
+--- a/app/components/media-attribution.css
++++ b/app/components/media-attribution.css
+@@ -0,0 +1,2 @@
++.media-attribution{display:grid;gap:.35rem;margin-top:.7rem;font-size:.78rem;line-height:1.55;overflow-wrap:anywhere;color:inherit}.media-attribution a{display:inline;width:fit-content;text-decoration:underline;text-underline-offset:.18em}.media-attribution span{display:block}
++.project-grid .media-attribution>span,.export-card .media-attribution>span{font-size:inherit;text-decoration:none}
+--- a/app/projeler/page.tsx
++++ b/app/projeler/page.tsx
+@@ -1,4 +1,5 @@
++import MediaAttribution from "../components/media-attribution";
+ import SubpageShell from "../components/subpage-shell";import ResilientImage from"../components/resilient-image";import{visibleProjectMedia}from"../project-media";import{localizedAlternates}from"../seo";
+ import "./horeca-project.css";
+-export const metadata={title:"Porselen Projeleri ve Uygulama Galerisi",description:"Mutfak, banyo, masa ve mimari yüzeylerde uygulama ve ilham görselleri. Malzeme, birleşim ve kullanım detaylarını Zenith Porcelain ile değerlendirin.",alternates:localizedAlternates("/projeler"),openGraph:{title:"Porselen Projeleri ve Uygulama Galerisi",description:"Porselenin mutfaktan banyoya, masadan mimari yüzeylere uzanan gerçek uygulamalarını keşfedin.",images:["/images/projects/villa-tigertail-kitchen-wide.jpg"]}};
+-export default function Page(){const groups=[...new Set(visibleProjectMedia.map(x=>x.category))];return <SubpageShell><section className="project-hero section-shell"><p className="eyebrow">Uygulama ve ilham arşivi</p><h1>Malzeme, detay ve<br/>mekân aynı hikâyede.</h1><p>Bu arşiv, uygulama ve tasarım referanslarını birlikte içerir. Her görsel Zenith’in üstlendiği bir proje anlamına gelmez; Zenith’in üretim veya montaj kapsamı yalnızca açıkça belirtilen proje sayfalarında değerlendirilmelidir.</p></section><section className="related-guide section-shell"><a href="/projeler/laminam-porselen-uygulamalari"><div><p className="eyebrow">Laminam uygulama seçkisi</p><h2>Mutfak, lavabo ve mobilyada malzemeden detaya.</h2><p>Zenith Porcelain’in üretim ve uygulama çalışmalarını gerçek fotoğraflarla inceleyin.</p></div><span>Uygulamaları inceleyin ↗</span></a></section><section className="project-feature section-shell"><a href="/projeler/otel-cafe-restoran-porselen-projesi"><ResilientImage src="/images/projects/otel-cafe-restoran-porselen-projesi.jpg" alt="Otel, kafe ve restoran projesinde servis bankosu" loading="eager" fetchPriority="high"/><div><p className="eyebrow light">Yeni proje hikâyesi · HORECA</p><h2>Otel, kafe ve restoran projelerinde porselen yüzeyler</h2><p>Yoğun kullanım, hijyen, adetli üretim ve fazlı uygulama kararlarını tek teknik akışta ele alan Zenith Porcelain yaklaşımını inceleyin.</p><span>Proje sayfasını açın →</span></div></a></section>{groups.map(group=><section className="project-group section-shell" key={group}><div className="section-heading"><div><p className="eyebrow">{group}</p><h2>{group} uygulamaları</h2></div><p>İyi bir yüzey seçimi, doğru detayla değer kazanır. Aşağıdaki örnekler malzemenin ölçü, damar yönü, birleşim ve kullanım koşullarıyla nasıl bütünleştiğini gösterir.</p></div><div className="project-grid">{visibleProjectMedia.filter(x=>x.category===group).map(item=><figure key={item.src}><ResilientImage src={item.src} alt={`${item.title}: ${item.use}`} loading="lazy" fetchPriority="auto"/><figcaption><strong>{item.title}</strong><span>{item.description}</span><small>Uygulama alanı: {item.use}</small></figcaption></figure>)}</div></section>)}</SubpageShell>}
++export const metadata={title:"Yüzey Uygulamaları ve Tasarım Referansları",description:"Mutfak, banyo, masa ve mimari yüzeylerde uygulama ve ilham görselleri. Malzeme, birleşim ve kullanım detaylarını Zenith Porcelain ile değerlendirin.",alternates:localizedAlternates("/projeler"),openGraph:{title:"Yüzey Uygulamaları ve Tasarım Referansları",description:"Mutfak, banyo, masa ve mimari yüzey tasarım referansları; görsel kaynakları ve Zenith iş kapsamı açıklamaları.",images:["/images/projects/villa-tigertail-kitchen-wide.jpg"]}};
++export default function Page(){const groups=[...new Set(visibleProjectMedia.map(x=>x.category))];return <SubpageShell><section className="project-hero section-shell"><p className="eyebrow">Uygulama ve ilham arşivi</p><h1>Malzeme, detay ve<br/>mekân aynı hikâyede.</h1><p>Bu arşiv, uygulama ve tasarım referanslarını birlikte içerir. Her görsel Zenith’in üstlendiği bir proje anlamına gelmez; Zenith’in üretim veya montaj kapsamı yalnızca açıkça belirtilen proje sayfalarında değerlendirilmelidir.</p></section><section className="related-guide section-shell"><a href="/projeler/laminam-porselen-uygulamalari"><div><p className="eyebrow">Laminam uygulama seçkisi</p><h2>Mutfak, lavabo ve mobilyada malzemeden detaya.</h2><p>Zenith Porcelain’in üretim ve uygulama çalışmalarını gerçek fotoğraflarla inceleyin.</p></div><span>Uygulamaları inceleyin ↗</span></a></section><section className="project-feature section-shell"><a href="/projeler/otel-cafe-restoran-porselen-projesi"><ResilientImage src="/images/projects/otel-cafe-restoran-porselen-projesi.jpg" alt="Otel, kafe ve restoran projesinde servis bankosu" loading="eager" fetchPriority="high"/><div><p className="eyebrow light">Uygulama planlama rehberi · HORECA</p><h2>Otel, kafe ve restoran projelerinde porselen yüzeyler</h2><p>Yoğun kullanım, hijyen, adetli üretim ve fazlı uygulama kararlarını tek teknik akışta ele alan Zenith Porcelain yaklaşımını inceleyin.</p><small>Uygulama planlama rehberi; belgeli bir müşteri vaka kaydı değildir.</small><span>HORECA rehberini açın →</span></div></a></section>{groups.map(group=><section className="project-group section-shell" key={group}><div className="section-heading"><div><p className="eyebrow">{group}</p><h2>{group} uygulamaları</h2></div><p>İyi bir yüzey seçimi, doğru detayla değer kazanır. Aşağıdaki örnekler malzemenin ölçü, damar yönü, birleşim ve kullanım koşullarıyla nasıl bütünleştiğini gösterir.</p></div><div className="project-grid">{visibleProjectMedia.filter(x=>x.category===group).map(item=><figure key={item.src}><ResilientImage src={item.src} alt={`${item.title}: ${item.use}`} loading="lazy" fetchPriority="auto"/><figcaption><strong>{item.title}</strong><span>{item.description}</span><small>Uygulama alanı: {item.use}</small><MediaAttribution src={item.src}/></figcaption></figure>)}</div></section>)}</SubpageShell>}
+--- a/app/projeler/otel-cafe-restoran-porselen-projesi/page.tsx
++++ b/app/projeler/otel-cafe-restoran-porselen-projesi/page.tsx
+@@ -1,3 +1,4 @@
++import MediaAttribution from "../../components/media-attribution";
+ import type { Metadata } from "next";
+ import SubpageShell from "../../components/subpage-shell";
+ import ResilientImage from "../../components/resilient-image";
+@@ -73,7 +74,7 @@
+     description: metadata.description,
+     image: `https://zenithporcelain.com${image}`,
+     datePublished: "2026-08-25",
+-    dateModified: "2026-08-25",
++    dateModified: "2026-12-10",
+     mainEntityOfPage: `https://zenithporcelain.com${path}`,
+     author: { "@id": "https://zenithporcelain.com/#organization" },
+     publisher: { "@id": "https://zenithporcelain.com/#organization" },
+@@ -121,7 +122,7 @@
+               loading="eager"
+               fetchPriority="high"
+             />
+-            <figcaption>Servis akışı, yüzey detayı ve iç mimarinin birlikte değerlendirildiği HORECA proje yaklaşımı.</figcaption>
++            <figcaption>Servis akışı, yüzey detayı ve iç mimarinin birlikte değerlendirildiği HORECA proje yaklaşımı.<MediaAttribution src={image}/></figcaption>
+           </figure>
+         </section>
+ 
+--- a/tests/release/gallery-evidence.spec.ts
++++ b/tests/release/gallery-evidence.spec.ts
+@@ -0,0 +1,18 @@
++import {test,expect} from '@playwright/test';
++import {visibleProjectMedia} from '../../app/project-media';
++test('Gallery captions distinguish references from verified Zenith work and preserve source context',async({page})=>{
++ await page.goto('/projeler');
++ const figures=page.locator('.project-grid figure');expect(await figures.count()).toBe(visibleProjectMedia.length);
++ for(const item of visibleProjectMedia){const credit=page.locator(`[data-media-attribution="${item.src}"]`);await expect(credit).toHaveCount(1);await expect(credit).toContainText(/Zenith’in üretim veya montaj rolü belgelenmemiştir.|İletişim görseli · belgeli bir uygulama fotoğrafı değildir./);}
++ const tigertail=page.locator('[data-media-attribution="/images/projects/villa-tigertail-kitchen-wide.jpg"]');await expect(tigertail).toContainText('Jamie Rezaie');await expect(tigertail.locator('a')).toHaveAttribute('href','https://www.laminam.com/en/projects/villa-tigertail/');
++ await expect(page.locator('.project-feature')).toContainText('Uygulama planlama rehberi');await expect(page.locator('.project-feature')).not.toContainText('Yeni proje hikâyesi');
++});
++test('Reused kitchen photos do not claim invisible hob, thickness or sink geometry as image evidence',async({page})=>{
++ for(const [path,en] of [['/cozumler/yeni-nesil-mutfak-tezgahi-detaylari',false],['/en/solutions/next-generation-kitchen-countertop-details',true]] as const){
++  await page.goto(path);const gallery=page.locator('.solution-gallery');await expect(gallery.locator('figure')).toHaveCount(6);await expect(gallery).not.toContainText(en?'invisible induction hob':'Görünmez ocaklı');await expect(gallery).not.toContainText(en?'20 mm full-body':'Tam gövde 20 mm');await expect(gallery.locator('[data-media-attribution]')).toHaveCount(6);await expect(gallery).toContainText(en?'Silestone Le Chic':'Silestone Le Chic');
++ }
++});
++test('Reference attribution stays readable on mobile galleries',async({page})=>{
++ await page.setViewportSize({width:390,height:844});
++ for(const path of ['/projeler','/en/projects','/cozumler/yeni-nesil-mutfak-tezgahi-detaylari','/en/solutions/next-generation-kitchen-countertop-details']){await page.goto(path);expect(await page.locator('[data-media-attribution]').count()).toBeGreaterThan(0);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);}
++});
+--- a/app/localized-routes.ts
++++ b/app/localized-routes.ts
+@@ -175,3 +175,11 @@
+ export function pageKeyFromRoute(locale: Locale, route: string) {
+   return localizedPageKeys.find((pageKey) => routes[locale][pageKey] === route || pageKey === route);
+ }
++
++// Route names may be reserved before their translated content is published.
++const publishedLocaleOverrides:Partial<Record<LocalizedPageKey,readonly Locale[]>>={
++ 'cozumler/yeni-nesil-mutfak-tezgahi-detaylari':['en'],
++};
++export function publishedLocalesForPage(pageKey:LocalizedPageKey):readonly Locale[]{
++ return publishedLocaleOverrides[pageKey]??locales;
++}
+--- a/app/site-data.ts
++++ b/app/site-data.ts
+@@ -1,3 +1,4 @@
++import {publishedLocalesForPage} from './localized-routes';
+ import { trTableEnhancement } from './porcelain-table-content';
+ import { inspirationSolutions } from './inspiration-solutions';
+ 
+@@ -63,7 +64,7 @@
+       description: "Görünmez ocak, entegre evye ve tam gövde kenarlarla kesintisiz mutfak yüzeyi.",
+     },
+     primaryCta: "Projenizi teknik ekiple değerlendirin",
+-    availableLocales: ["en"],
++    availableLocales: [...publishedLocalesForPage("cozumler/yeni-nesil-mutfak-tezgahi-detaylari")],
+     seo: {
+       title: "Yeni nesil mutfak tezgâhı detayları | Zenith Porcelain",
+       description: "Görünmez ocak, tam gövde 20 mm plaka, entegre evye ve şelale ada. Mimar ve müteahhitlerin tezgâh sorunlarını dijital ölçüm ve CNC üretimle çözüyoruz.",
+--- a/app/components/editorial-navigation.tsx
++++ b/app/components/editorial-navigation.tsx
+@@ -3,7 +3,7 @@
+ import { useEffect, useRef, useState } from "react";
+ import { usePathname } from "next/navigation";
+ import { ArrowUpRight, ChevronDown, Menu, X, Search, MapPin, MessageCircle } from "lucide-react";
+-import { locales, localizedHref, localizedPageKeys, pageKeyFromRoute, type Locale } from "../localized-routes";
++import { locales, publishedLocalesForPage, localizedHref, localizedPageKeys, pageKeyFromRoute, type Locale } from "../localized-routes";
+ 
+ import { whatsAppHref } from "../lib/contact-links";
+ 
+@@ -34,7 +34,7 @@
+   const paired=[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources'],['/arama','/en/search']];
+   for(const [tr,en] of paired)if(pathname===tr||pathname===en)return [item('TR',tr),item('EN',en)];
+   const key = current ? pageKeyFromRoute(current, path) : localizedPageKeys.find(k => k === path);
+-  if (key !== undefined) return [item("TR", key ? `/${key}` : "/"), ...locales.map(l => item(l.toUpperCase(), localizedHref(l, key)))];
++  if (key !== undefined) return [item("TR", key ? `/${key}` : "/"), ...publishedLocalesForPage(key).map(l => item(l.toUpperCase(), localizedHref(l, key)))];
+   if (pathname.startsWith("/markalar/") || pathname.startsWith("/en/brands/")) {
+     const slug = segments.at(-1);
+     return [item("TR", `/markalar/${slug}`), item("EN", `/en/brands/${slug}`)];
+--- a/scripts/audit-internal-links.mjs
++++ b/scripts/audit-internal-links.mjs
+@@ -0,0 +1,11 @@
++import fs from 'node:fs/promises';
++const origin=process.env.GEO_PREVIEW_ORIGIN||'http://127.0.0.1:4390',canonical='https://zenithporcelain.com';
++const xml=await(await fetch(origin+'/sitemap.xml')).text(),paths=[...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>new URL(m[1]).pathname);
++const cache=new Map(),links=new Map();
++async function get(path){if(!cache.has(path))cache.set(path,fetch(origin+path).then(async response=>({status:response.status,url:response.url,type:response.headers.get('content-type')||'',html:(response.headers.get('content-type')||'').includes('text/html')?await response.text():''})));return cache.get(path);}
++for(let i=0;i<paths.length;i+=8)await Promise.all(paths.slice(i,i+8).map(async path=>{const {html}=await get(path);for(const m of html.matchAll(/<a\b[^>]*\bhref=["']([^"']*)["']/gi)){let url;try{url=new URL(m[1].replaceAll('&amp;','&'),canonical+path);}catch{continue;}if(url.origin!==canonical)continue;const key=url.pathname+url.search+url.hash;if(!links.has(key))links.set(key,new Set());links.get(key).add(path);}}));
++const failures=[],anchors=[];const entries=[...links];
++for(let i=0;i<entries.length;i+=8)await Promise.all(entries.slice(i,i+8).map(async([href,sources])=>{const url=new URL(href,canonical),key=url.pathname+url.search;const response=await get(key);if(response.status>=400)failures.push({href,status:response.status,sources:[...sources]});if(url.hash&&url.hash.toLowerCase()!=='#top'&&response.status===200&&response.type.includes('text/html')&&!/\.(pdf|png|jpg|webp)$/i.test(url.pathname)){let id;try{id=decodeURIComponent(url.hash.slice(1));}catch{id=url.hash.slice(1);}const safe=id.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');if(!new RegExp(`(?:id|name)=["']${safe}["']`).test(response.html))anchors.push({href,target:id,sources:[...sources]});}}));
++const report={pages:paths.length,uniqueInternalHrefs:links.size,httpFailures:failures,missingStaticAnchors:anchors,scope:'Local preview SSR anchor/href audit. Missing anchors require runtime review before treating as broken. Not a production crawl.'};await fs.writeFile('../internal-link-audit.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({pages:paths.length,hrefs:links.size,httpFailures:failures.length,missingStaticAnchors:anchors.length}));
++
++if(failures.length||anchors.length)process.exitCode=1;
+--- a/tests/release/navigation-links.spec.ts
++++ b/tests/release/navigation-links.spec.ts
+@@ -0,0 +1,9 @@
++import {test,expect} from '@playwright/test';
++import {brands,brandPath} from '../../app/brands-data';
++test('Language menus link only to published equivalents on the next-generation kitchen page',async({page,request})=>{
++ const paths=['/cozumler/yeni-nesil-mutfak-tezgahi-detaylari','/en/solutions/next-generation-kitchen-countertop-details'];
++ for(const path of paths){await page.goto(path);const links=await page.locator('a[data-language-to]').evaluateAll(nodes=>[...new Set(nodes.map(n=>n.getAttribute('href')))]);expect(links.sort()).toEqual([...paths].sort());for(const href of links)expect((await request.get(href!)).status()).toBe(200);}
++});
++test('Skip link focuses the actual content on all fourteen brand pages',async({page})=>{
++ for(const en of [false,true])for(const id of [undefined,...brands.map(b=>b.id)]){await page.goto(brandPath(en?'en':'tr',id));const skip=page.locator('a[href="#main-content"]').first();await skip.focus();await page.keyboard.press('Enter');await expect(page.locator('main#main-content')).toBeFocused();}
++});

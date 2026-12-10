@@ -1,3 +1,4 @@
+import MediaAttribution from "../../components/media-attribution";
 import type { Metadata } from "next";
 import TableCatalog from "../../components/table-catalog";
 import InspirationDetails from "../../components/inspiration-details";
@@ -113,7 +114,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     </section>
     {solution.featureMedia && <section className="solution-feature-media detail-section section-shell" aria-labelledby="solution-feature-media-title">
       <div className="section-heading"><div><p className="eyebrow">{solution.featureMedia.eyebrow}</p><h2 id="solution-feature-media-title">{solution.featureMedia.heading[0]}<br /><em>{solution.featureMedia.heading[1]}</em></h2></div><p>{solution.featureMedia.description}</p></div>
-      <div className="project-grid solution-detail-media">{solution.featureMedia.items.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div>
+      <div className="project-grid solution-detail-media">{solution.featureMedia.items.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src}/></figcaption></figure>)}</div>
     </section>}
     {solution.video && <section className="solution-video section-shell" id="uygulama-videosu" aria-labelledby="solution-video-title">
       <div className="section-heading"><div><p className="eyebrow">Uygulama videosu</p><h2 id="solution-video-title">{solution.video.title}</h2></div><p>{solution.video.description}</p></div>
@@ -154,7 +155,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       </div>
       <p className="solution-comparison-note">{solution.comparisonTable.note}</p>
     </section>}
-    {media.length > 0 && <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Uygulama galerisi</p><h2>{solution.gallery?.title ?? "Malzemenin mekândaki karşılığı."}</h2></div><p>{solution.gallery?.description ?? "Farklı kullanım senaryoları; desen, birleşim ve uygulama kararlarının mekândaki etkisini gösterir."}</p></div><div className={`project-grid solution-gallery ${solution.slug === "3-mm-porselen-mobilya-kaplama" ? "solution-gallery--furniture" : ""}`}>{media.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt ?? `${item.title}: ${item.use}`} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span></figcaption></figure>)}</div></section>}
+    {media.length > 0 && <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Uygulama galerisi</p><h2>{solution.gallery?.title ?? "Malzemenin mekândaki karşılığı."}</h2></div><p>{solution.gallery?.description ?? "Farklı kullanım senaryoları; desen, birleşim ve uygulama kararlarının mekândaki etkisini gösterir."}</p></div><div className={`project-grid solution-gallery ${solution.slug === "3-mm-porselen-mobilya-kaplama" ? "solution-gallery--furniture" : ""}`}>{media.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt ?? `${item.title}: ${item.use}`} loading="lazy" /><figcaption><strong>{item.title}</strong><span>{item.description}</span><MediaAttribution src={item.src}/></figcaption></figure>)}</div></section>}
     <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Teknik karar noktaları</p><h2>Tekliften önce netleşmesi gerekenler.</h2></div></div><div className="decision-grid">{decisions.map((decision) => <article key={decision.number}><span>{decision.number}</span><h3>{decision.title}</h3><p>{decision.text}</p></article>)}</div></section>
     <section className="detail-section section-shell"><div className="section-heading"><div><p className="eyebrow">Üretim yolu</p><h2>Projeniz kontrollü adımlarla ilerler.</h2></div></div><ol className="detail-process">{solution.process.map((item, index) => <li key={item}><span>{String(index + 1).padStart(2, "0")}</span><p>{item}</p></li>)}</ol></section>
     {solution.relatedLinks && solution.relatedLinks.length > 0 && <section className="related-solutions section-shell">

@@ -76,7 +76,13 @@
     {
       "id": "gallery",
       "requirement": "Görsel başına kaynak ve Zenith rolü",
-      "status": "pending"
+      "status": "in_progress",
+      "local_change": "47 archive media assets inventoried with original hashes and dimensions. Per-image reference/communication classification and explicit undocumented Zenith role in TR gallery and shared solution galleries; English project/reference cards and next-generation kitchen captions. Four manufacturer project identities corroborated for six assets. Placeholder technical captions replaced with original neutral reference descriptions. Silestone Le Chic labelled as Silestone; HORECA generic article presented as planning guide.",
+      "remaining_acceptance": [
+        "For every retained asset, match the exact photograph to its original publisher or photographer and obtain a reusable rights record. Current publisher links corroborate project identity only.",
+        "Confirm Zenith fabrication/installation role from project evidence before promoting any archive reference to a completed Zenith case.",
+        "Release and verify visible attribution and image loading on production."
+      ]
     },
     {
       "id": "cases",
@@ -128,7 +134,8 @@
       "requirement": "Ürün–rehber–proje–teklif bağlantıları",
       "status": "in_progress",
       "product_local_change": "All 12 TR/EN brand guides now link their 117 models to the matching internal product page and retain a separate manufacturer-source link. Brand finish labels use the same source-checked catalog data as product pages.",
-      "location_local_change": "TR/EN contact and profile directories link to all four location pages. DE/ES/IT/AR contact/profile cards label their Turkish detail links. Location pages link to their language counterpart and other real locations."
+      "location_local_change": "TR/EN contact and profile directories link to all four location pages. DE/ES/IT/AR contact/profile cards label their Turkish detail links. Location pages link to their language counterpart and other real locations.",
+      "internal_audit_local_verified": "429 sitemap pages, 2606 distinct internal hrefs: zero HTTP errors and missing SSR fragment targets. Reserved #top fragments excluded as native document-top links. Four unpublished language destinations removed from next-generation kitchen menus using shared publication availability; 14 brand skip-link targets corrected and keyboard focus tested."
     },
     {
       "id": "pdf",
@@ -215,7 +222,7 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 29,
+    "e2e_tests": 34,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 429,
@@ -224,7 +231,7 @@
     "product_source_records": 117,
     "verified_product_technical_records": 53,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 71,
+    "overlay_source_operations": 83,
     "pdf_backed_product_models": 14,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
@@ -234,7 +241,12 @@
     "capability_pdf_pages": 2,
     "capability_pdf_shared_fields": 9,
     "handbook_pdf_pages": 31,
-    "handbook_unchanged_technical_pages_pixel_verified": 28
+    "handbook_unchanged_technical_pages_pixel_verified": 28,
+    "gallery_media_records": 47,
+    "gallery_project_context_sources": 4,
+    "unique_internal_hrefs": 2606,
+    "internal_http_failures": 0,
+    "missing_static_anchor_targets": 0
   },
   "warranty_revision": {
     "owner_confirmed": true,

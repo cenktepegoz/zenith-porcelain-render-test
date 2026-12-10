@@ -1,11 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T11:01:59.385Z",
-    "duration": 16580.73,
-    "expected": 29,
+    "startTime": "2026-12-10T11:33:22.091Z",
+    "duration": 17510.064,
+    "expected": 34,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "29 local production-preview tests: handbook revision, legacy redirect, owner-approved warranty in HTML, capability PDF and schema, location/product/localization/media regressions. No live publication or ranking outcome implied."
+  "scope": "34 local production-preview tests: gallery evidence, neutral kitchen captions, two published language equivalents, keyboard skip-link focus on 14 brand pages, warranty/PDFs and prior location/product/localization/media regressions. Not a live release or ranking result."
 }

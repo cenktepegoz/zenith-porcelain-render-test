@@ -1,3 +1,4 @@
+import {solutionMedia} from './project-media';
 import {locationIds,locationHref,locationAlternates} from './location-pages';
 import {editorialLocales} from './localized-editorial';
 import {surfaces, surfaceHref} from './lib/catalog';
@@ -15,7 +16,7 @@ import { installationPaths } from './installation-service';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://zenithporcelain.com";
-  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim"]);
+  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
   const geoModified = new Date("2026-12-10");
   const lastModified = new Date("2026-09-16");
   const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
@@ -59,9 +60,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
     ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
       const pageKey = pageKeyForPath(path);
-      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
+      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: editorialLocales.some(language=>language===locale) ? geoModified : locale === 'en' && ['', '/iletisim', '/kurumsal-profil', '/profesyoneller', '/projeler', '/cozumler/3-mm-porselen-mobilya-kaplama', '/cozumler/yeni-nesil-mutfak-tezgahi-detaylari'].includes(path) ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
     })),
-    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
+    ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
     ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),
     ...knowledgeArticles.map(({ slug, updated }) => ({ url: `${base}/bilgi-merkezi/${slug}`, lastModified: new Date(updated), changeFrequency: "monthly" as const, priority: .8 })),
     ...legalDocuments.map(({ slug }) => ({ url: `${base}/hukuki/${slug}`, lastModified, changeFrequency: "yearly" as const, priority: .3 })),

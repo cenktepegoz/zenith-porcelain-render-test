@@ -1,3 +1,4 @@
+import MediaAttribution from "./media-attribution";
 import {capabilityResource} from '../capability-resource';
 import {LocationDirectory} from './location-directory';
 import EditorialNavigation from "./editorial-navigation";
@@ -37,7 +38,7 @@ function ReferenceGallery() {
     ['/images/projects/3mm-porselen-mobilya-saloni.jpg','Saloni furniture','Saloni furniture imagery showing coordinated surfaces and furniture proportions.'],
     ['/images/zenith-hero-kitchen-1800.jpg','Kitchen surfaces','A kitchen application reference for island, worktop and visible edge discussions.'],
     ['/images/zenith-porcelain-bathroom-1400.jpg','Bathroom surfaces','A bathroom application reference for countertop, basin and cabinetry coordination.'],
-  ].map(([src,title,caption]) => <figure className="export-card" key={src}><img src={src} alt={caption} width="640" height="420" loading="lazy"/><figcaption><h3>{title}</h3><p>{caption}</p></figcaption></figure>)}</div></section>;
+  ].map(([src,title,caption]) => <figure className="export-card" key={src}><img src={src} alt={caption} width="640" height="420" loading="lazy"/><figcaption><h3>{title}</h3><p>{caption}</p><MediaAttribution src={src} en/></figcaption></figure>)}</div></section>;
 }
 
 export default function EnglishExportSite({ page, pageKey, exportCenter = false }: { page: ExportPage; pageKey?: LocalizedPageKey; exportCenter?: boolean }) {
