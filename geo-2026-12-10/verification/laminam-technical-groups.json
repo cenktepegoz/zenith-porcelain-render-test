@@ -1,0 +1,925 @@
+{
+  "checkedAt": "2026-12-10",
+  "pdfs": [
+    {
+      "id": "laminam-calacatta-oro-venato",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/e2f3ff21-15a8-4fe3-917e-94d27a3fb78d/zjzmnu/WEB/technical-sheet-calacatta-oro-venato",
+        "title": "Laminam Technical Sheet — Calacatta Oro Venato",
+        "sha256": "312a72ecbf6d49ac83c2495966709ffc3a3e08e63d39b7842b6f4329c79e0939"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Polished",
+            "Soft Touch"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Soft Touch"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-calacatta-michelangelo",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/26e6e5ca-4613-4314-84d9-19528587ca3f/gys44w/WEB/technical-sheet-calacatta-michelangelo",
+        "title": "Laminam Technical Sheet — Calacatta Michelangelo",
+        "sha256": "87ec3f15b8a8dcf7cc8381575c97fe4d2b17551e5e385df7513a35b83b48f337"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Natural",
+            "Polished",
+            "Soft Touch"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Natural",
+            "Polished",
+            "Soft Touch"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Natural",
+            "Polished",
+            "Soft Touch"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-bianco-statuario-venato",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/2c9ef37c-e6ec-489d-8010-f8fefc5a2db8/ejkjdz/WEB/technical-sheet-bianco-statuario-venato",
+        "title": "Laminam Technical Sheet — Bianco Statuario Venato",
+        "sha256": "4f0ae6921af4fc46d6d1c09a263bf97fd70d1dd3f3f7cb89e8524a468506fbd6"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Polished",
+            "Soft Touch"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-bianco-lasa",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/5755da32-60f8-40b2-be72-3ec61b3adf28/dgbjs5/WEB/technical-sheet-bianco-lasa",
+        "title": "Laminam Technical Sheet — Bianco Lasa",
+        "sha256": "05931010700e3f115b2ebfa9654967ed4ca497a1be49243c72dbf73d7defe650"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-verde-alpi",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/caaca18c-4689-49b7-812c-7331a0f86ffa/4c3ztl/WEB/technical-sheet-verde-alpi",
+        "title": "Laminam Technical Sheet — Verde Alpi",
+        "sha256": "13821884a369e25da6c886b2c4f2059f9b87ce16da139060770e63851b95f79f"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1200x3000"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-hado-travertino-beige",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/62a241df-7b0a-4479-9feb-15b047a38b9d/xc6tcf/WEB/technical-sheet-hado",
+        "title": "Laminam Technical Sheet — Hado Travertino Beige",
+        "sha256": "1780e72fb67b152441843b42f80a01ce02b026f74d3ab31590b040efec22e33d"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Rain"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | 1200x3000 mm RECTIFIED | 1620x3240 F. SIZE",
+          "sizes": [
+            "1000x3000",
+            "1200x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 7,
+          "reason": "model color not listed",
+          "colors": [
+            "TRAVERTINO BIANCO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laminam-pietra-di-savoia-avorio",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
+        "title": "Laminam Technical Sheet — Pietra di Savoia Avorio",
+        "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
+      },
+      "groups": [
+        {
+          "page": 3,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 1,
+          "reason": "tile size outside large-format slab scope",
+          "sizes": "1000x1000 mm RECTIFIED"
+        },
+        {
+          "page": 7,
+          "reason": "model color not listed",
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
+          ]
+        },
+        {
+          "page": 9,
+          "reason": "model color not listed",
+          "colors": [
+            "PIETRA DI SAVOIA ANTRACITE",
+            "PIETRA DI SAVOIA GRIGIA",
+            "PIETRA DI SAVOIA PERLA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laminam-pietra-di-savoia-perla",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
+        "title": "Laminam Technical Sheet — Pietra di Savoia Perla",
+        "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
+      },
+      "groups": [
+        {
+          "page": 3,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 9,
+          "finishes": [
+            "Bocciardato"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 1,
+          "reason": "tile size outside large-format slab scope",
+          "sizes": "1000x1000 mm RECTIFIED"
+        }
+      ]
+    },
+    {
+      "id": "laminam-fokos-sale",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
+        "title": "Laminam Technical Sheet — Fokos Sale",
+        "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
+      },
+      "groups": [
+        {
+          "page": 3,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 9,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 1,
+          "reason": "tile size outside large-format slab scope",
+          "sizes": "1000x1000 mm RECTIFIED"
+        }
+      ]
+    },
+    {
+      "id": "laminam-fokos-talco",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
+        "title": "Laminam Technical Sheet — Fokos Talco",
+        "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
+      },
+      "groups": [
+        {
+          "page": 3,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 1,
+          "reason": "tile size outside large-format slab scope",
+          "sizes": "1000x1000 mm RECTIFIED"
+        },
+        {
+          "page": 9,
+          "reason": "model color not listed",
+          "colors": [
+            "GRAFITE",
+            "PIOMBO",
+            "ROCCIA",
+            "SALE",
+            "TERRA"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laminam-ossido-verderame",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/680f600a-5bd3-46a9-950f-0a3fd840ebaa/jcl7mv/WEB/technical-sheet-ossido",
+        "title": "Laminam Technical Sheet — Ossido Verderame",
+        "sha256": "933b036a38bee3f548f16a9e529e356d1ad006c8a873d1dfece3fcc3db7296f3"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Textured"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 7,
+          "reason": "model color not listed",
+          "colors": [
+            "BRUNO",
+            "NERO"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "laminam-ardesia-bianco",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/41c02464-8739-4924-bf63-21a01685657d/lpqp9h/WEB/technical-sheet-ardesia-a-spacco",
+        "title": "Laminam Technical Sheet — Ardesia Bianco",
+        "sha256": "b13eeca4cf8bd3425925d0ed2bfadc387a68cba0395a0b995ce07ef65f01f543"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "A Spacco"
+          ],
+          "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1200x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "A Spacco"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "A Spacco"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    },
+    {
+      "id": "laminam-diamond-cream",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/dde270b6-76a2-4ca9-a257-f1c6f29bdc1e/bha6nv/WEB/technical-sheet-diamond-cream",
+        "title": "Laminam Technical Sheet — Diamond Cream",
+        "sha256": "eb3aa242b93ab87330d04de94047cea7a1a5b674902786b6abd1b95c834ef383"
+      },
+      "groups": [
+        {
+          "page": 3,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Natural",
+            "Bocciardato",
+            "Polished"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+          "sizes": [
+            "1000x3000",
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "5",
+            "5+"
+          ]
+        },
+        {
+          "page": 7,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 9,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": [
+        {
+          "page": 1,
+          "reason": "tile size outside large-format slab scope",
+          "sizes": "1000x1000 mm RECTIFIED"
+        }
+      ]
+    },
+    {
+      "id": "laminam-fusion-white",
+      "document": {
+        "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/33751c81-9f2e-49fa-8ea0-3e1f1d92076d/mggiog/WEB/technical-sheet-fusion-white",
+        "title": "Laminam Technical Sheet — Fusion White",
+        "sha256": "59f06f4eb085beda31fbbb7531392ccb6293031f1eb957f462d3d148948c0c0b"
+      },
+      "groups": [
+        {
+          "page": 1,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+          "sizes": [
+            "1000x3000"
+          ],
+          "thicknessLabels": [
+            "3",
+            "3+"
+          ]
+        },
+        {
+          "page": 3,
+          "finishes": [
+            "Natural",
+            "Polished"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "12+"
+          ]
+        },
+        {
+          "page": 5,
+          "finishes": [
+            "Natural"
+          ],
+          "sizeDescription": "1620x3240 mm FULL SIZE",
+          "sizes": [
+            "1620x3240"
+          ],
+          "thicknessLabels": [
+            "20+"
+          ]
+        }
+      ],
+      "excludedPages": []
+    }
+  ],
+  "scope": "Relevant model/color header groups and exclusions checked; source PDF hashes retained. Performance values are not copied. 1000x1000 tile rows are excluded from this slab catalog. No extrapolation from one color to another, from slab tests to an assembled component, or from listed options to current stock.",
+  "unresolvedDocuments": [
+    {
+      "model": "Taj Mahal",
+      "productSource": "https://www.laminam.com/en/products/taj-mahal/",
+      "linkedDocument": null,
+      "status": "no-linked-sheet",
+      "observation": null,
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    },
+    {
+      "model": "Invisible White",
+      "productSource": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+      "linkedDocument": "https://laminam-cdn.thron.com/delivery/public/document/laminam/4ea9b48d-5938-4ebe-ba36-8b98ba0d0182/pauv1k/WEB/technical-sheet-invisible-white%20",
+      "status": "fetch-failed",
+      "observation": "HTTP Error 404: Not Found",
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    },
+    {
+      "model": "Calacatta Viola",
+      "productSource": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+      "linkedDocument": null,
+      "status": "no-linked-sheet",
+      "observation": null,
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    },
+    {
+      "model": "Noir Désir",
+      "productSource": "https://www.laminam.com/en/products/noir-desir-book-match/",
+      "linkedDocument": null,
+      "status": "no-linked-sheet",
+      "observation": null,
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    },
+    {
+      "model": "Cristallo Macchia Vecchia",
+      "productSource": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
+      "linkedDocument": null,
+      "status": "no-linked-sheet",
+      "observation": null,
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    },
+    {
+      "model": "Travertino Navona",
+      "productSource": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+      "linkedDocument": "https://laminam-cdn.thron.com/delivery/public/document/laminam/9d659d74-7231-4ac0-b5ee-30edcf7fe9d5/luji9g/WEB/scheda-i-naturali-travertino-navona-bocciardato",
+      "status": "fetch-failed",
+      "observation": "HTTP Error 404: Not Found",
+      "acceptance": "Find a current manufacturer document explicitly naming this model/color and verify relevant slab header groups before adding technical fields."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "templates": [
+    {
+      "route": "/it",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/ar",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "rtl",
+      "violations": []
+    },
+    {
+      "route": "/it/contatti",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/ar",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "dir": "rtl",
+      "violations": []
+    }
+  ],
+  "scope": "Four IT/AR viewport samples; automated accessibility checks do not establish full WCAG conformance."
+}

@@ -1,0 +1,28 @@
+{
+  "locationIds": [
+    "istanbul-office",
+    "eskisehir-factory",
+    "ankara-showroom",
+    "eskisehir-showroom"
+  ],
+  "languages": [
+    "tr",
+    "en"
+  ],
+  "detailPages": 8,
+  "parentAliases": {
+    "/lokasyonlar": "/iletisim#showrooms",
+    "/en/locations": "/en/contact#showrooms"
+  },
+  "aliasStatus": 308,
+  "source": "app/company-data.json; user-confirmed No:48, former factory closure and Mon–Sat 08:00–19:00/Sunday closed.",
+  "schemaScope": "Only on pages displaying the relevant location addresses. Organization identity and location IDs remain stable.",
+  "notClaimed": [
+    "Publication or indexing",
+    "GBP/listing ownership verification",
+    "Verified geographic coordinates or map pin",
+    "Holiday exceptions",
+    "Location photographs or reviews"
+  ],
+  "guidance": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+}

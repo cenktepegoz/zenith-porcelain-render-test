@@ -1,0 +1,37 @@
+{
+  "templates": [
+    {
+      "route": "/urunler/laminam-calacatta-oro-venato",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/en/products/laminam-hado-travertino-beige",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/urunler/laminam-pietra-di-savoia-avorio",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/en/products/laminam-fokos-talco",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    }
+  ],
+  "scope": "Four product/viewport samples; automated accessibility checks do not establish full WCAG conformance."
+}

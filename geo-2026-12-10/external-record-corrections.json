@@ -1,0 +1,24 @@
+{
+  "status": "prepared_not_submitted",
+  "confirmed_on": "2026-12-10",
+  "factory": {
+    "current": "75. Yıl OSB, Osmangazi Caddesi No:48, Odunpazarı / Eskişehir",
+    "former_location": "Teksan / Adahisar",
+    "former_location_status": "closed",
+    "telephone": "+90 222 255 54 00",
+    "whatsapp": "+90 850 242 59 00",
+    "website": "https://zenithporcelain.com/"
+  },
+  "hours_all_four_locations": {
+    "Monday": "08:00–19:00", "Tuesday": "08:00–19:00", "Wednesday": "08:00–19:00",
+    "Thursday": "08:00–19:00", "Friday": "08:00–19:00", "Saturday": "08:00–19:00", "Sunday": "closed"
+  },
+  "records": [
+    {"url":"https://yandex.com.tr/maps/org/zenith_porcelain/50568931013/","required_change":"Change the structured street number from 50 to the confirmed 48; verify pin and entrance before changing coordinates; set confirmed hours.","completion_evidence":"Published record displays No:48 and the confirmed weekly schedule."},
+    {"url":"https://tasrehber.com.tr/firma/zenith-porcelain-ve-su-jeti-kesim-merkezi-7859","required_change":"Replace the former Teksan/Adahisar address with the current factory address. Preserve the existing business identity; do not create a duplicate or delete reviews. Set confirmed hours if supported.","completion_evidence":"Published listing displays the current factory address and website."},
+    {"url":"https://bioyla.com/isletme-detay/zenith-porcelain-ve-su-jeti-kesim-merkezi-194535","required_change":"Replace the former Teksan/Adahisar address with the current factory address and confirmed hours; verify whether the data is syndicated from another source.","completion_evidence":"Published listing and any owning source display the current factory address."},
+    {"url":"https://tasrehber.com.tr/firma/zenith-porcelain-mobilya-san-a-s-6007","required_change":"Set confirmed office visiting hours if supported. Verify whether the different mobile number is still an authorised contact before removing it; the official central telephone and WhatsApp are available above.","completion_evidence":"Office identity, address and authorised contact information agree with the canonical company profile."}
+  ],
+  "access_required": ["Google Business Profile", "Yandex Business", "Taş Rehber listing management", "Bioyla listing management"],
+  "submission_rule": "No submission or message has been sent. A successful request receipt alone will not count as a published correction."
+}

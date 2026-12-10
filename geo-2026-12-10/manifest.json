@@ -1,0 +1,445 @@
+{
+  "baseline_sha256": "7f99642d564e99d4492a1c1b1c697fab20e3b881c591957efcda165a5a8e9a8d",
+  "files": [
+    {
+      "path": "app/[locale]/[[...path]]/page.tsx",
+      "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
+      "after": "5c816ef9fccecdcaff847ba2ad8c14e4a3058c042001ad96f646bcad58d2d225"
+    },
+    {
+      "path": "app/boffi-interface.css",
+      "before": "484ff5e7e232637a768d7b8a9d3d9e0057564883fd623e46348ea5c26801f3c3",
+      "after": "9d1925ad307604f0e06ed512d9c6262094bdd4329e5440abbb0fe808aab73a62"
+    },
+    {
+      "path": "app/bilgi-merkezi/article-data.ts",
+      "before": "67731006333c71f3e74c8f9d621487f77cc497009173d64132d6061641d97a37",
+      "after": "40bfeae12baa0ae0803cc2df6409312e85dd5b7cf88152d147537cdb57df2adc"
+    },
+    {
+      "path": "app/bilgi-merkezi/[slug]/page.tsx",
+      "before": "0804ac7bd44a644e220f1c30cd70e0d071b67e19a7cef5069e77f6539029a9e4",
+      "after": "bab757fa7f36bfa9dbe4f52320971e5038c888c1d8b8e55ac201085f09611f4a"
+    },
+    {
+      "path": "app/components/renewal/home.tsx",
+      "before": "d173c3db2f4680eeecc5c1d83453c2849227be86c5682f9c13688b8c48de6e2a",
+      "after": "23ac5084d8e2cc660533935b3b6e6e092d825c3f04d619f3a34fd8bf0167e104"
+    },
+    {
+      "path": "app/components/footer.tsx",
+      "before": "9425f94b0b5b20f1766821c4c9761971dee1a9e6a38ce098eea96d226c628ae5",
+      "after": "d3bb8d6eea11eba8b9400419d72184a4757b87e53e4465343ca5a8754197ca53"
+    },
+    {
+      "path": "app/cozumler/[slug]/page.tsx",
+      "before": "38ad7c8d49068b37c75424fb2574356999b81dfe982d840aea262fa2740d52ae",
+      "after": "e39105224f95d2a24a1f471f3be42534272029b2d727559a3ffdd67b5ef5952d"
+    },
+    {
+      "path": "app/iletisim/page.tsx",
+      "before": "615d10907d4254cbad91e89083d6b80a12bbe0b1208b9ffcbead7e9c629ce994",
+      "after": "29d50068a886a17c2e7d2cd0c2ac8911910dac93ed390ce42003dce7278921e9"
+    },
+    {
+      "path": "app/kurumsal-profil/page.tsx",
+      "before": "dc56d06330fd9499e4c6e1d2b2f3c0db5482b3d830e2b0539ad0351c6036669c",
+      "after": "b764868d7899fc6bf9559dad4f4f99be8cd38667da920d4caf1ddc90a01e7af4"
+    },
+    {
+      "path": "app/layout.tsx",
+      "before": "e4ef0c53ea929c2975aa274352b017525e238c1c1831c9ef7efe2f6d4d43febf",
+      "after": "951d8c8657b674a902842d2f65d678f4923e4d597543b33a49bbe5d9b78f5b54"
+    },
+    {
+      "path": "app/location-schema.ts",
+      "before": "a96209f0899faf8cef0175ef19b4fd5515c8ca93e473d29441ccac7285d079b3",
+      "after": "ab079bc65fcb8dc2459896c370b0e27b018b6ac7337f5d39762bc5f6078bbb3f"
+    },
+    {
+      "path": "app/region-data.ts",
+      "before": "8111e91141a47f6463ddad34f2596564b8fea461b3a3826d7dcf94e6d0c41aab",
+      "after": "acc10008b952cb78b31c00d02514a124de4c4029dbcfe738f6e45cf5ad17f5ba"
+    },
+    {
+      "path": "app/sitemap.ts",
+      "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
+      "after": "85a9bbb9ab47ab5246135aecd47188aceca910cb6ca10e597ae6f7b30b72cf39"
+    },
+    {
+      "path": "package.json",
+      "before": "8fd4af2dae73081a393e94a46efaf700a1ad8e917783746181322b7eed434b2b",
+      "after": "09a6cb59b1d5b97f342435b4bc6b282d7d52e6ee1da7e4caa084d1055e05849d"
+    },
+    {
+      "path": "public/llms.txt",
+      "before": "c1090c5ddc0a1aca2828b049f44d257eb45860c72d0d081528ba53e6ef92b733",
+      "after": "0b38025a7a8db36e9f667207242452faa50181963af8236150df2484fa907dce"
+    },
+    {
+      "path": "public/llms-full.txt",
+      "before": "41b10e1ea094c7b6a608b635702a39efff1bd683135c7a44369d822b914201e1",
+      "after": "b58a2b9b8d82867684b810a7454d91d8f8a07a55af1b242b6911e8c0ae7ab9be"
+    },
+    {
+      "path": "public/zenith-porcelain-company-profile.json",
+      "before": "8e85e439f6007773d4e6af9e2873f75d3a691cf0552b2b6b31d67a4506a72fb1",
+      "after": "dae8fdbc97c50972530210d898132a2a0833da6071a22507f4f1cd74a0781be3"
+    },
+    {
+      "path": "app/company-data.json",
+      "before": null,
+      "after": "53b37df7140da0e230be5c219407cae5570402456ff2e768542817ce538f1ad9"
+    },
+    {
+      "path": "app/company-schema.ts",
+      "before": null,
+      "after": "0f5fe1150c4e5e4e3ead3f2396cf7b23294aeb908d33b5f196b8c2d2f3b5ffba"
+    },
+    {
+      "path": "scripts/generate-company-profile.mjs",
+      "before": null,
+      "after": "d2861444447c62002302b8a81c2a650cb482c76e6c4b18cfb468c968e1e30ad7"
+    },
+    {
+      "path": "tests/release/geo.spec.ts",
+      "before": null,
+      "after": "052e3340582e39e11caad12c4f13493db85ec6c3d1ceedb3a21b5848655a8b71"
+    },
+    {
+      "path": "app/lib/analytics.ts",
+      "before": "dfd6d6f32421cbf2b2e789cd7dcb4eee3957e4a3c70319e9ee3773806645cbef",
+      "after": "6598760c1e181ddd70993b6a8ab3ed79e27662587fe7ca01d00cb87d30e73c67"
+    },
+    {
+      "path": "app/lib/ga4.ts",
+      "before": "b98ffd5dc5e06d82aebff5ff839f874e36ad456ad680e3ffc7dc74024fc0287c",
+      "after": "462549d803f8f53dd1d7f568d5fcd0637987585462f59deac7bf0ef1992c44de"
+    },
+    {
+      "path": "tests/release/attribution.spec.ts",
+      "before": null,
+      "after": "3fdca0a7878c7e6471e34543cc120f3e1d556e9b7e4f38eb084f59e693553683"
+    },
+    {
+      "path": "public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png",
+      "before": "c983a11c456a12be91148e6526802337a400ae2d5cf11676ac2ab10eeb6e4b9a",
+      "after": null
+    },
+    {
+      "path": "app/components/localized-editorial-body.tsx",
+      "before": null,
+      "after": "44d875e627449dc434861d5cc34372f0dcf542b656a38cddfe450981066d988b"
+    },
+    {
+      "path": "app/localized-editorial/types.ts",
+      "before": null,
+      "after": "b29356b601d8ec48ce2d82067156f9ee6b4c6f1862359cd45d93ca614c22a2d6"
+    },
+    {
+      "path": "app/localized-editorial/de.ts",
+      "before": null,
+      "after": "a00b646d1fa0b0fc6edf584b9bc1bae41eb92a88310d27db0d3c79f22349ced4"
+    },
+    {
+      "path": "app/localized-editorial/es.ts",
+      "before": null,
+      "after": "0d51fe853d6fe94d6f53f4f9772945ccd326e1dd8cc5831f32ba2f95e84d5c59"
+    },
+    {
+      "path": "app/localized-editorial/index.ts",
+      "before": null,
+      "after": "d3a597c0fcc79ebed3342207bcdb0bb9b27394e1e38f71f562f0d3c8b57d01dd"
+    },
+    {
+      "path": "app/localized-editorial.css",
+      "before": null,
+      "after": "441e4c2c2c1019619f1bb551b4abf4db9e52c3ba742f214efd8afa165d9e1114"
+    },
+    {
+      "path": "tests/release/localized-content.spec.ts",
+      "before": null,
+      "after": "81fda2ff705a7be9d3141edba6916558f9b1494a7ef029bd76290029ec52a201"
+    },
+    {
+      "path": "app/components/analytics-consent.tsx",
+      "before": "2c274850d4de36068d4e9906b5fa1303c0ea8883ccaa37439c174efb35d7871c",
+      "after": "e5e335acde3464b2466de76214dbd7236b5734066f3162cf74d544d741508429"
+    },
+    {
+      "path": "app/components/mobile-dock.tsx",
+      "before": "ecd3ae6fc9bc18ae4f8707be646299739e725c170792ab5e9b57409bcbd148ee",
+      "after": "8ab483049dbb399948c0945c5c1bff6a45c0e4fefbd7c6a8d1993411629d72e3"
+    },
+    {
+      "path": "scripts/verify-hreflang.mjs",
+      "before": null,
+      "after": "eefaab560acf89bcb0a9e38e9fd2807eebdc5f1dd623d7f5bbc4e87811a951b1"
+    },
+    {
+      "path": "app/localized-editorial/it.ts",
+      "before": null,
+      "after": "a8e1f7d742f67c20f75602068867f184f5bea65a18f3c8d1c594387cfad22e98"
+    },
+    {
+      "path": "app/localized-editorial/ar.ts",
+      "before": null,
+      "after": "c77b1f3c42790ae58f62c5847868efdb2d5e07c3af4128dc5dd8ec33e768f70b"
+    },
+    {
+      "path": "app/lib/catalog.ts",
+      "before": "d8d6db50c1f32de281e13c2c0ccc3eafb85a82f461b6ce68125758470ff46eab",
+      "after": "d66934a96af0037bf7b77c34dbace81561185fb38e4914c491ffa216a20f0117"
+    },
+    {
+      "path": "app/lib/surface-evidence.json",
+      "before": null,
+      "after": "21c1b8244e0c96a2043734ffaf2edfb4f0a85ba5a102a467e701d70d98691798"
+    },
+    {
+      "path": "app/components/renewal/product.tsx",
+      "before": "86ba5098dd5d1c29f4eb18544c5aad39510ae99ea3ddcb663475e589dbccdefa",
+      "after": "eb884631c1efa8278fb4495f93aad9c5670f6c63d635467eb90cf32fe745011d"
+    },
+    {
+      "path": "app/components/renewal/catalog.tsx",
+      "before": "fb58b329ee60b96b06f47d509fb5ea4780667d0626c9853ae41e2f94f63f8dbe",
+      "after": "4d3bbee20cdd7051afe6334e686bf6957b932db1a54d51dd1986154a3b08d107"
+    },
+    {
+      "path": "app/urunler/[id]/page.tsx",
+      "before": "8098ded83440b5377fc3bd8d8fb0cd61b59b16788d4537f1c68591488ee73653",
+      "after": "bf86e2915bb709063a805bbe619c887c86206b348a2c9b886a86779f6a0b8d79"
+    },
+    {
+      "path": "app/en/products/[id]/page.tsx",
+      "before": "591693e3fd78b1b2112619954edebada8f46fc4522d57a25e275e81c5ed41003",
+      "after": "8d2eebcbba1f4a225171231ce217db43c6f1a83afbefac4820791128e7c99a51"
+    },
+    {
+      "path": "tests/release/product-evidence.spec.ts",
+      "before": null,
+      "after": "305f72c8c5ad5209c3574ea721b3b91d14f27a6359a7a4281bd619b616dcc259"
+    },
+    {
+      "path": "data/collections.js",
+      "before": "12bbcd491ed822aabad130b0ef13bb59fa36a371604003a1ea80ece86b631424",
+      "after": "1ab891330afabd192f86a63834a42c084a7df39a7cc7c4630d8ce05696bc0534"
+    },
+    {
+      "path": "app/components/brand-pages.tsx",
+      "before": "666937f7163780c2634edcaefb3f400eb0e5dbefd4f9fecefcd3172985256664",
+      "after": "7b9a8754914064811c4d82145ca572783d0de2ab28d7137a8b30fe4bea057c00"
+    },
+    {
+      "path": "app/components/renewal/media.tsx",
+      "before": "0ba1b7ddd4c0e48b43b1dabe3cddc44067fb3f8aab8cff8f2f7ab426f388f123",
+      "after": "be96cb56c11af0567ca498bdaa5e4d41e296d91d9f3b74c10a82dfad05208f64"
+    },
+    {
+      "path": "scripts/prepare-renewal-media.mjs",
+      "before": "7f9c77b64c9f5f84ca744caa4bf6ba63f64ee857ebf0bf8982f8b851321c9225",
+      "after": "2baf8d69c07e98ad498bcfd10ed1f3b6aaee079b5a6247f49ddac4f7f670c2c8"
+    },
+    {
+      "path": "next.config.ts",
+      "before": "1b64534ce519b31ed028a5242f920b857de353cc5fa5e6deb12299e89754a835",
+      "after": "110200ff2017ef59ca8529bb33e7d406bd573b52032e187acd15088f94396c32"
+    },
+    {
+      "path": "tests/release/media-delivery.spec.ts",
+      "before": null,
+      "after": "540a980c6975ab86ab7b9de3bea1db62355358c32f54796bdcbe92ee69790e89"
+    },
+    {
+      "path": "app/lib/localized-hero-images.json",
+      "before": null,
+      "after": "27bc9d067ec01dfe3a6e42b852211b1922b7aceeabf9f08f81f666648387bc0c"
+    },
+    {
+      "path": "app/components/resilient-image.tsx",
+      "before": "4859439508e95147e1fe0b2bf91bde3d8e6d39c986a45b732963a46773c6075a",
+      "after": "87e45050a5be385b5b5d401640905a6ae79b2ac0afc1c74b9da09f10410d75b5"
+    },
+    {
+      "path": "app/location-pages.ts",
+      "before": null,
+      "after": "57790e7f023b438b5d204dff54ada73c12bdfc0dd7e29499248290cea8c2d733"
+    },
+    {
+      "path": "app/components/location-detail.tsx",
+      "before": null,
+      "after": "32cb162315bcf9a6d584d35c4e78fc2beea031fb605f61662c20775d72bab0bc"
+    },
+    {
+      "path": "app/components/location-directory.tsx",
+      "before": null,
+      "after": "cd6d4c79ef9308c570dd060fd7cd65747f6fd661087ad2a4c44e90a353f01530"
+    },
+    {
+      "path": "app/lokasyonlar/[slug]/page.tsx",
+      "before": null,
+      "after": "e7575d012ce91e2b794f179920bc157fd04ec70f5507325d465f92b1c970c4fa"
+    },
+    {
+      "path": "app/lokasyonlar/page.tsx",
+      "before": null,
+      "after": "e8b0897b9900186551c9f344cf7f408c6744e1226c312de0c9474ee3ebf43a5d"
+    },
+    {
+      "path": "app/en/locations/[slug]/page.tsx",
+      "before": null,
+      "after": "a5f789670129f46d4e5b12fecde92eda686245e1332fed5903746746901eded6"
+    },
+    {
+      "path": "app/en/locations/page.tsx",
+      "before": null,
+      "after": "5ef3a231f63b7c0bedb50546928057590e9324e480b7f0115f0df37d7cc780ce"
+    },
+    {
+      "path": "app/components/english-export-site.tsx",
+      "before": "f818ed441a0104dbeca398e02a45bd20182025bc0605195a16a52ab70f505193",
+      "after": "8dd7747438a7670e6c3aa6ebbd2e99b4a638d76d6a130673018b3112742c990a"
+    },
+    {
+      "path": "tests/release/locations.spec.ts",
+      "before": null,
+      "after": "dcbebfe9552d06b7291bb3563ee8da7b0521018d31c5ddb1e55575985be88435"
+    },
+    {
+      "path": "package-lock.json",
+      "before": "8a184330e65071ac48c6ca3103c250e5252976910acf617b19741c6dddfb8ff4",
+      "after": "9793fb91e70138ddf8645495ceb9090e10c318ec844a1f779f3c57d2ff3d2523"
+    },
+    {
+      "path": "scripts/generate-capability-pdf.mjs",
+      "before": null,
+      "after": "d84f36756eed03c051b83a12f80528d0d8a77cc44f64c97db4cf27c9ba455d08"
+    },
+    {
+      "path": "app/capability-resource.ts",
+      "before": null,
+      "after": "c9a01cffdfafb57472b46ce9b8ac9fbc891d4f53e199f90a16ace3b4c00018e0"
+    },
+    {
+      "path": "tests/release/capability-pdf.spec.ts",
+      "before": null,
+      "after": "d81a7a9f5bdfec345997ad8722b4f716d2bacd7650a833c9bb194f030a7c65b1"
+    },
+    {
+      "path": "app/handbook-resource.ts",
+      "before": null,
+      "after": "33312c4d5258de769dd3d4593647442dbb140c2f5c7d46c4517ced3470031249"
+    },
+    {
+      "path": "app/lib/handbook-pdf-meta.json",
+      "before": null,
+      "after": "f4d2f0ba2bb3d89798d8c36d3fad3a12aaa64bd566d0afd08cef73cc6f88e930"
+    },
+    {
+      "path": "scripts/generate-handbook-revision.mjs",
+      "before": null,
+      "after": "b8331464df67f6b1efc6eb31d320714816ce0dbec6776c3d86cc3795249bc31e"
+    },
+    {
+      "path": "tests/release/handbook-warranty.spec.ts",
+      "before": null,
+      "after": "5773c42c287aa2bd5a7333e6fd490bc3235ca35487b5a5d1b297decad5a47b79"
+    },
+    {
+      "path": "app/bilgi-merkezi/handbook-article.ts",
+      "before": "09b396e8eeecf778207ff0dadb84708232c2c441b404d6013b513fb3a13770de",
+      "after": "0f911ea71d6b97ed9b3820a7abc4bf4d420d8a2d57204b34df862ad9cc50ef08"
+    },
+    {
+      "path": "app/components/renewal/resources.tsx",
+      "before": "f01b20cc4d81669d55731c23205bd437a2df238034e5ef2d8cea240d0fe7c98b",
+      "after": "61995b7017c28c25dcf0c63b828c439e411fee6b6bebbd353dbcbd8d17458764"
+    },
+    {
+      "path": "app/project-media.ts",
+      "before": "a96f56b2e6902fe7e486dae7433f8ee7a796ad7bbb7010aea3521634f0f8dce9",
+      "after": "e2bdfe7b8fa3242b4ba4f7ddf891235db62ad658875c9088d9efd243d28e62bf"
+    },
+    {
+      "path": "app/lib/project-media-evidence.json",
+      "before": null,
+      "after": "55eb2ad3a754da22d5a3db511b2762ee78728a9debb2f12abe6fbdfc7034489a"
+    },
+    {
+      "path": "app/components/media-attribution.tsx",
+      "before": null,
+      "after": "a39e149a24cc331606b772dfddfcd6976f26c4cd5d857e5a94da0fc7ddd86430"
+    },
+    {
+      "path": "app/components/media-attribution.css",
+      "before": null,
+      "after": "dc96f79d66b39806ecebb70657f14876fe249b2438d996a88d4cfdc234117186"
+    },
+    {
+      "path": "app/projeler/page.tsx",
+      "before": "36e134936877e252787ae4c2c40f3fd875d382042a6f5cd5ba489eb60b17ebba",
+      "after": "ca73e84e6e90600e601631ec7da6b4030c5c5079ab629bda181eceb7d701a057"
+    },
+    {
+      "path": "app/projeler/otel-cafe-restoran-porselen-projesi/page.tsx",
+      "before": "32199e70556158b06894fe47a7d9ba89dc82021ff775356a042c6a50286291a6",
+      "after": "f260e72e78eb7d29659816e106e2cbbbed20c4b69a93f1ebcedebc41a6767561"
+    },
+    {
+      "path": "tests/release/gallery-evidence.spec.ts",
+      "before": null,
+      "after": "645fc7eb9c87586de54d60aa1e386658ebb2b43323fec766afb703201b8c35be"
+    },
+    {
+      "path": "app/localized-routes.ts",
+      "before": "09729456ffc9834e66696fd1e204c33ae711d2d84c5cc469e2b49049c3d121a3",
+      "after": "aac7504004cd4b2733a3b7c5149b0dae0a0ba34766e4011f63d466e2e0b7b5d4"
+    },
+    {
+      "path": "app/site-data.ts",
+      "before": "a83e6c4699671f88efee15d651071e3543b7508a85302847dfb919d7e46df699",
+      "after": "8b6152862fd71b5cdecd34a85236b0233eb3ceb149bec31d9eca7e9366912380"
+    },
+    {
+      "path": "app/components/editorial-navigation.tsx",
+      "before": "b00cfed6703a7bd2d7670243971de2358d8997ac8dd5aa18ca1a2a5b6c2b4657",
+      "after": "349406361e7239dfd10c5dbe677416b57668fced274a84df8a68897f62a7b971"
+    },
+    {
+      "path": "scripts/audit-internal-links.mjs",
+      "before": null,
+      "after": "048b3bd83e7378fede312314916ecf759f40d039bd79c321b1b1c135e0fdfba6"
+    },
+    {
+      "path": "tests/release/navigation-links.spec.ts",
+      "before": null,
+      "after": "b480a824cc23f6f397f75a5541de9929a61d5896581d11007c28516c70461bb4"
+    },
+    {
+      "path": "app/brands-data.ts",
+      "before": "458af39a22d273d37a3af094ef35f4b10292c007ef0114fe8bd652330992c17f",
+      "after": "57accd57825694670ca52f5c24cbc8136bcd1568ac36eb656da38c5415c7e684"
+    },
+    {
+      "path": "app/components/renewal/manufacturer-variants.tsx",
+      "before": null,
+      "after": "16571993cb61e9e891ead6f6d276e8fdfd43f2f7723235d80c1477330a2c97ef"
+    },
+    {
+      "path": "tests/release/manufacturer-options.spec.ts",
+      "before": null,
+      "after": "4bd076597a8426ff0e313168a6b54caedb6f591a1a8aa85349995a890e8eda58"
+    },
+    {
+      "path": "app/api/health/route.ts",
+      "before": "3d9f99195ad236e21df3f2b68ec5f854e407ccefe9cfa0bb260589597fab289e",
+      "after": "50163942c73dd534dbac9fb00697e861387702f4c16ccb744b0d117c26be3a37"
+    },
+    {
+      "path": "tests/release/health.spec.ts",
+      "before": null,
+      "after": "d685dec2e79140086d886d695a2cf7264e63c90db0690895aad403dedb778b44"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "templates": [
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "violations": []
+    },
+    {
+      "route": "/en",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "violations": []
+    },
+    {
+      "route": "/ar",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "violations": []
+    },
+    {
+      "route": "/de/kontakt",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "violations": []
+    }
+  ],
+  "scope": "Four viewport samples following responsive media changes. Automated checks do not prove full WCAG compliance."
+}

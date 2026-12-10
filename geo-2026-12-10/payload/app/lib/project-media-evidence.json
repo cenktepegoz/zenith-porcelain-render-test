@@ -1,0 +1,361 @@
+{
+  "/images/projects/3mm-porselen-mobilya-saloni.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/boreal-tower-kitchen.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Cosentino · Boreal Tower",
+      "url": "https://www.cosentino.com/en-au/inspiration/projects/boreal-tower/",
+      "projectDesignCredit": "Michelaine Schmidt (FG Empreendimentos) · Maria Fernanda Wiethorn Aliano (we.arch)",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/projects/bronze-fireplace.jpeg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/calacatta-hermitage-table.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/calacatta-viola-basin.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/calacatta-viola-table.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/casa-n-bathroom.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/ceppo-bathroom.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/charm-tv-unit-porcelain.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/cici-bathroom.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/danver-outdoor-kitchen.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/doncaster-bathroom-alt.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/doncaster-bathroom.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/gama-tv-unit-porcelain.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/gama-tv-unit-surface-detail-1.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/gama-tv-unit-surface-detail-2.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/horeca-hijyenik-siklik.jpg": {
+    "classification": "communication_visual",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/imperfection-of-matter.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/kitchen-durability-campaign.jpg": {
+    "classification": "communication_visual",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/laura-wontorra-home-1.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/laura-wontorra-home-2.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/le-chic-kitchen.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Cosentino · Kitchen with Silestone Le Chic",
+      "url": "https://www.cosentino.com/inspiration/projects/kitchen-with-silestone-le-chic/",
+      "projectDesignCredit": "Wilson Hill Architects (Adrian Hill)",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/projects/magellano-patagonia-table.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/matosinhos-house-1.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/matosinhos-house-2.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/minimal-bathroom-front.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/minimal-bathroom-top.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/montenegro-interior.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/north-london-kitchen.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Cosentino · North London Kitchen",
+      "url": "https://www.cosentino.com/en-id/inspiration/projects/north-london-kitchen/",
+      "projectDesignCredit": "Sheraton Interiors",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/projects/otel-cafe-restoran-porselen-projesi.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/rocco-place.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/rosso-elazig-feature-wall.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/rosso-elazig-kitchen-interior.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/rosso-elazig-kitchen-paris.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/travertino-trilogy-bathroom.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/travertino-trilogy-kitchen.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/verde-alpi-fireplace-detail.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/verde-alpi-fireplace-front.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/verde-alpi-fireplace-side.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/verde-france-table.webp": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/villa-d25.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/villa-noehmer.avif": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/projects/villa-tigertail-bathroom.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Laminam · Villa Tigertail",
+      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
+      "projectDesignCredit": "Jamie Rezaie · Di Group",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/projects/villa-tigertail-kitchen-front.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Laminam · Villa Tigertail",
+      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
+      "projectDesignCredit": "Jamie Rezaie · Di Group",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/projects/villa-tigertail-kitchen-wide.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": {
+      "label": "Laminam · Villa Tigertail",
+      "url": "https://www.laminam.com/en/projects/villa-tigertail/",
+      "projectDesignCredit": "Jamie Rezaie · Di Group",
+      "verificationScope": "project_identity_only; exact image acquisition and reuse permission not established"
+    }
+  },
+  "/images/zenith-hero-kitchen-1800.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  },
+  "/images/zenith-porcelain-bathroom-1400.jpg": {
+    "classification": "design_reference",
+    "zenithRole": "not_documented",
+    "publicationRights": "not_verified",
+    "reviewed": "2026-12-10",
+    "source": null
+  }
+}

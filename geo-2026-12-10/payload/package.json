@@ -1,0 +1,39 @@
+{
+  "name": "zenith-porcelain",
+  "version": "1.0.0",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/generate-company-profile.mjs && node scripts/generate-handbook-revision.mjs && node scripts/generate-capability-pdf.mjs && node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
+    "start": "next start -H 0.0.0.0",
+    "indexnow": "node scripts/indexnow-submit.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:filters": "node --test tests/filters.test.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "lucide-react": "^1.31.0",
+    "motion": "^13.1.0",
+    "next": "16.5.0",
+    "pagefind": "^1.6.0",
+    "pdf-lib": "1.17.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "sharp": "^0.35.6",
+    "typescript": "5.9.3"
+  },
+  "type": "module",
+  "displayName": "Zenith Porcelain",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.62.1"
+  }
+}

@@ -1,0 +1,316 @@
+[
+  {
+    "name": "Awake",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/awake/",
+    "finishText": "Polished\n\nMore vibrant and intense colours and reflections",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n328 x 148 cm\n327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Polished",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470"
+    ]
+  },
+  {
+    "name": "Somnia",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/somnia/",
+    "finishText": "Matte\n\nSolid and satin colour",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "332 x 166 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3320x1660"
+    ]
+  },
+  {
+    "name": "Trance",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/trance/",
+    "finishText": "Polished\n\nMore vibrant and intense colours and reflections",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Polished",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670"
+    ]
+  },
+  {
+    "name": "Lucid",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/lucid/",
+    "finishText": "Polished\n\nMore vibrant and intense colours and reflections",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Polished",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670"
+    ]
+  },
+  {
+    "name": "Rem",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/rem/",
+    "finishText": "Velvet",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n326 x 146 cm\n328 x 148 cm\n300 x 100 cm\n327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Velvet",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3280x1480",
+      "3000x1000",
+      "3270x1470"
+    ]
+  },
+  {
+    "name": "Ava",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/ava/",
+    "finishText": "Matte\n\nSolid and satin colour",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3270x1470"
+    ]
+  },
+  {
+    "name": "Sabbia",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/sabbia/",
+    "finishText": "Matte\n\nSolid and satin colour\n\nGrip+\n\nCutting-edge and innovative treatment that ensures non-slip surfaces",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n326 x 146 cm\n327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte / Grip+",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ]
+  },
+  {
+    "name": "Neural",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/neural/",
+    "finishText": "Velvet",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n328 x 148 cm\n327 x 147 cm\n326 x 146 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Velvet",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470",
+      "3260x1460"
+    ]
+  },
+  {
+    "name": "Morpheus",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/morpheus/",
+    "finishText": "Velvet",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Velvet",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670"
+    ]
+  },
+  {
+    "name": "Bromo",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/bromo/",
+    "finishText": "Matte\n\nSolid and satin colour",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "322 x 145 cm\n321 x 144 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3220x1450",
+      "3210x1440"
+    ]
+  },
+  {
+    "name": "Aeris",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/aeris/",
+    "finishText": "Matte\n\nSolid and satin colour\n\nGrip+\n\nCutting-edge and innovative treatment that ensures non-slip surfaces",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n326 x 146 cm\n327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte / Grip+",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ]
+  },
+  {
+    "name": "Laos",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/laos/",
+    "finishText": "Matte\n\nSolid and satin colour",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "321 x 144 cm\n322 x 145 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3210x1440",
+      "3220x1450"
+    ]
+  },
+  {
+    "name": "Kreta",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/kreta/",
+    "finishText": "Matte\n\nSolid and satin colour\n\nGrip+\n\nCutting-edge and innovative treatment that ensures non-slip surfaces",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "332 x 166 cm\n321 x 144 cm\n322 x 145 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte / Grip+",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3320x1660",
+      "3210x1440",
+      "3220x1450"
+    ]
+  },
+  {
+    "name": "Helena",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/helena/",
+    "finishText": "Polished\n\nMore vibrant and intense colours and reflections",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Polished",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670"
+    ]
+  },
+  {
+    "name": "Nara",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/nara/",
+    "finishText": "Velvet",
+    "thicknessText": "0,4 cm\n\n0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "336 x 167 cm\n300 x 100 cm\n326 x 146 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Velvet",
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3360x1670",
+      "3000x1000",
+      "3260x1460"
+    ]
+  },
+  {
+    "name": "Trevi",
+    "url": "https://www.cosentino.com/en-gb/colours/dekton/trevi/",
+    "finishText": "Matte\n\nSolid and satin colour",
+    "thicknessText": "0,8 cm\n\n1,2 cm\n\n2,0 cm",
+    "sizeText": "328 x 148 cm\n327 x 147 cm",
+    "sourceMarket": "UK",
+    "checkedAt": "2026-12-10",
+    "finishLabel": "Matte",
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "sizes": [
+      "3280x1480",
+      "3270x1470"
+    ]
+  }
+]

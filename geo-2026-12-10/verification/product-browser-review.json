@@ -1,0 +1,37 @@
+{
+  "templates": [
+    {
+      "route": "/urunler/florim-bianco-lasa",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/en/products/t-one-alaska-white",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/urunler/anatolia-travertino-classico",
+      "width": 390,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    },
+    {
+      "route": "/en/products/florim-bronze-fantasy",
+      "width": 1440,
+      "overflow": false,
+      "broken": [],
+      "dir": "ltr",
+      "violations": []
+    }
+  ],
+  "scope": "Four product/viewport samples; automated accessibility checks do not establish full WCAG conformance."
+}

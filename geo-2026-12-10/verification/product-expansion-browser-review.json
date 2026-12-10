@@ -1,0 +1,17 @@
+{
+  "reviewed": "2026-12-10",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "templates": [
+    "Kale Alaska White code-specific manufacturer options",
+    "Florim Sequoia nominal/manufacturing dimensions and mesh backing",
+    "EN Dekton Nara UK source scope"
+  ],
+  "visuallyReviewed": true,
+  "documentOverflow": false,
+  "tableOverflow": "Intentional horizontal regions with keyboard focus and scrolling instructions.",
+  "schemaScope": "Different manufacturer brands remain separate Product entries in a CollectionPage ItemList; no ProductGroup is asserted across brands.",
+  "publication": "Local production preview only"
+}

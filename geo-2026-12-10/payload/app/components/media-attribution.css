@@ -1,0 +1,2 @@
+.media-attribution{display:grid;gap:.35rem;margin-top:.7rem;font-size:.78rem;line-height:1.55;overflow-wrap:anywhere;color:inherit}.media-attribution a{display:inline;width:fit-content;text-decoration:underline;text-underline-offset:.18em}.media-attribution span{display:block}
+.project-grid .media-attribution>span,.export-card .media-attribution>span{font-size:inherit;text-decoration:none}

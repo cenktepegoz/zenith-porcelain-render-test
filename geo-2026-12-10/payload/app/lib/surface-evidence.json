@@ -1,0 +1,3210 @@
+{
+  "dekton-laurent": {
+    "source": "https://www.cosentino.com/colors/dekton/laurent/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-rem": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/rem/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3280x1480",
+      "3000x1000",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
+  },
+  "dekton-nara": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/nara/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3000x1000",
+      "3260x1460"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
+  },
+  "dekton-ava": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/ava/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-trevi": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/trevi/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3280x1480",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-sabbia": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/sabbia/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
+  },
+  "dekton-neural": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/neural/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470",
+      "3260x1460"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
+  },
+  "dekton-awake": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/awake/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3280x1480",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
+  },
+  "dekton-somnia": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/somnia/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3320x1660"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-trance": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/trance/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
+  },
+  "dekton-lucid": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/lucid/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
+  },
+  "dekton-morpheus": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/morpheus/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Velvet"
+  },
+  "dekton-bromo": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/bromo/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3220x1450",
+      "3210x1440"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-aeris": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/aeris/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670",
+      "3260x1460",
+      "3270x1470"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
+  },
+  "dekton-laos": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/laos/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3210x1440",
+      "3220x1450"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte"
+  },
+  "dekton-kreta": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/kreta/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3320x1660",
+      "3210x1440",
+      "3220x1450"
+    ],
+    "thicknesses": [
+      4,
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Matte / Grip+"
+  },
+  "dekton-helena": {
+    "source": "https://www.cosentino.com/en-gb/colours/dekton/helena/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "UK",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "3360x1670"
+    ],
+    "thicknesses": [
+      8,
+      12,
+      20
+    ],
+    "finishLabel": "Polished"
+  },
+  "anatolia-ariel-bianco": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/ariel-bianco",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-calacatta-borghini": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-borghini",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-calacatta-oro": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-oro",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-bianco-gioia": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/bianco-gioia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-statuario": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/statuario",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-calacatta-corchia": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-corchia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-bianco-stratura": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/bianco-stratura",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-calacatta-cremo": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/calacatta-cremo",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-crystal-bianco": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/crystal-bianco",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-arabescato-corchia": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/arabescato-corchia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-gemma-bronze": {
+    "source": "https://www.anatolia.com/collections/marble-inspiration/gemma-bronze",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6
+    ],
+    "finishLabel": "Polished / Honed"
+  },
+  "anatolia-taj-mahal": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/taj-mahal",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-french-vanilla": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/french-vanilla",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-travertino-classico": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/travertino-classico",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Honlu Plus / Organik mat / Grained"
+  },
+  "anatolia-foresta": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/foresta",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-macchia-vecchia": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/macchia-vecchia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-travertino-titanium": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/travertino-titanium",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Honlu Plus / Organik mat / Grained"
+  },
+  "anatolia-atlantic-ocean": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/atlantic-ocean",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "anatolia-ceppo-di-gre": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/ceppo-di-gre",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Honlu Plus / Organik mat"
+  },
+  "anatolia-pietra-imperiale": {
+    "source": "https://www.anatolia.com/tr/collections/majesto/pietra-imperiale",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Parlak / Honlu"
+  },
+  "florim-bianco-lasa": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/bianco-lasa",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-breach-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-breach-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-calacatta-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Matte Soft"
+  },
+  "florim-marble-calacatta-gold-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-calacatta-gold-b": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-calacatta-gold-b",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-apuano-oro": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/apuano-oro",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte Silk"
+  },
+  "florim-marble-statuario-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-statuario-b": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-statuario-b",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-eternal-gold-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror"
+  },
+  "florim-eternal-gold-b": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/eternal-gold-b",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror"
+  },
+  "florim-marble-mahal": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-mahal",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Matte Silk"
+  },
+  "florim-yamuna": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/yamuna",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-yamuna-opal": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-yamuna-opal",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte Silk"
+  },
+  "florim-marble-capraia": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-capraia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-tundra": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/tundra",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-tundra-a": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/tundra-a",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      12,
+      20
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-tundra-b": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/tundra-b",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-marble-sequoia": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marble-sequoia",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Matte Silk",
+    "thicknesses": [
+      6,
+      12
+    ],
+    "technicalDocument": {
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
+      "title": "FLORIM stone · Catalogue 05/2026",
+      "sha256": "b5662b5730fdf9ead0ac7bf17a68b31c6aeffdfade3c8bfe548e9bf3fa32a3d4"
+    },
+    "technicalGroups": [
+      {
+        "page": 109,
+        "finishes": [
+          "Matte Silk"
+        ],
+        "sizeDescription": "Nominal 1600 × 3200 mm; manufacturing size 1597 × 3197 mm. Rectified; no mesh backing.",
+        "sizes": [
+          "1597x3197"
+        ],
+        "thicknessLabels": [
+          "6"
+        ],
+        "sizeDescriptionTr": "Nominal 1600 × 3200 mm; üretim ölçüsü 1597 × 3197 mm. Rektifiyeli; file arkalık yoktur."
+      },
+      {
+        "page": 109,
+        "finishes": [
+          "Matte Silk"
+        ],
+        "sizeDescription": "Nominal 1600 × 3200 mm. STU: with mesh backing. Exact manufacturing size is not specified in this product table.",
+        "sizes": [
+          "1600x3200"
+        ],
+        "thicknessLabels": [
+          "12"
+        ],
+        "sizeDescriptionTr": "Nominal 1600 × 3200 mm. STU: file arkalıklı. Kesin üretim ölçüsü bu ürün tablosunda belirtilmemiştir."
+      }
+    ]
+  },
+  "florim-marfil": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/marfil",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      6,
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Glossy Mirror / Matte - Naturale"
+  },
+  "florim-bronze-fantasy": {
+    "source": "https://www.florim.com/en/products/all-collections/marble/bronze-fantasy",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "thicknesses",
+      "sizes",
+      "finishLabel"
+    ],
+    "thicknesses": [
+      12
+    ],
+    "sizes": [
+      "1600x3200"
+    ],
+    "finishLabel": "Matte Leather / Matte Silk"
+  },
+  "t-one-alaska-white": {
+    "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak",
+    "variants": [
+      {
+        "sku": "310101109149",
+        "brand": "T-One",
+        "name": "Alaska White Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109149"
+      },
+      {
+        "sku": "310101109146",
+        "brand": "Kalesinterflex",
+        "name": "Alaska White Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/alaska-white-parlak-porselen-plaka-310101109146"
+      }
+    ]
+  },
+  "t-one-arabescato-oro": {
+    "source": "https://www.kale.com.tr/urunler",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "generic-page",
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/arabescato-oro-parlak-kalesinterflex-porselen-plaka-160x320-310101110868"
+  },
+  "t-one-arche": {
+    "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3600",
+      "1000x3000"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101114000",
+        "brand": "Kalesinterflex",
+        "name": "KSF Arche Beyaz Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101114000"
+      },
+      {
+        "sku": "310101108494",
+        "brand": "Kalesinterflex",
+        "name": "KSF Arche Beyaz Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-arche-beyaz-mat-porselen-plaka-310101108494"
+      }
+    ]
+  },
+  "t-one-jasmine": {
+    "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110582",
+        "brand": "Kalebodur",
+        "name": "Jasmine Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/jasmine-mat-porselen-plaka-310101110582"
+      }
+    ]
+  },
+  "t-one-moondust": {
+    "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110584",
+        "brand": "Kalebodur",
+        "name": "Moondust Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/moondust-mat-porselen-plaka-310101110584"
+      }
+    ]
+  },
+  "t-one-blue-blossoms": {
+    "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800"
+    ],
+    "thicknesses": [
+      6.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110581",
+        "brand": "Kalebodur",
+        "name": "Blue Blossoms Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/blue-blossoms-mat-porselen-plaka-310101110581"
+      }
+    ]
+  },
+  "t-one-artwall-lace": {
+    "source": "https://www.kale.com.tr/urunler",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "generic-page",
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/artwall-lace-mat-sinterflex-porselen-plaka-80x320-310101109241"
+  },
+  "t-one-black-swan": {
+    "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111437",
+        "brand": "T-One",
+        "name": "Black Swan Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111437"
+      },
+      {
+        "sku": "310101111592",
+        "brand": "Kalesinterflex",
+        "name": "Black Swan Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/black-swan-mat-porselen-plaka-310101111592"
+      }
+    ]
+  },
+  "t-one-borgogna-stone-natural": {
+    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1600x3200",
+      "1620x3230",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111671",
+        "brand": "Kalebodur",
+        "name": "KSF Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-natural-mat-porselen-plaka-310101111671"
+      },
+      {
+        "sku": "310101111453",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111453"
+      },
+      {
+        "sku": "310101111676",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111676"
+      },
+      {
+        "sku": "310101111882",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Natural Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-natural-mat-porselen-plaka-310101111882"
+      }
+    ]
+  },
+  "t-one-borgogna-stone-bone": {
+    "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3230",
+      "1200x2800"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101113329",
+        "brand": "Kalebodur",
+        "name": "KSF Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-borgogna-stone-kemik-mat-porselen-plaka-310101113329"
+      },
+      {
+        "sku": "310101113274",
+        "brand": "T-One",
+        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101113274"
+      },
+      {
+        "sku": "310101112518",
+        "brand": "Kalebodur",
+        "name": "Borgogna Stone Kemik Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/borgogna-stone-kemik-mat-porselen-plaka-310101112518"
+      }
+    ]
+  },
+  "t-one-bronze-line": {
+    "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak / Mat",
+    "variants": [
+      {
+        "sku": "310101108992",
+        "brand": "T-One",
+        "name": "Bronze Line Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108992"
+      },
+      {
+        "sku": "310101109261",
+        "brand": "T-One",
+        "name": "Bronze Line Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101109261"
+      },
+      {
+        "sku": "310101108987",
+        "brand": "Kalesinterflex",
+        "name": "Bronze Line Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-parlak-porselen-plaka-310101108987"
+      },
+      {
+        "sku": "310101108990",
+        "brand": "T-One",
+        "name": "Bronze Line Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/bronze-line-mat-porselen-plaka-310101108990"
+      }
+    ]
+  },
+  "t-one-c-stone-anthracite": {
+    "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1200x3600"
+    ],
+    "thicknesses": [
+      5.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101102456",
+        "brand": "Kalesinterflex",
+        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101102456"
+      },
+      {
+        "sku": "310101105173",
+        "brand": "Kalesinterflex",
+        "name": "KSF C-Stone Antrasit Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-c-stone-antrasit-mat-porselen-plaka-310101105173"
+      }
+    ]
+  },
+  "t-one-calacatta-caldia": {
+    "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      12.0
+    ],
+    "finishLabel": "Mat / Parlak",
+    "variants": [
+      {
+        "sku": "310101108727",
+        "brand": "T-One",
+        "name": "Calacatta Caldia Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-mat-porselen-plaka-310101108727"
+      },
+      {
+        "sku": "310101108729",
+        "brand": "T-One",
+        "name": "Calacatta Caldia Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-caldia-parlak-porselen-plaka-310101108729"
+      }
+    ]
+  },
+  "t-one-calacatta-capraia": {
+    "source": "https://www.kale.com.tr/urunler",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "generic-page",
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/calacatta-capraia-parlak-kalesinterflex-porselen-plaka-160x320-310101110829"
+  },
+  "t-one-calacatta-extra-vein": {
+    "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101110575",
+        "brand": "T-One",
+        "name": "Calacatta Extra Vein Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-extra-vein-mat-porselen-plaka-310101110575"
+      }
+    ]
+  },
+  "t-one-calacatta-gold": {
+    "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1200x2800",
+      "1600x3200",
+      "1620x3230"
+    ],
+    "thicknesses": [
+      5.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat / Parlak",
+    "variants": [
+      {
+        "sku": "310101105971",
+        "brand": "Kalesinterflex",
+        "name": "KSF Marbles Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 5.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-marbles-calacatta-gold-mat-porselen-plaka-310101105971"
+      },
+      {
+        "sku": "310101111984",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101111984"
+      },
+      {
+        "sku": "310101110756",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101110756"
+      },
+      {
+        "sku": "310101109056",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109056"
+      },
+      {
+        "sku": "310101109061",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109061"
+      },
+      {
+        "sku": "310101109066",
+        "brand": "T-One",
+        "name": "Calacatta Gold Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-parlak-porselen-plaka-310101109066"
+      },
+      {
+        "sku": "310101109064",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Gold Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-gold-mat-porselen-plaka-310101109064"
+      }
+    ]
+  },
+  "t-one-calacatta-macchia": {
+    "source": "https://www.kale.com.tr/urunler",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "generic-page",
+    "verifiedFields": [],
+    "originalSource": "https://www.kale.com.tr/calacatta-macchia-parlak-kalesinterflex-porselen-plaka-160x320-310101109076"
+  },
+  "t-one-calacatta-oro-vein": {
+    "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1620x3230"
+    ],
+    "thicknesses": [
+      20.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101113349",
+        "brand": "T-One",
+        "name": "Calacatta Oro Vein Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 20.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-oro-vein-mat-porselen-plaka-310101113349"
+      }
+    ]
+  },
+  "t-one-calacatta-unique": {
+    "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800",
+      "1600x3200",
+      "1620x3230",
+      "1200x3600",
+      "1000x3000"
+    ],
+    "thicknesses": [
+      3.0,
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Parlak / Mat",
+    "variants": [
+      {
+        "sku": "310101110039",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101110039"
+      },
+      {
+        "sku": "310101110663",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101110663"
+      },
+      {
+        "sku": "310101108788",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108788"
+      },
+      {
+        "sku": "310101108793",
+        "brand": "Kalesinterflex",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108793"
+      },
+      {
+        "sku": "310101108800",
+        "brand": "T-One",
+        "name": "Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-mat-porselen-plaka-310101108800"
+      },
+      {
+        "sku": "310101108802",
+        "brand": "T-One",
+        "name": "Calacatta Unique Parlak Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Parlak",
+        "source": "https://www.kale.com.tr/urunler/calacatta-unique-parlak-porselen-plaka-310101108802"
+      },
+      {
+        "sku": "310101108777",
+        "brand": "Kalesinterflex",
+        "name": "KSF Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 3600,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108777"
+      },
+      {
+        "sku": "310101108763",
+        "brand": "Kalesinterflex",
+        "name": "KSF Calacatta Unique Mat Porselen Plaka",
+        "widthMm": 1000,
+        "heightMm": 3000,
+        "thicknessMm": 3.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/ksf-calacatta-unique-mat-porselen-plaka-310101108763"
+      }
+    ]
+  },
+  "t-one-calcario-light": {
+    "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "sourceMarket": "TR",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x2800",
+      "1620x3230",
+      "1600x3200"
+    ],
+    "thicknesses": [
+      6.0,
+      12.0
+    ],
+    "finishLabel": "Mat",
+    "variants": [
+      {
+        "sku": "310101111823",
+        "brand": "Kalesinterflex",
+        "name": "Calcario Light Grej Mat Porselen Plaka",
+        "widthMm": 1200,
+        "heightMm": 2800,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101111823"
+      },
+      {
+        "sku": "310101109570",
+        "brand": "T-One",
+        "name": "Calcario Light Grej Mat Porselen Plaka",
+        "widthMm": 1620,
+        "heightMm": 3230,
+        "thicknessMm": 12.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-light-grej-mat-porselen-plaka-310101109570"
+      },
+      {
+        "sku": "310101109567",
+        "brand": "Kalesinterflex",
+        "name": "Calcario Açık Grej Mat Porselen Plaka",
+        "widthMm": 1600,
+        "heightMm": 3200,
+        "thicknessMm": 6.0,
+        "finishLabel": "Mat",
+        "source": "https://www.kale.com.tr/urunler/calcario-acik-grej-mat-porselen-plaka-310101109567"
+      }
+    ]
+  },
+  "belenco-iceberg": {
+    "source": "https://www.belenco.com/tr/color/list#1685",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-kashmera-white": {
+    "source": "https://www.belenco.com/tr/color/list#1683",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-perla": {
+    "source": "https://www.belenco.com/tr/color/list#1669",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-carola": {
+    "source": "https://www.belenco.com/tr/color/list#1628",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-babilon": {
+    "source": "https://www.belenco.com/tr/color/list#1753",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-ashen": {
+    "source": "https://www.belenco.com/tr/color/list#1719",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-forza-fume": {
+    "source": "https://www.belenco.com/tr/color/list#1687",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-aizano": {
+    "source": "https://www.belenco.com/tr/color/list#1647",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-metropol-grey": {
+    "source": "https://www.belenco.com/tr/color/list#1618",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-montana": {
+    "source": "https://www.belenco.com/tr/color/list#1615",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-spa-black": {
+    "source": "https://www.belenco.com/tr/color/list#1605",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-alinda": {
+    "source": "https://www.belenco.com/tr/color/list#1723",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-anemon": {
+    "source": "https://www.belenco.com/tr/color/list#1720",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-fairy-white": {
+    "source": "https://www.belenco.com/tr/color/list#1688",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-boletus": {
+    "source": "https://www.belenco.com/tr/color/list#1638",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-polaris": {
+    "source": "https://www.belenco.com/tr/color/list#1610",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-calacatta-paletino": {
+    "source": "https://www.belenco.com/tr/color/list#1708",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-calacatta-veneto": {
+    "source": "https://www.belenco.com/tr/color/list#1705",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-marquina-tierra": {
+    "source": "https://www.belenco.com/tr/color/list#1680",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "belenco-statuario-crux": {
+    "source": "https://www.belenco.com/tr/color/list#1602",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "unavailable",
+    "verifiedFields": []
+  },
+  "laminam-calacatta-oro-venato": {
+    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-oro-venato/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Natural / Polished / Soft Touch",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Polished",
+          "Soft Touch"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Soft Touch"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/e2f3ff21-15a8-4fe3-917e-94d27a3fb78d/zjzmnu/WEB/technical-sheet-calacatta-oro-venato",
+      "title": "Laminam Technical Sheet — Calacatta Oro Venato",
+      "sha256": "312a72ecbf6d49ac83c2495966709ffc3a3e08e63d39b7842b6f4329c79e0939"
+    }
+  },
+  "laminam-taj-mahal": {
+    "source": "https://www.laminam.com/en/products/taj-mahal/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-calacatta-michelangelo": {
+    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Natural / Polished / Soft Touch",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Natural",
+          "Polished",
+          "Soft Touch"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Natural",
+          "Polished",
+          "Soft Touch"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Natural",
+          "Polished",
+          "Soft Touch"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/26e6e5ca-4613-4314-84d9-19528587ca3f/gys44w/WEB/technical-sheet-calacatta-michelangelo",
+      "title": "Laminam Technical Sheet — Calacatta Michelangelo",
+      "sha256": "87ec3f15b8a8dcf7cc8381575c97fe4d2b17551e5e385df7513a35b83b48f337"
+    }
+  },
+  "laminam-invisible-white": {
+    "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-bianco-statuario-venato": {
+    "source": "https://www.laminam.com/en/products/bianco-statuario-venato/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+"
+    ],
+    "finishLabel": "Natural / Polished / Soft Touch",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Polished",
+          "Soft Touch"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/2c9ef37c-e6ec-489d-8010-f8fefc5a2db8/ejkjdz/WEB/technical-sheet-bianco-statuario-venato",
+      "title": "Laminam Technical Sheet — Bianco Statuario Venato",
+      "sha256": "4f0ae6921af4fc46d6d1c09a263bf97fd70d1dd3f3f7cb89e8524a468506fbd6"
+    }
+  },
+  "laminam-calacatta-viola": {
+    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-noir-desir": {
+    "source": "https://www.laminam.com/en/products/noir-desir-book-match/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-cristallo-macchia-vecchia": {
+    "source": "https://www.laminam.com/en/products/cristallo-macchia-vecchia-book-match/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-bianco-lasa": {
+    "source": "https://www.laminam.com/en/products/bianco-lasa/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Natural / Bocciardato / Polished",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Bocciardato",
+          "Polished"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/5755da32-60f8-40b2-be72-3ec61b3adf28/dgbjs5/WEB/technical-sheet-bianco-lasa",
+      "title": "Laminam Technical Sheet — Bianco Lasa",
+      "sha256": "05931010700e3f115b2ebfa9654967ed4ca497a1be49243c72dbf73d7defe650"
+    }
+  },
+  "laminam-verde-alpi": {
+    "source": "https://www.laminam.com/en/products/i-naturali-verde-alpi-book-match/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      5.0,
+      12.0
+    ],
+    "thicknessLabels": [
+      "5",
+      "5+",
+      "12+"
+    ],
+    "finishLabel": "Bocciardato / Polished",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Bocciardato",
+          "Polished"
+        ],
+        "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1200x3000"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Bocciardato",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/caaca18c-4689-49b7-812c-7331a0f86ffa/4c3ztl/WEB/technical-sheet-verde-alpi",
+      "title": "Laminam Technical Sheet — Verde Alpi",
+      "sha256": "13821884a369e25da6c886b2c4f2059f9b87ce16da139060770e63851b95f79f"
+    }
+  },
+  "laminam-travertino-navona": {
+    "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": []
+  },
+  "laminam-hado-travertino-beige": {
+    "source": "https://www.laminam.com/en/products/hado-travertino-beige/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1200x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0
+    ],
+    "thicknessLabels": [
+      "3+",
+      "5",
+      "5+",
+      "12+"
+    ],
+    "finishLabel": "Rain / Bocciardato",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Rain"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | 1200x3000 mm RECTIFIED | 1620x3240 F. SIZE",
+        "sizes": [
+          "1000x3000",
+          "1200x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/62a241df-7b0a-4479-9feb-15b047a38b9d/xc6tcf/WEB/technical-sheet-hado",
+      "title": "Laminam Technical Sheet — Hado Travertino Beige",
+      "sha256": "1780e72fb67b152441843b42f80a01ce02b026f74d3ab31590b040efec22e33d"
+    }
+  },
+  "laminam-pietra-di-savoia-avorio": {
+    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-avorio/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+"
+    ],
+    "finishLabel": "Bocciardato",
+    "technicalGroups": [
+      {
+        "page": 3,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
+      "title": "Laminam Technical Sheet — Pietra di Savoia Avorio",
+      "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
+    }
+  },
+  "laminam-pietra-di-savoia-perla": {
+    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-perla/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Bocciardato",
+    "technicalGroups": [
+      {
+        "page": 3,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 9,
+        "finishes": [
+          "Bocciardato"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
+      "title": "Laminam Technical Sheet — Pietra di Savoia Perla",
+      "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
+    }
+  },
+  "laminam-fokos-sale": {
+    "source": "https://www.laminam.com/en/products/fokos-sale/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Textured",
+    "technicalGroups": [
+      {
+        "page": 3,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 9,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
+      "title": "Laminam Technical Sheet — Fokos Sale",
+      "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
+    }
+  },
+  "laminam-fokos-talco": {
+    "source": "https://www.laminam.com/en/products/fokos-talco/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+"
+    ],
+    "finishLabel": "Textured",
+    "technicalGroups": [
+      {
+        "page": 3,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
+      "title": "Laminam Technical Sheet — Fokos Talco",
+      "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
+    }
+  },
+  "laminam-ossido-verderame": {
+    "source": "https://www.laminam.com/en/products/ossido-verderame/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+"
+    ],
+    "finishLabel": "Textured",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Textured"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/680f600a-5bd3-46a9-950f-0a3fd840ebaa/jcl7mv/WEB/technical-sheet-ossido",
+      "title": "Laminam Technical Sheet — Ossido Verderame",
+      "sha256": "933b036a38bee3f548f16a9e529e356d1ad006c8a873d1dfece3fcc3db7296f3"
+    }
+  },
+  "laminam-ardesia-bianco": {
+    "source": "https://www.laminam.com/en/products/i-naturali-ardesia-bianco/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1200x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "A Spacco",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "A Spacco"
+        ],
+        "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1200x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "A Spacco"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "A Spacco"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/41c02464-8739-4924-bf63-21a01685657d/lpqp9h/WEB/technical-sheet-ardesia-a-spacco",
+      "title": "Laminam Technical Sheet — Ardesia Bianco",
+      "sha256": "b13eeca4cf8bd3425925d0ed2bfadc387a68cba0395a0b995ce07ef65f01f543"
+    }
+  },
+  "laminam-diamond-cream": {
+    "source": "https://www.laminam.com/en/products/i-naturali-diamond-cream/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      5.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "5",
+      "5+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Natural / Bocciardato / Polished",
+    "technicalGroups": [
+      {
+        "page": 3,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Natural",
+          "Bocciardato",
+          "Polished"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
+        "sizes": [
+          "1000x3000",
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "5",
+          "5+"
+        ]
+      },
+      {
+        "page": 7,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 9,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/dde270b6-76a2-4ca9-a257-f1c6f29bdc1e/bha6nv/WEB/technical-sheet-diamond-cream",
+      "title": "Laminam Technical Sheet — Diamond Cream",
+      "sha256": "eb3aa242b93ab87330d04de94047cea7a1a5b674902786b6abd1b95c834ef383"
+    }
+  },
+  "laminam-fusion-white": {
+    "source": "https://www.laminam.com/en/products/i-naturali-fusion-white/",
+    "checkedAt": "2026-12-10",
+    "sourceStatus": "product-page",
+    "verifiedFields": [
+      "sizes",
+      "thicknesses",
+      "finishLabel"
+    ],
+    "sizes": [
+      "1000x3000",
+      "1620x3240"
+    ],
+    "thicknesses": [
+      3.0,
+      12.0,
+      20.0
+    ],
+    "thicknessLabels": [
+      "3",
+      "3+",
+      "12+",
+      "20+"
+    ],
+    "finishLabel": "Natural / Polished",
+    "technicalGroups": [
+      {
+        "page": 1,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
+        "sizes": [
+          "1000x3000"
+        ],
+        "thicknessLabels": [
+          "3",
+          "3+"
+        ]
+      },
+      {
+        "page": 3,
+        "finishes": [
+          "Natural",
+          "Polished"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "12+"
+        ]
+      },
+      {
+        "page": 5,
+        "finishes": [
+          "Natural"
+        ],
+        "sizeDescription": "1620x3240 mm FULL SIZE",
+        "sizes": [
+          "1620x3240"
+        ],
+        "thicknessLabels": [
+          "20+"
+        ]
+      }
+    ],
+    "technicalDocument": {
+      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/33751c81-9f2e-49fa-8ea0-3e1f1d92076d/mggiog/WEB/technical-sheet-fusion-white",
+      "title": "Laminam Technical Sheet — Fusion White",
+      "sha256": "59f06f4eb085beda31fbbb7531392ccb6293031f1eb957f462d3d148948c0c0b"
+    }
+  }
+}

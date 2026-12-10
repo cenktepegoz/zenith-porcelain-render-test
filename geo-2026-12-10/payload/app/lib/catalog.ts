@@ -1,0 +1,50 @@
+import evidenceData from './surface-evidence.json' with {type:'json'};
+import { collections } from '../../data/collections';
+export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; evidence:SurfaceEvidence };
+const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizeDescriptionTr?:string;sizes:string[];thicknessLabels:string[]};
+export type ManufacturerVariant={sku:string;brand:string;name:string;widthMm:number;heightMm:number;thicknessMm:number;finishLabel:string;source:string};
+export type SurfaceEvidence = {sourceMarket?:string;variants?:ManufacturerVariant[];source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
+const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
+export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
+ const id = `${c.id}-${slug(s.name)}`;
+ const evidence=evidenceRecords[id];
+ const finishLabel=evidence?.finishLabel||s.finish;
+ const finishes: string[] = [];
+ if (/matte|mat\b|natural/i.test(finishLabel)) finishes.push('matte');
+ if (/polish|parlak|xgloss|lucidato/i.test(finishLabel)) finishes.push('polished');
+ if (/honed|honlu|velvet|satin/i.test(finishLabel)) finishes.push('satin');
+ if (/grip|textur|bocciard|struttur/i.test(finishLabel)) finishes.push('textured');
+ return {id,brand:c.name,brandId:c.id,model:s.name,image:s.texture,source:evidence?.source||s.detailUrl,finishLabel,finishes,thicknesses:[...s.thickness.matchAll(/\d+(?:[.,]\d+)?/g)].map(m=>Number(m[0].replace(',','.'))),sizes:[],colors:[],applications:[],pattern:s.pattern,evidence,...(evidence?.sizes?{sizes:evidence.sizes}:{}),...(evidence?.thicknesses?{thicknesses:evidence.thicknesses}:{}),...(id==='anatolia-ariel-bianco'?{colors:['white']}:id==='dekton-laurent'?{colors:['brown']}:{})};
+}));
+export const surfaceHref = (id:string, en=false) => `${en?'/en/products':'/urunler'}/${id}`;
+export function enquiryHref(en=false, intent='quote', product?:string) {
+ const params = new URLSearchParams({intent}); if(product) params.set('product',product);
+ return `${en?'/en/enquiry':'/talep'}?${params}`;
+}
+export const facetLabels: Record<string, {tr:string;en:string}> = {
+ brand:{tr:'Marka',en:'Brand'}, thickness:{tr:'Kalınlık',en:'Thickness'}, finish:{tr:'Yüzey dokusu',en:'Finish'}, size:{tr:'Plaka ebadı',en:'Slab size'}, color:{tr:'Renk',en:'Colour'}, application:{tr:'Uygulama alanı',en:'Application'},
+ matte:{tr:'Mat',en:'Matte'},polished:{tr:'Parlak',en:'Polished'},satin:{tr:'Honlu / saten',en:'Honed / satin'},textured:{tr:'Dokulu',en:'Textured'},white:{tr:'Beyaz',en:'White'},brown:{tr:'Kahverengi',en:'Brown'},black:{tr:'Siyah',en:'Black'},'kitchen-countertop':{tr:'Mutfak tezgâhı',en:'Kitchen countertop'},outdoor:{tr:'Dış mekân',en:'Outdoor'}
+};
+
+export function surfaceFinishLabel(s:Surface,en=false){
+ return en?s.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte').replace(/Honlu/g,'Honed').replace(/Organik mat/g,'Organic matte'):s.finishLabel;
+}
+export function surfaceProductSchema(s:Surface,en=false){
+ const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
+ const properties=[];
+ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
+ if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
+ if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
+ const product={'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
+ if(s.evidence.variants?.length)return {'@context':'https://schema.org','@type':'CollectionPage','@id':`${url}#product-options`,name:`${s.brand} ${s.model}`,url,image:`https://zenithporcelain.com${s.image}`,mainEntity:{'@type':'ItemList',numberOfItems:s.evidence.variants.length,itemListElement:s.evidence.variants.map((row,index)=>({'@type':'ListItem',position:index+1,item:{'@type':'Product','@id':`${url}#sku-${row.sku}`,url:`${url}#sku-${row.sku}`,name:row.name,sku:row.sku,brand:{'@type':'Brand',name:row.brand},size:`${row.widthMm} × ${row.heightMm} mm`,depth:{'@type':'QuantitativeValue',value:row.thicknessMm,unitText:'mm'},additionalProperty:[{'@type':'PropertyValue',name:en?'Finish':'Yüzey',value:en?row.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte'):row.finishLabel}],subjectOf:{'@type':'WebPage',url:row.source}}}))}};
+ return product;
+}
+
+export function surfaceThicknessLabel(s:Surface){
+ return (s.evidence.thicknessLabels||s.thicknesses.map(String)).join(' / ');
+}
+export function thicknessFacetLabel(value:string){
+ const variants=[...new Set(surfaces.flatMap(s=>s.evidence.thicknessLabels||s.thicknesses.map(String)).filter(v=>Number.parseFloat(v)===Number(value)))];
+ return variants.sort((a,b)=>a.length-b.length||a.localeCompare(b)).join(' / ')+' mm';
+}

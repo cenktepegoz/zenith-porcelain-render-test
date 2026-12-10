@@ -1,0 +1,35 @@
+{
+  "reviewed": "2026-12-10",
+  "documents": [
+    {
+      "id": "export-capabilities-en",
+      "status": "locally_revised_and_verified",
+      "revision": "1.1",
+      "source": "shared company data; build-generated"
+    },
+    {
+      "id": "packaging-handling-rev1",
+      "pages": 12,
+      "actualBytes": 1639077,
+      "htmlBytes": 1639077,
+      "revision": "1.0 / October 2026",
+      "status": "format_revision_size_consistency_checked",
+      "technicalApproval": "No new validation of shipment-specific engineering controls or certification claimed."
+    },
+    {
+      "id": "measurement-installation-rev1-1",
+      "pages": 31,
+      "revision": "1.1",
+      "technicalRevision": "1",
+      "status": "owner_approved_locally_revised",
+      "warrantyYears": 2,
+      "modifiedPages": [
+        1,
+        4,
+        31
+      ],
+      "unchangedPagesPixelVerified": 28,
+      "ownerApproval": "Current company standard confirmed 2026-12-10; two-year comprehensive non-customer-caused defect coverage instructed."
+    }
+  ]
+}

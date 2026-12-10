@@ -1,0 +1,285 @@
+{
+  "reviewed": "2026-12-10",
+  "organization": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://zenithporcelain.com/#organization",
+    "name": "Zenith Porcelain",
+    "legalName": "ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ",
+    "url": "https://zenithporcelain.com/",
+    "description": "Türkiye merkezli Zenith Porcelain; büyük ebat porselen, kuvars ve doğal taş plakaları dijital ölçüm, teknik projelendirme, ileri üretim ve profesyonel uygulama süreçleriyle projeye özel ürünlere dönüştüren uygulamacı üreticidir.",
+    "slogan": "Porseleni yüzeyden ürüne dönüştüren mühendislik",
+    "foundingDate": "2023-12-19",
+    "identifier": [
+      {
+        "@type": "PropertyValue",
+        "propertyID": "MERSİS",
+        "value": "0997189034500001"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Ticaret Sicil No",
+        "value": "497339-5"
+      }
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+90-850-242-59-00",
+        "email": "info@zenithporcelain.com",
+        "availableLanguage": [
+          "tr",
+          "en"
+        ]
+      },
+      {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+90-222-255-54-00",
+        "email": "info@zenithporcelain.com",
+        "availableLanguage": [
+          "tr",
+          "en"
+        ]
+      }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/company/zenith-porcelain",
+      "https://www.instagram.com/zenith_porcelain/",
+      "https://www.facebook.com/profile.php?id=61590628896264",
+      "https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi"
+    ],
+    "knowsAbout": [
+      "Büyük ebat porselen plaka işleme",
+      "Mutfak tezgahı üretimi",
+      "Banyo tezgahı ve entegre porselen lavabo",
+      "Porselen masa üretimi",
+      "Mobilya kaplama",
+      "Duvar, zemin ve merdiven kaplamaları",
+      "Leica iCON iCS50 dijital ölçüm",
+      "GMM İtalyan 5 eksen CNC",
+      "Su jeti kesim",
+      "Dry Cut CNC cam kesim",
+      "3 mm porselen ve cam laminasyonu",
+      "OEM ve ihracat üretimi"
+    ],
+    "subjectOf": [
+      {
+        "@type": "Article",
+        "name": "Zenith Porcelain Avrupa pazarında büyümeyi hedefliyor",
+        "url": "https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Eskişehir Sanayi Odası"
+        }
+      },
+      {
+        "@type": "Article",
+        "name": "Zenith Porcelain/Cenk Tepegöz: Avrupa pazarında büyümeyi hedefliyoruz",
+        "url": "https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Ekonomim"
+        }
+      }
+    ],
+    "logo": "https://zenithporcelain.com/images/zenith-porcelain-logo-clean.png",
+    "telephone": "+90 222 255 54 00",
+    "email": "info@zenithporcelain.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
+      "addressLocality": "Şişli",
+      "addressRegion": "İstanbul",
+      "addressCountry": "TR"
+    }
+  },
+  "descriptionEn": "Zenith Porcelain is a Türkiye-based fabricator that purchases ready-made porcelain, quartz and natural-stone slabs and transforms them into project-specific products through digital measurement, technical planning, fabrication and installation.",
+  "whatsapp": "+90 850 242 59 00",
+  "locations": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://zenithporcelain.com/#istanbul-office",
+      "name": "Zenith Porcelain İstanbul Merkez Ofis",
+      "parentOrganization": {
+        "@id": "https://zenithporcelain.com/#organization"
+      },
+      "url": "https://zenithporcelain.com/lokasyonlar/istanbul-merkez-ofis",
+      "telephone": "+90 222 255 54 00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
+        "addressLocality": "Şişli",
+        "addressRegion": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "id": "istanbul-office",
+      "typeTr": "Merkez ofis",
+      "cityLabel": "İstanbul"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://zenithporcelain.com/#eskisehir-factory",
+      "name": "Zenith Porcelain Eskişehir Fabrika",
+      "parentOrganization": {
+        "@id": "https://zenithporcelain.com/#organization"
+      },
+      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-fabrika",
+      "telephone": "+90 222 255 54 00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "75. Yıl OSB, Osmangazi Caddesi No: 48",
+        "addressLocality": "Odunpazarı",
+        "addressRegion": "Eskişehir",
+        "addressCountry": "TR"
+      },
+      "id": "eskisehir-factory",
+      "typeTr": "Üretim tesisi",
+      "cityLabel": "Eskişehir Fabrika"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://zenithporcelain.com/#ankara-showroom",
+      "name": "Zenith Porcelain Ankara Showroom",
+      "parentOrganization": {
+        "@id": "https://zenithporcelain.com/#organization"
+      },
+      "url": "https://zenithporcelain.com/lokasyonlar/ankara-showroom",
+      "telephone": "+90 222 255 54 00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Siteler, Koçak Sk. No: 4",
+        "postalCode": "06160",
+        "addressLocality": "Altındağ",
+        "addressRegion": "Ankara",
+        "addressCountry": "TR"
+      },
+      "id": "ankara-showroom",
+      "typeTr": "Showroom",
+      "cityLabel": "Ankara"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://zenithporcelain.com/#eskisehir-showroom",
+      "name": "Zenith Porcelain Eskişehir Showroom",
+      "parentOrganization": {
+        "@id": "https://zenithporcelain.com/#organization"
+      },
+      "url": "https://zenithporcelain.com/lokasyonlar/eskisehir-showroom",
+      "telephone": "+90 222 255 54 00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bülent Ecevit Blv. No: 16, Batıkent",
+        "postalCode": "26180",
+        "addressLocality": "Tepebaşı",
+        "addressRegion": "Eskişehir",
+        "addressCountry": "TR"
+      },
+      "id": "eskisehir-showroom",
+      "typeTr": "Showroom",
+      "cityLabel": "Eskişehir"
+    }
+  ],
+  "countertopServiceCities": [
+    "Eskişehir",
+    "Ankara",
+    "Bursa",
+    "Kütahya",
+    "Bilecik",
+    "Yalova",
+    "Afyonkarahisar"
+  ],
+  "services": [
+    {
+      "id": "countertops",
+      "name": "Mutfak ve banyo tezgâhları",
+      "en": "Kitchen and bathroom countertops"
+    },
+    {
+      "id": "basins",
+      "name": "Porselen lavabo çözümleri",
+      "en": "Integrated porcelain basins"
+    },
+    {
+      "id": "tables",
+      "name": "Porselen masa ve sehpalar",
+      "en": "Porcelain tables and tabletops"
+    },
+    {
+      "id": "furniture",
+      "name": "3 mm porselen mobilya yüzeyleri",
+      "en": "3 mm porcelain furniture surfaces"
+    },
+    {
+      "id": "contract-fabrication",
+      "name": "CNC ve su jeti fason üretim",
+      "en": "CNC and waterjet contract fabrication"
+    },
+    {
+      "id": "lamination",
+      "name": "Cam-porselen laminasyonu",
+      "en": "Glass–porcelain lamination"
+    },
+    {
+      "id": "bespoke",
+      "name": "Mimari ve özel projeler",
+      "en": "Architectural and bespoke surfaces"
+    },
+    {
+      "id": "export-oem",
+      "name": "OEM ve ihracat üretimi",
+      "en": "OEM and export fabrication"
+    }
+  ],
+  "equipment": [
+    "Leica iCON iCS50 3D digital measurement",
+    "GMM Italian five-axis CNC",
+    "Waterjet cutting",
+    "Dry Cut CNC glass cutting",
+    "Glass–porcelain lamination"
+  ],
+  "facility": {
+    "indoorSquareMetres": 5000,
+    "outdoorSquareMetres": 8000
+  },
+  "scope": {
+    "tr": "Mutfak tezgâhlarında Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova ve Afyonkarahisar’da yerinde ölçü ve montaj hizmeti sunulur. Porselen lavabo, masa ve masa tablası siparişleri Türkiye geneline sevk edilir. Diğer hizmetler, ihracat ve varış yerindeki montaj sorumlulukları proje özelinde yazılı olarak belirlenir.",
+    "en": "On-site kitchen countertop measurement and installation are offered in Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova and Afyonkarahisar. Porcelain basins, tables and tabletops can be dispatched across Türkiye. Other services, export arrangements and destination installation responsibilities are agreed in writing for each project."
+  },
+  "visitingHours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opens": "08:00",
+    "closes": "19:00",
+    "closedDays": [
+      "Sunday"
+    ],
+    "tr": "Pazartesi–Cumartesi 08.00–19.00. Pazar kapalı.",
+    "en": "Monday–Saturday 08:00–19:00. Closed on Sunday."
+  },
+  "formerFactory": {
+    "status": "closed",
+    "addressLabel": "Teksan / Adahisar",
+    "currentLocationId": "eskisehir-factory"
+  },
+  "warranty": {
+    "years": 2,
+    "startsAt": "delivery",
+    "reviewed": "2026-12-10",
+    "confirmedByOwner": true,
+    "tr": "Zenith Porcelain tarafından teslim edilen ürün ve uygulamalar, teslim tarihinden itibaren 2 yıl süreyle, müşteri kullanımından kaynaklanmayan tüm malzeme, üretim ve montaj kusurlarına karşı garanti kapsamındadır. Bu kapsamdaki kusurlar ücretsiz giderilir. Daha önce verilmiş yazılı garanti taahhütleri ve müşterinin yasal hakları saklıdır.",
+    "en": "Products and applications delivered by Zenith Porcelain are covered for two years from delivery against all material, fabrication and installation defects not caused by customer use. Defects within this scope are remedied free of charge. Previous written warranty commitments and statutory customer rights remain unaffected."
+  },
+  "handbookApproval": {
+    "status": "approved_company_standard",
+    "technicalRevision": "1",
+    "ownerConfirmed": "2026-12-10"
+  }
+}

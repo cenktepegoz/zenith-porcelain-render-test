@@ -1,0 +1,615 @@
+{
+  "scope": "Single-run mobile Lighthouse diagnostics on this workstation, sequential runs without concurrent browser tests. Diagnostic snapshots do not establish field Core Web Vitals or statistical speed distributions. Live snapshot and local preview are distinct environments. TBT is not INP.",
+  "reports": {
+    "live_home_snapshot": {
+      "url": "https://zenithporcelain.com/",
+      "fetchTime": "2026-12-10T09:02:50.839Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1333.874,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1408.874,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 5.5,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1394.9550820002019,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 692578,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "displayValue": null
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 196 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 164 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 290 ms"
+        }
+      ]
+    },
+    "home_before": {
+      "url": "http://127.0.0.1:4390/",
+      "fetchTime": "2026-12-10T09:02:26.952Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1359.192,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1663.788,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 9.5,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1751.0958099967124,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 893065,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "displayValue": null
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 341 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 164 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 600 ms"
+        }
+      ]
+    },
+    "home_after": {
+      "url": "http://127.0.0.1:4390/",
+      "fetchTime": "2026-12-10T09:20:24.778Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1356.8812,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1662.0421000000001,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 7.5,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1356.8812,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 674243,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 149 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 22 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 600 ms"
+        }
+      ]
+    },
+    "arabic_before": {
+      "url": "http://127.0.0.1:4390/ar",
+      "fetchTime": "2026-12-10T09:10:36.907Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 88.0,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1353.9357,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 3906.887475,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 8,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1353.9357,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 692825,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "displayValue": null
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 247 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 111 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 600 ms"
+        }
+      ]
+    },
+    "arabic_after": {
+      "url": "http://127.0.0.1:4390/ar",
+      "fetchTime": "2026-12-10T09:20:40.372Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1353.8367,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1656.7142250000002,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 6.5,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1353.8367,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 453891,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 149 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 15 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 600 ms"
+        }
+      ]
+    },
+    "catalog_after": {
+      "url": "http://127.0.0.1:4390/koleksiyonlar",
+      "fetchTime": "2026-12-10T09:20:29.931Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1354.3366,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1354.3366,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 7,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0.0016994765441603883,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1354.3366,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 588538,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 55 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 149 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 15 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 540 ms"
+        }
+      ]
+    },
+    "product_after": {
+      "url": "http://127.0.0.1:4390/urunler/laminam-calacatta-oro-venato",
+      "fetchTime": "2026-12-10T09:20:35.358Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 100,
+      "warnings": [],
+      "metrics": {
+        "first-contentful-paint": {
+          "value": 1354.0682,
+          "unit": "millisecond"
+        },
+        "largest-contentful-paint": {
+          "value": 1506.1023,
+          "unit": "millisecond"
+        },
+        "total-blocking-time": {
+          "value": 7.5,
+          "unit": "millisecond"
+        },
+        "cumulative-layout-shift": {
+          "value": 0,
+          "unit": "unitless"
+        },
+        "speed-index": {
+          "value": 1354.0682,
+          "unit": "millisecond"
+        },
+        "total-byte-weight": {
+          "value": 447373,
+          "unit": "byte"
+        }
+      },
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      },
+      "browserUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "remainingLabOpportunities": [
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "displayValue": "Est savings of 28 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "displayValue": "Est savings of 60 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "displayValue": "Est savings of 149 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "displayValue": "Est savings of 12 KiB"
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "displayValue": "Est savings of 550 ms"
+        }
+      ]
+    }
+  },
+  "localBeforeAfter": {
+    "home": {
+      "transferBytesBefore": 893065,
+      "transferBytesAfter": 674243,
+      "lcpMsBefore": 1663.788,
+      "lcpMsAfter": 1662.0421000000001
+    },
+    "arabic": {
+      "transferBytesBefore": 692825,
+      "transferBytesAfter": 453891,
+      "lcpMsBefore": 3906.887475,
+      "lcpMsAfter": 1656.7142250000002
+    }
+  },
+  "fieldData": {
+    "url": "https://zenithporcelain.com/",
+    "observation": "HTTP Error 429: Too Many Requests",
+    "scope": "API response only; no conclusion about site performance or CrUX availability."
+  },
+  "responsiveMedia": {
+    "sources": 136,
+    "allOriginalInputsMatchPinnedBaseline": true,
+    "cachedRebuild": "136 sources; 0 generated; 136 output-hash-verified cache hits.",
+    "immutableScope": "Only content-addressed image URLs. Original images, fonts, PDFs and other mutable documents retain existing policies.",
+    "failureRecovery": "A derivative network failure before hydration recovers to the same original image; verified by browser test."
+  },
+  "remainingAcceptance": [
+    "Verify deployed priority templates, including solution/project pages not represented by these four local samples.",
+    "Verify mobile field p75 LCP <=2500 ms, INP <=200 ms and CLS <=0.1 with sufficient CrUX or consented RUM data; public API returned HTTP 429 in this session.",
+    "Evaluate CSS, fonts and interaction performance against field evidence after release."
+  ],
+  "references": [
+    "https://web.dev/articles/optimize-lcp",
+    "https://developers.google.com/speed/docs/insights/v5/about"
+  ]
+}
