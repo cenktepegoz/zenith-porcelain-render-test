@@ -1,0 +1,79 @@
+[
+  {
+    "url": "https://zenithporcelain.com/",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-MjZjMzI5YmQtNDU3ZS00NjQ0LWIwMTAtODQ2NDk4N2Y1YWI1' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "https://www.zenithporcelain.com/",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-OGY4ZjMyYjItZDUyZC00OGY3LThlYzAtNmZhMDIyZjU0ODU3' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "http://zenithporcelain.com/",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-ZjliZDQ1NTctYzViYS00ZmE2LTg5OTYtODg3Zjk3MGI4NTMy' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "https://zenithporcelain.com/de",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/de",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-ZDY0OWQ5NzgtZTBmZC00NmM4LWExZDItNjA2ZWU1M2IzMWUw' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "https://zenithporcelain.com/ar",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/ar",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-YWY4ZTI4YmYtZjJlOC00YjQ0LTk0YzMtNDU5NjZjZjdmMzhj' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "https://zenithporcelain.com/robots.txt",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/robots.txt",
+    "headers": {
+      "Content-Type": "text/plain",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-Yjc3ZDNkZDEtNTBlMC00MzkwLThjYWItODE4MTY5OGYxNmE0' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  },
+  {
+    "url": "https://zenithporcelain.com/sitemap.xml",
+    "status": 200,
+    "finalUrl": "https://zenithporcelain.com/sitemap.xml",
+    "headers": {
+      "Content-Type": "application/xml",
+      "Cache-Control": "private, no-store",
+      "content-security-policy": "default-src 'self'; script-src 'self' 'nonce-MjhlNzY1OTMtODg5MS00OTAyLWFkZWEtNzgzMjBiNGNmZGQ4' 'strict-dynamic' 'wasm-unsafe-eval' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests",
+      "strict-transport-security": "max-age=31536000"
+    }
+  }
+]

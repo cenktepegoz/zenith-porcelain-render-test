@@ -1,0 +1,266 @@
+{
+  "expectedCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+  "observationComplete": true,
+  "postMatchSeconds": 949,
+  "samples": [
+    {
+      "time": "2026-12-10T12:13:32.407190+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "renewal-light-2026-12-03",
+        "timestamp": "2026-12-10T12:13:32.899Z"
+      },
+      "matches": false,
+      "latencySeconds": 0.388
+    },
+    {
+      "time": "2026-12-10T12:14:02.798772+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:14:03.245Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.339
+    },
+    {
+      "time": "2026-12-10T12:14:33.141147+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:14:33.652Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.439
+    },
+    {
+      "time": "2026-12-10T12:15:03.581619+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:15:04.194Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.519
+    },
+    {
+      "time": "2026-12-10T12:15:34.106436+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:15:34.596Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.458
+    },
+    {
+      "time": "2026-12-10T12:16:04.569559+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:16:05.074Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.419
+    },
+    {
+      "time": "2026-12-10T12:16:34.994675+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:16:35.378Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.312
+    },
+    {
+      "time": "2026-12-10T12:17:05.311506+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:17:05.813Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.415
+    },
+    {
+      "time": "2026-12-10T12:17:35.730621+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:17:36.157Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.324
+    },
+    {
+      "time": "2026-12-10T12:18:06.060390+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:18:06.598Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.503
+    },
+    {
+      "time": "2026-12-10T12:18:36.566876+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:18:37.133Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.456
+    },
+    {
+      "time": "2026-12-10T12:19:07.028554+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:19:07.631Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.505
+    },
+    {
+      "time": "2026-12-10T12:19:37.536981+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:19:38.242Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.674
+    },
+    {
+      "time": "2026-12-10T12:20:08.216446+00:00",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "geo-2026-12-10",
+        "baseVersion": "renewal-light-2026-12-03",
+        "sourceCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+        "timestamp": "2026-12-10T12:20:08.593Z"
+      },
+      "matches": true,
+      "latencySeconds": 0.271
+    },
+    {
+      "time": "2026-12-10T12:20:38.489116+00:00",
+      "error": "URLError",
+      "latencySeconds": 18.199
+    },
+    {
+      "time": "2026-12-10T12:21:26.694363+00:00",
+      "error": "URLError",
+      "latencySeconds": 19.36
+    },
+    {
+      "time": "2026-12-10T12:22:16.055846+00:00",
+      "error": "URLError",
+      "latencySeconds": 18.23
+    },
+    {
+      "time": "2026-12-10T12:23:04.292645+00:00",
+      "error": "URLError",
+      "latencySeconds": 10.012
+    },
+    {
+      "time": "2026-12-10T12:23:44.310197+00:00",
+      "error": "URLError",
+      "latencySeconds": 10.012
+    },
+    {
+      "time": "2026-12-10T12:24:24.327687+00:00",
+      "error": "URLError",
+      "latencySeconds": 16.423
+    },
+    {
+      "time": "2026-12-10T12:25:10.757367+00:00",
+      "error": "URLError",
+      "latencySeconds": 18.055
+    },
+    {
+      "time": "2026-12-10T12:25:58.819308+00:00",
+      "error": "URLError",
+      "latencySeconds": 16.382
+    },
+    {
+      "time": "2026-12-10T12:26:45.204441+00:00",
+      "error": "URLError",
+      "latencySeconds": 10.013
+    },
+    {
+      "time": "2026-12-10T12:27:25.220058+00:00",
+      "error": "URLError",
+      "latencySeconds": 10.012
+    },
+    {
+      "time": "2026-12-10T12:28:05.237849+00:00",
+      "error": "URLError",
+      "latencySeconds": 10.013
+    },
+    {
+      "time": "2026-12-10T12:28:45.254620+00:00",
+      "error": "URLError",
+      "latencySeconds": 17.702
+    },
+    {
+      "time": "2026-12-10T12:29:32.962923+00:00",
+      "error": "URLError",
+      "latencySeconds": 19.555
+    }
+  ]
+}

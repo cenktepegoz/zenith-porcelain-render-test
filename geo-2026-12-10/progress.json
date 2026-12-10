@@ -2,44 +2,55 @@
   "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
   "status": "active",
   "date": "2026-12-10",
-  "publication_status": "not_deployed",
+  "publication_status": "live_verified_with_observation_limitation",
   "tasks": [
     {
       "id": "identity",
       "requirement": "Şirket kimliği ve ortak veri",
       "status": "in_progress",
-      "local_verified": "Location identity, addresses and hours in TR/EN detail/contact directories and DE/ES/IT/AR contact/profile pages read shared company data; English legal-registry prose and public PDF consistency remain to review."
+      "local_verified": "Location identity, addresses and hours in TR/EN detail/contact directories and DE/ES/IT/AR contact/profile pages read shared company data; English legal-registry prose and public PDF consistency remain to review.",
+      "priority": "P0",
+      "completion_criterion_tr": "Kurum adı, yasal unvan, telefon, adres, hizmet rolü ve kayıt bilgileri görünür HTML, JSON-LD, JSON ve PDF arasında eşleşir; resmî kayıt değişiklikleri kanıtla doğrulanır."
     },
     {
       "id": "locations",
       "requirement": "Lokasyonlar ve ziyaret saatleri",
-      "status": "local_verified",
+      "status": "live_verified",
       "local_verified": "Eight TR/EN detail pages use shared addresses, telephone and confirmed hours; location-specific descriptions, directions, cross-links and same-location language switching. Factory closure notice included. Index aliases redirect to contact directories.",
       "remaining_acceptance": [
         "Verify deployed pages and search-engine indexing after release.",
         "Confirm the actual map destination/entrance and owner-approved place IDs before replacing address-search links.",
         "GBP/Yandex/directory changes remain separate access-controlled tasks; holiday exceptions and location photography require evidence."
-      ]
+      ],
+      "live_validation": "Published approved source tree; applicable production browser and HTTP checks passed on 2026-12-10. Other acceptance requirements remain separate.",
+      "priority": "P0",
+      "completion_criterion_tr": "Sekiz TR/EN sayfa canlı doğrulandı; harita girişi ve platform place ID bilgisi şirketçe teyit edilir; özel gün saatleri ayrıca tanımlanır."
     },
     {
       "id": "nap-yandex",
       "requirement": "Yandex No:50/48 düzeltmesi",
-      "status": "access_required"
+      "status": "access_required",
+      "priority": "P0",
+      "completion_criterion_tr": "Yandex yayımlanmış kaydında yapılandırılmış bina numarası 48 ve Pzt–Cmt 08:00–19:00/Pazar kapalı görünür; işletme kimliği ve yorumlar korunur; pin giriş teyidiyle düzeltilir."
     },
     {
       "id": "nap-directories",
       "requirement": "Eski dış rehber adresleri",
-      "status": "access_required"
+      "status": "access_required",
+      "priority": "P0",
+      "completion_criterion_tr": "Taş Rehber, Bioyla ve Aratsana yayımlanmış kayıtlarında eski Teksan/Adahisar yerine güncel fabrika adresi ve teyitli saatler görünür; işlem alındısı yayımlanmış düzeltme sayılmaz."
     },
     {
       "id": "gbp",
       "requirement": "Google Business Profile doğrulaması",
-      "status": "access_required"
+      "status": "access_required",
+      "priority": "P0",
+      "completion_criterion_tr": "Gerçek dört lokasyonun uygun profil türü, sahiplik/doğrulama durumu, yinelenen kayıtlar, adres/saatler ve kategori/hizmet kapsamı hesap içinden incelenir; kamuya açık sonuçla teyit edilir."
     },
     {
       "id": "languages",
       "requirement": "DE/ES/IT/AR konuya özel içerik",
-      "status": "local_verified",
+      "status": "live_verified",
       "local_verified_locales": {
         "de": 23,
         "es": 23,
@@ -48,7 +59,10 @@
       },
       "remaining_locales": [],
       "local_verified": "Unique page-specific body copy, editorial SEO and social titles, service schema, reference attribution, native contact facts, related links, and responsive hero layouts.",
-      "remaining": "Deployed checks and native professional review before publication claims."
+      "remaining": "Deployed checks and native professional review before publication claims.",
+      "live_validation": "Published approved source tree; applicable production browser and HTTP checks passed on 2026-12-10. Other acceptance requirements remain separate.",
+      "priority": "P1",
+      "completion_criterion_tr": "92 DE/ES/IT/AR konu sayfası canlı işlev ve mobil kontrollerden geçti; teknik terminoloji için ana dil editörü onayı takip edilir; olmayan dil karşılığına bağlantı verilmez."
     },
     {
       "id": "hreflang",
@@ -59,19 +73,26 @@
         "with_html_alternates": 405,
         "errors": 0
       },
-      "remaining": "Verify deployed responses and Search Console indexing; professional translation review remains recommended."
+      "remaining": "Verify deployed responses and Search Console indexing; professional translation review remains recommended.",
+      "priority": "P1",
+      "completion_criterion_tr": "429 canlı URL ve 405 alternatifli sayfa karşılıklılık kontrolünden geçti; Google seçtiği canonical ve indeks durumu Search Console üzerinden ayrıca doğrulanır."
     },
     {
       "id": "comparison",
       "requirement": "Kaynağı belirsiz performans puanları",
-      "status": "local_verified"
+      "status": "live_verified",
+      "live_validation": "Published approved source tree; applicable production browser and HTTP checks passed on 2026-12-10. Other acceptance requirements remain separate.",
+      "priority": "P1",
+      "completion_criterion_tr": "Belgesiz puan/grafik kaldırıldı; her kıyaslama ürün/standart/test koşulu ve kaynakla sınırlanır; seçim rehberi tarihli gözden geçirme kaydıyla sürdürülür."
     },
     {
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
       "status": "in_progress",
       "product_source_review": "117 source records; 87 models have at least one manufacturer-checked technical field. 30 have no checked technical fields. Current expansion adds 16 UK-market Dekton records, 16 Kale model/color records with 44 accepted product-code combinations, Gemma Bronze and Marble Sequoia. This is not complete verification of all technical fields.",
-      "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained."
+      "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained.",
+      "priority": "P1",
+      "completion_criterion_tr": "Her teknik vaat için ürün, üretici belgesi, tarih/sürüm ve koşul kaydı bulunur; kaynaksız kesin dayanım/garanti ifadeleri yayınlanmaz; tüm rehberlerde iddia envanteri tamamlanır."
     },
     {
       "id": "gallery",
@@ -82,12 +103,16 @@
         "For every retained asset, match the exact photograph to its original publisher or photographer and obtain a reusable rights record. Current publisher links corroborate project identity only.",
         "Confirm Zenith fabrication/installation role from project evidence before promoting any archive reference to a completed Zenith case.",
         "Release and verify visible attribution and image loading on production."
-      ]
+      ],
+      "priority": "P1",
+      "completion_criterion_tr": "47 görselin kaynak/rol envanteri var; her gerçek proje iddiası için fotoğraf kaynağı, kullanım izni, Zenith iş kapsamı ve tarih belgelendirilir; temsili görsel açıkça etiketlenir."
     },
     {
       "id": "cases",
       "requirement": "3–5 belgeli gerçek proje",
-      "status": "evidence_required"
+      "status": "evidence_required",
+      "priority": "P1",
+      "completion_criterion_tr": "Yayın izni olan 3–5 gerçek proje: şehir, yıl, malzeme/kod, kalınlık, Zenith rolü, teknik problem/çözüm, özgün görseller ve referans onayı; özel kişi bilgileri izin olmadan yayımlanmaz."
     },
     {
       "id": "product-data",
@@ -99,36 +124,49 @@
       "local_implementation": "87 models with selected source-checked fields. Kale model/color pages identify each of 44 manufacturer codes separately across T-One, Kalesinterflex and Kalebodur. Seven internally inconsistent source records and five smaller tiles are excluded, along with two incomplete/unfetched records. UK-market source scope is explicit. Florim Sequoia distinguishes nominal format from 6 mm manufacturing size and mesh-backing scope.",
       "remaining_acceptance": "30 models have no checked technical fields: Belenco 20, Laminam 6, Kale 4. For all 117, exact current supply, weight, applicable installation requirements, certifications and product-specific document scope still require verification. A generic manufacturer catalogue is not evidence for a model; archive URLs and model identities remain traceable.",
       "pdf_backed_models": 15,
-      "verification_definition": "At least one checked technical field per counted model; not a complete technical dossier."
+      "verification_definition": "At least one checked technical field per counted model; not a complete technical dossier.",
+      "priority": "P1",
+      "completion_criterion_tr": "117 ürünün 87’sinde en az bir doğrulanmış teknik alan var; 30 ürünün eksikleri üretici/model bazında tamamlanır. Her üründe kombinasyon, ağırlık, belge, uygulama uygunluğu ve güncel bulunurluk ayrıca teyit edilir; arşiv stok ilanı değildir."
     },
     {
       "id": "schema",
       "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
       "status": "in_progress",
       "product_local_change": "Code-specific Kale references use CollectionPage/ItemList with separate Product entries and actual manufacturer brands. Different brands are not combined into a ProductGroup. Other product pages publish only checked technical properties; unsupported offers, ratings and certifications remain absent.",
-      "location_local_change": "LocalBusiness details render where their addresses are visible: one entity per location detail page, four in location directories/profiles. Global layout keeps Organization/WebSite and stable location references. No fabricated coordinates, ratings or images."
+      "location_local_change": "LocalBusiness details render where their addresses are visible: one entity per location detail page, four in location directories/profiles. Global layout keeps Organization/WebSite and stable location references. No fabricated coordinates, ratings or images.",
+      "priority": "P1",
+      "completion_criterion_tr": "Görünür içerikle uyumlu kurum/lokasyon/ürün/hizmet grafiği; ürün kodu/marka/kombinasyon ayrımı korunur. Sözdizimi denetimi zengin sonuç veya AI seçimi garantisi sayılmaz."
     },
     {
       "id": "service-scope",
       "requirement": "Montaj, sevkiyat ve ihracat ayrımı",
-      "status": "in_progress"
+      "status": "in_progress",
+      "priority": "P1",
+      "completion_criterion_tr": "Yerinde ölçü/montaj verilen yedi şehir, Türkiye geneli ürün sevkiyatı ve ihracat ayrı açıklanır; proje teklifi ürün, sevkiyat, montaj ve saha işlerini yazılı belirler."
     },
     {
       "id": "ai-profile",
       "requirement": "HTML/JSON/llms/PDF tutarlılığı",
       "status": "in_progress",
       "location_local_change": "HTML, company JSON and llms-full canonical location URLs now resolve to the same four Turkish detail pages; English alternates are reciprocal.",
-      "capability_pdf_local_change": "English company PDF now shares master company facts with HTML/JSON/llms; generated in the build rather than maintained as a separate static copy."
+      "capability_pdf_local_change": "English company PDF now shares master company facts with HTML/JSON/llms; generated in the build rather than maintained as a separate static copy.",
+      "priority": "P1",
+      "completion_criterion_tr": "HTML, şirket JSON’u, llms profilleri ve PDF aynı güncel şirket verisini taşır; llms.txt Google için sıralama etkisi sayılmaz; değişiklik sahibi ve gözden geçirme tarihi tanımlıdır."
     },
     {
       "id": "homepage",
       "requirement": "İlk ekranda açık hizmet tanımı",
-      "status": "local_verified"
+      "status": "live_verified",
+      "live_validation": "Published approved source tree; applicable production browser and HTTP checks passed on 2026-12-10. Other acceptance requirements remain separate.",
+      "priority": "P1",
+      "completion_criterion_tr": "İlk ekran Zenith’in plaka üreticisi değil işleyen uygulamacı üretici olduğunu açıklar; showroom, teklif ve WhatsApp erişimi mobilde çalışır."
     },
     {
       "id": "guides",
       "requirement": "Satın alma ve teknik rehberler",
-      "status": "in_progress"
+      "status": "in_progress",
+      "priority": "P1",
+      "completion_criterion_tr": "Karar verme rehberleri özgün saha bilgisi, sorumlu editör, tarih ve kaynak içerir; uygun ürün/lokasyon/teklif sayfasına bağlanır; FAQ içeriği kullanıcı yararı içindir, Google FAQ zengin sonucu hedeflenmez."
     },
     {
       "id": "linking",
@@ -136,7 +174,9 @@
       "status": "in_progress",
       "product_local_change": "All 12 TR/EN brand guides now link their 117 models to the matching internal product page and retain a separate manufacturer-source link. Brand finish labels use the same source-checked catalog data as product pages.",
       "location_local_change": "TR/EN contact and profile directories link to all four location pages. DE/ES/IT/AR contact/profile cards label their Turkish detail links. Location pages link to their language counterpart and other real locations.",
-      "internal_audit_local_verified": "429 sitemap pages, 2606 distinct internal hrefs: zero HTTP errors and missing SSR fragment targets. Reserved #top fragments excluded as native document-top links. Four unpublished language destinations removed from next-generation kitchen menus using shared publication availability; 14 brand skip-link targets corrected and keyboard focus tested."
+      "internal_audit_local_verified": "429 sitemap pages, 2606 distinct internal hrefs: zero HTTP errors and missing SSR fragment targets. Reserved #top fragments excluded as native document-top links. Four unpublished language destinations removed from next-generation kitchen menus using shared publication availability; 14 brand skip-link targets corrected and keyboard focus tested.",
+      "priority": "P1",
+      "completion_criterion_tr": "429 sayfa ve 2.606 iç bağlantı canlı taramada hatasız; yeni içerik aynı kontrolle doğrulanır; ürün–rehber–uygulama–teklif bağı korunur."
     },
     {
       "id": "pdf",
@@ -145,17 +185,23 @@
       "local_product_verified": "15 models link to manufacturer PDF documents. Florim Sequoia uses current 05/2026 catalogue page 109: model table lists 6/12 mm, 6 mm rectified manufacturing size 1597x3197 mm with no mesh, and 12 mm STU mesh backing. No 20 mm model option is inferred from the general brand logo.",
       "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review.",
       "company_profile_local_verified": "Two-page English capability PDF is generated at build time from company-data.json, location-pages.ts and capability-resource.ts. Revision 1.1, review date, identity, addresses, hours, scope and seven URI links checked by extraction/rendering and HTTP/HTML/schema tests. Handbook approved by owner; two-year broad warranty implemented in shared company data and revised PDF.",
-      "company_profile_delivery": "Versioned Revision 1.1 PDF URL; legacy stable filename redirects to it. HTML uses the new version URL, preventing reuse of a cached old PDF through the new download cards."
+      "company_profile_delivery": "Versioned Revision 1.1 PDF URL; legacy stable filename redirects to it. HTML uses the new version URL, preventing reuse of a cached old PDF through the new download cards.",
+      "priority": "P1",
+      "completion_criterion_tr": "31 sayfa teknik el kitabı ve EN yetkinlik PDF’si Rev1.1 canlı; eski dosyalar güncele yönlenir; 2 yıl garantisi ve onaylı şirket bilgileri HTML ile eşleşir; eski yazılı taahhütler saklıdır."
     },
     {
       "id": "media",
       "requirement": "Gerçek üretim görsel ve videoları",
-      "status": "evidence_required"
+      "status": "evidence_required",
+      "priority": "P1",
+      "completion_criterion_tr": "Gerçek CNC/su jeti/ölçüm/kalite/montaj çekimleri için izin, kaynak, tarih ve açıklama tutulur; erişilebilir altyazı ve kısa teknik anlatım hazırlanır; temsili içerik gerçek üretim kanıtı sayılmaz."
     },
     {
       "id": "indexation",
       "requirement": "Search Console indeks ve canonical doğrulaması",
-      "status": "access_required"
+      "status": "access_required",
+      "priority": "P0",
+      "completion_criterion_tr": "Search Console alan adı mülkü ve URL denetimi erişimiyle örnek şablonlar ve kritik yeni lokasyonlar kontrol edilir; Google canonical, son tarama, robots ve indeks gerekçeleri kaydedilir."
     },
     {
       "id": "performance",
@@ -169,32 +215,47 @@
       ],
       "field_status": "Not verified. Public PageSpeed API returned HTTP 429; no INP/CrUX claim.",
       "local_media": "136 original inputs match the pinned baseline. AVIF/WebP assets use content-hashed URLs with immutable caching limited to those URLs; original/PDF policies unchanged. Pre-hydration derivative failures recover to the same original image.",
-      "lab_snapshot_commit": "acae81a0c93c71326ed7423231b9c524c60b99cc"
+      "lab_snapshot_commit": "acae81a0c93c71326ed7423231b9c524c60b99cc",
+      "priority": "P1",
+      "completion_criterion_tr": "Yerel laboratuvar sonuçları saha verisinden ayrı tutulur; yeterli örnek oluştuğunda mobil LCP/INP/CLS 75. yüzdelik değerleri CrUX/Search Console üzerinden değerlendirilir; PSI kota hatası başarılı ölçüm sayılmaz."
     },
     {
       "id": "bot-logs",
       "requirement": "Gerçek bot IP erişimi ve engeller",
-      "status": "access_required"
+      "status": "access_required",
+      "priority": "P1",
+      "completion_criterion_tr": "Sunucu/WAF kayıtlarında bot user-agent yanında sağlayıcının resmî IP doğrulama yöntemi uygulanır; gerçek bot yanıtları, robots ve engeller incelenir; isim taklidi doğrulanmış bot sayılmaz."
     },
     {
       "id": "measurement",
       "requirement": "AI görünürlüğü ve nitelikli talep ölçümü",
-      "status": "in_progress"
+      "status": "in_progress",
+      "priority": "P1",
+      "completion_criterion_tr": "AI alan adı yönlendirmesi ve kişisel parametre temizliği canlı test edildi. GA4 edinim, GSC sayfa/sorgu ve CRM teklif/satış kimlikleri erişimle eşleştirilir; AI yanıtı atıf örneklemi model/sürüm/tarih/konumla kaydedilir."
     },
     {
       "id": "conversion",
       "requirement": "WhatsApp niyeti, mesaj, teklif ve satış ayrımı",
-      "status": "in_progress"
+      "status": "in_progress",
+      "priority": "P0",
+      "completion_criterion_tr": "WhatsApp tıklaması ve mesaj hazırlama, gönderilmiş talep/teklif/satıştan ayrı ölçülür. Gerçek mesajın işletmeye ulaşması ve CRM kaydı kontrollü uçtan uca işlemle kanıtlanır."
     },
     {
       "id": "authority",
       "requirement": "Dış proje referansları ve teknik yayınlar",
-      "status": "evidence_required"
+      "status": "evidence_required",
+      "priority": "P1",
+      "completion_criterion_tr": "Gerçek proje ortakları, üreticiler, mimarlar ve teknik yayınlardan hak edilmiş kaynaklı atıflar geliştirilir; ücretli/sahte yorum veya yapay marka anması başarı ölçüsü yapılmaz."
     },
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "status": "in_progress"
+      "status": "live_verified_with_observation_limitation",
+      "remaining_acceptance": [
+        "A clean independent reachability observation is still needed to establish uninterrupted availability; local probe errors were not conclusively attributed. Render p95 metric was unavailable."
+      ],
+      "priority": "P0",
+      "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır."
     }
   ],
   "confirmed_facts": {
@@ -268,5 +329,36 @@
     "date": "2026-12-10",
     "reviewedHead": "9a6be514c0a559053bd0520d489e9242385f7ffc",
     "scope": "Publish verified GEO package to existing production service; evidence gaps remain tracked."
+  },
+  "live_release": {
+    "date": "2026-12-10",
+    "mergeCommit": "4e972d6eee10a0cfc15e41eb6e1827f13d50f1c9",
+    "testedTree": "0a7d58782f0120dd01af0647c2ec8815df85e569",
+    "deployId": "dep-dcd9d1ec6qcc73d4e7qg",
+    "healthVersion": "geo-2026-12-10",
+    "routes": 429,
+    "internalHrefs": 2606,
+    "routeOrLinkErrors": 0,
+    "browserSuitePassed": 35,
+    "browserSuiteFailed": 1,
+    "failureScope": "Preview-only helper tries to create a second GA4 instance on production. Replaced by actual deployed consent/attribution probe, passed with all Google requests mocked.",
+    "localizedConsentLocalesPassed": 4,
+    "searchIndexationConfirmed": false,
+    "observationComplete": true,
+    "observationOutcome": "Inconclusive for uninterrupted client reachability: 13 URLError samples during a 949-second local observation. Render showed no app-error logs or HTTP 5xx series; client-aborted 499 responses were present. Later independent domain and service checks returned 200 and exact source commit. No claim of uninterrupted uptime or server-side p95.",
+    "schemaPages": 429,
+    "jsonldBlocks": 837,
+    "schemaSyntaxOrHostErrors": 0,
+    "rankingGuarantee": false
+  },
+  "pendingFollowup": {
+    "id": "laminam-grade-units",
+    "status": "locally_verified_not_published",
+    "problem": "Laminam manufacturer designation numerals were suffixed with mm and shared numeric millimetre filter values. Manufacturer catalogue demonstrates Laminam 5 can be 5.8 mm.",
+    "fix": "Distinct manufacturer-grade labels and filters; no mm unit on grade schema or visible groups; no cross-series physical-thickness inference.",
+    "productionBuild": "passed",
+    "targetedBrowserTests": 11,
+    "typescript": "passed",
+    "evidence": "verification/laminam-designation-units-review.json"
   }
 }

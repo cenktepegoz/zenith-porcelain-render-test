@@ -1702,7 +1702,7 @@
      }
    ]
  }
---- a/app/company-data.json
+--- /dev/null
 +++ b/app/company-data.json
 @@ -0,0 +1,285 @@
 +{
@@ -1990,7 +1990,7 @@
 +    "ownerConfirmed": "2026-12-10"
 +  }
 +}
---- a/app/company-schema.ts
+--- /dev/null
 +++ b/app/company-schema.ts
 @@ -0,0 +1,27 @@
 +import company from './company-data.json' with {type:'json'};
@@ -2020,7 +2020,7 @@
 +    })),
 +  },
 +};
---- a/scripts/generate-company-profile.mjs
+--- /dev/null
 +++ b/scripts/generate-company-profile.mjs
 @@ -0,0 +1,27 @@
 +import fs from 'node:fs';
@@ -2050,7 +2050,7 @@
 + else fs.writeFileSync(path.join(root,file),text);
 +}
 +console.log(`${process.argv.includes('--check')?'Verified':'Generated'} company JSON and AI profiles from app/company-data.json`);
---- a/tests/release/geo.spec.ts
+--- /dev/null
 +++ b/tests/release/geo.spec.ts
 @@ -0,0 +1,71 @@
 +import {test, expect} from '@playwright/test';
@@ -2195,7 +2195,7 @@
      const key = context.path + ':' + context.language;
      if (key !== lastPage && send('page_view')) lastPage = key;
      completeLanguage();
---- a/tests/release/attribution.spec.ts
+--- /dev/null
 +++ b/tests/release/attribution.spec.ts
 @@ -0,0 +1,37 @@
 +import {test, expect} from '@playwright/test';
@@ -2235,8 +2235,8 @@
 +  const result=await page.evaluate(()=>(window as any).__qaResult);
 +  expect(result).toEqual({analytics:null,created:0});
 +});
-Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png
---- a/app/components/localized-editorial-body.tsx
+Binary files a/public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png and /dev/null differ
+--- /dev/null
 +++ b/app/components/localized-editorial-body.tsx
 @@ -0,0 +1,52 @@
 +import {locationSchema} from '../location-schema';
@@ -2291,7 +2291,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    <nav className="localized-related" aria-label={t.related}><h2>{t.related}</h2><ul>{page.links.map(key=><li key={key}><a href={localizedHref(locale,key)}>{localizedEditorial(locale,key)?.title||key} ↗</a></li>)}</ul></nav>
 +  </article>;
 +}
---- a/app/localized-editorial/types.ts
+--- /dev/null
 +++ b/app/localized-editorial/types.ts
 @@ -0,0 +1,10 @@
 +import type { LocalizedPageKey } from '../localized-routes';
@@ -2304,7 +2304,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  sections:{heading:string;text:string}[];
 +  links:LocalizedPageKey[];
 +};
---- a/app/localized-editorial/de.ts
+--- /dev/null
 +++ b/app/localized-editorial/de.ts
 @@ -0,0 +1,234 @@
 +import type { EditorialPage } from './types';
@@ -2541,7 +2541,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    ],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
 +  },
 +} satisfies Record<string, EditorialPage>;
---- a/app/localized-editorial/es.ts
+--- /dev/null
 +++ b/app/localized-editorial/es.ts
 @@ -0,0 +1,164 @@
 +import type {EditorialPage} from './types';
@@ -2708,7 +2708,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    sections:[{heading:'Coordinar superficie, soporte y herrajes',text:'Comparta tipo de mueble, dimensiones, producto y cantidad. Frentes, mesas y consolas requieren apoyos y conexiones distintos. Taladros, herrajes y cantos deben ajustarse al soporte elegido y a la manipulación prevista.'},{heading:'De la muestra a la repetición',text:'En series de muebles conviene aprobar muestra, dibujo de la tabla, cotas de conexión y criterios de calidad. Se puede estudiar una laminación con vidrio para el proyecto. Esta posibilidad no valida cualquier dimensión ni reemplaza la revisión de la unión real con el mueble.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
 +  },
 +} satisfies Record<string,EditorialPage>;
---- a/app/localized-editorial/index.ts
+--- /dev/null
 +++ b/app/localized-editorial/index.ts
 @@ -0,0 +1,10 @@
 +import {germanEditorial} from './de';
@@ -2721,7 +2721,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export function localizedEditorial(locale:string,pageKey:string):EditorialPage|undefined {
 +  return pages[locale]?.[pageKey];
 +}
---- a/app/localized-editorial.css
+--- /dev/null
 +++ b/app/localized-editorial.css
 @@ -0,0 +1,20 @@
 +.localized-editorial{padding-block:clamp(48px,7vw,100px);max-width:1260px;margin-inline:auto;line-height:1.75;overflow-wrap:anywhere}
@@ -2744,7 +2744,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +
 +.locale-hero>picture{position:absolute;inset:0;width:100%;height:100%;display:block}
 +.locale-hero>picture>img{width:100%;height:100%;object-fit:cover}
---- a/tests/release/localized-content.spec.ts
+--- /dev/null
 +++ b/tests/release/localized-content.spec.ts
 @@ -0,0 +1,112 @@
 +import {test,expect} from '@playwright/test';
@@ -2917,7 +2917,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
      {items.map(({ label, href, icon: Icon, active, external }) => <a
        key={label} href={href}
        className={[active ? "is-active" : "", external ? "dock-whatsapp" : ""].filter(Boolean).join(" ") || undefined}
---- a/scripts/verify-hreflang.mjs
+--- /dev/null
 +++ b/scripts/verify-hreflang.mjs
 @@ -0,0 +1,32 @@
 +import fs from 'node:fs/promises';
@@ -2952,7 +2952,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +}
 +const report={total:records.length,withAlternates:records.filter(record=>record.alternates.length).length,checkedAt:new Date().toISOString(),errors,scope:'Preview HTTP status; exact normalized canonical; language targets; reciprocal HTML hreflang; sitemap/HTML consistency. Content equivalence still requires editorial review.'};
 +await fs.mkdir(new URL('../qa',import.meta.url),{recursive:true});await fs.writeFile(new URL('../qa/hreflang-review.json',import.meta.url),JSON.stringify(report,null,2));console.log(JSON.stringify(report));if(errors.length)process.exitCode=1;
---- a/app/localized-editorial/it.ts
+--- /dev/null
 +++ b/app/localized-editorial/it.ts
 @@ -0,0 +1,164 @@
 +import type {EditorialPage} from './types';
@@ -3119,7 +3119,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    sections:[{heading:'Coordinare superficie, supporto e ferramenta',text:'Condividete tipo di mobile, dimensioni, prodotto e quantità. Frontali, tavoli e consolle richiedono appoggi e collegamenti diversi. Fori, ferramenta e bordi devono essere adatti al supporto scelto e alla movimentazione prevista.'},{heading:'Dal campione alla serie',text:'Nelle serie d’arredo conviene approvare campione, disegno della lastra, quote di collegamento e criteri qualitativi. Si può valutare una laminazione con vetro specifica per il progetto. Questa possibilità non approva qualsiasi dimensione e non sostituisce la verifica della connessione reale al mobile.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
 +  },
 +} satisfies Record<string,EditorialPage>;
---- a/app/localized-editorial/ar.ts
+--- /dev/null
 +++ b/app/localized-editorial/ar.ts
 @@ -0,0 +1,164 @@
 +import type {EditorialPage} from './types';
@@ -3320,7 +3320,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  }));
  export const surfaceHref = (id:string, en=false) => `${en?'/en/products':'/urunler'}/${id}`;
  export function enquiryHref(en=false, intent='quote', product?:string) {
-@@ -23,3 +26,25 @@
+@@ -23,3 +26,31 @@
   brand:{tr:'Marka',en:'Brand'}, thickness:{tr:'Kalınlık',en:'Thickness'}, finish:{tr:'Yüzey dokusu',en:'Finish'}, size:{tr:'Plaka ebadı',en:'Slab size'}, color:{tr:'Renk',en:'Colour'}, application:{tr:'Uygulama alanı',en:'Application'},
   matte:{tr:'Mat',en:'Matte'},polished:{tr:'Parlak',en:'Polished'},satin:{tr:'Honlu / saten',en:'Honed / satin'},textured:{tr:'Dokulu',en:'Textured'},white:{tr:'Beyaz',en:'White'},brown:{tr:'Kahverengi',en:'Brown'},black:{tr:'Siyah',en:'Black'},'kitchen-countertop':{tr:'Mutfak tezgâhı',en:'Kitchen countertop'},outdoor:{tr:'Dış mekân',en:'Outdoor'}
  };
@@ -3331,7 +3331,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export function surfaceProductSchema(s:Surface,en=false){
 + const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
 + const properties=[];
-+ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
++ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:hasThicknessDesignation(s)?(en?'Manufacturer thickness designation':'Üretici kalınlık seri tanımı'):(en?'Thickness options':'Kalınlık seçenekleri'),value:surfaceThicknessLabel(s),...(!hasThicknessDesignation(s)?{unitText:'mm'}:{})});
 + if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
 + if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
 + const product={'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
@@ -3339,14 +3339,20 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + return product;
 +}
 +
++export function hasThicknessDesignation(s:Surface){
++ return s.brandId==='laminam'&&!!s.evidence.thicknessLabels?.length;
++}
 +export function surfaceThicknessLabel(s:Surface){
-+ return (s.evidence.thicknessLabels||s.thicknesses.map(String)).join(' / ');
++ const labels=s.evidence.thicknessLabels||s.thicknesses.map(String);
++ return labels.map(label=>hasThicknessDesignation(s)?`Laminam ${label}`:label).join(' / ');
++}
++export function surfaceThicknessDisplay(s:Surface){
++ return surfaceThicknessLabel(s)+(hasThicknessDesignation(s)?'':' mm');
 +}
 +export function thicknessFacetLabel(value:string){
-+ const variants=[...new Set(surfaces.flatMap(s=>s.evidence.thicknessLabels||s.thicknesses.map(String)).filter(v=>Number.parseFloat(v)===Number(value)))];
-+ return variants.sort((a,b)=>a.length-b.length||a.localeCompare(b)).join(' / ')+' mm';
++ return value.startsWith('laminam-')?`Laminam ${value.slice(8)}`:`${value} mm`;
 +}
---- a/app/lib/surface-evidence.json
+--- /dev/null
 +++ b/app/lib/surface-evidence.json
 @@ -0,0 +1,3210 @@
 +{
@@ -6567,7 +6573,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  import SurfaceImage from './media';
  import type { Surface } from '../../lib/catalog';
 -import { enquiryHref } from '../../lib/catalog';
-+import { enquiryHref, surfaceFinishLabel, surfaceThicknessLabel } from '../../lib/catalog';
++import { enquiryHref, surfaceFinishLabel, surfaceThicknessDisplay, hasThicknessDesignation } from '../../lib/catalog';
  import RenewalShell from './shell';
 -export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const rows=[
 - [t('Marka / model','Brand / model'),`${s.brand} / ${s.model}`],
@@ -6576,7 +6582,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
   [t('Plaka ebadı','Slab size'),s.sizes.length?s.sizes.map(v=>v.replace('x',' × ')+' mm').join(' / '):unknown],
 - [t('Kalınlık seçenekleri','Thickness options'),s.thicknesses.join(' / ')+' mm'],
 - [t('Yüzey bitişi','Finish'),s.finishLabel],
-+ [t('Kalınlık seçenekleri','Thickness options'),field('thicknesses',surfaceThicknessLabel(s)+' mm')],
++ [t('Kalınlık seçenekleri','Thickness options'),field('thicknesses',surfaceThicknessDisplay(s))],
 + [t('Yüzey bitişi','Finish'),field('finishLabel',surfaceFinishLabel(s,en))],
   [t('Ağırlık','Weight'),unknown],
   [t('Kesim ve kenar','Cutting and edges'),t('Ölçü, açıklık ve taşıyıcıya göre projelendirilir','Detailed for the dimensions, openings and support')],
@@ -6585,30 +6591,33 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + [t('Garanti kapsamı','Warranty scope'),t(company.warranty.tr,company.warranty.en)],
   [t('Sertifika / teknik föy / CAD–BIM','Certificate / datasheet / CAD–BIM'),t('Güncel üretici belgesi talep edin','Request current manufacturer documentation')],
 - ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {s.finishLabel}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici ürün sayfası','Manufacturer product page')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.verified?t(`Seçili verilerin kaynak kontrolü: ${s.verified}.`,`Selected fields checked against source: ${s.verified}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır. Sipariş öncesinde güncel üretici bilgisi esas alınır.','Options are carried over from the existing surface archive. Current manufacturer information governs the final specification.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
-+ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessLabel(s)} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {s.evidence.sourceMarket==='UK'&&t('Kaynak, üreticinin Birleşik Krallık sayfasıdır; Türkiye tedariki ve stokları ayrıca teyit edilir. ','The source is the manufacturer’s UK page; Türkiye supply and stock require separate confirmation. ')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p><ManufacturerVariants surface={s} en={en}/>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={`${group.page}-${group.thicknessLabels.join("-")}`}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{group.thicknessLabels.join(' / ')} mm</td><td>{group.finishes.join(' / ')}</td><td>{en?group.sizeDescription:group.sizeDescriptionTr||group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
++ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessDisplay(s)} · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {s.evidence.sourceMarket==='UK'&&t('Kaynak, üreticinin Birleşik Krallık sayfasıdır; Türkiye tedariki ve stokları ayrıca teyit edilir. ','The source is the manufacturer’s UK page; Türkiye supply and stock require separate confirmation. ')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p>{hasThicknessDesignation(s)&&<p className="rn-fine">{t('Laminam seri tanımları doğrudan milimetre ölçüsü değildir. Fiziksel nominal kalınlık, seçilen seri ve güncel üretici belgesiyle ayrıca doğrulanır.','Laminam grade designations are not direct millimetre measurements. Confirm physical nominal thickness against the selected grade and current manufacturer document.')}</p>}<ManufacturerVariants surface={s} en={en}/>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={`${group.page}-${group.thicknessLabels.join("-")}`}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{hasThicknessDesignation(s)?group.thicknessLabels.map(label=>'Laminam '+label).join(' / '):group.thicknessLabels.join(' / ')+' mm'}</td><td>{group.finishes.join(' / ')}</td><td>{en?group.sizeDescription:group.sizeDescriptionTr||group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
 --- a/app/components/renewal/catalog.tsx
 +++ b/app/components/renewal/catalog.tsx
-@@ -1,7 +1,7 @@
+@@ -1,8 +1,8 @@
  'use client';
  import SurfaceImage from './media';
  import { useEffect, useRef, useState } from 'react';
 -import { surfaces, surfaceHref, enquiryHref, facetLabels } from '../../lib/catalog';
-+import { surfaces, surfaceHref, enquiryHref, facetLabels, surfaceFinishLabel, surfaceThicknessLabel, thicknessFacetLabel } from '../../lib/catalog';
- import { keys, fields, readFilters, matchSurface, writeFilters } from '../../lib/filter';
+-import { keys, fields, readFilters, matchSurface, writeFilters } from '../../lib/filter';
++import { surfaces, surfaceHref, enquiryHref, facetLabels, surfaceFinishLabel, surfaceThicknessDisplay, thicknessFacetLabel } from '../../lib/catalog';
++import { keys, fields, readFilters, matchSurface, writeFilters, thicknessFilterValues } from '../../lib/filter';
  type Filters=Record<string,string[]>;
  export default function Catalog({en=false}:{en?:boolean}) {
+  const language=en?'en':'tr';const t=(a:string,b:string)=>en?b:a;
 @@ -19,11 +19,11 @@
   <div className="rn-catalog-toolbar"><div className="rn-search-field"><label htmlFor="model-search">{t('Marka veya model ara','Search brand or model')}</label><input id="model-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder={t('Örn. Laurent, Ariel Bianco','E.g. Laurent, Ariel Bianco')}/></div><button className="rn-filter-toggle" aria-expanded={panel} aria-controls="catalog-filters" onClick={()=>setPanel(!panel)}>{t('Filtreler','Filters')} {panel?'−':'+'}</button><p role="status" aria-live="polite" data-testid="result-count">{busy?t('Sonuçlar güncelleniyor…','Updating results…'):t(`${result.length} yüzey bulundu`,`${result.length} surfaces found`)}</p></div>
   <div className="rn-catalog-layout"><aside id="catalog-filters" className={panel?'rn-filters is-open':'rn-filters'} aria-label={t('Yüzey filtreleri','Surface filters')}>
   <div className="rn-filter-head"><strong>{t('Seçiminizi daraltın','Refine your selection')}</strong><button onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Temizle','Clear')}</button></div>
 - {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?v+' mm':facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
 - <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Teknik uygunluk proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Technical suitability is reviewed for each project.')}</p></aside>
-+ {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?thicknessFacetLabel(v):facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
++ {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=k==='thickness'?thicknessFilterValues(s):s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?a.localeCompare(b,undefined,{numeric:true}):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?thicknessFacetLabel(v):facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
 + <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Kalınlık ve yüzey filtreleri teyit bekleyen arşiv seçeneklerini de içerir. Teknik uygunluk ve kesin kombinasyon proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Thickness and finish filters also include archive options awaiting confirmation. Technical suitability and the exact combination are reviewed for each project.')}</p></aside>
   <section className="rn-products" aria-busy={busy} data-testid="product-results" aria-label={t('Yüzey sonuçları','Surface results')}>
-  {Object.entries(filters).some(([,v])=>v.length>0)&&<div className="rn-filter-chips">{Object.entries(filters).flatMap(([k,vs])=>vs.map(v=><button key={k+v} onClick={()=>toggle(k,v)}>{facetLabels[k]?.[language]}: {facetLabels[v]?.[language]||v} ×</button>))}</div>}
+- {Object.entries(filters).some(([,v])=>v.length>0)&&<div className="rn-filter-chips">{Object.entries(filters).flatMap(([k,vs])=>vs.map(v=><button key={k+v} onClick={()=>toggle(k,v)}>{facetLabels[k]?.[language]}: {facetLabels[v]?.[language]||v} ×</button>))}</div>}
 - {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{s.thicknesses.join(' / ')} mm <span>·</span> {s.finishLabel}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
-+ {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{surfaceThicknessLabel(s)} mm <span>·</span> {surfaceFinishLabel(s,en)}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
++ {Object.entries(filters).some(([,v])=>v.length>0)&&<div className="rn-filter-chips">{Object.entries(filters).flatMap(([k,vs])=>vs.map(v=><button key={k+v} onClick={()=>toggle(k,v)}>{facetLabels[k]?.[language]}: {k==='thickness'?thicknessFacetLabel(v):facetLabels[v]?.[language]||v} ×</button>))}</div>}
++ {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{surfaceThicknessDisplay(s)} <span>·</span> {surfaceFinishLabel(s,en)}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
   </section></div>
   {selection.length>0&&<section className="rn-selection" aria-label={t('Proje seçkiniz','Project selection')}><strong>{t('Proje seçkim','My selection')} ({selection.length}/4)</strong><span>{chosen.map(s=>s.model).join(' · ')}</span><button onClick={()=>setOnlySelected(!onlySelected)} aria-pressed={onlySelected}>{onlySelected?t('Tümünü göster','Show all'):t('Seçkimi göster','Show selection')}</button><button onClick={share}>{t('Bağlantıyı kopyala','Copy link')}</button><a href={`${enquiryHref(en,'quote')}&${selection.map(id=>'selected='+encodeURIComponent(id)).join('&')}`}>{t('Seçkim için teklif al','Enquire about selection')} ↗</a></section>}
   <p role="status" aria-live="polite">{notice}</p>
@@ -6636,7 +6645,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +import {surfaces,surfaceHref,surfaceProductSchema} from '../../../lib/catalog';
 +export async function generateMetadata({params}:{params:Promise<{id:string}>}):Promise<Metadata>{const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)return {title:'Not found',robots:{index:false,follow:false}};return {title:`${s.brand} ${s.model} | Surface Details`,description:`${s.brand} ${s.model}: review product options and request current manufacturer documentation, a sample or a fabrication quote.`,alternates:{canonical:surfaceHref(id,true),languages:{'tr-TR':surfaceHref(id),en:surfaceHref(id,true),'x-default':surfaceHref(id)}},openGraph:{images:[s.image]}}}
 +export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[surfaceProductSchema(s,true),{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://zenithporcelain.com/en'},{'@type':'ListItem',position:2,name:'Surfaces',item:'https://zenithporcelain.com/en/collections'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,true)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} en/></>}
---- a/tests/release/product-evidence.spec.ts
+--- /dev/null
 +++ b/tests/release/product-evidence.spec.ts
 @@ -0,0 +1,71 @@
 +import {test,expect} from '@playwright/test';
@@ -6708,7 +6717,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  for(const [index,group] of surface.evidence.technicalGroups!.entries()){await expect(table.locator("tbody tr").nth(index).getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
 + }
 + await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
-+ await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');
++ await expect(page.locator('.rn-product-summary')).toContainText('Laminam 3 / Laminam 3+ / Laminam 5 / Laminam 5+ / Laminam 12+ / Laminam 20+');
 + });
 --- a/data/collections.js
 +++ b/data/collections.js
@@ -6938,7 +6947,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
        { source: "/api/health", headers: [{ key: "Cache-Control", value: "no-store" }] },
      ];
    },
---- a/tests/release/media-delivery.spec.ts
+--- /dev/null
 +++ b/tests/release/media-delivery.spec.ts
 @@ -0,0 +1,35 @@
 +import {test,expect} from '@playwright/test';
@@ -6976,7 +6985,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + await expect.poll(()=>hero.evaluate(el=>(el as HTMLImageElement).currentSrc)).toContain('/images/zenith-hero-kitchen-1800.jpg');
 + await expect(hero).toHaveAttribute('data-fallback-applied','true');
 + });
---- a/app/lib/localized-hero-images.json
+--- /dev/null
 +++ b/app/lib/localized-hero-images.json
 @@ -0,0 +1,26 @@
 +{
@@ -7045,7 +7054,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 -  return <img {...props} onError={handleError} decoding={props.decoding ?? "async"} />;
 +  return <img key={typeof props.src==="string"?props.src:undefined} ref={imageRef} {...props} onError={handleError} decoding={props.decoding??"async"}/>;
  }
---- a/app/location-pages.ts
+--- /dev/null
 +++ b/app/location-pages.ts
 @@ -0,0 +1,21 @@
 +import company from './company-data.json' with {type:'json'};
@@ -7069,7 +7078,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + const description=en?details[id].enIntro:details[id].trIntro;
 + return {title:{absolute:title},description,alternates:{canonical:locationHref(id,en),languages:locationAlternates(id)},openGraph:{title,description,url:locationHref(id,en),type:'website',locale:en?'en_GB':'tr_TR',images:[]},twitter:{card:'summary',title,description,images:[]}};
 +}
---- a/app/components/location-detail.tsx
+--- /dev/null
 +++ b/app/components/location-detail.tsx
 @@ -0,0 +1,14 @@
 +import company from '../company-data.json';
@@ -7086,7 +7095,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + const graph=[entity,{'@type':'ContactPage','@id':`https://zenithporcelain.com${path}#webpage`,url:`https://zenithporcelain.com${path}`,name:`Zenith Porcelain ${title}`,description:en?copy.enIntro:copy.trIntro,inLanguage:en?'en':'tr',dateModified:'2026-12-10',mainEntity:{'@id':location['@id']},publisher:{'@id':company.organization['@id']}},breadcrumbSchema([{name:t('Ana sayfa','Home'),path:en?'/en':'/'},{name:t('İletişim ve lokasyonlar','Contact and locations'),path:en?'/en/contact':'/iletisim'},{name:title,path}])];
 + return <>{en?<EnglishHeader turkishHref={locationHref(id)}/>:<Navbar brandEnglishHref={locationHref(id,true)}/>}<main id="main-content" className="rn-main" data-analytics-page="ready" data-analytics-language={en?'en':'tr'} data-pagefind-body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c')}}/><section className="rn-container rn-page-intro"><p className="rn-eyebrow">{t('ZENITH PORCELAIN / LOKASYON','ZENITH PORCELAIN / LOCATION')}</p><h1>Zenith Porcelain {title}</h1><p>{en?copy.enIntro:copy.trIntro}</p></section><section className="rn-container rn-section" aria-labelledby="visit-details"><h2 id="visit-details">{t('Adres ve ziyaret bilgileri','Address and visiting information')}</h2><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{'postalCode' in location.address?location.address.postalCode+' ':''}{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t(company.visitingHours.tr,company.visitingHours.en)}</p><p>{t('Ziyaret planınızı ve görmek istediğiniz numuneyi gelmeden önce iletişime geçerek teyit edin. Numune bulunurluğu lokasyona ve seçilen yüzeye göre değişebilir. Resmî tatiller ve özel günler için ziyaret saatini ayrıca teyit edin.','Contact us before travelling to confirm your visit plans and the sample you wish to see. Sample availability can vary by location and selected surface. Confirm visiting hours separately for public holidays and special dates.')}</p><div className="rn-actions"><a className="rn-button" href={entity.hasMap} target="_blank" rel="noopener noreferrer">{t('Adresi haritada aç','Open address on map')} ↗</a><a className="rn-link" href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noopener noreferrer">{t('Yol tarifi al','Get directions')} ↗</a></div><h3>{t('İletişim','Contact')}</h3><p><a href={`tel:${location.telephone.replaceAll(' ','')}`}>{location.telephone}</a><br/><a href={`mailto:${company.organization.email}`}>{company.organization.email}</a></p><a className="rn-link" href={`https://wa.me/908502425900?text=${encodeURIComponent(t(`Merhaba, Zenith Porcelain ${title} için ziyaret planımı teyit etmek istiyorum.`,`Hello, I would like to confirm a visit to Zenith Porcelain ${title}.`))}`}>{t('WhatsApp ile ziyaretinizi konuşun','Discuss your visit on WhatsApp')} ↗</a></section><section className="rn-container rn-section"><h2>{t('Hizmet ve sevkiyat kapsamı','Service and shipping scope')}</h2><p>{t(company.scope.tr,company.scope.en)}</p><p>{t('Bir lokasyonun bu şehirde bulunması, tüm ürünler için yerinde montaj kapsamı anlamına gelmez. Ürün, proje konumu ve montaj/sevkiyat ihtiyacını teklif talebinde belirtin.','A location in this city does not establish on-site installation coverage for every product. Include the product, project location and installation/shipping needs in your enquiry.')}</p><a className="rn-link" href={en?'/en/enquiry':'/talep'}>{t('Proje talebi hazırlayın','Prepare a project enquiry')} →</a></section><nav className="rn-container rn-section" aria-label={t('Diğer Zenith lokasyonları','Other Zenith locations')}><h2>{t('Diğer lokasyonlar','Other locations')}</h2><ul>{locationIds.filter(other=>other!==id).map(other=><li key={other}><a href={locationHref(other,en)}>{en?locationDetails[other].en:locationDetails[other].tr} →</a></li>)}</ul><p><a href={locationHref(id,!en)} lang={en?'tr':'en'} hrefLang={en?'tr':'en'}>{en?'Türkçe lokasyon bilgileri':'Read this location in English'} →</a></p></nav></main>{en?<EnglishFooter/>:<Footer/>}</>;
 +}
---- a/app/components/location-directory.tsx
+--- /dev/null
 +++ b/app/components/location-directory.tsx
 @@ -0,0 +1,8 @@
 +import {locationSchema} from '../location-schema';
@@ -7097,7 +7106,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + const t=(tr:string,eng:string)=>en?eng:tr;
 + return <section id="showrooms" className="rn-container rn-section" aria-labelledby="location-directory-heading"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(locationSchema).replace(/</g,'\\u003c')}}/><h2 id="location-directory-heading">{t('Ofis, fabrika ve showroom adresleri','Office, factory and showroom locations')}</h2><p>{t(company.visitingHours.tr,company.visitingHours.en)}</p><div className="rn-document-grid">{locationIds.map(id=>{const location=companyLocation(id);return <article key={id}><h3><a href={locationHref(id,en)}>{en?locationDetails[id].en:locationDetails[id].tr} ↗</a></h3><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p><a href={`tel:${location.telephone.replaceAll(' ','')}`}>{location.telephone}</a></p><p><a className="rn-link" href={locationHref(id,en)}>{t('Adres, yol tarifi ve ziyaret ayrıntıları','Address, directions and visit details')} →</a></p></article>;})}</div></section>;
 +}
---- a/app/lokasyonlar/[slug]/page.tsx
+--- /dev/null
 +++ b/app/lokasyonlar/[slug]/page.tsx
 @@ -0,0 +1,7 @@
 +import {notFound} from 'next/navigation';
@@ -7107,12 +7116,12 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export function generateStaticParams(){return locationIds.map(id=>({slug:locationDetails[id].trSlug}));}
 +export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,false);if(!id)notFound();return locationMetadata(id,false);}
 +export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,false);if(!id)notFound();return <LocationDetail id={id} en={false}/>;}
---- a/app/lokasyonlar/page.tsx
+--- /dev/null
 +++ b/app/lokasyonlar/page.tsx
 @@ -0,0 +1,2 @@
 +import {permanentRedirect} from 'next/navigation';
 +export default function Page(){permanentRedirect('/iletisim#showrooms');}
---- a/app/en/locations/[slug]/page.tsx
+--- /dev/null
 +++ b/app/en/locations/[slug]/page.tsx
 @@ -0,0 +1,7 @@
 +import {notFound} from 'next/navigation';
@@ -7122,7 +7131,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export function generateStaticParams(){return locationIds.map(id=>({slug:locationDetails[id].enSlug}));}
 +export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,true);if(!id)notFound();return locationMetadata(id,true);}
 +export default async function Page({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const id=locationIdFromSlug(slug,true);if(!id)notFound();return <LocationDetail id={id} en={true}/>;}
---- a/app/en/locations/page.tsx
+--- /dev/null
 +++ b/app/en/locations/page.tsx
 @@ -0,0 +1,2 @@
 +import {permanentRedirect} from 'next/navigation';
@@ -7165,7 +7174,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
      {(pageKey === 'profesyoneller' || exportCenter) && <section className="export-section export-resources"><h2>Evaluate the complete fabrication scope.</h2><p>Start with our <a href="/en/company-profile">company profile</a> and <a href="/en/production-technologies">production capabilities</a>. For a comparable proposal, use the checklists below.</p><div className="export-actions">{recoveredGuides.map(guide => <a key={guide.slug} href={`/en/guides/${guide.slug}`}>{guide.title} →</a>)}</div></section>}
      {showForm ? <ExportInquiryForm/> : <section className="export-section export-closing"><h2>Turn the idea into a technical brief.</h2><p>Send the destination, quantity and component details. We will review the scope before confirming feasibility or commercial terms.</p><a className="export-button" href="/en/export-oem#export-inquiry">Prepare an export enquiry</a><a className="export-secondary" href="/en/production-technologies">Explore our production capabilities →</a></section>}
    </main><EnglishFooter/></div>;
---- a/tests/release/locations.spec.ts
+--- /dev/null
 +++ b/tests/release/locations.spec.ts
 @@ -0,0 +1,36 @@
 +import {test,expect} from '@playwright/test';
@@ -7295,7 +7304,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
      },
      "node_modules/picocolors": {
        "version": "1.1.1",
---- a/scripts/generate-capability-pdf.mjs
+--- /dev/null
 +++ b/scripts/generate-capability-pdf.mjs
 @@ -0,0 +1,39 @@
 +import {PDFDocument,PDFName,PDFString,rgb} from 'pdf-lib';
@@ -7337,7 +7346,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +y=top-258;text(`The former ${company.formerFactory.addressLabel} factory location is permanently closed. Confirm your visit, sample availability and public-holiday hours before travelling.`,{size:10.2,line:14,gap:6});heading('Project contact');text(`Telephone: ${company.organization.telephone}   |   WhatsApp: ${company.whatsapp}`,{size:10.5,line:15,gap:2});link(company.organization.email,`mailto:${company.organization.email}`);link('Current company profile and legal identity','https://zenithporcelain.com/en/company-profile');text(company.warranty.en,{size:9.5,line:13,gap:0});
 +pdf.setTitle(resource.title);pdf.setAuthor(company.organization.name);pdf.setSubject(`${revision}; company facts reviewed ${company.reviewed}`);pdf.setCreator('Zenith Porcelain company-data build');pdf.setProducer('pdf-lib');pdf.setCreationDate(new Date(company.reviewed+'T00:00:00Z'));pdf.setModificationDate(new Date(company.reviewed+'T00:00:00Z'));pdf.catalog.set(PDFName.of('Lang'),PDFString.of('en'));
 +const bytes=await pdf.save();await writeFile('public'+resource.pdf,bytes);await mkdir('qa',{recursive:true});await writeFile('qa/capability-pdf-manifest.json',JSON.stringify({url:resource.pdf,revision,pages:2,reviewed:company.reviewed,bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')},null,2)+'\n');console.log('Generated capability PDF from shared company data:',bytes.length,'bytes');
---- a/app/capability-resource.ts
+--- /dev/null
 +++ b/app/capability-resource.ts
 @@ -0,0 +1,7 @@
 +import company from './company-data.json' with {type:'json'};
@@ -7347,7 +7356,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + title:'Zenith Porcelain | Export & OEM Fabrication Capabilities',
 + code:'ZP-CAP-EN',version:'1.1',pages:2,reviewed:company.reviewed,language:'en',
 +} as const;
---- a/tests/release/capability-pdf.spec.ts
+--- /dev/null
 +++ b/tests/release/capability-pdf.spec.ts
 @@ -0,0 +1,21 @@
 +import {test,expect} from '@playwright/test';
@@ -7371,7 +7380,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + }
 + for(const path of ['/teknik-kaynaklar','/en/resources']){await page.goto(path);await expect(page.locator('main')).toContainText(resource.code+' · Rev. '+resource.version);expect(await page.locator(`a[href="${resource.pdf}"]`).count()).toBeGreaterThan(0);}
 +});
---- a/app/handbook-resource.ts
+--- /dev/null
 +++ b/app/handbook-resource.ts
 @@ -0,0 +1,10 @@
 +import company from './company-data.json' with {type:'json'};
@@ -7384,13 +7393,13 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + reviewed:company.reviewed,pages:31,bytes:meta.bytes,
 + edition:'ZP-EK-01 · Rev. 1.1 · Garanti ve iletişim güncellemesi · 10.12.2026',
 +};
---- a/app/lib/handbook-pdf-meta.json
+--- /dev/null
 +++ b/app/lib/handbook-pdf-meta.json
 @@ -0,0 +1,3 @@
 +{
 +  "bytes": 208534
 +}
---- a/scripts/generate-handbook-revision.mjs
+--- /dev/null
 +++ b/scripts/generate-handbook-revision.mjs
 @@ -0,0 +1,31 @@
 +import {PDFDocument,PDFName,PDFString,PDFArray,decodePDFRawStream,rgb} from 'pdf-lib';
@@ -7424,7 +7433,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +const cover=pdf.getPage(0);cover.drawText(`${resource.code} · Güncel sürüm: Rev. ${resource.version} · ${resource.reviewed}`,{x:M,y:108,size:8,font:bold,color:ink});cover.drawText('Onaylı teknik bölümler Rev. 1 olarak korunmuştur. Garanti ve iletişim bilgileri son sayfada güncellenmiştir.',{x:M,y:94,size:7.5,font:regular,color:ink});
 +pdf.setTitle(`${resource.title} | Rev. ${resource.version}`);pdf.setAuthor(company.organization.name);pdf.setSubject(`Onaylı şirket standardı; teknik Rev. 1; garanti ve iletişim Rev. ${resource.version}`);pdf.setCreator('Zenith Porcelain approved handbook revision');pdf.setCreationDate(new Date(resource.reviewed+'T00:00:00Z'));pdf.setModificationDate(new Date(resource.reviewed+'T00:00:00Z'));pdf.catalog.set(PDFName.of('Lang'),PDFString.of('tr'));
 +const bytes=await pdf.save();await writeFile('public'+resource.pdf,bytes);await writeFile('app/lib/handbook-pdf-meta.json',JSON.stringify({bytes:bytes.length},null,2)+'\n');await mkdir('qa',{recursive:true});await writeFile('qa/handbook-revision-manifest.json',JSON.stringify({url:resource.pdf,pages:31,version:resource.version,technicalRevision:'1',bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),approvedByOwner:true},null,2)+'\n');console.log('Generated approved handbook revision:',bytes.length,'bytes');
---- a/tests/release/handbook-warranty.spec.ts
+--- /dev/null
 +++ b/tests/release/handbook-warranty.spec.ts
 @@ -0,0 +1,13 @@
 +import {test,expect} from '@playwright/test';
@@ -7548,7 +7557,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + {src:'/images/projects/north-london-kitchen.avif',title:'North London Kitchen',category:'Kitchen',description:'A residential kitchen reference published by Cosentino.',use:'Kitchen design reference'},
 + {src:'/images/projects/travertino-trilogy-kitchen.webp',title:'Travertino Trilogy kitchen',category:'Kitchen',description:'A kitchen composition with a travertine-look surface.',use:'Kitchen design reference'},
  ];
---- a/app/lib/project-media-evidence.json
+--- /dev/null
 +++ b/app/lib/project-media-evidence.json
 @@ -0,0 +1,361 @@
 +{
@@ -7912,7 +7921,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": null
 +  }
 +}
---- a/app/components/media-attribution.tsx
+--- /dev/null
 +++ b/app/components/media-attribution.tsx
 @@ -0,0 +1,11 @@
 +import "./media-attribution.css";
@@ -7926,7 +7935,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  {source?<><a href={source.url} target="_blank" rel="noopener noreferrer">{en?'Project source: ':'Proje kaynağı: '}{source.label} ↗</a><span>{en?'Project design credit: ':'Proje tasarım künyesi: '}{source.projectDesignCredit}</span></>:<span>{en?'Archive image · original source is awaiting confirmation.':'Arşiv görseli · özgün kaynak teyit bekliyor.'}</span>}
 + </small>;
 +}
---- a/app/components/media-attribution.css
+--- /dev/null
 +++ b/app/components/media-attribution.css
 @@ -0,0 +1,2 @@
 +.media-attribution{display:grid;gap:.35rem;margin-top:.7rem;font-size:.78rem;line-height:1.55;overflow-wrap:anywhere;color:inherit}.media-attribution a{display:inline;width:fit-content;text-decoration:underline;text-underline-offset:.18em}.media-attribution span{display:block}
@@ -7966,7 +7975,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
            </figure>
          </section>
  
---- a/tests/release/gallery-evidence.spec.ts
+--- /dev/null
 +++ b/tests/release/gallery-evidence.spec.ts
 @@ -0,0 +1,18 @@
 +import {test,expect} from '@playwright/test';
@@ -8037,7 +8046,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
    if (pathname.startsWith("/markalar/") || pathname.startsWith("/en/brands/")) {
      const slug = segments.at(-1);
      return [item("TR", `/markalar/${slug}`), item("EN", `/en/brands/${slug}`)];
---- a/scripts/audit-internal-links.mjs
+--- /dev/null
 +++ b/scripts/audit-internal-links.mjs
 @@ -0,0 +1,11 @@
 +import fs from 'node:fs/promises';
@@ -8051,7 +8060,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +const report={pages:paths.length,uniqueInternalHrefs:links.size,httpFailures:failures,missingStaticAnchors:anchors,scope:'Local preview SSR anchor/href audit. Missing anchors require runtime review before treating as broken. Not a production crawl.'};await fs.writeFile('../internal-link-audit.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({pages:paths.length,hrefs:links.size,httpFailures:failures.length,missingStaticAnchors:anchors.length}));
 +
 +if(failures.length||anchors.length)process.exitCode=1;
---- a/tests/release/navigation-links.spec.ts
+--- /dev/null
 +++ b/tests/release/navigation-links.spec.ts
 @@ -0,0 +1,9 @@
 +import {test,expect} from '@playwright/test';
@@ -8078,7 +8087,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
    { id: 'belenco', name: 'Belenco', type: 'quartz', official: 'https://www.belenco.com/tr',
      tr: { category: 'Kuvars yüzey', title: 'Belenco kuvars tezgâh ve renk rehberi', summary: 'Belenco kuvars tezgâh renklerini inceleyin; porselenle malzeme farkını, günlük bakım beklentisini ve mutfak kullanımını birlikte değerlendirin.', focus: 'Belenco porselen değil, kuvars esaslı bir yüzeydir. Karşılaştırmayı yalnızca mermer görünümlü desenler üzerinden yapmak, farklı malzemelerin bakım ve kullanım sınırlarını gözden kaçırabilir. Günlük alışkanlıklarınızı seçim sürecine dahil edin.', checks: [['Malzeme ayrımı', 'Teklifte marka ve renk kadar malzeme sınıfının da yazılı olmasını isteyin. Kuvars yüzey ile porselen plaka aynı başlık altında değerlendirilmez.'], ['Sıcak temas', 'Nihale kullanın ve seçilen ürünün bakım talimatına uyun. Sıcak tencereyi doğrudan yüzeye bırakma alışkanlığını teknik performans varsayımına dönüştürmeyin.'], ['Bakım ve konum', 'Temizleyici seçimini üretici talimatına göre yapın. Dış ortam veya özel kimyasal temas için ayrıca ürün uygunluğu teyidi isteyin.']], question: 'Belenco mu porselen mi seçmeliyim?', answer: 'Tek bir marka herkes için doğru değildir. Kullanım alışkanlıkları, yüzey beklentisi, bakım koşulları ve proje detayları belirleyicidir. Belenco kuvars yüzeyleri ile porseleni, ilgili ürün föyleri ve aynı işçilik kapsamı üzerinden karşılaştırın.' },
      en: { category: 'Engineered quartz', title: 'Belenco quartz worktop and colour guide', summary: 'Explore Belenco quartz worktop colours and understand how quartz differs from porcelain. Compare care requirements and everyday kitchen use.', focus: 'Belenco is an engineered quartz surface, not porcelain. Comparing marble-look patterns alone can hide important differences in care and use. Bring your everyday cooking habits into the selection process.', checks: [['Material identity', 'Ask for the material category as well as brand and colour in the proposal. Engineered quartz and porcelain are distinct specifications.'], ['Hot contact', 'Use a trivet and follow the chosen product’s care instructions. Do not assume that direct contact with a hot pan is an intended use.'], ['Care and location', 'Choose cleaners according to the manufacturer’s instructions. Obtain specific confirmation for exterior exposure or unusual chemical contact.']], question: 'Should I choose Belenco or porcelain?', answer: 'There is no universal winner. Use, finish expectations, maintenance and project details matter. Compare the relevant technical sheets with an equivalent scope of fabrication and installation.' } },
---- a/app/components/renewal/manufacturer-variants.tsx
+--- /dev/null
 +++ b/app/components/renewal/manufacturer-variants.tsx
 @@ -0,0 +1,10 @@
 +import type {Surface} from '../../lib/catalog';
@@ -8091,7 +8100,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + <div role="region" aria-label={t('Üretici ürün kodları, yatay kaydırılabilir','Manufacturer product codes, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:720}}><caption>{surface.model} · {t('Kod bazlı ebat, kalınlık ve yüzey','Code-specific size, thickness and finish')}</caption><thead><tr>{[t('Üretici kodu ve kaynak','Manufacturer code and source'),t('Üretici markası','Manufacturer brand'),t('Nominal ebat','Nominal size'),t('Kalınlık','Thickness'),t('Yüzey','Finish')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{rows.map(row=><tr id={`sku-${row.sku}`} key={row.sku} data-manufacturer-sku={row.sku} style={{scrollMarginTop:110}}><th scope="row" style={{width:'auto'}}><a href={row.source} target="_blank" rel="noopener noreferrer">{row.sku} ↗</a></th><td>{row.brand}</td><td>{row.widthMm} × {row.heightMm} mm</td><td>{row.thicknessMm} mm</td><td>{en?row.finishLabel.replace(/Parlak/g,'Polished').replace(/Mat\b/g,'Matte'):row.finishLabel}</td></tr>)}</tbody></table></div>
 + </section>;
 +}
---- a/tests/release/manufacturer-options.spec.ts
+--- /dev/null
 +++ b/tests/release/manufacturer-options.spec.ts
 @@ -0,0 +1,22 @@
 +import {test,expect} from '@playwright/test';
@@ -8129,10 +8138,59 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
        timestamp: new Date().toISOString(),
      },
      {
---- a/tests/release/health.spec.ts
+--- /dev/null
 +++ b/tests/release/health.spec.ts
 @@ -0,0 +1,4 @@
 +import {test,expect} from '@playwright/test';
 +test('Health identifies the GEO release and remains uncached',async({request})=>{
 + const response=await request.get('/api/health');expect(response.status()).toBe(200);expect(response.headers()['cache-control']).toContain('no-store');const health=await response.json();expect(health.status).toBe('ok');expect(health.service).toBe('zenith-porcelain');expect(health.version).toBe('geo-2026-12-10');expect(Number.isNaN(Date.parse(health.timestamp))).toBe(false);
++});
+--- a/app/lib/filter.js
++++ b/app/lib/filter.js
+@@ -4,10 +4,14 @@
+  const p=new URLSearchParams(search);
+  return Object.fromEntries(keys.map(k=>[k,[...new Set(p.getAll(k))].slice(0,30)]));
+ }
++export function thicknessFilterValues(product) {
++ if(product.brandId==='laminam'&&product.evidence?.thicknessLabels?.length)return product.evidence.thicknessLabels.map(label=>'laminam-'+label);
++ return (product.thicknesses||[]).map(String);
++}
+ export function matchSurface(product,filters,query='') {
+  const haystack=`${product.brand} ${product.model}`.toLocaleLowerCase('tr');
+  return (!query.trim()||haystack.includes(query.trim().toLocaleLowerCase('tr'))) && keys.every(k=>{
+-  const selected=filters[k]||[];const raw=product[fields[k]];const values=Array.isArray(raw)?raw.map(String):[String(raw)];
++  const selected=filters[k]||[];const raw=k==='thickness'?thicknessFilterValues(product):product[fields[k]];const values=Array.isArray(raw)?raw.map(String):[String(raw)];
+   return !selected.length||selected.some(value=>values.includes(value));
+  });
+ }
+--- /dev/null
++++ b/tests/release/laminam-designation.spec.ts
+@@ -0,0 +1,28 @@
++import {test,expect} from '@playwright/test';
++import {surfaces,surfaceHref} from '../../app/lib/catalog';
++
++test('Laminam grade labels have no millimetre unit in visible content or structured data',async({page,request})=>{
++ for(const en of [false,true]){
++  await page.goto(surfaceHref('laminam-calacatta-oro-venato',en));
++  await expect(page.locator('.rn-product-summary')).toContainText('Laminam 5+');
++  await expect(page.locator('.rn-product-summary')).not.toContainText('mm');
++  await expect(page.locator('#technical')).toContainText(en?'not direct millimetre':'doğrudan milimetre');
++  const properties=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const value=JSON.parse(n.textContent||'{}');return Array.isArray(value)?value:[value];}).find(n=>n['@type']==='Product').additionalProperty);
++  const grade=properties.find((p:any)=>p.name===(en?'Manufacturer thickness designation':'Üretici kalınlık seri tanımı'));
++  expect(grade.value).toContain('Laminam 5+');expect(grade.unitText).toBeUndefined();
++ }
++ await page.goto(surfaceHref('florim-bianco-lasa'));
++ await expect(page.locator('.rn-product-summary')).toContainText('12 mm');
++});
++
++test('A Laminam 5+ filter selects that manufacturer grade, independently from numeric mm filters',async({page})=>{
++ await page.goto('/koleksiyonlar?thickness=laminam-5%2B');
++ const checkbox=page.getByTestId('filter-thickness-laminam-5+');await expect(checkbox).toBeChecked();
++ await expect(page.getByTestId('product-card')).toHaveCount(surfaces.filter(s=>s.brandId==='laminam'&&s.evidence.thicknessLabels?.includes('5+')).length);
++ const ids=await page.getByTestId('product-card').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-product-id')));
++ expect(ids.every(id=>id?.startsWith('laminam-'))).toBe(true);
++ await expect(page.locator('.rn-filter-chips')).toContainText('Laminam 5+');
++ await page.goto('/en/collections?thickness=12');
++ await expect(page.getByTestId('filter-thickness-12')).toBeChecked();
++ await expect.poll(async()=>await page.getByTestId('product-card').evaluateAll(nodes=>nodes.some(n=>n.getAttribute('data-product-id')==='laminam-calacatta-oro-venato'))).toBe(false);
 +});

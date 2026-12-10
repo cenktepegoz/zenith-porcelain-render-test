@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-10",
+  "url": "https://www.laminam.com/pol/wp-content/uploads/sites/15/2025/11/LAMC003014_New-Surfaces-A-W.pdf",
+  "document": "Laminam New Surfaces Autumn-Winter 2025, 09.2025",
+  "sha256": "1786a7fc93f65398f297dbcfccbcecc97e9967cb72dc9514e10d56566f6649ee",
+  "pdfPage": 7,
+  "printedPage": 5,
+  "visualReview": "Rendered page inspected: Laminam 5 is stated as 5.8 mm; manufacturer grade 5 is not a 5 mm measurement. Taj Mahal DNA/DNA Code/Lucidato appear in the 1200x3000 grade-5 table.",
+  "scope": "Supports distinction between manufacturer designation and physical nominal thickness; do not extrapolate 5.8 mm to other grade-5 series or older documents without product-specific confirmation.",
+  "change": "Remove mm from checked Laminam grade designations in visible product/card/group tables and schema; grade facets use separate tokens instead of matching numeric millimetres.",
+  "publicationStatus": "locally_verified_not_published",
+  "validation": {
+    "productionBuild": "passed",
+    "typescript": "passed",
+    "existingFilterUnitTests": 3,
+    "targetedBrowserTests": 11,
+    "scope": "Local production preview; product schema across 234 responses, grade facets, TR/EN units, brand pages, filter/share/navigation/search/form intent.",
+    "overlaySafetyTests": 5,
+    "sourceOperations": 90,
+    "realBaselineReplay": "passed",
+    "idempotentSecondApply": true
+  }
+}

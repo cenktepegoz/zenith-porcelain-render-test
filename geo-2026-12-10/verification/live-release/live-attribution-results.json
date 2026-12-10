@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-10T12:17:34.483Z",
+  "origin": "https://zenithporcelain.com",
+  "implementation": "Actual deployed analytics and consent button; all Google requests mocked",
+  "passed": true,
+  "googleRequestCount": 1,
+  "config": {
+    "send_page_view": false,
+    "allow_google_signals": false,
+    "allow_ad_personalization_signals": false,
+    "cookie_domain": "none",
+    "cookie_path": "/",
+    "cookie_expires": 15552000,
+    "cookie_update": false,
+    "page_location": "https://zenithporcelain.com/",
+    "page_referrer": "https://chatgpt.com/",
+    "campaign_source": "chatgpt.com",
+    "campaign_medium": "referral",
+    "page_title": "Zenith Porcelain"
+  },
+  "privateDataAbsent": true
+}

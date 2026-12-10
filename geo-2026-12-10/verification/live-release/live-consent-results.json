@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-10T12:15:00.203Z",
+  "origin": "https://zenithporcelain.com",
+  "results": [
+    {
+      "locale": "/de",
+      "freshBanner": true,
+      "rejectionPersists": true,
+      "settingsReopens": true,
+      "showroom": "/de/kontakt#showrooms"
+    },
+    {
+      "locale": "/es",
+      "freshBanner": true,
+      "rejectionPersists": true,
+      "settingsReopens": true,
+      "showroom": "/es/contacto#showrooms"
+    },
+    {
+      "locale": "/it",
+      "freshBanner": true,
+      "rejectionPersists": true,
+      "settingsReopens": true,
+      "showroom": "/it/contatti#showrooms"
+    },
+    {
+      "locale": "/ar",
+      "freshBanner": true,
+      "rejectionPersists": true,
+      "settingsReopens": true,
+      "showroom": "/ar/contact#showrooms"
+    }
+  ]
+}
