@@ -1,11 +1,19 @@
 {
   "stats": {
-    "startTime": "2026-12-10T08:47:03.524Z",
-    "duration": 9990.099,
-    "expected": 18,
+    "startTime": "2026-12-10T08:54:58.135Z",
+    "duration": 12067.235999999999,
+    "expected": 19,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "Local production preview: all 234 TR/EN product responses, all 12 TR/EN brand guides on mobile, all 92 DE/ES/IT/AR mobile editorial routes, schema and release regression checks. No deployed/indexing claims."
+  "finalProductRetest": {
+    "startTime": "2026-12-10T08:57:10.156Z",
+    "duration": 5520.8189999999995,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "scope": "19 release tests passed including 234 product responses, 12 mobile brand guides, 92 mobile editorial routes and all 14 PDF-backed product groups. After reordering table columns and adding the visible mobile scroll hint, the final product suite (4 tests) passed again. Local production preview only; no deployment/indexing claims."
 }

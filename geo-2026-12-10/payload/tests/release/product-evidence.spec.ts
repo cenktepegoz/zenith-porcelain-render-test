@@ -6,7 +6,7 @@ test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğr
  test.setTimeout(180000);
  expect(surfaces).toHaveLength(117);
  expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
- expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(39);
+ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(53);
  for(const en of [false,true])for(const s of surfaces){
   expect(s.evidence.source,s.id).toBe(s.source);
   const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
@@ -20,7 +20,7 @@ test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğr
   expect(parsed.product.offers,path).toBeUndefined();expect(parsed.product.aggregateRating,path).toBeUndefined();
   const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
   expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
-  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.source);expect(parsed.text,path).toContain('2026-12-10');}
+  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.evidence.technicalDocument?.url||s.source);expect(parsed.text,path).toContain('2026-12-10');}
   else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
  }
 });
@@ -48,4 +48,21 @@ test('Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değişt
  await expect(cards.nth(i).locator('a').first()).toHaveAttribute('href',surfaceHref(models[i].id,en));
  }
  }
+ });
+
+ test('Laminam teknik föy grupları renk kapsamını ve artı işaretli varyantları korur',async({page})=>{
+ for(const [id,excluded] of [['laminam-hado-travertino-beige','20+'],['laminam-fokos-talco','20+'],['laminam-ossido-verderame','20+'],['laminam-pietra-di-savoia-avorio','12+']]){
+  const surface=surfaces.find(s=>s.id===id)!;expect(surface.evidence.thicknessLabels).not.toContain(excluded);
+ }
+ await page.setViewportSize({width:390,height:844});
+ for(const surface of surfaces.filter(s=>s.evidence.technicalGroups?.length)){
+  await page.goto(surfaceHref(surface.id));
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),surface.id).toBe(true);
+  const table=page.getByRole('region',{name:'Üretici plaka grupları, yatay kaydırılabilir'});await expect(table).toHaveAttribute('tabindex','0');
+  await expect(table.locator('tbody tr')).toHaveCount(surface.evidence.technicalGroups!.length);
+  await expect(page.getByRole('link',{name:'Üretici teknik föyünü aç (PDF)'})).toHaveAttribute('href',surface.evidence.technicalDocument!.url);
+  for(const group of surface.evidence.technicalGroups!){await expect(table.getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
+ }
+ await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
+ await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');
  });

@@ -2,7 +2,8 @@ import evidenceData from './surface-evidence.json' with {type:'json'};
 import { collections } from '../../data/collections';
 export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; evidence:SurfaceEvidence };
 const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string};
+export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizes:string[];thicknessLabels:string[]};
+export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
 const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
 export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
  const id = `${c.id}-${slug(s.name)}`;
@@ -31,8 +32,16 @@ export function surfaceFinishLabel(s:Surface,en=false){
 export function surfaceProductSchema(s:Surface,en=false){
  const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
  const properties=[];
- if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:s.thicknesses.join(' / '),unitText:'mm'});
+ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
  if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
  if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
- return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':'WebPage',url:s.evidence.source,name:en?'Manufacturer product information':'Üretici ürün bilgileri'}}:{})};
+ return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
+}
+
+export function surfaceThicknessLabel(s:Surface){
+ return (s.evidence.thicknessLabels||s.thicknesses.map(String)).join(' / ');
+}
+export function thicknessFacetLabel(value:string){
+ const variants=[...new Set(surfaces.flatMap(s=>s.evidence.thicknessLabels||s.thicknesses.map(String)).filter(v=>Number.parseFloat(v)===Number(value)))];
+ return variants.sort((a,b)=>a.length-b.length||a.localeCompare(b)).join(' / ')+' mm';
 }

@@ -3116,7 +3116,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +} satisfies Record<string,EditorialPage>;
 --- a/app/lib/catalog.ts
 +++ b/app/lib/catalog.ts
-@@ -1,18 +1,19 @@
+@@ -1,18 +1,20 @@
 +import evidenceData from './surface-evidence.json' with {type:'json'};
  import { collections } from '../../data/collections';
 -export type Surface = { id: string; brand: string; brandId: string; model: string; image: string; source: string; finishLabel: string; finishes: string[]; thicknesses: number[]; sizes: string[]; colors: string[]; applications: string[]; pattern: string; verified?: string };
@@ -3126,7 +3126,8 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 - 'anatolia-ariel-bianco': { sizes:['1600x3200','1200x2800'], colors:['white'], verified:'2026-12-03' },
 - 'dekton-laurent': { thicknesses:[8,12,20], finishLabel:'Matte', finishes:['matte'], colors:['brown'], verified:'2026-12-03' },
 -};
-+export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string};
++export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizes:string[];thicknessLabels:string[]};
++export type SurfaceEvidence = {source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
 +const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
  export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
   const id = `${c.id}-${slug(s.name)}`;
@@ -3146,7 +3147,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  }));
  export const surfaceHref = (id:string, en=false) => `${en?'/en/products':'/urunler'}/${id}`;
  export function enquiryHref(en=false, intent='quote', product?:string) {
-@@ -23,3 +24,15 @@
+@@ -23,3 +25,23 @@
   brand:{tr:'Marka',en:'Brand'}, thickness:{tr:'Kalınlık',en:'Thickness'}, finish:{tr:'Yüzey dokusu',en:'Finish'}, size:{tr:'Plaka ebadı',en:'Slab size'}, color:{tr:'Renk',en:'Colour'}, application:{tr:'Uygulama alanı',en:'Application'},
   matte:{tr:'Mat',en:'Matte'},polished:{tr:'Parlak',en:'Polished'},satin:{tr:'Honlu / saten',en:'Honed / satin'},textured:{tr:'Dokulu',en:'Textured'},white:{tr:'Beyaz',en:'White'},brown:{tr:'Kahverengi',en:'Brown'},black:{tr:'Siyah',en:'Black'},'kitchen-countertop':{tr:'Mutfak tezgâhı',en:'Kitchen countertop'},outdoor:{tr:'Dış mekân',en:'Outdoor'}
  };
@@ -3157,14 +3158,22 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export function surfaceProductSchema(s:Surface,en=false){
 + const url=`https://zenithporcelain.com${surfaceHref(s.id,en)}`;
 + const properties=[];
-+ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:s.thicknesses.join(' / '),unitText:'mm'});
++ if(s.evidence.verifiedFields.includes('thicknesses'))properties.push({'@type':'PropertyValue',name:en?'Thickness options':'Kalınlık seçenekleri',value:surfaceThicknessLabel(s),unitText:'mm'});
 + if(s.evidence.verifiedFields.includes('sizes'))properties.push({'@type':'PropertyValue',name:en?'Slab size options':'Plaka ebat seçenekleri',value:s.sizes.map(x=>x.replace('x',' × ')).join(' / '),unitText:'mm'});
 + if(s.evidence.verifiedFields.includes('finishLabel'))properties.push({'@type':'PropertyValue',name:en?'Finish options':'Yüzey seçenekleri',value:surfaceFinishLabel(s,en)});
-+ return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':'WebPage',url:s.evidence.source,name:en?'Manufacturer product information':'Üretici ürün bilgileri'}}:{})};
++ return {'@context':'https://schema.org','@type':'Product','@id':`${url}#product`,name:`${s.brand} ${s.model}`,image:`https://zenithporcelain.com${s.image}`,brand:{'@type':'Brand',name:s.brand},url,...(properties.length?{additionalProperty:properties,subjectOf:{'@type':s.evidence.technicalDocument?'DigitalDocument':'WebPage',url:s.evidence.technicalDocument?.url||s.evidence.source,name:s.evidence.technicalDocument?.title||(en?'Manufacturer product information':'Üretici ürün bilgileri'),...(s.evidence.technicalDocument?{encodingFormat:'application/pdf'}:{})}}:{})};
++}
++
++export function surfaceThicknessLabel(s:Surface){
++ return (s.evidence.thicknessLabels||s.thicknesses.map(String)).join(' / ');
++}
++export function thicknessFacetLabel(value:string){
++ const variants=[...new Set(surfaces.flatMap(s=>s.evidence.thicknessLabels||s.thicknesses.map(String)).filter(v=>Number.parseFloat(v)===Number(value)))];
++ return variants.sort((a,b)=>a.length-b.length||a.localeCompare(b)).join(' / ')+' mm';
 +}
 --- a/app/lib/surface-evidence.json
 +++ b/app/lib/surface-evidence.json
-@@ -0,0 +1,1170 @@
+@@ -0,0 +1,2203 @@
 +{
 +  "dekton-laurent": {
 +    "source": "https://www.cosentino.com/colors/dekton/laurent/",
@@ -4218,7 +4227,94 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-oro-venato/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Natural / Polished / Soft Touch",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Polished",
++          "Soft Touch"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Soft Touch"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/e2f3ff21-15a8-4fe3-917e-94d27a3fb78d/zjzmnu/WEB/technical-sheet-calacatta-oro-venato",
++      "title": "Laminam Technical Sheet — Calacatta Oro Venato",
++      "sha256": "312a72ecbf6d49ac83c2495966709ffc3a3e08e63d39b7842b6f4329c79e0939"
++    }
 +  },
 +  "laminam-taj-mahal": {
 +    "source": "https://www.laminam.com/en/products/taj-mahal/",
@@ -4230,7 +4326,81 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-michelangelo/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Natural / Polished / Soft Touch",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Natural",
++          "Polished",
++          "Soft Touch"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Natural",
++          "Polished",
++          "Soft Touch"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Natural",
++          "Polished",
++          "Soft Touch"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/26e6e5ca-4613-4314-84d9-19528587ca3f/gys44w/WEB/technical-sheet-calacatta-michelangelo",
++      "title": "Laminam Technical Sheet — Calacatta Michelangelo",
++      "sha256": "87ec3f15b8a8dcf7cc8381575c97fe4d2b17551e5e385df7513a35b83b48f337"
++    }
 +  },
 +  "laminam-invisible-white": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
@@ -4242,7 +4412,79 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.laminam.com/en/products/bianco-statuario-venato/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+"
++    ],
++    "finishLabel": "Natural / Polished / Soft Touch",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Polished",
++          "Soft Touch"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/2c9ef37c-e6ec-489d-8010-f8fefc5a2db8/ejkjdz/WEB/technical-sheet-bianco-statuario-venato",
++      "title": "Laminam Technical Sheet — Bianco Statuario Venato",
++      "sha256": "4f0ae6921af4fc46d6d1c09a263bf97fd70d1dd3f3f7cb89e8524a468506fbd6"
++    }
 +  },
 +  "laminam-calacatta-viola": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
@@ -4266,13 +4508,153 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.laminam.com/en/products/bianco-lasa/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Natural / Bocciardato / Polished",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Bocciardato",
++          "Polished"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/5755da32-60f8-40b2-be72-3ec61b3adf28/dgbjs5/WEB/technical-sheet-bianco-lasa",
++      "title": "Laminam Technical Sheet — Bianco Lasa",
++      "sha256": "05931010700e3f115b2ebfa9654967ed4ca497a1be49243c72dbf73d7defe650"
++    }
 +  },
 +  "laminam-verde-alpi": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-verde-alpi-book-match/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      5.0,
++      12.0
++    ],
++    "thicknessLabels": [
++      "5",
++      "5+",
++      "12+"
++    ],
++    "finishLabel": "Bocciardato / Polished",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Bocciardato",
++          "Polished"
++        ],
++        "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1200x3000"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Bocciardato",
++          "Polished"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/caaca18c-4689-49b7-812c-7331a0f86ffa/4c3ztl/WEB/technical-sheet-verde-alpi",
++      "title": "Laminam Technical Sheet — Verde Alpi",
++      "sha256": "13821884a369e25da6c886b2c4f2059f9b87ce16da139060770e63851b95f79f"
++    }
 +  },
 +  "laminam-travertino-navona": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
@@ -4284,55 +4666,715 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    "source": "https://www.laminam.com/en/products/hado-travertino-beige/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1200x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0
++    ],
++    "thicknessLabels": [
++      "3+",
++      "5",
++      "5+",
++      "12+"
++    ],
++    "finishLabel": "Rain / Bocciardato",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Rain"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | 1200x3000 mm RECTIFIED | 1620x3240 F. SIZE",
++        "sizes": [
++          "1000x3000",
++          "1200x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/62a241df-7b0a-4479-9feb-15b047a38b9d/xc6tcf/WEB/technical-sheet-hado",
++      "title": "Laminam Technical Sheet — Hado Travertino Beige",
++      "sha256": "1780e72fb67b152441843b42f80a01ce02b026f74d3ab31590b040efec22e33d"
++    }
 +  },
 +  "laminam-pietra-di-savoia-avorio": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-avorio/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+"
++    ],
++    "finishLabel": "Bocciardato",
++    "technicalGroups": [
++      {
++        "page": 3,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
++      "title": "Laminam Technical Sheet — Pietra di Savoia Avorio",
++      "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
++    }
 +  },
 +  "laminam-pietra-di-savoia-perla": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-pietra-di-savoia-perla/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Bocciardato",
++    "technicalGroups": [
++      {
++        "page": 3,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 9,
++        "finishes": [
++          "Bocciardato"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/c0c7db44-0892-403c-9188-9019ad351be4/62dvlm/WEB/technical-sheet-pietra-di-savoia",
++      "title": "Laminam Technical Sheet — Pietra di Savoia Perla",
++      "sha256": "3cd3c5cf25c74ac9406d3685a83cefaafb8553300ca20542b60f2330020904a3"
++    }
 +  },
 +  "laminam-fokos-sale": {
 +    "source": "https://www.laminam.com/en/products/fokos-sale/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Textured",
++    "technicalGroups": [
++      {
++        "page": 3,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 9,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
++      "title": "Laminam Technical Sheet — Fokos Sale",
++      "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
++    }
 +  },
 +  "laminam-fokos-talco": {
 +    "source": "https://www.laminam.com/en/products/fokos-talco/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+"
++    ],
++    "finishLabel": "Textured",
++    "technicalGroups": [
++      {
++        "page": 3,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/3997b277-5115-451c-beec-1fe48acd0094/qydbhy/WEB/technical-sheet-fokos",
++      "title": "Laminam Technical Sheet — Fokos Talco",
++      "sha256": "b0c3876b705d9998ca49efb24f45532910099c76445b05881cb1e1d5d4958aef"
++    }
 +  },
 +  "laminam-ossido-verderame": {
 +    "source": "https://www.laminam.com/en/products/ossido-verderame/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+"
++    ],
++    "finishLabel": "Textured",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Textured"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/680f600a-5bd3-46a9-950f-0a3fd840ebaa/jcl7mv/WEB/technical-sheet-ossido",
++      "title": "Laminam Technical Sheet — Ossido Verderame",
++      "sha256": "933b036a38bee3f548f16a9e529e356d1ad006c8a873d1dfece3fcc3db7296f3"
++    }
 +  },
 +  "laminam-ardesia-bianco": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-ardesia-bianco/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1200x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "A Spacco",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "A Spacco"
++        ],
++        "sizeDescription": "1200x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1200x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "A Spacco"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "A Spacco"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/41c02464-8739-4924-bf63-21a01685657d/lpqp9h/WEB/technical-sheet-ardesia-a-spacco",
++      "title": "Laminam Technical Sheet — Ardesia Bianco",
++      "sha256": "b13eeca4cf8bd3425925d0ed2bfadc387a68cba0395a0b995ce07ef65f01f543"
++    }
 +  },
 +  "laminam-diamond-cream": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-diamond-cream/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      5.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "5",
++      "5+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Natural / Bocciardato / Polished",
++    "technicalGroups": [
++      {
++        "page": 3,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Natural",
++          "Bocciardato",
++          "Polished"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE, 1620x3240 mm RECTIFIED| FULL SIZE",
++        "sizes": [
++          "1000x3000",
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "5",
++          "5+"
++        ]
++      },
++      {
++        "page": 7,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 9,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/dde270b6-76a2-4ca9-a257-f1c6f29bdc1e/bha6nv/WEB/technical-sheet-diamond-cream",
++      "title": "Laminam Technical Sheet — Diamond Cream",
++      "sha256": "eb3aa242b93ab87330d04de94047cea7a1a5b674902786b6abd1b95c834ef383"
++    }
 +  },
 +  "laminam-fusion-white": {
 +    "source": "https://www.laminam.com/en/products/i-naturali-fusion-white/",
 +    "checkedAt": "2026-12-10",
 +    "sourceStatus": "product-page",
-+    "verifiedFields": []
++    "verifiedFields": [
++      "sizes",
++      "thicknesses",
++      "finishLabel"
++    ],
++    "sizes": [
++      "1000x3000",
++      "1620x3240"
++    ],
++    "thicknesses": [
++      3.0,
++      12.0,
++      20.0
++    ],
++    "thicknessLabels": [
++      "3",
++      "3+",
++      "12+",
++      "20+"
++    ],
++    "finishLabel": "Natural / Polished",
++    "technicalGroups": [
++      {
++        "page": 1,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1000x3000 mm RECTIFIED | FULL SIZE",
++        "sizes": [
++          "1000x3000"
++        ],
++        "thicknessLabels": [
++          "3",
++          "3+"
++        ]
++      },
++      {
++        "page": 3,
++        "finishes": [
++          "Natural",
++          "Polished"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "12+"
++        ]
++      },
++      {
++        "page": 5,
++        "finishes": [
++          "Natural"
++        ],
++        "sizeDescription": "1620x3240 mm FULL SIZE",
++        "sizes": [
++          "1620x3240"
++        ],
++        "thicknessLabels": [
++          "20+"
++        ]
++      }
++    ],
++    "technicalDocument": {
++      "url": "https://laminam-cdn.thron.com/delivery/public/document/laminam/33751c81-9f2e-49fa-8ea0-3e1f1d92076d/mggiog/WEB/technical-sheet-fusion-white",
++      "title": "Laminam Technical Sheet — Fusion White",
++      "sha256": "59f06f4eb085beda31fbbb7531392ccb6293031f1eb957f462d3d148948c0c0b"
++    }
 +  }
 +}
 --- a/app/components/renewal/product.tsx
@@ -4341,7 +5383,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  import SurfaceImage from './media';
  import type { Surface } from '../../lib/catalog';
 -import { enquiryHref } from '../../lib/catalog';
-+import { enquiryHref, surfaceFinishLabel } from '../../lib/catalog';
++import { enquiryHref, surfaceFinishLabel, surfaceThicknessLabel } from '../../lib/catalog';
  import RenewalShell from './shell';
 -export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const rows=[
 +export default function Product({surface:s,en=false}:{surface:Surface;en?:boolean}){const t=(a:string,b:string)=>en?b:a;const unknown=t('Teknik görüşmede doğrulanır','Confirm during technical review');const field=(name:string,value:string)=>s.evidence.verifiedFields.includes(name)?value:`${value} — ${t('arşiv bilgisi; güncel teyit gerekli','archive information; current confirmation required')}`;const rows=[
@@ -4349,7 +5391,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
   [t('Plaka ebadı','Slab size'),s.sizes.length?s.sizes.map(v=>v.replace('x',' × ')+' mm').join(' / '):unknown],
 - [t('Kalınlık seçenekleri','Thickness options'),s.thicknesses.join(' / ')+' mm'],
 - [t('Yüzey bitişi','Finish'),s.finishLabel],
-+ [t('Kalınlık seçenekleri','Thickness options'),field('thicknesses',s.thicknesses.join(' / ')+' mm')],
++ [t('Kalınlık seçenekleri','Thickness options'),field('thicknesses',surfaceThicknessLabel(s)+' mm')],
 + [t('Yüzey bitişi','Finish'),field('finishLabel',surfaceFinishLabel(s,en))],
   [t('Ağırlık','Weight'),unknown],
   [t('Kesim ve kenar','Cutting and edges'),t('Ölçü, açıklık ve taşıyıcıya göre projelendirilir','Detailed for the dimensions, openings and support')],
@@ -4357,7 +5399,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
   [t('Garanti kapsamı','Warranty scope'),t('Seçilen ürün ve yazılı teklif kapsamında netleştirilir','Confirmed for the selected product in the written proposal')],
   [t('Sertifika / teknik föy / CAD–BIM','Certificate / datasheet / CAD–BIM'),t('Güncel üretici belgesi talep edin','Request current manufacturer documentation')],
 - ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {s.finishLabel}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici ürün sayfası','Manufacturer product page')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.verified?t(`Seçili verilerin kaynak kontrolü: ${s.verified}.`,`Selected fields checked against source: ${s.verified}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır. Sipariş öncesinde güncel üretici bilgisi esas alınır.','Options are carried over from the existing surface archive. Current manufacturer information governs the final specification.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
-+ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{s.thicknesses.join(' / ')} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
++ ];return <RenewalShell en={en}><nav className="rn-container rn-breadcrumb" aria-label={t('Sayfa yolu','Breadcrumb')}><a href={en?'/en':'/'}>{t('Ana sayfa','Home')}</a><span>/</span><a href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyler','Surfaces')}</a><span>/</span><span>{s.model}</span></nav><section className="rn-container rn-product-detail"><figure><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}: ${t('tam plaka görünümü','full slab view')}`} priority sizes="(max-width:640px) 90vw, 46vw"/><figcaption>{t('Damar ve renk referansı. Fiziksel numune ile değerlendirin.','Pattern and colour reference. Assess against a physical sample.')}</figcaption></figure><div><p className="rn-eyebrow">{s.brand} / {t('YÜZEY SEÇİMİ','SURFACE SELECTION')}</p><h1>{s.model}</h1><p className="rn-product-summary">{surfaceThicknessLabel(s)} mm · {surfaceFinishLabel(s,en)}</p><p>{t(`${s.brand} ${s.model} yüzeyini projenizin ölçüsü, kenar detayı ve kullanım alanıyla birlikte değerlendirin. Zenith Porcelain, seçilen plakayı kesim ve işleme süreciyle projenize uygun bileşene dönüştürür.`,`Explore ${s.brand} ${s.model} alongside your project dimensions, edge detail and intended use. Zenith Porcelain fabricates the selected slab into a component tailored to your project.`)}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'quote',s.id)}>{t('Bu yüzey için teklif al','Enquire about this surface')} ↗</a><a className="rn-link" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></div><a className="rn-link" href="#technical">{t('Teknik bilgilere git','Go to technical information')} ↓</a><p className="rn-fine">{t('Seçenekler stok garantisi değildir. Güncel ebat, kalınlık ve yüzey kombinasyonu üretici ve tedarik durumu üzerinden teyit edilir.','Listed options do not guarantee stock. Confirm current size, thickness and finish combinations with the manufacturer and supply team.')}</p></div></section><section id="technical" className="rn-container rn-section"><div className="rn-section-top"><div><p className="rn-eyebrow">{t('TEKNİK BİLGİLER','TECHNICAL INFORMATION')}</p><h2>{t('Detayı bilerek seçin.','Choose with the details in view.')}</h2></div><a className="rn-link" href={s.source} target="_blank" rel="noopener noreferrer">{t('Üretici kaynağı','Manufacturer source')} ↗</a></div><table className="rn-tech-table"><caption>{s.brand} {s.model} / {t('ürün ve uygulama özeti','product and application summary')}</caption><tbody>{rows.map(([key,value])=><tr key={key}><th scope="row">{key}</th><td>{value}</td></tr>)}</tbody></table><p className="rn-fine">{s.evidence.verifiedFields.length?t(`Üretici sayfasından kontrol edilen alanlar: ${s.evidence.verifiedFields.map(k=>({sizes:'plaka ebadı',thicknesses:'kalınlık',finishLabel:'yüzey bitişi'}[k]||k)).join(', ')}. Kontrol tarihi: ${s.evidence.checkedAt}.`,`Fields checked on the manufacturer page: ${s.evidence.verifiedFields.map(k=>({sizes:'slab size',thicknesses:'thickness',finishLabel:'finish'}[k]||k)).join(', ')}. Checked: ${s.evidence.checkedAt}.`):t('Seçenekler mevcut yüzey arşivinden aktarılmıştır; güncel üretici belgesiyle henüz doğrulanmamıştır.','Options are carried over from the surface archive and have not yet been verified against current manufacturer documentation.')} {t('Listelenen ebat, kalınlık ve yüzeyler tüm kombinasyonların üretildiği anlamına gelmez. Kesin ürün kodu, kombinasyon ve tedarik durumu yazılı teklifte teyit edilir.','Listed sizes, thicknesses and finishes do not establish that every combination is manufactured. Confirm the exact product code, combination and supply status in the written proposal.')}</p>{s.evidence.technicalDocument&&s.evidence.technicalGroups&&<section aria-labelledby="manufacturer-slab-groups"><h3 id="manufacturer-slab-groups">{t('Üretici föyündeki büyük ebat plaka grupları','Large-format slab groups in the manufacturer sheet')}</h3><p>{t('“+” işaretli üretici varyantlarını aynı rakamla gösterilen diğer varyantla eşdeğer kabul etmeyin. Föydeki değerler ilgili plaka içindir; işlenmiş veya lamine edilmiş nihai bileşenin performansını tek başına belgelemez.','Do not treat a manufacturer variant marked “+” as equivalent to another variant with the same numeral. Sheet values describe the specified slab and do not independently establish the performance of a fabricated or laminated component.')}</p><p className="rn-fine">{t('Dar ekranda tüm sütunları görmek için tabloyu yatay kaydırın.','On a narrow screen, scroll the table horizontally to see every column.')}</p><div role="region" aria-label={t('Üretici plaka grupları, yatay kaydırılabilir','Manufacturer slab groups, horizontally scrollable')} tabIndex={0} style={{overflowX:'auto'}}><table className="rn-tech-table" style={{minWidth:640}}><caption>{s.brand} {s.model} / {t('föy kapsamı; kesin tedarik kombinasyonu ayrıca teyit edilir','sheet scope; confirm the exact supply combination separately')}</caption><thead><tr>{[t('PDF sayfası','PDF page'),t('Üreticinin kalınlık tanımı','Manufacturer thickness designation'),t('Yüzey','Finish'),t('Ebat ve kenar tanımı','Size and edge description')].map(label=><th scope="col" key={label} style={{width:'auto'}}>{label}</th>)}</tr></thead><tbody>{s.evidence.technicalGroups.map(group=><tr key={group.page}><th scope="row" style={{width:'auto'}}><a href={`${s.evidence.technicalDocument!.url}#page=${group.page}`} target="_blank" rel="noopener noreferrer">{t('Sayfa','Page')} {group.page} ↗</a></th><td>{group.thicknessLabels.join(' / ')} mm</td><td>{group.finishes.join(' / ')}</td><td>{group.sizeDescription}</td></tr>)}</tbody></table></div><p><a className="rn-link" href={s.evidence.technicalDocument.url} target="_blank" rel="noopener noreferrer">{t('Üretici teknik föyünü aç (PDF)','Open manufacturer technical sheet (PDF)')} ↗</a></p></section>}<div className="rn-actions"><a className="rn-button" href={enquiryHref(en,'technical',s.id)}>{t('Ürüne özel belge talep et','Request product documentation')} ↗</a><a className="rn-link" href={en?'/en/resources':'/teknik-kaynaklar'}>{t('Montaj ve paketleme rehberleri','Installation and packaging guides')} →</a></div></section></RenewalShell>}
 --- a/app/components/renewal/catalog.tsx
 +++ b/app/components/renewal/catalog.tsx
 @@ -1,7 +1,7 @@
@@ -4365,20 +5407,22 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
  import SurfaceImage from './media';
  import { useEffect, useRef, useState } from 'react';
 -import { surfaces, surfaceHref, enquiryHref, facetLabels } from '../../lib/catalog';
-+import { surfaces, surfaceHref, enquiryHref, facetLabels, surfaceFinishLabel } from '../../lib/catalog';
++import { surfaces, surfaceHref, enquiryHref, facetLabels, surfaceFinishLabel, surfaceThicknessLabel, thicknessFacetLabel } from '../../lib/catalog';
  import { keys, fields, readFilters, matchSurface, writeFilters } from '../../lib/filter';
  type Filters=Record<string,string[]>;
  export default function Catalog({en=false}:{en?:boolean}) {
-@@ -20,10 +20,10 @@
+@@ -19,11 +19,11 @@
+  <div className="rn-catalog-toolbar"><div className="rn-search-field"><label htmlFor="model-search">{t('Marka veya model ara','Search brand or model')}</label><input id="model-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder={t('Örn. Laurent, Ariel Bianco','E.g. Laurent, Ariel Bianco')}/></div><button className="rn-filter-toggle" aria-expanded={panel} aria-controls="catalog-filters" onClick={()=>setPanel(!panel)}>{t('Filtreler','Filters')} {panel?'−':'+'}</button><p role="status" aria-live="polite" data-testid="result-count">{busy?t('Sonuçlar güncelleniyor…','Updating results…'):t(`${result.length} yüzey bulundu`,`${result.length} surfaces found`)}</p></div>
   <div className="rn-catalog-layout"><aside id="catalog-filters" className={panel?'rn-filters is-open':'rn-filters'} aria-label={t('Yüzey filtreleri','Surface filters')}>
   <div className="rn-filter-head"><strong>{t('Seçiminizi daraltın','Refine your selection')}</strong><button onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Temizle','Clear')}</button></div>
-  {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?v+' mm':facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
+- {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?v+' mm':facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
 - <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Teknik uygunluk proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Technical suitability is reviewed for each project.')}</p></aside>
++ {keys.map(k=>{const field=fields[k as keyof typeof fields];const options=[...new Set(surfaces.flatMap(s=>{const v=s[field as keyof typeof s];return (Array.isArray(v)?v:[v]).map(String)}))].filter(Boolean).sort((a,b)=>k==='thickness'?Number(a)-Number(b):a.localeCompare(b));return <fieldset key={k}><legend>{facetLabels[k][language]}</legend>{options.length?options.map(v=>{const label=k==='brand'?surfaces.find(s=>s.brandId===v)?.brand:k==='size'?v.replace('x',' × ')+' mm':k==='thickness'?thicknessFacetLabel(v):facetLabels[v]?.[language]||v;const count=surfaces.filter(s=>matchSurface(s,{...filters,[k]:[v]},query)).length;return <label key={v}><input data-testid={`filter-${k}-${v}`} type="checkbox" checked={filters[k]?.includes(v)||false} onChange={()=>toggle(k,v)}/><span>{label}</span><small>{count}</small></label>}):<p className="rn-fine">{t('Ürün bazlı veri teyit ediliyor. Uygulamanızı talep formunda belirtebilirsiniz.','Product-level data awaits confirmation. Specify your application in the enquiry form.')}</p>}</fieldset>})}
 + <p className="rn-fine">{t('Ebat ve renk filtreleri yalnızca bilgisi doğrulanmış modelleri listeler. Kalınlık ve yüzey filtreleri teyit bekleyen arşiv seçeneklerini de içerir. Teknik uygunluk ve kesin kombinasyon proje bazında değerlendirilir.','Size and colour filters include only models with confirmed data. Thickness and finish filters also include archive options awaiting confirmation. Technical suitability and the exact combination are reviewed for each project.')}</p></aside>
   <section className="rn-products" aria-busy={busy} data-testid="product-results" aria-label={t('Yüzey sonuçları','Surface results')}>
   {Object.entries(filters).some(([,v])=>v.length>0)&&<div className="rn-filter-chips">{Object.entries(filters).flatMap(([k,vs])=>vs.map(v=><button key={k+v} onClick={()=>toggle(k,v)}>{facetLabels[k]?.[language]}: {facetLabels[v]?.[language]||v} ×</button>))}</div>}
 - {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{s.thicknesses.join(' / ')} mm <span>·</span> {s.finishLabel}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
-+ {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{s.thicknesses.join(' / ')} mm <span>·</span> {surfaceFinishLabel(s,en)}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
++ {result.length?<div className="rn-product-grid">{result.map(s=><article className="rn-product" key={s.id} data-testid="product-card" data-product-id={s.id} data-thicknesses={s.thicknesses.join(',')}><a className="rn-product-image" href={surfaceHref(s.id,en)}><SurfaceImage src={s.image} alt={`${s.brand} ${s.model}`}/><span>{t('Detayları incele','View details')} ↗</span></a><div className="rn-product-title"><div><p className="rn-eyebrow">{s.brand}</p><h2><a href={surfaceHref(s.id,en)}>{s.model}</a></h2></div><button className="rn-select" aria-pressed={selection.includes(s.id)} aria-label={`${s.model}: ${t('seçkiye ekle veya çıkar','add to or remove from selection')}`} onClick={()=>select(s.id)}>{selection.includes(s.id)?'✓':'+'}</button></div><p>{surfaceThicknessLabel(s)} mm <span>·</span> {surfaceFinishLabel(s,en)}</p><a className="rn-sample" href={enquiryHref(en,'sample',s.id)}>{t('Numune talep et','Request a sample')} →</a></article>)}</div>:<div className="rn-empty"><h2>{t('Bu seçimle eşleşen yüzey bulunamadı.','No surfaces match this selection.')}</h2><p>{t('Filtreleri azaltın veya teknik ekibimizle projenizi paylaşın.','Remove a filter or discuss your project with our technical team.')}</p><button className="rn-button" onClick={()=>{setFilters(readFilters());setQuery('');setOnlySelected(false);}}>{t('Filtreleri temizle','Clear filters')}</button></div>}
   </section></div>
   {selection.length>0&&<section className="rn-selection" aria-label={t('Proje seçkiniz','Project selection')}><strong>{t('Proje seçkim','My selection')} ({selection.length}/4)</strong><span>{chosen.map(s=>s.model).join(' · ')}</span><button onClick={()=>setOnlySelected(!onlySelected)} aria-pressed={onlySelected}>{onlySelected?t('Tümünü göster','Show all'):t('Seçkimi göster','Show selection')}</button><button onClick={share}>{t('Bağlantıyı kopyala','Copy link')}</button><a href={`${enquiryHref(en,'quote')}&${selection.map(id=>'selected='+encodeURIComponent(id)).join('&')}`}>{t('Seçkim için teklif al','Enquire about selection')} ↗</a></section>}
   <p role="status" aria-live="polite">{notice}</p>
@@ -4408,7 +5452,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +export default async function Page({params}:{params:Promise<{id:string}>}){const {id}=await params;const s=surfaces.find(p=>p.id===id);if(!s)notFound();const graph=[surfaceProductSchema(s,true),{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:'https://zenithporcelain.com/en'},{'@type':'ListItem',position:2,name:'Surfaces',item:'https://zenithporcelain.com/en/collections'},{'@type':'ListItem',position:3,name:s.model,item:`https://zenithporcelain.com${surfaceHref(id,true)}`}]}];return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph).replace(/</g,'\u003c')}}/><Product surface={s} en/></>}
 --- a/tests/release/product-evidence.spec.ts
 +++ b/tests/release/product-evidence.spec.ts
-@@ -0,0 +1,51 @@
+@@ -0,0 +1,68 @@
 +import {test,expect} from '@playwright/test';
 +import {surfaces,surfaceHref} from '../../app/lib/catalog';
 +import evidence from '../../app/lib/surface-evidence.json' with {type:'json'};
@@ -4417,7 +5461,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + test.setTimeout(180000);
 + expect(surfaces).toHaveLength(117);
 + expect(Object.keys(evidence).sort()).toEqual(surfaces.map(s=>s.id).sort());
-+ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(39);
++ expect(surfaces.filter(s=>s.evidence.verifiedFields.length)).toHaveLength(53);
 + for(const en of [false,true])for(const s of surfaces){
 +  expect(s.evidence.source,s.id).toBe(s.source);
 +  const path=surfaceHref(s.id,en),response=await request.get(path);expect(response.status(),path).toBe(200);
@@ -4431,7 +5475,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  expect(parsed.product.offers,path).toBeUndefined();expect(parsed.product.aggregateRating,path).toBeUndefined();
 +  const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
 +  expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
-+  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.source);expect(parsed.text,path).toContain('2026-12-10');}
++  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.evidence.technicalDocument?.url||s.source);expect(parsed.text,path).toContain('2026-12-10');}
 +  else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
 + }
 +});
@@ -4459,6 +5503,23 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + await expect(cards.nth(i).locator('a').first()).toHaveAttribute('href',surfaceHref(models[i].id,en));
 + }
 + }
++ });
++
++ test('Laminam teknik föy grupları renk kapsamını ve artı işaretli varyantları korur',async({page})=>{
++ for(const [id,excluded] of [['laminam-hado-travertino-beige','20+'],['laminam-fokos-talco','20+'],['laminam-ossido-verderame','20+'],['laminam-pietra-di-savoia-avorio','12+']]){
++  const surface=surfaces.find(s=>s.id===id)!;expect(surface.evidence.thicknessLabels).not.toContain(excluded);
++ }
++ await page.setViewportSize({width:390,height:844});
++ for(const surface of surfaces.filter(s=>s.evidence.technicalGroups?.length)){
++  await page.goto(surfaceHref(surface.id));
++  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),surface.id).toBe(true);
++  const table=page.getByRole('region',{name:'Üretici plaka grupları, yatay kaydırılabilir'});await expect(table).toHaveAttribute('tabindex','0');
++  await expect(table.locator('tbody tr')).toHaveCount(surface.evidence.technicalGroups!.length);
++  await expect(page.getByRole('link',{name:'Üretici teknik föyünü aç (PDF)'})).toHaveAttribute('href',surface.evidence.technicalDocument!.url);
++  for(const group of surface.evidence.technicalGroups!){await expect(table.getByRole('link',{name:`Sayfa ${group.page} ↗`,exact:true})).toHaveAttribute('href',`${surface.evidence.technicalDocument!.url}#page=${group.page}`);}
++ }
++ await page.goto(surfaceHref('laminam-calacatta-oro-venato',true));
++ await expect(page.locator('.rn-product-summary')).toContainText('3 / 3+ / 5 / 5+ / 12+ / 20+ mm');
 + });
 --- a/data/collections.js
 +++ b/data/collections.js

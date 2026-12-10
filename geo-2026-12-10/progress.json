@@ -65,7 +65,7 @@
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
       "status": "in_progress",
-      "product_source_review": "117 manufacturer-source records; 39 models have selected technical fields checked on 2026-12-10. 78 models still require technical verification."
+      "product_source_review": "117 source records; 53 models have selected technical fields checked on 2026-12-10, including 14 PDF-backed Laminam models. 64 remain. Performance values are not copied from sheets into blanket application claims."
     },
     {
       "id": "gallery",
@@ -82,16 +82,17 @@
       "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
       "status": "in_progress",
       "source_records": 117,
-      "verified_technical_records": 39,
-      "remaining_technical_records": 78,
-      "local_implementation": "Product metadata no longer repeats unverified numeric specifications. Product JSON-LD includes only individually checked technical fields. Archive-only fields are identified in TR/EN technical tables. Confirm exact size/thickness/finish combinations and product codes before a written proposal.",
-      "remaining_acceptance": "For each of 78 remaining models, verify current manufacturer identity, size, nominal thickness, finish and exact available combinations from a model-specific source. For all 117, obtain requested weight, applicable installation guidance, certificates and warranty scope without claiming blanket suitability. A failed automated fetch is not proof of a broken public website."
+      "verified_technical_records": 53,
+      "remaining_technical_records": 64,
+      "local_implementation": "53 models have selected source-checked fields. 14 Laminam models also retain original plus-designated thickness labels and model/color-specific technical-sheet header groups. Groups for other colors and 1000x1000 tile rows are excluded from the large-format slab scope. Current stock and exact supply combinations still require written confirmation.",
+      "remaining_acceptance": "For each of 64 remaining models, verify current manufacturer identity, size, nominal thickness, finish and exact available combinations from a model-specific source. For all 117, obtain requested weight, applicable installation guidance, certificates and warranty scope without claiming blanket suitability. A failed automated fetch is not proof of a broken public website.",
+      "pdf_backed_models": 14
     },
     {
       "id": "schema",
       "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
       "status": "in_progress",
-      "product_local_change": "TR/EN Product JSON-LD omits unverified technical fields, unsupported offers and ratings; size options are included only when source checked."
+      "product_local_change": "TR/EN Product schema uses only checked fields, preserves manufacturer plus labels, and identifies PDF sources as DigitalDocument with application/pdf encoding. No unsupported offers or ratings."
     },
     {
       "id": "service-scope",
@@ -122,7 +123,9 @@
     {
       "id": "pdf",
       "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
-      "status": "pending"
+      "status": "in_progress",
+      "local_product_verified": "14 product models link to manufacturer PDF sheets and applicable pages with document hashes, color-specific inclusion and explicit exclusions. No performance certification is inferred for the fabricated/laminated component.",
+      "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review."
     },
     {
       "id": "media",
@@ -191,15 +194,17 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 18,
+    "e2e_tests": 19,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 421,
     "preview_only": true,
     "product_response_pages": 234,
     "product_source_records": 117,
-    "verified_product_technical_records": 39,
+    "verified_product_technical_records": 53,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 46
+    "overlay_source_operations": 46,
+    "pdf_backed_product_models": 14,
+    "final_product_retests": 4
   }
 }
