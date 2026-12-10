@@ -2,15 +2,18 @@
   "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
   "status": "active",
   "date": "2026-12-10",
-  "publication_status": "live_verified_pending_local_pdf_scope_update",
+  "publication_status": "live_verified_observation_in_progress",
   "tasks": [
     {
       "id": "identity",
       "requirement": "Şirket kimliği ve ortak veri",
       "status": "in_progress",
-      "local_verified": "Location identity, addresses and hours in TR/EN detail/contact directories and DE/ES/IT/AR contact/profile pages read shared company data; English legal-registry prose and public PDF consistency remain to review.",
+      "local_verified": "Shared location/identity data published and sampled in HTML, JSON, llms and revised company PDFs.",
       "priority": "P0",
-      "completion_criterion_tr": "Kurum adı, yasal unvan, telefon, adres, hizmet rolü ve kayıt bilgileri görünür HTML, JSON-LD, JSON ve PDF arasında eşleşir; resmî kayıt değişiklikleri kanıtla doğrulanır."
+      "completion_criterion_tr": "Kurum adı, yasal unvan, telefon, adres, hizmet rolü ve kayıt bilgileri görünür HTML, JSON-LD, JSON ve PDF arasında eşleşir; resmî kayıt değişiklikleri kanıtla doğrulanır.",
+      "remaining_acceptance": [
+        "Current statutory registry extract requires authoritative confirmation; no fabricated registry proof."
+      ]
     },
     {
       "id": "locations",
@@ -74,9 +77,15 @@
         "with_html_alternates": 405,
         "errors": 0
       },
-      "remaining": "Verify deployed responses and Search Console indexing; professional translation review remains recommended.",
+      "remaining": "Google-selected canonical/indexing requires Search Console access; professional language review remains separate.",
       "priority": "P1",
-      "completion_criterion_tr": "429 canlı URL ve 405 alternatifli sayfa karşılıklılık kontrolünden geçti; Google seçtiği canonical ve indeks durumu Search Console üzerinden ayrıca doğrulanır."
+      "completion_criterion_tr": "429 canlı URL ve 405 alternatifli sayfa karşılıklılık kontrolünden geçti; Google seçtiği canonical ve indeks durumu Search Console üzerinden ayrıca doğrulanır.",
+      "technical_live_verified": {
+        "urls": 429,
+        "with_html_alternates": 405,
+        "errors": 0,
+        "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c"
+      }
     },
     {
       "id": "comparison",
@@ -90,10 +99,11 @@
       "id": "claims",
       "requirement": "Tüm teknik iddiaların kaynakları",
       "status": "in_progress",
-      "product_source_review": "117 source records; 87 models have at least one manufacturer-checked technical field. 30 have no checked technical fields. Current expansion adds 16 UK-market Dekton records, 16 Kale model/color records with 44 accepted product-code combinations, Gemma Bronze and Marble Sequoia. This is not complete verification of all technical fields.",
+      "product_source_review": "117 records; 93 models with at least one checked basic field, 24 without; 17 PDF-backed models. Not complete verification of all performance fields.",
       "handbook_review": "31-page approved handbook revised to two-year warranty. Owner confirmed approved current company standard on 2026-12-10 and instructed two-year coverage for all non-customer-caused defects. Rev1.1 updates cover, both page4 duration references and page31 warranty/contact; technical content retained.",
       "priority": "P1",
-      "completion_criterion_tr": "Her teknik vaat için ürün, üretici belgesi, tarih/sürüm ve koşul kaydı bulunur; kaynaksız kesin dayanım/garanti ifadeleri yayınlanmaz; tüm rehberlerde iddia envanteri tamamlanır."
+      "completion_criterion_tr": "Her teknik vaat için ürün, üretici belgesi, tarih/sürüm ve koşul kaydı bulunur; kaynaksız kesin dayanım/garanti ifadeleri yayınlanmaz; tüm rehberlerde iddia envanteri tamamlanır.",
+      "content_review": "Turkish water-reuse absolute claims identified; corrective copy built locally, not published."
     },
     {
       "id": "gallery",
@@ -120,14 +130,14 @@
       "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
       "status": "in_progress",
       "source_records": 117,
-      "verified_technical_records": 87,
-      "remaining_technical_records": 30,
-      "local_implementation": "87 models with selected source-checked fields. Kale model/color pages identify each of 44 manufacturer codes separately across T-One, Kalesinterflex and Kalebodur. Seven internally inconsistent source records and five smaller tiles are excluded, along with two incomplete/unfetched records. UK-market source scope is explicit. Florim Sequoia distinguishes nominal format from 6 mm manufacturing size and mesh-backing scope.",
-      "remaining_acceptance": "30 models have no checked technical fields: Belenco 20, Laminam 6, Kale 4. For all 117, exact current supply, weight, applicable installation requirements, certifications and product-specific document scope still require verification. A generic manufacturer catalogue is not evidence for a model; archive URLs and model identities remain traceable.",
-      "pdf_backed_models": 15,
+      "verified_technical_records": 93,
+      "remaining_technical_records": 24,
+      "local_implementation": "93 models have at least one source-checked basic field; six Laminam selector records and two scoped technical sheets published. Exact manufacturer finish/size/grade tuples retained.",
+      "remaining_acceptance": "24 models have no checked basic field: Belenco 20 and Kale 4. For all 117, current supply, weight, installation applicability, certifications and full per-variant document scope require verification.",
+      "pdf_backed_models": 17,
       "verification_definition": "At least one checked technical field per counted model; not a complete technical dossier.",
       "priority": "P1",
-      "completion_criterion_tr": "117 ürünün 87’sinde en az bir doğrulanmış teknik alan var; 30 ürünün eksikleri üretici/model bazında tamamlanır. Her üründe kombinasyon, ağırlık, belge, uygulama uygunluğu ve güncel bulunurluk ayrıca teyit edilir; arşiv stok ilanı değildir."
+      "completion_criterion_tr": "117 ürünün 93’ünde en az bir doğrulanmış temel alan var; 24 ürünün eksikleri üretici/model bazında tamamlanır. Her üründe kombinasyon, ağırlık, belge, uygulama uygunluğu ve güncel bulunurluk ayrıca teyit edilir; arşiv stok ilanı değildir."
     },
     {
       "id": "schema",
@@ -136,7 +146,13 @@
       "product_local_change": "Code-specific Kale references use CollectionPage/ItemList with separate Product entries and actual manufacturer brands. Different brands are not combined into a ProductGroup. Other product pages publish only checked technical properties; unsupported offers, ratings and certifications remain absent.",
       "location_local_change": "LocalBusiness details render where their addresses are visible: one entity per location detail page, four in location directories/profiles. Global layout keeps Organization/WebSite and stable location references. No fabricated coordinates, ratings or images.",
       "priority": "P1",
-      "completion_criterion_tr": "Görünür içerikle uyumlu kurum/lokasyon/ürün/hizmet grafiği; ürün kodu/marka/kombinasyon ayrımı korunur. Sözdizimi denetimi zengin sonuç veya AI seçimi garantisi sayılmaz."
+      "completion_criterion_tr": "Görünür içerikle uyumlu kurum/lokasyon/ürün/hizmet grafiği; ürün kodu/marka/kombinasyon ayrımı korunur. Sözdizimi denetimi zengin sonuç veya AI seçimi garantisi sayılmaz.",
+      "technical_live_verified": {
+        "pages": 429,
+        "jsonldBlocks": 837,
+        "syntaxOrCanonicalHostErrors": 0,
+        "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c"
+      }
     },
     {
       "id": "service-scope",
@@ -177,18 +193,26 @@
       "location_local_change": "TR/EN contact and profile directories link to all four location pages. DE/ES/IT/AR contact/profile cards label their Turkish detail links. Location pages link to their language counterpart and other real locations.",
       "internal_audit_local_verified": "429 sitemap pages, 2606 distinct internal hrefs: zero HTTP errors and missing SSR fragment targets. Reserved #top fragments excluded as native document-top links. Four unpublished language destinations removed from next-generation kitchen menus using shared publication availability; 14 brand skip-link targets corrected and keyboard focus tested.",
       "priority": "P1",
-      "completion_criterion_tr": "429 sayfa ve 2.606 iç bağlantı canlı taramada hatasız; yeni içerik aynı kontrolle doğrulanır; ürün–rehber–uygulama–teklif bağı korunur."
+      "completion_criterion_tr": "429 sayfa ve 2.606 iç bağlantı canlı taramada hatasız; yeni içerik aynı kontrolle doğrulanır; ürün–rehber–uygulama–teklif bağı korunur.",
+      "internal_audit_live_verified": {
+        "pages": 429,
+        "uniqueInternalHrefs": 2606,
+        "httpErrors": 0,
+        "missingStaticAnchorTargets": 0,
+        "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c"
+      }
     },
     {
       "id": "pdf",
       "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
       "status": "in_progress",
-      "local_product_verified": "15 models link to manufacturer PDF documents. Florim Sequoia uses current 05/2026 catalogue page 109: model table lists 6/12 mm, 6 mm rectified manufacturing size 1597x3197 mm with no mesh, and 12 mm STU mesh backing. No 20 mm model option is inferred from the general brand logo.",
+      "local_product_verified": "17 models have manufacturer PDF sources: 16 Laminam and one Florim. Noir Desir headers include 12+/20+; Cristallo Macchia Vecchia excluded from 20+ header. Colour/finish pools do not establish every combination.",
       "remaining": "Company profile, catalogs and other public PDF/HTML revision/identity consistency; manufacturer PDFs for remaining models; per-variant performance and document scope review.",
       "company_profile_local_verified": "Two-page English capability PDF is generated at build time from company-data.json, location-pages.ts and capability-resource.ts. Revision 1.1, review date, identity, addresses, hours, scope and seven URI links checked by extraction/rendering and HTTP/HTML/schema tests. Handbook approved by owner; two-year broad warranty implemented in shared company data and revised PDF.",
       "company_profile_delivery": "Versioned Revision 1.1 PDF URL; legacy stable filename redirects to it. HTML uses the new version URL, preventing reuse of a cached old PDF through the new download cards.",
       "priority": "P1",
-      "completion_criterion_tr": "31 sayfa teknik el kitabı ve EN yetkinlik PDF’si Rev1.1 canlı; eski dosyalar güncele yönlenir; 2 yıl garantisi ve onaylı şirket bilgileri HTML ile eşleşir; eski yazılı taahhütler saklıdır."
+      "completion_criterion_tr": "31 sayfa teknik el kitabı ve EN yetkinlik PDF’si Rev1.1 canlı; eski dosyalar güncele yönlenir; 2 yıl garantisi ve onaylı şirket bilgileri HTML ile eşleşir; eski yazılı taahhütler saklıdır.",
+      "company_profile_live_verified": "31-page handbook Rev1.1 and two-page capability PDF published and covered by earlier live acceptance; scope and previous written warranty commitments preserved."
     },
     {
       "id": "media",
@@ -211,7 +235,6 @@
       "status": "in_progress",
       "local_verified": "Final mobile Lighthouse samples for home, catalog, product and Arabic home scored 100. LCP ranged 1354–1662 ms, CLS 0–0.0017. Same-setting home transfer snapshot fell from 893065 to 674243 bytes; Arabic home LCP snapshot from 3907 to 1657 ms. Single lab snapshots are not field Core Web Vitals.",
       "remaining_acceptance": [
-        "Verify deployed priority templates, including solution/project pages not represented by these four local samples.",
         "Verify mobile field p75 LCP <=2500 ms, INP <=200 ms and CLS <=0.1 with sufficient CrUX or consented RUM data; public API returned HTTP 429 in this session.",
         "Evaluate CSS, fonts and interaction performance against field evidence after release."
       ],
@@ -219,7 +242,75 @@
       "local_media": "136 original inputs match the pinned baseline. AVIF/WebP assets use content-hashed URLs with immutable caching limited to those URLs; original/PDF policies unchanged. Pre-hydration derivative failures recover to the same original image.",
       "lab_snapshot_commit": "acae81a0c93c71326ed7423231b9c524c60b99cc",
       "priority": "P1",
-      "completion_criterion_tr": "Yerel laboratuvar sonuçları saha verisinden ayrı tutulur; yeterli örnek oluştuğunda mobil LCP/INP/CLS 75. yüzdelik değerleri CrUX/Search Console üzerinden değerlendirilir; PSI kota hatası başarılı ölçüm sayılmaz."
+      "completion_criterion_tr": "Yerel laboratuvar sonuçları saha verisinden ayrı tutulur; yeterli örnek oluştuğunda mobil LCP/INP/CLS 75. yüzdelik değerleri CrUX/Search Console üzerinden değerlendirilir; PSI kota hatası başarılı ölçüm sayılmaz.",
+      "live_lab_review": {
+        "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+        "scope": "Single current-live Lighthouse mobile lab samples for two previously unrepresented templates. Not field p75 LCP/CLS, not INP, not proof of stable user performance or a ranking effect.",
+        "samples": [
+          {
+            "name": "solution",
+            "url": "https://zenithporcelain.com/cozumler/mutfak-tezgahlari",
+            "fetchedAt": "2026-12-10T13:50:39.842Z",
+            "lighthouseVersion": "13.8.0",
+            "performanceScore": 0.99,
+            "lcpMs": 1935.5550000000003,
+            "cls": 0,
+            "tbtMs": 9.5,
+            "runtimeError": null,
+            "warnings": [],
+            "settings": {
+              "formFactor": "mobile",
+              "throttlingMethod": "simulate",
+              "throttling": {
+                "rttMs": 150,
+                "throughputKbps": 1638.4,
+                "requestLatencyMs": 562.5,
+                "downloadThroughputKbps": 1474.5600000000002,
+                "uploadThroughputKbps": 675,
+                "cpuSlowdownMultiplier": 4
+              },
+              "screenEmulation": {
+                "mobile": true,
+                "width": 412,
+                "height": 823,
+                "deviceScaleFactor": 1.75,
+                "disabled": false
+              }
+            }
+          },
+          {
+            "name": "project",
+            "url": "https://zenithporcelain.com/projeler/otel-cafe-restoran-porselen-projesi",
+            "fetchedAt": "2026-12-10T13:50:47.819Z",
+            "lighthouseVersion": "13.8.0",
+            "performanceScore": 1,
+            "lcpMs": 1427.19,
+            "cls": 0,
+            "tbtMs": 5,
+            "runtimeError": null,
+            "warnings": [],
+            "settings": {
+              "formFactor": "mobile",
+              "throttlingMethod": "simulate",
+              "throttling": {
+                "rttMs": 150,
+                "throughputKbps": 1638.4,
+                "requestLatencyMs": 562.5,
+                "downloadThroughputKbps": 1474.5600000000002,
+                "uploadThroughputKbps": 675,
+                "cpuSlowdownMultiplier": 4
+              },
+              "screenEmulation": {
+                "mobile": true,
+                "width": 412,
+                "height": 823,
+                "deviceScaleFactor": 1.75,
+                "disabled": false
+              }
+            }
+          }
+        ]
+      }
     },
     {
       "id": "bot-logs",
@@ -252,9 +343,9 @@
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "status": "live_verified_pending_local_product_expansion",
+      "status": "live_verified_observation_in_progress",
       "remaining_acceptance": [
-        "Six locally verified Laminam selector records are not published yet; repeat deployment acceptance when that separate package is released."
+        "PR4 14 live tests and 429-page technical audits passed; 15-minute post-deploy observation and Render error/metric summary still pending. Separate water-claim copy changes are local only."
       ],
       "priority": "P0",
       "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır."
@@ -293,10 +384,10 @@
     "preview_only": true,
     "product_response_pages": 234,
     "product_source_records": 117,
-    "verified_product_technical_records": 87,
+    "verified_product_technical_records": 93,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 88,
-    "pdf_backed_product_models": 15,
+    "overlay_source_operations": 95,
+    "pdf_backed_product_models": 17,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
     "lab_mobile_templates": 4,
@@ -324,7 +415,7 @@
       31
     ],
     "unchanged_pages_pixel_verified": 28,
-    "publication": "local only"
+    "publication": "live_verified"
   },
   "releaseApproval": {
     "approved": true,
@@ -364,39 +455,32 @@
     "evidence": "verification/laminam-designation-units-review.json"
   },
   "current_live_release": {
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/3",
-    "mergeCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
-    "sourceTree": "b9ff042a7560e2a26fecca2be4bc1a0166657d7e",
-    "deployId": "dep-dcda9t6q1p3s73c3ofhg",
+    "checkedAt": "2026-12-10T13:49:06.019787+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
+    "deployId": "dep-dcdamf29lscs7386c52g",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 13,
+    "targetedLiveTests": 14,
+    "sitemapPages": 429,
+    "alternatePages": 405,
+    "internalHrefs": 2606,
+    "httpLinkOrStaticAnchorErrors": 0,
+    "jsonldBlocks": 837,
+    "jsonldSyntaxOrCanonicalHostErrors": 0,
     "modelsWithAtLeastOneCheckedBasicField": 93,
     "modelsWithoutCheckedBasicFields": 24,
+    "pdfBackedModels": 17,
     "completeTechnicalDossiersClaimed": false,
     "indexNow": {
-      "urlCount": 44,
+      "urlCount": 36,
       "receiptHttpStatus": 200,
-      "indexingConfirmed": false
+      "searchIndexingConfirmed": false,
+      "rankingEffectVerified": false
     },
-    "observationStatus": "completed_no_probe_errors",
-    "observationSummary": {
-      "complete": true,
-      "postMatchSeconds": 911,
-      "postMatchRounds": 31,
-      "healthDomainCount": 2,
-      "independentConnectivityControl": true,
-      "probeErrors": 0,
-      "sourceCommitMismatches": 0,
-      "runtimeErrorLogs": 0,
-      "http5xxSeriesObserved": false,
-      "renderP95Metric": "unavailable",
-      "renderOtherStatuses": {
-        "404": 1,
-        "499": 5
-      },
-      "scope": "Sampled release checks and Render metric/log review; not an uninterrupted availability guarantee."
-    }
+    "observationStatus": "in_progress",
+    "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
   },
   "pendingProductExpansion": {
     "status": "live_verified",
@@ -459,10 +543,45 @@
         },
         "scope": "Sampled post-deploy checks and Render metrics/log review, not an uninterrupted availability guarantee or SLA. Other HTTP statuses are not hidden."
       }
+    },
+    {
+      "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/3",
+      "mergeCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+      "sourceTree": "b9ff042a7560e2a26fecca2be4bc1a0166657d7e",
+      "deployId": "dep-dcda9t6q1p3s73c3ofhg",
+      "renderStatus": "live",
+      "domainCommitVerified": true,
+      "targetedLiveTests": 13,
+      "modelsWithAtLeastOneCheckedBasicField": 93,
+      "modelsWithoutCheckedBasicFields": 24,
+      "completeTechnicalDossiersClaimed": false,
+      "indexNow": {
+        "urlCount": 44,
+        "receiptHttpStatus": 200,
+        "indexingConfirmed": false
+      },
+      "observationStatus": "completed_no_probe_errors",
+      "observationSummary": {
+        "complete": true,
+        "postMatchSeconds": 911,
+        "postMatchRounds": 31,
+        "healthDomainCount": 2,
+        "independentConnectivityControl": true,
+        "probeErrors": 0,
+        "sourceCommitMismatches": 0,
+        "runtimeErrorLogs": 0,
+        "http5xxSeriesObserved": false,
+        "renderP95Metric": "unavailable",
+        "renderOtherStatuses": {
+          "404": 1,
+          "499": 5
+        },
+        "scope": "Sampled release checks and Render metric/log review; not an uninterrupted availability guarantee."
+      }
     }
   ],
   "nextDocumentReview": {
-    "status": "reviewed_and_locally_tested_not_published",
+    "status": "live_verified",
     "models": [
       "laminam-cristallo-macchia-vecchia",
       "laminam-noir-desir"
@@ -476,12 +595,12 @@
     "evidence": "verification/laminam-new-sheet-discovery.json"
   },
   "pendingPdfScope": {
-    "status": "locally_verified_not_published",
+    "status": "live_verified_observation_in_progress",
     "models": [
       "laminam-noir-desir",
       "laminam-cristallo-macchia-vecchia"
     ],
-    "livePdfBackedModels": 15,
+    "livePdfBackedModels": 17,
     "localPdfBackedModels": 17,
     "existingLaminamHeaderScopesClarified": 14,
     "validation": {
@@ -493,6 +612,54 @@
       "realBaselineReplay": "passed",
       "secondApplyIdempotent": true,
       "scope": "Local production preview; 234 product responses, grade exclusions, dual source references, header scope, mobile group tables and primary flows."
+    }
+  },
+  "pendingContentClaims": {
+    "status": "locally_verified_not_published",
+    "route": "/yesil-enerji-ve-su-donusumu",
+    "scope": "Qualify zero-consumption and guaranteed streak-free claims; distinguish RO concentrate stream; retain approved images and URL.",
+    "validation": {
+      "productionBuild": "passed",
+      "siteBrowserTests": 5,
+      "responsiveChecks": [
+        {
+          "width": 320,
+          "documentOverflow": false,
+          "copyOverflow": false,
+          "h1Overflow": false,
+          "images": true,
+          "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+        },
+        {
+          "width": 390,
+          "documentOverflow": false,
+          "copyOverflow": false,
+          "h1Overflow": false,
+          "images": true,
+          "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+        },
+        {
+          "width": 768,
+          "documentOverflow": false,
+          "copyOverflow": false,
+          "h1Overflow": false,
+          "images": true,
+          "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+        },
+        {
+          "width": 1440,
+          "documentOverflow": false,
+          "copyOverflow": false,
+          "h1Overflow": false,
+          "images": true,
+          "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+        }
+      ],
+      "visualReview": "passed after correcting initially observed right-edge clipping",
+      "overlaySafetyTests": 5,
+      "sourceOperations": 95,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true
     }
   }
 }

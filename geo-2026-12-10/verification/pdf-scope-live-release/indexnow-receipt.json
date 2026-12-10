@@ -1,0 +1,196 @@
+{
+  "submittedAt": "2026-12-10T13:47:22.477749+00:00",
+  "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "urlCount": 36,
+  "preflight": [
+    {
+      "url": "https://zenithporcelain.com/urunler/florim-marble-sequoia",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/florim-marble-sequoia"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/florim-marble-sequoia",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/florim-marble-sequoia"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-calacatta-oro-venato",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-calacatta-oro-venato"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-calacatta-oro-venato",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-calacatta-oro-venato"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-calacatta-michelangelo",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-calacatta-michelangelo"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-calacatta-michelangelo",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-calacatta-michelangelo"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-bianco-statuario-venato",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-bianco-statuario-venato"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-bianco-statuario-venato",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-bianco-statuario-venato"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-noir-desir",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-noir-desir"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-noir-desir",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-noir-desir"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-cristallo-macchia-vecchia",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-cristallo-macchia-vecchia"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-cristallo-macchia-vecchia",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-cristallo-macchia-vecchia"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-bianco-lasa",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-bianco-lasa"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-bianco-lasa",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-bianco-lasa"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-verde-alpi",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-verde-alpi"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-verde-alpi",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-verde-alpi"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-hado-travertino-beige",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-hado-travertino-beige"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-hado-travertino-beige",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-hado-travertino-beige"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-pietra-di-savoia-avorio",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-pietra-di-savoia-avorio"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-pietra-di-savoia-avorio",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-pietra-di-savoia-avorio"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-pietra-di-savoia-perla",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-pietra-di-savoia-perla"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-pietra-di-savoia-perla",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-pietra-di-savoia-perla"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-fokos-sale",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-fokos-sale"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-fokos-sale",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-fokos-sale"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-fokos-talco",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-fokos-talco"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-fokos-talco",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-fokos-talco"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-ossido-verderame",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-ossido-verderame"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-ossido-verderame",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-ossido-verderame"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-ardesia-bianco",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-ardesia-bianco"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-ardesia-bianco",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-ardesia-bianco"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-diamond-cream",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-diamond-cream"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-diamond-cream",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-diamond-cream"
+    },
+    {
+      "url": "https://zenithporcelain.com/urunler/laminam-fusion-white",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/urunler/laminam-fusion-white"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/products/laminam-fusion-white",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/products/laminam-fusion-white"
+    },
+    {
+      "url": "https://zenithporcelain.com/koleksiyonlar",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/koleksiyonlar"
+    },
+    {
+      "url": "https://zenithporcelain.com/en/collections",
+      "status": 200,
+      "finalUrl": "https://zenithporcelain.com/en/collections"
+    }
+  ],
+  "processExitCode": 0,
+  "responseMessage": "36 URL IndexNow tarafından alındı (HTTP 200).",
+  "receiptHttpStatus": 200,
+  "acceptedReceipt": true,
+  "searchIndexingConfirmed": false,
+  "googleIndexingConfirmed": false,
+  "rankingEffectVerified": false,
+  "scope": "One submission of 36 changed public URLs after exact live commit and HTTP-200 preflight. Receipt means received; HTTP 202 additionally leaves key validation pending. No claim of indexing or ranking."
+}

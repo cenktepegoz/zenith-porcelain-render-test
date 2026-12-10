@@ -29,7 +29,7 @@
     {
       "path": "app/components/footer.tsx",
       "before": "9425f94b0b5b20f1766821c4c9761971dee1a9e6a38ce098eea96d226c628ae5",
-      "after": "d3bb8d6eea11eba8b9400419d72184a4757b87e53e4465343ca5a8754197ca53"
+      "after": "9443361539074bdb82024be950829b0ba8bcb1d5265ece57bc21f5a789a4571d"
     },
     {
       "path": "app/cozumler/[slug]/page.tsx",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "85a9bbb9ab47ab5246135aecd47188aceca910cb6ca10e597ae6f7b30b72cf39"
+      "after": "96473373eefb5e06fef472ab20a04a4a8c4eaf45b71db166a0cd43b68a15ea67"
     },
     {
       "path": "package.json",
@@ -465,6 +465,16 @@
       "path": "tests/release/laminam-pdf-scope.spec.ts",
       "before": null,
       "after": "462594b417b44f3c8e43387e1966cc75a2b5994fe20c11bedbef9d967b7355d2"
+    },
+    {
+      "path": "app/yesil-enerji-ve-su-donusumu/page.tsx",
+      "before": "0129383351998fbc1bc5373f9ebd9f2bc085331f41d879532a9d95b8f25839ec",
+      "after": "594a4bcc49d685b8142a2f44dcaf933bb966dfcd8a65489ef678ce2d01105f4a"
+    },
+    {
+      "path": "app/globals.css",
+      "before": "61479b47ef539454e6527ff3b8aea43ffbb39d64a4f2dd847dccf91f27a3db2d",
+      "after": "0b51ab5b996cea737d7f6cea5fbed58fdd41f91d6f1a974b24349ea720659ec2"
     }
   ]
 }

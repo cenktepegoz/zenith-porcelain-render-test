@@ -1,0 +1,68 @@
+{
+  "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+  "scope": "Single current-live Lighthouse mobile lab samples for two previously unrepresented templates. Not field p75 LCP/CLS, not INP, not proof of stable user performance or a ranking effect.",
+  "samples": [
+    {
+      "name": "solution",
+      "url": "https://zenithporcelain.com/cozumler/mutfak-tezgahlari",
+      "fetchedAt": "2026-12-10T13:50:39.842Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 0.99,
+      "lcpMs": 1935.5550000000003,
+      "cls": 0,
+      "tbtMs": 9.5,
+      "runtimeError": null,
+      "warnings": [],
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      }
+    },
+    {
+      "name": "project",
+      "url": "https://zenithporcelain.com/projeler/otel-cafe-restoran-porselen-projesi",
+      "fetchedAt": "2026-12-10T13:50:47.819Z",
+      "lighthouseVersion": "13.8.0",
+      "performanceScore": 1,
+      "lcpMs": 1427.19,
+      "cls": 0,
+      "tbtMs": 5,
+      "runtimeError": null,
+      "warnings": [],
+      "settings": {
+        "formFactor": "mobile",
+        "throttlingMethod": "simulate",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "screenEmulation": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-10",
-  "publicationStatus": "reviewed_applied_locally_not_published",
+  "publicationStatus": "live_verified",
   "documents": [
     {
       "id": "laminam-cristallo-macchia-vecchia",
@@ -86,5 +86,11 @@
     }
   ],
   "nextAcceptance": "Visually review model/color header groups and footnotes. Exclude groups not naming the model; do not assign pooled finishes to each listed color without model-specific pairing. Compare sheet coverage with website selector scope before changing published fields.",
-  "reviewReference": "verification/laminam-pdf-scope-review.json"
+  "reviewReference": "verification/laminam-pdf-scope-review.json",
+  "status": "live_verified",
+  "liveRelease": {
+    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+    "targetedLiveTests": 14
+  }
 }

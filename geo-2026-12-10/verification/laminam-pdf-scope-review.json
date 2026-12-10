@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-12-10",
-  "status": "local_change_not_published",
+  "status": "live_verified",
   "models": [
     {
       "id": "laminam-cristallo-macchia-vecchia",
@@ -187,5 +187,11 @@
     "realBaselineReplay": "passed",
     "secondApplyIdempotent": true,
     "scope": "Local production preview; 234 product responses, grade exclusions, dual source references, header scope, mobile group tables and primary flows."
+  },
+  "publicationStatus": "live_verified",
+  "liveRelease": {
+    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+    "targetedLiveTests": 14
   }
 }

@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-10T12:57:32.264634+00:00",
+  "checkedAt": "2026-12-10T13:49:06.019787+00:00",
   "fullGoalComplete": false,
-  "scope": "All 27 tracked requirements retained. Evidence existence is checked; each verification limit prevents a narrow test from being treated as full-scope proof. Snapshot before final post-deploy observation.",
+  "scope": "All 27 requirements retained; current PR4 live checks verified, post-deploy observation pending. Local water-claim correction is not published.",
   "rankingGuarantee": "Cannot be provided; no search-engine or AI first-place result is claimed.",
   "requirements": [
     {
@@ -75,7 +75,8 @@
         "live-release/live-hreflang-review.json"
       ],
       "verificationLimit": "429 live URLs, 405 with alternates; zero status/canonical/reciprocity errors in the recorded base-release crawl. Google indexing is separate.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "currentReleaseEvidence": "pdf-scope-live-release/"
     },
     {
       "id": "comparison",
@@ -126,7 +127,7 @@
         "product-source-evidence.json",
         "kale-pending-document-discovery.json"
       ],
-      "verificationLimit": "87/117 models have at least one checked technical field; 30 remain without one. Even checked models need exact applicability/weight/certification/current supply confirmation.",
+      "verificationLimit": "93/117 models have at least one checked basic field; 24 without (20 Belenco, four Kale); 17 PDF-backed. Full dossiers, weight, certification, current supply and applicability still require evidence.",
       "fullRequirementComplete": false
     },
     {
@@ -138,7 +139,8 @@
         "laminam-live-release/laminam-live-e2e-results.json"
       ],
       "verificationLimit": "Base-release 429-page JSON-LD syntax/host audit plus follow-up product-schema checks; not Google rich-result or AI selection validation.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "currentReleaseEvidence": "pdf-scope-live-release/"
     },
     {
       "id": "service-scope",
@@ -189,7 +191,8 @@
         "live-release/live-internal-link-audit.json"
       ],
       "verificationLimit": "429 pages and 2606 hrefs passed recorded live crawl. Future real case studies still require evidence before linking/publishing.",
-      "fullRequirementComplete": false
+      "fullRequirementComplete": false,
+      "currentReleaseEvidence": "pdf-scope-live-release/"
     },
     {
       "id": "pdf",
@@ -274,13 +277,41 @@
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "taskStatus": "live_verified_with_observation_limitation",
+      "taskStatus": "live_verified_observation_in_progress",
       "evidenceFiles": [
         "laminam-live-release/laminam-live-health.json",
         "laminam-live-release/laminam-live-e2e-results.json"
       ],
-      "verificationLimit": "PR2 merged, exact deployed commit and 11 live tests confirmed. Post-deploy observation is still running at this audit snapshot.",
+      "verificationLimit": "PR4 live, matching source on both hosts, 14 tests and 429-page audits passed; 15-minute observation pending.",
       "fullRequirementComplete": false
     }
-  ]
+  ],
+  "currentLiveRelease": {
+    "checkedAt": "2026-12-10T13:49:06.019787+00:00",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+    "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
+    "deployId": "dep-dcdamf29lscs7386c52g",
+    "renderStatus": "live",
+    "domainCommitVerified": true,
+    "targetedLiveTests": 14,
+    "sitemapPages": 429,
+    "alternatePages": 405,
+    "internalHrefs": 2606,
+    "httpLinkOrStaticAnchorErrors": 0,
+    "jsonldBlocks": 837,
+    "jsonldSyntaxOrCanonicalHostErrors": 0,
+    "modelsWithAtLeastOneCheckedBasicField": 93,
+    "modelsWithoutCheckedBasicFields": 24,
+    "pdfBackedModels": 17,
+    "completeTechnicalDossiersClaimed": false,
+    "indexNow": {
+      "urlCount": 36,
+      "receiptHttpStatus": 200,
+      "searchIndexingConfirmed": false,
+      "rankingEffectVerified": false
+    },
+    "observationStatus": "in_progress",
+    "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
+  }
 }
