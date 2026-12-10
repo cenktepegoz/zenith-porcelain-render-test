@@ -7,7 +7,7 @@
  import type { Metadata } from "next";
  import { notFound, permanentRedirect } from "next/navigation";
  import ResilientImage from "../../components/resilient-image";
-@@ -105,12 +108,12 @@
+@@ -105,22 +108,22 @@
    es: {
      dir:"ltr",language:"Español",nav:["Soluciones","Proyectos","Colecciones","Profesionales","Tecnología","Sostenibilidad","Nosotros","Contacto"],
      title:{home:"Ingeniería del porcelánico, de la superficie al producto.",solutions:"Soluciones de porcelánico para cada proyecto.",projects:"Proyectos y aplicaciones de porcelánico.",collections:"Colecciones de porcelánico seleccionadas.",professionals:"Un socio técnico para profesionales.",technology:"Producción integrada bajo un mismo techo.",green:"El agua permanece en el ciclo.",knowledge:"Centro de conocimiento del porcelánico.",about:"Ingeniería, oficio y responsabilidad.",companyProfile:"Perfil y capacidades de Zenith Porcelain.",contact:"Demos forma a su proyecto.",concrete:"Hormigón Industrial",statuario:"Mármol Statuario",anthracite:"Piedra Antracita",kitchen:"Encimeras de cocina de porcelánico",bathroom:"Superficies y encimeras de baño",tables:"Mesas y tableros de porcelánico",basins:"Lavabos de porcelánico a medida",bespoke:"Proyectos arquitectónicos y especiales",waterjet:"Servicios CNC y corte por chorro de agua",lamination:"Laminación vidrio–porcelánico",marmox:"Lavabos y encimeras de porcelánico con soporte Marmox",furniture:"Superficies de porcelánico de 3 mm para mobiliario"},
@@ -22,6 +22,18 @@
    },
    ar: {
      dir:"rtl",language:"العربية",nav:["الحلول","المشاريع","المجموعات","للمحترفين","التقنيات","الاستدامة","من نحن","اتصل بنا"],
+     title:{home:"هندسة البورسلان من السطح إلى المنتج.",solutions:"حلول بورسلان مصممة لكل مشروع.",projects:"مشاريع وتطبيقات البورسلان.",collections:"مجموعات بورسلان منتقاة.",professionals:"شريك تقني للمحترفين.",technology:"إنتاج متكامل تحت سقف واحد.",green:"نُبقي المياه داخل الدورة.",knowledge:"مركز معرفة البورسلان.",about:"هندسة وحِرفة ومسؤولية.",companyProfile:"ملف شركة Zenith Porcelain وقدراتها.",contact:"لنصمم مشروعكم معاً.",concrete:"الخرسانة الصناعية",statuario:"رخام ستاتواريو",anthracite:"حجر أنثراسيت",kitchen:"أسطح مطابخ من البورسلان",bathroom:"أسطح وحمامات بورسلان",tables:"طاولات وأسطح بورسلان",basins:"أحواض بورسلان حسب الطلب",bespoke:"مشاريع معمارية وخاصة",waterjet:"خدمات CNC والقطع بنفث الماء",lamination:"تصفيح الزجاج والبورسلان",marmox:"أحواض وأسطح بورسلان مدعومة بألواح مارموكس",furniture:"أسطح بورسلان 3 مم للأثاث"},
+-    intro:"من القياس الرقمي والتفاصيل التقنية إلى CNC والقطع بنفث الماء والتصفيح وضبط الجودة والتركيب، تدير Zenith العملية كاملة من خلال فريق تقني واحد.",kicker:"تصنيع بورسلان متكامل · تركيا",why:"مصمم للمشاريع الحقيقية",features:[["ثقة تقنية","يتم تقييم كل تفصيل وفق الاستخدام والإنتاج والتركيب."],["إنتاج دقيق","تتحول البيانات الرقمية إلى هندسة دقيقة قابلة للتكرار."],["دعم المشروع","جهة تقنية واضحة من الرسم الأول حتى التسليم النهائي."]],services:"القدرات",list:["أسطح المطابخ والحمامات","الطاولات والأثاث ومشاريع الضيافة","القطع بتقنية CNC ونفث الماء","الأسطح المعمارية والخاصة","تصفيح الزجاج والبورسلان","إنتاج OEM والتصدير"],cta:"أرسل مشروعك",footer:"مصمم ومصنع في تركيا."
++    intro:"من القياس الرقمي والتفاصيل التقنية إلى CNC والقطع بنفث الماء والتصفيح وضبط الجودة والتركيب، تدير Zenith العملية كاملة من خلال فريق تقني واحد.",kicker:"تشغيل الألواح · تركيا",why:"مصمم للمشاريع الحقيقية",features:[["ثقة تقنية","يتم تقييم كل تفصيل وفق الاستخدام والإنتاج والتركيب."],["إنتاج دقيق","تتحول البيانات الرقمية إلى هندسة دقيقة قابلة للتكرار."],["دعم المشروع","جهة تقنية واضحة من الرسم الأول حتى التسليم النهائي."]],services:"القدرات",list:["أسطح المطابخ والحمامات","الطاولات والأثاث ومشاريع الضيافة","القطع بتقنية CNC ونفث الماء","الأسطح المعمارية والخاصة","تصفيح الزجاج والبورسلان","إنتاج OEM والتصدير"],cta:"أرسل مشروعك",footer:"تشغيل الألواح في إسكي شهير، تركيا."
+   },
+   it: {
+     dir:"ltr",language:"Italiano",nav:["Soluzioni","Progetti","Collezioni","Professionisti","Tecnologia","Sostenibilità","Chi siamo","Contatti"],
+     title:{home:"Ingegneria della porcellana, dalla superficie al prodotto.",solutions:"Soluzioni in porcellana per ogni progetto.",projects:"Progetti e applicazioni in porcellana.",collections:"Collezioni di porcellana selezionate.",professionals:"Un partner tecnico per i professionisti.",technology:"Produzione integrata sotto lo stesso tetto.",green:"L’acqua rimane nel ciclo.",knowledge:"Centro di conoscenza della porcellana.",about:"Ingegneria, artigianalità e responsabilità.",companyProfile:"Profilo e competenze di Zenith Porcelain.",contact:"Diamo forma al vostro progetto.",concrete:"Cemento Industriale",statuario:"Marmo Statuario",anthracite:"Pietra Antracita",kitchen:"Piani cucina in porcellana",bathroom:"Superfici e piani bagno",tables:"Tavoli e piani in porcellana",basins:"Lavabi in porcellana su misura",bespoke:"Progetti architettonici e speciali",waterjet:"Servizi CNC e taglio waterjet",lamination:"Laminazione vetro–porcellana",marmox:"Lavabi e piani in porcellana con supporto Marmox",furniture:"Superfici in porcellana da 3 mm per mobili"},
+-    intro:"Dal rilievo digitale e dettaglio tecnico a CNC, waterjet, laminazione, controllo qualità e posa, Zenith gestisce l’intero processo con un unico team tecnico.",kicker:"Produzione integrata di porcellana · Turchia",why:"Pensato per progetti reali",features:[["Sicurezza tecnica","Ogni dettaglio è valutato per uso, produzione e installazione."],["Produzione precisa","I dati digitali diventano geometrie controllate e ripetibili."],["Supporto al progetto","Un referente tecnico chiaro dal primo disegno alla consegna."]],services:"Competenze",list:["Piani cucina e bagno","Tavoli, arredi e progetti hospitality","Taglio CNC e waterjet","Superfici architettoniche speciali","Laminazione vetro–porcellana","Produzione OEM ed export"],cta:"Invia il progetto",footer:"Progettato e prodotto in Turchia."
++    intro:"Dal rilievo digitale e dettaglio tecnico a CNC, waterjet, laminazione, controllo qualità e posa, Zenith gestisce l’intero processo con un unico team tecnico.",kicker:"Lavorazione di lastre · Turchia",why:"Pensato per progetti reali",features:[["Sicurezza tecnica","Ogni dettaglio è valutato per uso, produzione e installazione."],["Produzione precisa","I dati digitali diventano geometrie controllate e ripetibili."],["Supporto al progetto","Un referente tecnico chiaro dal primo disegno alla consegna."]],services:"Competenze",list:["Piani cucina e bagno","Tavoli, arredi e progetti hospitality","Taglio CNC e waterjet","Superfici architettoniche speciali","Laminazione vetro–porcellana","Produzione OEM ed export"],cta:"Invia il progetto",footer:"Lavorazione di lastre a Eskişehir, Turchia."
+   }
+ } as const;
+ 
 @@ -175,10 +178,12 @@
        twitter: { card: "summary_large_image", title, description, images: [nextGenerationKitchenEn.image] },
      };
@@ -2064,7 +2076,7 @@
 Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png
 --- a/app/components/localized-editorial-body.tsx
 +++ b/app/components/localized-editorial-body.tsx
-@@ -0,0 +1,46 @@
+@@ -0,0 +1,50 @@
 +import company from '../company-data.json';
 +import {localizedHref, type Locale, type LocalizedPageKey} from '../localized-routes';
 +import {localizedEditorial} from '../localized-editorial';
@@ -2074,15 +2086,19 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +const ui={
 +  de:{home:'Startseite',solutions:'Lösungen',related:'Passende Informationen',scope:'Aufmaß, Montage und Versand',scopeText:`Vor-Ort-Aufmaß und Montage von Küchenarbeitsplatten bieten wir in ${company.countertopServiceCities.join(', ')} an. Waschbecken, Tische und Tischplatten können innerhalb der Türkei versandt werden. Export, Transport und Montage am Bestimmungsort werden projektbezogen schriftlich vereinbart.`,locations:'Standorte und Besuchszeiten',hours:'Montag–Samstag',closed:'Sonntag geschlossen.',oldFactory:'Der frühere Standort Teksan / Adahisar ist geschlossen. Das Werk befindet sich an der Osmangazi Caddesi No:48.',sample:'Bitte klären Sie vor Ihrer Anreise die Verfügbarkeit des gewünschten Musters.',map:'Karte öffnen',legal:'Rechtliche Unternehmensidentität',registration:'Erstregistrierung',phone:'Zentrale Telefonnummer',message:'WhatsApp-Gespräch öffnen',language:'Projektanfragen werden auf Türkisch oder Englisch abgestimmt.',references:'Ausgeführte Anwendungen und weiterführende Dokumente',projectLink:'Laminam-Anwendungen: Fertigung und Anwendung durch Zenith (Türkisch)',projectCaption:'Laminam bezeichnet das Material. Fertigung und Anwendung: Zenith Porcelain. Die Fotos zeigen unterschiedliche Anwendungen.',resources:[['Aufmaß- und Montagehandbuch (Türkisch)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['Materialvergleich: Porzellan, Quarz und Granit (Englisch)','/en/guides/porcelain-quartz-granite-comparison','en'],['Verpackungs- und Handhabungsrichtlinie (Englisch)','/en/resources/porcelain-packaging-handling-standard','en']]},
 +  es:{home:'Inicio',solutions:'Soluciones',related:'Información relacionada',scope:'Medición, montaje y envío',scopeText:`Ofrecemos medición y montaje presencial de encimeras de cocina en ${company.countertopServiceCities.join(', ')}. Los lavabos, mesas y tableros se pueden enviar dentro de Turquía. La exportación, el transporte y el montaje en destino se acuerdan por escrito para cada proyecto.`,locations:'Ubicaciones y horarios de visita',hours:'Lunes–sábado',closed:'Domingo cerrado.',oldFactory:'La antigua ubicación de Teksan / Adahisar está cerrada. La fábrica actual se encuentra en Osmangazi Caddesi No:48.',sample:'Confirme la disponibilidad de la muestra deseada antes de viajar.',map:'Abrir mapa',legal:'Identidad jurídica de la empresa',registration:'Registro inicial',phone:'Teléfono central',message:'Abrir conversación en WhatsApp',language:'Las consultas de proyecto se coordinan en turco o inglés.',references:'Aplicaciones realizadas y documentación relacionada',projectLink:'Aplicaciones de Laminam: fabricación y aplicación de Zenith (turco)',projectCaption:'Laminam identifica el material. Fabricación y aplicación: Zenith Porcelain. Las fotografías muestran distintas aplicaciones.',resources:[['Manual de medición y montaje (turco)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['Comparación de porcelánico, cuarzo y granito (inglés)','/en/guides/porcelain-quartz-granite-comparison','en'],['Norma de embalaje y manipulación (inglés)','/en/resources/porcelain-packaging-handling-standard','en']]},
++  it:{home:'Home',solutions:'Soluzioni',related:'Informazioni correlate',scope:'Rilievo, installazione e spedizione',scopeText:`Il rilievo e l’installazione di piani cucina sono disponibili a ${company.countertopServiceCities.join(', ')}. Lavabi, tavoli e piani possono essere spediti in Turchia. Esportazione, trasporto e installazione a destinazione vengono concordati per iscritto per ogni progetto.`,locations:'Sedi e orari di visita',hours:'Lunedì–sabato',closed:'Chiuso la domenica.',oldFactory:'La precedente sede Teksan / Adahisar è chiusa. Lo stabilimento attuale si trova in Osmangazi Caddesi No:48.',sample:'Prima della visita, verificare la disponibilità del campione desiderato.',map:'Apri la mappa',legal:'Identità giuridica dell’impresa',registration:'Prima registrazione',phone:'Telefono centrale',message:'Apri una conversazione WhatsApp',language:'Le richieste di progetto vengono coordinate in turco o inglese.',references:'Applicazioni realizzate e documentazione',projectLink:'Applicazioni Laminam: lavorazione e applicazione Zenith (turco)',projectCaption:'Laminam indica il materiale. Lavorazione e applicazione: Zenith Porcelain. Le fotografie mostrano applicazioni diverse.',resources:[['Guida al rilievo e all’installazione (turco)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['Confronto tra gres porcellanato, quarzo e granito (inglese)','/en/guides/porcelain-quartz-granite-comparison','en'],['Standard di imballaggio e movimentazione (inglese)','/en/resources/porcelain-packaging-handling-standard','en']]},
++  ar:{home:'الرئيسية',solutions:'الحلول',related:'معلومات ذات صلة',scope:'القياس والتركيب والشحن',scopeText:`تتوفر خدمة القياس والتركيب الموقعي لأسطح المطابخ في ${company.countertopServiceCities.join(', ')}. يمكن شحن الأحواض والطاولات وأسطحها داخل تركيا. تُحدد ترتيبات التصدير والنقل والتركيب في الوجهة كتابياً لكل مشروع.`,locations:'المواقع ومواعيد الزيارة',hours:'من الاثنين إلى السبت',closed:'مغلق يوم الأحد.',oldFactory:'أُغلق الموقع السابق في Teksan / Adahisar. يقع المصنع الحالي في Osmangazi Caddesi No:48.',sample:'يرجى التأكد من توفر العينة المطلوبة قبل الزيارة.',map:'فتح الخريطة',legal:'الهوية القانونية للشركة',registration:'تاريخ التسجيل الأول',phone:'رقم الهاتف المركزي',message:'فتح محادثة واتساب',language:'تُنسق استفسارات المشاريع باللغة التركية أو الإنجليزية.',references:'تطبيقات منفذة ووثائق ذات صلة',projectLink:'تطبيقات Laminam: تصنيع وتطبيق Zenith (بالتركية)',projectCaption:'يشير Laminam إلى مادة الألواح. التصنيع والتطبيق: Zenith Porcelain. تعرض الصور تطبيقات مختلفة.',resources:[['دليل القياس والتركيب (بالتركية)','/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi','tr'],['مقارنة البورسلان والكوارتز والجرانيت (بالإنجليزية)','/en/guides/porcelain-quartz-granite-comparison','en'],['معيار التعبئة والمناولة (بالإنجليزية)','/en/resources/porcelain-packaging-handling-standard','en']]},
 +};
 +const locationNames:Record<string,Record<string,string>>={
 +  de:{'istanbul-office':'Hauptbüro İstanbul','eskisehir-factory':'Werk Eskişehir','ankara-showroom':'Showroom Ankara','eskisehir-showroom':'Showroom Eskişehir'},
++  it:{'istanbul-office':'Ufficio centrale İstanbul','eskisehir-factory':'Stabilimento Eskişehir','ankara-showroom':'Showroom Ankara','eskisehir-showroom':'Showroom Eskişehir'},
++  ar:{'istanbul-office':'المكتب المركزي في إسطنبول','eskisehir-factory':'مصنع إسكي شهير','ankara-showroom':'صالة عرض أنقرة','eskisehir-showroom':'صالة عرض إسكي شهير'},
 +  es:{'istanbul-office':'Oficina central İstanbul','eskisehir-factory':'Fábrica Eskişehir','ankara-showroom':'Showroom Ankara','eskisehir-showroom':'Showroom Eskişehir'},
 +};
 +const projectPhotos=[
-+  {stem:'zenith-laminam-banyo-genel',alt:{de:'Laminam-Oberflächen an Waschbecken, Möbelfronten, Wand und Boden im Bad',es:'Superficies Laminam en lavabo, frentes de muebles, pared y suelo de un baño'}},
-+  {stem:'zenith-laminam-mutfak-tezgahi',alt:{de:'Helle Laminam-Arbeitsplatte mit Kochfeld und Küchenrückwand',es:'Encimera clara de Laminam con placa de cocción y frente de cocina'}},
-+  {stem:'zenith-laminam-ada-kenar-detayi',alt:{de:'Kantendetail einer Laminam-Kücheninsel über einem dunklen Unterbau',es:'Detalle del canto de una isla de cocina Laminam sobre una base oscura'}},
++  {stem:'zenith-laminam-banyo-genel',alt:{it:'Superfici Laminam su lavabo, ante, parete e pavimento di un bagno',ar:'أسطح Laminam للحوض وواجهات الأثاث والجدار والأرضية في حمام',de:'Laminam-Oberflächen an Waschbecken, Möbelfronten, Wand und Boden im Bad',es:'Superficies Laminam en lavabo, frentes de muebles, pared y suelo de un baño'}},
++  {stem:'zenith-laminam-mutfak-tezgahi',alt:{it:'Piano cucina chiaro Laminam con piano cottura e alzatina',ar:'سطح مطبخ فاتح من Laminam مع موقد وكسوة خلفية',de:'Helle Laminam-Arbeitsplatte mit Kochfeld und Küchenrückwand',es:'Encimera clara de Laminam con placa de cocción y frente de cocina'}},
++  {stem:'zenith-laminam-ada-kenar-detayi',alt:{it:'Dettaglio del bordo di un’isola Laminam su base scura',ar:'تفصيل حافة جزيرة مطبخ Laminam فوق قاعدة داكنة',de:'Kantendetail einer Laminam-Kücheninsel über einem dunklen Unterbau',es:'Detalle del canto de una isla de cocina Laminam sobre una base oscura'}},
 +];
 +
 +export default function LocalizedEditorialBody({locale,pageKey}:{locale:Locale;pageKey:LocalizedPageKey}){
@@ -2103,9 +2119,9 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    {pageKey==='projeler'&&<section><h2>{t.references}</h2><div className="localized-project-grid">{projectPhotos.map(image=><figure key={image.stem}><img src={`/images/zenith-laminam/${image.stem}.jpg`} alt={image.alt[language]} loading="lazy"/><figcaption>{t.projectCaption}</figcaption></figure>)}</div><p><a href="/projeler/laminam-porselen-uygulamalari" lang="tr">{t.projectLink} ↗</a></p></section>}
 +    {pageKey==='bilgi-merkezi'&&<section><h2>{t.references}</h2><ul>{t.resources.map(([label,href,lang])=><li key={href}><a href={href} hrefLang={lang}>{label} ↗</a></li>)}</ul></section>}
 +    {(pageKey==='iletisim'||pageKey==='kurumsal-profil')&&<>
-+      {pageKey==='kurumsal-profil'&&<section><h2>{t.legal}</h2><p>{company.organization.legalName}</p><dl>{company.organization.identifier.map(item=><div key={item.propertyID}><dt>{item.propertyID}</dt><dd>{item.value}</dd></div>)}<div><dt>{t.registration}</dt><dd><time dateTime={company.organization.foundingDate}>{company.organization.foundingDate}</time></dd></div></dl></section>}
-+      <section id="showrooms"><h2>{t.locations}</h2><div className="localized-locations">{company.locations.map(location=><section id={location.id} key={location.id}><h3>{locationNames[language][location.id]}</h3><address>{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t.hours} {company.visitingHours.opens}–{company.visitingHours.closes}. {t.closed}</p><p>{t.sample}</p><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noreferrer">{t.map} ↗</a></section>)}</div><p>{t.oldFactory}</p></section>
-+      <section><h2>{t.phone}</h2><p><a href={`tel:${company.organization.telephone.replaceAll(' ','')}`}>{company.organization.telephone}</a><br/><a href={`mailto:${company.organization.email}`}>{company.organization.email}</a><br/><a href="https://wa.me/908502425900">{t.message}: {company.whatsapp} ↗</a></p><p>{t.language}</p></section>
++      {pageKey==='kurumsal-profil'&&<section><h2>{t.legal}</h2><p dir="ltr">{company.organization.legalName}</p><dl>{company.organization.identifier.map(item=><div key={item.propertyID}><dt>{item.propertyID}</dt><dd dir="ltr">{item.value}</dd></div>)}<div><dt>{t.registration}</dt><dd><time dir="ltr" dateTime={company.organization.foundingDate}>{company.organization.foundingDate}</time></dd></div></dl></section>}
++      <section id="showrooms"><h2>{t.locations}</h2><div className="localized-locations">{company.locations.map(location=><section id={location.id} key={location.id}><h3>{locationNames[language][location.id]}</h3><address lang="tr" dir="ltr">{location.address.streetAddress}<br/>{location.address.addressLocality} / {location.address.addressRegion}, Türkiye</address><p>{t.hours} <bdi dir="ltr">{company.visitingHours.opens}–{company.visitingHours.closes}</bdi>. {t.closed}</p><p>{t.sample}</p><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`} target="_blank" rel="noreferrer">{t.map} ↗</a></section>)}</div><p>{t.oldFactory}</p></section>
++      <section><h2>{t.phone}</h2><p><a href={`tel:${company.organization.telephone.replaceAll(' ','')}`}><bdi dir="ltr">{company.organization.telephone}</bdi></a><br/><a href={`mailto:${company.organization.email}`}><bdi dir="ltr">{company.organization.email}</bdi></a><br/><a href="https://wa.me/908502425900">{t.message}: <bdi dir="ltr">{company.whatsapp}</bdi> ↗</a></p><p>{t.language}</p></section>
 +    </>}
 +    <section className="localized-scope"><h2>{t.scope}</h2><p>{t.scopeText}</p></section>
 +    <nav className="localized-related" aria-label={t.related}><h2>{t.related}</h2><ul>{page.links.map(key=><li key={key}><a href={localizedHref(locale,key)}>{localizedEditorial(locale,key)?.title||key} ↗</a></li>)}</ul></nav>
@@ -2530,12 +2546,14 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +} satisfies Record<string,EditorialPage>;
 --- a/app/localized-editorial/index.ts
 +++ b/app/localized-editorial/index.ts
-@@ -0,0 +1,8 @@
+@@ -0,0 +1,10 @@
 +import {germanEditorial} from './de';
 +import {spanishEditorial} from './es';
++import {italianEditorial} from './it';
++import {arabicEditorial} from './ar';
 +import type {EditorialPage} from './types';
-+export const editorialLocales = ['de','es'] as const;
-+const pages:Partial<Record<string,Record<string,EditorialPage>>>={de:germanEditorial,es:spanishEditorial};
++export const editorialLocales = ['de','es','it','ar'] as const;
++const pages:Partial<Record<string,Record<string,EditorialPage>>>={de:germanEditorial,es:spanishEditorial,it:italianEditorial,ar:arabicEditorial};
 +export function localizedEditorial(locale:string,pageKey:string):EditorialPage|undefined {
 +  return pages[locale]?.[pageKey];
 +}
@@ -2561,18 +2579,20 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +@media(max-width:620px){.locale-editorial-site .locale-hero{min-height:0}.locale-editorial-site .locale-hero>div:last-child{padding:44px 22px}.locale-editorial-site .locale-hero h1{font-size:38px;line-height:1.1}.locale-editorial-site .locale-hero span{font-size:16px;line-height:1.65}}
 --- a/tests/release/localized-content.spec.ts
 +++ b/tests/release/localized-content.spec.ts
-@@ -0,0 +1,92 @@
+@@ -0,0 +1,107 @@
 +import {test,expect} from '@playwright/test';
 +import {localizedPageKeys,localizedHref} from '../../app/localized-routes';
 +import {germanEditorial} from '../../app/localized-editorial/de';
 +import {spanishEditorial} from '../../app/localized-editorial/es';
++import {italianEditorial} from '../../app/localized-editorial/it';
++import {arabicEditorial} from '../../app/localized-editorial/ar';
 +
 +const keys=localizedPageKeys.filter(key=>key!=='cozumler/yeni-nesil-mutfak-tezgahi-detaylari');
-+test('Almanca ve İspanyolca sayfaların tamamı konuya özel metin, doğru dil, canonical ve şema sunar',async({page,request})=>{
-+  test.setTimeout(90000);
++test('Dört dildeki sayfaların tamamı konuya özel metin, doğru dil, canonical ve şema sunar',async({page,request})=>{
++  test.setTimeout(180000);
 +  const texts=new Set<string>();
-+  for(const locale of ['de','es'] as const){
-+  const pages=locale==='de'?germanEditorial:spanishEditorial;
++  for(const locale of ['de','es','it','ar'] as const){
++  const pages={de:germanEditorial,es:spanishEditorial,it:italianEditorial,ar:arabicEditorial}[locale];
 +  expect(Object.keys(pages).sort()).toEqual([...keys].sort());
 +  for(const key of keys){
 +    const path=localizedHref(locale,key);
@@ -2600,7 +2620,7 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    texts.add(parsed.sections.join(' '));
 +  }
 +  }
-+  expect(texts.size).toBe(keys.length*2);
++  expect(texts.size).toBe(keys.length*4);
 +});
 +
 +test('Almanca iletişim saatleri, proje kaynakları ve dil etiketli rehber bağlantıları çalışır',async({page,request})=>{
@@ -2619,10 +2639,10 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +  expect((await request.get('/images/zenith-laminam/zenith-laminam-banyo-genel.jpg')).status()).toBe(200);
 +});
 +
-+test('46 yerelleştirilmiş sayfanın tamamı mobilde taşmadan ve başlığı kırpmadan açılır',async({page})=>{
-+  test.setTimeout(90000);
++test('92 yerelleştirilmiş sayfanın tamamı mobilde taşmadan ve başlığı kırpmadan açılır',async({page})=>{
++  test.setTimeout(180000);
 +  await page.setViewportSize({width:390,height:844});
-+  for(const path of (['de','es'] as const).flatMap(locale=>keys.map(key=>localizedHref(locale,key)))){
++  for(const path of (['de','es','it','ar'] as const).flatMap(locale=>keys.map(key=>localizedHref(locale,key)))){
 +    await page.goto(path);
 +    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path).toBe(true);
 +    const h1=await page.locator('h1').boundingBox();expect(h1).not.toBeNull();expect(h1!.y).toBeGreaterThanOrEqual(0);
@@ -2654,6 +2674,19 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +    const showroom=await page.locator('.zp-mobile-dock a').nth(1).getAttribute('href');expect(showroom).toMatch(new RegExp(`^${path}/`));
 +  }
 +});
++
++ test('İtalyanca ve Arapça ziyaret saatleri ile Arapça sayı yönleri doğrulanır',async({page})=>{
++ for(const locale of ['it','ar'] as const){
++ await page.goto(localizedHref(locale,'iletisim'));
++ for(const id of ['istanbul-office','eskisehir-factory','ankara-showroom','eskisehir-showroom']){
++ const location=page.locator(`[data-localized-editorial] #${id}`);
++ await expect(location).toContainText('08:00–19:00');
++ await expect(location.locator('address')).toHaveAttribute('dir','ltr');
++ await expect(location.locator('bdi')).toHaveAttribute('dir','ltr');
++ }
++ if(locale==='ar')await expect(page.locator('html')).toHaveAttribute('dir','rtl');
++ }
++ });
 --- a/app/components/analytics-consent.tsx
 +++ b/app/components/analytics-consent.tsx
 @@ -5,9 +5,19 @@
@@ -2747,3 +2780,337 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 +}
 +const report={total:records.length,withAlternates:records.filter(record=>record.alternates.length).length,checkedAt:new Date().toISOString(),errors,scope:'Preview HTTP status; exact normalized canonical; language targets; reciprocal HTML hreflang; sitemap/HTML consistency. Content equivalence still requires editorial review.'};
 +await fs.mkdir(new URL('../qa',import.meta.url),{recursive:true});await fs.writeFile(new URL('../qa/hreflang-review.json',import.meta.url),JSON.stringify(report,null,2));console.log(JSON.stringify(report));if(errors.length)process.exitCode=1;
+--- a/app/localized-editorial/it.ts
++++ b/app/localized-editorial/it.ts
+@@ -0,0 +1,164 @@
++import type {EditorialPage} from './types';
++export const italianEditorial = {
++  '':{
++    title:'Gres porcellanato su misura, dalla lastra al componente.',
++    seoTitle:'Lavorazione del gres porcellanato in Turchia | Zenith',
++    description:'Piani cucina, lavabi, tavoli e componenti in gres porcellanato realizzati in Turchia. Progettazione tecnica, CNC, waterjet e laminazione vetro–gres.',
++    intro:'Zenith Porcelain trasforma lastre acquistate di gres porcellanato, quarzo e pietra naturale in componenti per ogni progetto. La produzione si trova a Eskişehir, in Turchia, e si rivolge a produttori di cucine e mobili, architetti, imprese e clienti privati.',
++    sections:[{heading:'L’utilizzo definisce il componente',text:'Un piano cucina, un lavabo e un piano tavolo richiedono tagli, appoggi e collegamenti diversi. Inviate disegni, materiale scelto, quantità e uso previsto. Valutiamo la fattibilità prima di approvare misure e dettagli di produzione.'},{heading:'Concordare il lavoro e la consegna',text:'Rilievo digitale, disegno tecnico, CNC, taglio waterjet e laminazione vetro–gres fanno parte delle nostre attività. Per l’esportazione si definiscono separatamente rilievo, imballaggio, trasporto, scarico e posa a destinazione. Una produzione in Turchia non implica una sede Zenith in ogni paese.'}],links:['cozumler','uretim-teknolojileri','profesyoneller','iletisim']
++  },
++  cozumler:{
++    title:'Gres porcellanato per cucina, bagno e arredo.',
++    seoTitle:'Soluzioni in gres porcellanato su misura | Zenith',
++    description:'Scoprite piani cucina, lavabi, tavoli e superfici per mobili, oltre a taglio CNC, waterjet e laminazione vetro–gres per il vostro progetto.',
++    intro:'Partite dal componente necessario. Zenith lavora la lastra scelta per realizzare piani cucina e bagno, lavabi, piani tavolo e componenti per interni. Superficie e costruzione vengono valutate insieme.',
++    sections:[{heading:'Ogni applicazione ha interfacce diverse',text:'In cucina occorre coordinare fori per elettrodomestici, giunti e basi. Nel bagno si aggiungono scarico, pendenza e fissaggi. Per tavoli e mobili servono appoggi e connessioni al telaio. Una finitura estetica non descrive da sola un sistema costruttivo completo.'},{heading:'Componente finito o lavorazione conto terzi',text:'Potete richiedere una parte completa oppure una lavorazione definita di taglio, CNC o laminazione. Indicate chi fornisce la lastra e chi approva disegno, trasporto e posa. Compatibilità del prodotto e prestazioni comprese vengono confermate per il singolo ordine.'}],links:['cozumler/mutfak-tezgahlari','cozumler/porselen-lavabo-cozumleri','cozumler/porselen-masa-ve-sehpalar','cozumler/cnc-su-jeti-fason-uretim']
++  },
++  projeler:{
++    title:'Applicazioni in gres e dettagli di lavorazione.',
++    seoTitle:'Applicazioni Laminam e dettagli di produzione | Zenith',
++    description:'Consultate le applicazioni Laminam realizzate da Zenith e distinguete lavori eseguiti da riferimenti di design per cucina, bagno e mobili.',
++    intro:'Una fotografia non identifica automaticamente chi ha eseguito il lavoro. La selezione Laminam sul nostro sito in turco dichiara espressamente la produzione e l’applicazione di Zenith. L’archivio generale comprende anche riferimenti di design.',
++    sections:[{heading:'Materiale e lavoro eseguito',text:'La selezione mostra lavabi, piani cucina, bordi di isole e superfici di mobili. Laminam identifica il materiale; Zenith è responsabile delle lavorazioni indicate nella selezione. Le immagini provengono da applicazioni diverse e non vengono presentate come un unico cantiere.'},{heading:'Dalla fotografia alla verifica tecnica',text:'Segnalate il dettaglio che desiderate e aggiungete misure, utilizzo e materiale. Una foto non permette di stabilire stratigrafia completa, portata, ambito della fornitura o tempi di consegna. Questi elementi vengono definiti nel disegno e nella valutazione del progetto.'}],links:['cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/porselen-masa-ve-sehpalar','profesyoneller']
++  },
++  koleksiyonlar:{
++    title:'Scegliere superfici, colori e finiture.',
++    seoTitle:'Superfici in gres porcellanato: scelta e finiture | Zenith',
++    description:'Esplorate effetti cemento, marmo e pietra per componenti in gres. Verificate campione, prodotto, finitura e disponibilità prima della produzione.',
++    intro:'Le collezioni organizzano direzioni estetiche, non garantiscono disponibilità a magazzino. Dopo aver scelto l’aspetto, identificate prodotto, finitura, spessore e formato della lastra.',
++    sections:[{heading:'Valutare il campione nella luce prevista',text:'Fotografia, illuminazione e schermo influenzano la percezione del colore. Confrontate un campione fisico con mobili e materiali dell’ambiente. Per venature ampie occorre esaminare anche l’immagine della lastra intera: un campione piccolo non ne rappresenta necessariamente il disegno completo.'},{heading:'Collegare la scelta al piano di taglio',text:'Definite verso della vena, giunti, bordi e aperture prima del taglio. Marca e codice del prodotto sono più precisi di un nome generico come effetto marmo. Disponibilità, quantità e condizioni di consegna vengono confermate prima dell’ordine.'}],links:['collections/endustriyel-beton','collections/statuario-mermer','collections/antrasit-tas','iletisim']
++  },
++  profesyoneller:{
++    title:'Un partner di lavorazione per architettura e arredo.',
++    seoTitle:'Lavorazione del gres per professionisti | Zenith',
++    description:'Verifica tecnica di componenti per architetti e produttori. Inviate disegni, materiali, appoggi, collegamenti e quantità a Zenith Porcelain.',
++    intro:'Collaboriamo con architetti, produttori di cucine, bagni e mobili e con i gruppi di progetto. La verifica parte dal componente e dalle sue connessioni con la costruzione circostante.',
++    sections:[{heading:'Preparare la documentazione',text:'Inviate disegni quotati, materiale, quantità e luogo di installazione. Indicate bordi a vista, fori, aperture, appoggi e sequenza di montaggio. Distinguete le quote approvate dalle interfacce ancora da confermare, per non confondere uno studio preliminare con un disegno esecutivo.'},{heading:'Campioni e documenti specifici',text:'Precisate schede tecniche, campioni, formati CAD o esigenze BIM. Ne verifichiamo disponibilità e pertinenza: una richiesta non implica un download già pronto o una certificazione. Per produzioni OEM o ripetitive si concordano campioni di approvazione e criteri di controllo prima di avviare la serie.'}],links:['uretim-teknolojileri','cozumler/cnc-su-jeti-fason-uretim','cozumler/3-mm-porselen-mobilya-kaplama','kurumsal-profil']
++  },
++  'uretim-teknolojileri':{
++    title:'Rilievo digitale, CNC, waterjet e laminazione.',
++    seoTitle:'CNC, waterjet e laminazione del gres | Zenith',
++    description:'Il flusso Zenith comprende Leica iCON iCS50, CNC GMM a cinque assi, waterjet, taglio vetro DRY CUT e laminazione vetro–gres a Eskişehir.',
++    intro:'La produzione inizia con geometrie e dettagli approvati. Zenith collega disegno e pianificazione del materiale al rilievo digitale, al taglio e alla preparazione dei componenti.',
++    sections:[{heading:'Rilievo e taglio svolgono funzioni diverse',text:'Leica iCON iCS50 è utilizzato per il rilievo digitale. CNC GMM a cinque assi e waterjet sono scelti in funzione della geometria. DRY CUT CNC taglia il vetro ed è distinto dall’apparecchiatura di misura. Materiale, spessore e tipo di apertura determinano la lavorazione adatta.'},{heading:'Prima di tagliare la lastra',text:'Distribuzione dei pezzi, venature, giunti, aperture e appoggi vengono coordinati nel disegno. Si pianificano quindi controllo, identificazione, imballaggio e trasporto. Disporre di una macchina non equivale a promettere una tolleranza universale: quote da controllare e responsabilità devono essere definite nell’ordine.'}],links:['cozumler/cnc-su-jeti-fason-uretim','cozumler/cam-porselen-laminasyonu','profesyoneller','iletisim']
++  },
++  'yesil-enerji-ve-su-donusumu':{
++    title:'Trattamento e riutilizzo dell’acqua di processo.',
++    seoTitle:'Trattamento e riutilizzo dell’acqua | Zenith',
++    description:'Conoscete l’approccio Zenith all’acqua di processo. Richiedete dati e documentazione ambientale pertinenti al prodotto e al periodo del progetto.',
++    intro:'Trattamento e riutilizzo controllato dell’acqua fanno parte del processo produttivo descritto da Zenith. La preparazione dell’acqua interessa la pulizia e la gestione delle acque impiegate nelle lavorazioni.',
++    sections:[{heading:'Un ciclo composto da fasi distinte',text:'Raccolta, pretrattamento, osmosi inversa e riutilizzo svolgono funzioni differenti. La loro combinazione deve essere adatta all’acqua e all’impiego. Descrivere un circuito non dimostra un consumo nullo di acqua nuova o l’assenza assoluta di acque reflue.'},{heading:'Documentazione per la valutazione del fornitore',text:'Per dati di consumo, relazioni o documenti di prodotto specificate periodo, applicazione e prova richiesta. Verifichiamo quanto disponibile. Questa descrizione non attribuisce percentuali di risparmio, valori di CO₂ o certificazioni ambientali non confermati a ogni prodotto.'}],links:['uretim-teknolojileri','kurumsal-profil','profesyoneller','iletisim']
++  },
++  'bilgi-merkezi':{
++    title:'Guide tecniche per scegliere e lavorare il gres.',
++    seoTitle:'Guide tecniche per gres, rilievo e posa | Zenith',
++    description:'Risorse su rilievo, posa, confronto dei materiali e imballaggio. Consultate le guide Zenith in turco o inglese con la lingua indicata.',
++    intro:'Le informazioni tecniche aiutano a trasformare una scelta estetica in una fornitura verificabile. Partite dal rilievo e dal disegno del componente e aggiungete le istruzioni aggiornate del produttore della lastra.',
++    sections:[{heading:'Preparare rilievo e installazione',text:'Il manuale in turco tratta raccolta dei dati, schizzi e controlli di posa. Sagome degli apparecchi, mobili, aperture e percorso di trasporto vanno considerati insieme. Una guida generale non sostituisce il rilievo approvato o le istruzioni del sistema scelto.'},{heading:'Confrontare materiale, costo e movimentazione',text:'La lista di confronto dei materiali e la guida ai fattori di costo sono disponibili anche in inglese. Lo standard di imballaggio in inglese descrive protezione, identificazione e movimentazione. Prestazioni e garanzie del prodotto richiedono documenti pertinenti. I collegamenti seguenti indicano la lingua delle risorse.'}],links:['profesyoneller','uretim-teknolojileri','iletisim']
++  },
++  hakkimizda:{
++    title:'Zenith Porcelain: lavorazione di lastre in Turchia.',
++    seoTitle:'Zenith Porcelain | Lavorazione di lastre in Turchia',
++    description:'Zenith trasforma lastre acquistate di gres porcellanato, quarzo e pietra naturale. Scoprite il ruolo produttivo e i punti di contatto.',
++    intro:'Zenith Porcelain è un produttore trasformatore di superfici e componenti per progetto. Acquistiamo lastre finite e ne colleghiamo la scelta alla progettazione tecnica, alle lavorazioni e all’applicazione concordata.',
++    sections:[{heading:'Tra progetto e componente finito',text:'Non produciamo la lastra ceramica grezza. Il nostro lavoro consiste nel tradurre il disegno in misure, aperture, bordi e connessioni realizzabili. Cucina, bagno e arredo hanno esigenze costruttive diverse anche quando utilizzano la stessa superficie.'},{heading:'Produzione e coordinamento',text:'Lo stabilimento è a Eskişehir, con sede centrale a İstanbul e showroom ad Ankara ed Eskişehir. Per le forniture internazionali si concordano componente, consegna e responsabilità di ciascuna parte. Il profilo aziendale riporta l’identità giuridica e la pagina contatti presenta i dati attuali delle sedi.'}],links:['kurumsal-profil','uretim-teknolojileri','projeler','iletisim']
++  },
++  'kurumsal-profil':{
++    title:'Profilo aziendale e capacità di lavorazione.',
++    seoTitle:'Profilo aziendale e competenze | Zenith Porcelain',
++    description:'Identità giuridica, sedi e attività di Zenith Porcelain. Informazioni per architetti, acquisti e valutazione del fornitore.',
++    intro:'Questa pagina raccoglie l’identità di Zenith e il perimetro delle attività per la valutazione del fornitore. Indirizzi e orari provengono dagli stessi dati aziendali utilizzati nella pagina contatti.',
++    sections:[{heading:'Trasformazione di lastre acquistate',text:'Lavoriamo gres porcellanato, quarzo e pietra naturale acquistati in lastra. La fornitura può comprendere piani, lavabi, tavoli, mobili e componenti per interni. La marca identifica il materiale; Zenith esegue le lavorazioni e l’applicazione espressamente concordate.'},{heading:'Documenti per approvare la fornitura',text:'Indicate documenti societari, schede, rapporti o campioni richiesti dal progetto. Disponibilità e validità vengono verificate per il prodotto e il lavoro specifici. Descrivere CNC, waterjet o laminazione non significa certificare automaticamente un componente o approvarlo per tutti i mercati di destinazione.'}],links:['uretim-teknolojileri','profesyoneller','iletisim']
++  },
++  iletisim:{
++    title:'Contatti, stabilimento e showroom Zenith Porcelain.',
++    seoTitle:'Contatti, fabbrica e showroom | Zenith Porcelain',
++    description:'Contattate Zenith a İstanbul, Eskişehir e Ankara. Consultate indirizzi e orari e preparate i dati per la verifica del vostro progetto.',
++    intro:'Scegliete il punto di contatto: sede centrale a İstanbul, stabilimento a Eskişehir oppure showroom ad Ankara ed Eskişehir. Di seguito trovate indirizzi e orari di visita.',
++    sections:[{heading:'Prima della visita',text:'Verificate che il campione desiderato sia disponibile nella sede scelta. Per un incontro tecnico preparate disegni quotati, foto del luogo e materiale preferito. Una visita in showroom non sostituisce l’approvazione delle misure finali di produzione.'},{heading:'Inviare una richiesta di progetto',text:'Includete applicazione, dimensioni, quantità, materiale e destinazione. Per cucina e bagno aggiungete i modelli di lavello, lavabo ed elettrodomestici. Il collegamento WhatsApp apre la conversazione: il messaggio viene trasmesso solo quando lo inviate. Ambito e date si confermano per iscritto dopo la verifica.'}],links:['kurumsal-profil','profesyoneller','cozumler']
++  },
++  'collections/endustriyel-beton':{
++    title:'Effetto cemento per piani e superfici di mobili.',
++    seoTitle:'Gres porcellanato effetto cemento | Zenith',
++    description:'Progettate superfici in gres effetto cemento: tono, texture, campione, finitura e bordi. Confermate il prodotto prima della lavorazione.',
++    intro:'L’effetto cemento propone una direzione estetica minerale e discreta. Il nome della collezione non identifica da solo un produttore, una prestazione tecnica o una disponibilità di magazzino.',
++    sections:[{heading:'Confrontare texture e luce',text:'Accostate il campione a legno, laccato, metallo e illuminazione prevista. Una texture sottile può apparire diversa su una superficie ampia. Definite se piano cucina, isola e mobili debbano mantenere lo stesso orientamento visivo.'},{heading:'Dall’effetto alla specifica',text:'Identificate marca, modello, finitura, spessore e formato. Inserite poi bordi, giunti e aperture nel disegno. Potete inviare un’immagine dell’effetto desiderato con le misure: esamineremo prodotto e lavorazioni, senza ricavare prestazioni soltanto dalla fotografia.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/porselen-masa-ve-sehpalar','iletisim']
++  },
++  'collections/statuario-mermer':{
++    title:'Progettare il gres porcellanato effetto Statuario.',
++    seoTitle:'Gres porcellanato effetto marmo Statuario | Zenith',
++    description:'Coordinate venature, giunti, bordi e disposizione delle lastre effetto Statuario prima di approvare la produzione.',
++    intro:'La direzione Statuario unisce fondo chiaro e venature riconoscibili. Qui si descrive un effetto marmo nel gres, non una garanzia di marmo naturale Statuario o di uno specifico modello di marca.',
++    sections:[{heading:'Esaminare la lastra intera',text:'La distribuzione delle venature va studiata per piano, alzata e fianco dell’isola. Un giunto o un bordo a quarantacinque gradi può interrompere il disegno. Continuità e composizioni a libro devono essere verificate sulle lastre disponibili prima del taglio.'},{heading:'Approvare campione e disposizione',text:'Il campione piccolo mostra colore e finitura, ma non sempre il percorso completo di una vena grande. Confermate codice, finitura e posizione dei pezzi. Quantità di materiale, sfrido e continuità ottenibile dipendono dal progetto reale.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','iletisim']
++  },
++  'collections/antrasit-tas':{
++    title:'Effetti pietra antracite per superfici interne.',
++    seoTitle:'Gres scuro ed effetto antracite | Zenith Porcelain',
++    description:'Scegliete gres scuro per cucina, bagno e mobili. Valutate campione, finitura, luce, bordi e istruzioni di manutenzione del prodotto.',
++    intro:'Gli effetti pietra antracite offrono una direzione per piani, tavoli e dettagli interni scuri. La famiglia estetica non conferma una pietra naturale specifica, un trattamento o una prestazione universale.',
++    sections:[{heading:'Valutare il campione nell’uso previsto',text:'Osservate la superficie con illuminazione, rubinetteria e mobili del progetto. Finitura e texture influiscono sulla percezione di riflessi, impronte e segni di pulizia. Consultate le istruzioni del prodotto, non soltanto il colore visualizzato sullo schermo.'},{heading:'Definire bordo e raccordi',text:'Tagli e giunti possono mostrare un tono diverso dalla faccia principale. Chiarite bordi visibili e continuità prima di approvare il disegno. Inviate applicazione, misure e riferimento visivo per verificare scelta e disponibilità.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/porselen-masa-ve-sehpalar','iletisim']
++  },
++  'cozumler/mutfak-tezgahlari':{
++    title:'Piani cucina in gres porcellanato su misura.',
++    seoTitle:'Piani cucina in gres su misura | Zenith Porcelain',
++    description:'Zenith realizza piani, isole e alzate con lastre selezionate. Progettate aperture, bordi, appoggi e ambito della consegna prima del taglio.',
++    intro:'Il piano cucina collega superficie, basi, lavello e piano cottura. Zenith produce dal disegno approvato, coordinando giunti, bordi a vista e aperture prima del taglio.',
++    sections:[{heading:'I dati per valutare la cucina',text:'Inviate pianta, misure, materiale e modelli di lavello e piano cottura. Aggiungete fianchi dell’isola, alzata, bordo desiderato e condizioni del sito. Le sagome aggiornate degli apparecchi e gli appoggi devono essere controllati prima di avviare la lavorazione.'},{heading:'Separare rilievo, produzione e posa',text:'Rilievo e installazione in loco in Turchia hanno un ambito regionale definito. Per l’export si concordano le responsabilità a destinazione. Prestazioni e garanzie dipendono dal prodotto e dal lavoro scritto: nessuna lastra è immune ai danni indipendentemente da fori, bordi e supporti.'}],links:['uretim-teknolojileri','cozumler/cnc-su-jeti-fason-uretim','bilgi-merkezi','iletisim']
++  },
++  'cozumler/banyo-tezgahlari-ve-lavabolar':{
++    title:'Piani e superfici bagno in gres porcellanato.',
++    seoTitle:'Piani e superfici bagno in gres | Zenith Porcelain',
++    description:'Coordinate piano, lavabo, rubinetto, scarico e mobile. Definite appoggi e fissaggi prima di lavorare le superfici del bagno.',
++    intro:'Piano, lavabo, rubinetteria e mobile devono funzionare insieme. Zenith lavora le lastre scelte per il bagno e coordina bordi e raccordi con il gruppo di progetto.',
++    sections:[{heading:'Acqua, utilizzo e accesso',text:'Selezionate tipo di lavabo e posizione di scarico, rubinetto e accessi di manutenzione. Raccordi alla parete, appoggi, zone bagnate e fissaggi al mobile influenzano il progetto. Un campione della finitura non risolve questi dettagli costruttivi.'},{heading:'Precisare la fornitura',text:'Indicate se richiedete solo il piano, un lavabo integrato o una combinazione. Mobile, rubinetti, posa e collegamento idraulico sono inclusi soltanto se concordati espressamente. Pulizia e sigillatura devono essere valutate con le istruzioni del prodotto e la costruzione prevista.'}],links:['cozumler/porselen-lavabo-cozumleri','cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar','projeler','iletisim']
++  },
++  'cozumler/porselen-masa-ve-sehpalar':{
++    title:'Tavoli e piani tavolo in gres su misura.',
++    seoTitle:'Tavoli e piani in gres porcellanato | Zenith',
++    description:'Richiedete tavoli completi o piani prodotti a Eskişehir. Coordinate forma, telaio, appoggi, bordi, meccanismi e quantità con Zenith.',
++    intro:'Zenith realizza tavoli completi e piani separati per abitazioni, produttori di mobili e ospitalità. Forma e superficie vengono studiate insieme a base e connessioni.',
++    sections:[{heading:'Piano e struttura come sistema',text:'Indicate dimensioni, forma, quantità e uso. Per un piano separato occorrono anche dati della base esistente, appoggi e fissaggi. Bordo e possibile stratigrafia vanno definiti prima della produzione: la superficie da sola non determina la portata del tavolo.'},{heading:'Opzioni fisse e allungabili',text:'Le opzioni allungabili vengono valutate per modello e meccanismo. Precisate destinazione, accessi e necessità di scarico o montaggio. Una descrizione generale non fissa una data di consegna. Materiale, meccanismo, imballaggio e trasporto devono essere coordinati nell’offerta scritta.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/3-mm-porselen-mobilya-kaplama','koleksiyonlar','iletisim']
++  },
++  'cozumler/porselen-lavabo-cozumleri':{
++    title:'Lavabi in gres porcellanato realizzati su misura.',
++    seoTitle:'Lavabi in gres su misura | Zenith Porcelain',
++    description:'Definite geometria, pendenza, scarico, rubinetto, appoggi e connessioni del lavabo in gres. Richiedete una verifica prima della produzione.',
++    intro:'Un lavabo su misura unisce la superficie scelta a una geometria definita. Zenith verifica disegno, scarico e fissaggi prima di approvare la produzione delle parti.',
++    sections:[{heading:'Partire da vasca e scarico',text:'Servono misure esterne, forma della vasca, altezza, modello di scarico e posizione del rubinetto. Pendenze, giunti e accesso per pulire sono scelte costruttive. La tenuta dipende dal sistema eseguito e dai controlli, non soltanto dal nome del materiale.'},{heading:'Chiarire cosa viene fornito',text:'È possibile richiedere anche un solo lavabo. Il mobile bagno non è automaticamente incluso. Imballaggio, spedizione, fissaggio e collegamenti idraulici devono essere definiti prima dell’ordine. Utilizzate un disegno e i dati dello scarico, evitando misure stimate soltanto da una fotografia.'}],links:['cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar','projeler','iletisim']
++  },
++  'cozumler/mimari-ve-ozel-projeler':{
++    title:'Gres porcellanato per interni e componenti speciali.',
++    seoTitle:'Gres per interni e componenti speciali | Zenith',
++    description:'Progettate reception, pareti, pavimenti, scale e mobili con disegni e fissaggi definiti. Zenith valuta la specifica applicazione.',
++    intro:'Zenith lavora lastre per componenti d’interni: reception, rivestimenti di pareti, pavimenti, scale e mobili. L’idoneità viene verificata per l’utilizzo specifico.',
++    sections:[{heading:'Superficie e fissaggio nella stessa specifica',text:'Condividete collocazione, uso, supporto, misure e raccordi. Per pavimenti e scale occorre controllare la classe d’uso del prodotto e i requisiti di scivolosità applicabili. Un rivestimento verticale non può essere progettato automaticamente come un piano tavolo.'},{heading:'Geometrie e responsabilità coordinate',text:'Giunti a quarantacinque gradi, fori, forme speciali e fasi di cantiere richiedono disegni e sequenze concordati. Definite chi misura, prepara la struttura, trasporta e posa. I sistemi di facciata non rientrano nella nostra offerta: competenza negli interni non significa approvazione per le facciate.'}],links:['cozumler/cnc-su-jeti-fason-uretim','profesyoneller','uretim-teknolojileri','iletisim']
++  },
++  'cozumler/cnc-su-jeti-fason-uretim':{
++    title:'Lavorazioni CNC e waterjet conto terzi.',
++    seoTitle:'CNC e taglio waterjet conto terzi | Zenith',
++    description:'Richiedete lavorazioni a disegno definendo materiale, spessore, aperture, bordi, quote di controllo e responsabilità di fornitura e trasporto.',
++    intro:'Zenith valuta lavorazioni conto terzi per lastre e geometrie compatibili. Il punto di partenza è un disegno univoco, il prodotto esatto e l’elenco delle operazioni richieste.',
++    sections:[{heading:'Un disegno adatto alla produzione',text:'Indicate formato, unità di misura, dimensioni, quantità, fori, aperture e bordi visibili. Evidenziate quote da verificare e stato di approvazione del file. Materiale, spessore e geometria determinano il processo: CNC o waterjet non comportano una promessa di tolleranza universale.'},{heading:'Ingresso del materiale e consegna',text:'Definite chi fornisce la lastra, ne documenta lo stato e ritira o spedisce i pezzi. Protezione, identificazione e controlli devono figurare nell’ordine. Per componenti ripetitivi si possono concordare campione di approvazione e requisiti di ripetibilità prima di confermare la serie.'}],links:['uretim-teknolojileri','cozumler/cam-porselen-laminasyonu','profesyoneller','iletisim']
++  },
++  'cozumler/cam-porselen-laminasyonu':{
++    title:'Laminazione vetro–gres per mobili e piani tavolo.',
++    seoTitle:'Laminazione vetro–gres per mobili | Zenith',
++    description:'Valutate un componente con gres e supporto in vetro: strati, adesione, bordi, appoggi e connessioni adeguati all’applicazione richiesta.',
++    intro:'La laminazione vetro–gres combina una superficie scelta con un supporto in vetro appropriato al progetto. Si studia per il componente specifico, non come rinforzo universale di ogni geometria.',
++    sections:[{heading:'Definire gli strati con i dati del progetto',text:'Inviate uso, misure, prodotto, quantità e base prevista. Tipo di vetro, unione, bordi e fissaggi vengono valutati insieme. Sommare gli spessori non dimostra la portata o la sicurezza alla rottura del componente finito.'},{heading:'Connessioni e movimentazione',text:'Fissaggi e appoggi devono trasferire i carichi al sistema previsto. Trasporto e montaggio devono essere compatibili con il laminato. Prove, tolleranze e limiti necessari vengono concordati per l’ordine: laminare non significa rendere infrangibile o ottenere una certificazione automatica di sicurezza.'}],links:['cozumler/porselen-masa-ve-sehpalar','cozumler/3-mm-porselen-mobilya-kaplama','uretim-teknolojileri','iletisim']
++  },
++  'cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar':{
++    title:'Progettare il gres con supporto Marmox.',
++    seoTitle:'Componenti in gres con supporto Marmox | Zenith',
++    description:'Valutate lavabi e piani con supporto Marmox: pannello portante, giunti, fissaggi, appoggi e sigillatura per la specifica applicazione.',
++    intro:'I sistemi con supporto Marmox vengono valutati per il lavabo o il piano richiesto. Conta il componente completo: pannello effettivo, materiale superficiale, giunti e fissaggi.',
++    sections:[{heading:'Verificare il prodotto esatto',text:'Identificate tipo di pannello, geometria e utilizzo. Appoggi, bordi, adesione ed esposizione all’acqua influenzano la costruzione. L’idoneità di un pannello isolato non dimostra da sola la tenuta o la portata di tutta la combinazione.'},{heading:'Documentare raccordi e fornitura',text:'Inserite scarico, rubinetto, raccordo alla parete e fissaggio al mobile o all’edificio. Impermeabilizzazione necessaria e accessi di manutenzione vanno risolti separatamente. Schede e prove pertinenti devono corrispondere alla configurazione proposta.'}],links:['cozumler/porselen-lavabo-cozumleri','cozumler/banyo-tezgahlari-ve-lavabolar','profesyoneller','iletisim']
++  },
++  'cozumler/3-mm-porselen-mobilya-kaplama':{
++    title:'Superfici in gres da 3 mm per componenti d’arredo.',
++    seoTitle:'Gres porcellanato da 3 mm per mobili | Zenith',
++    description:'Progettate gres sottile insieme a supporto, bordi, ferramenta e connessioni. Richiedete a Zenith la verifica dell’intero componente d’arredo.',
++    intro:'Il gres da tre millimetri può costituire lo strato visibile di un componente d’arredo progettato per questo impiego. Lo spessore descrive la superficie, non necessariamente lo spessore o la portata della parte finita.',
++    sections:[{heading:'Coordinare superficie, supporto e ferramenta',text:'Condividete tipo di mobile, dimensioni, prodotto e quantità. Frontali, tavoli e consolle richiedono appoggi e collegamenti diversi. Fori, ferramenta e bordi devono essere adatti al supporto scelto e alla movimentazione prevista.'},{heading:'Dal campione alla serie',text:'Nelle serie d’arredo conviene approvare campione, disegno della lastra, quote di collegamento e criteri qualitativi. Si può valutare una laminazione con vetro specifica per il progetto. Questa possibilità non approva qualsiasi dimensione e non sostituisce la verifica della connessione reale al mobile.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
++  },
++} satisfies Record<string,EditorialPage>;
+--- a/app/localized-editorial/ar.ts
++++ b/app/localized-editorial/ar.ts
+@@ -0,0 +1,164 @@
++import type {EditorialPage} from './types';
++export const arabicEditorial = {
++  '':{
++    title:'بورسلان حسب المشروع، من اللوح إلى المكوّن النهائي.',
++    seoTitle:'تصنيع مكونات البورسلان في تركيا | Zenith Porcelain',
++    description:'أسطح مطابخ وأحواض وطاولات ومكونات أثاث تُصنع في تركيا من ألواح مختارة. تخطيط فني وقص CNC ونفث ماء وتصفيح زجاج وبورسلان.',
++    intro:'تحوّل Zenith Porcelain ألواح البورسلان والكوارتز والحجر الطبيعي المشتراة إلى مكونات مخصصة لكل مشروع. يقع الإنتاج في إسكي شهير بتركيا، ويخدم مصنّعي المطابخ والأثاث والمعماريين وفرق المشاريع والعملاء الأفراد.',
++    sections:[{heading:'الاستخدام يحدد طريقة التصنيع',text:'يحتاج سطح المطبخ والحوض وسطح الطاولة إلى فتحات وحواف ودعامات مختلفة. أرسل الرسم والمادة المطلوبة والكمية والاستخدام المقصود. نراجع قابلية التصنيع قبل اعتماد الأبعاد وتفاصيل الإنتاج، بدل الاكتفاء بصورة للسطح.'},{heading:'تحديد نطاق العمل والتسليم',text:'تشمل أنشطتنا القياس الرقمي والرسم الفني والتشغيل بتقنية CNC والقص بنفث الماء وتصفيح الزجاج والبورسلان. في التصدير تُحدّد مسؤوليات القياس والتغليف والنقل والتفريغ والتركيب في الوجهة بشكل منفصل. وجود مصنع في تركيا لا يعني وجود فرع أو فريق تركيب محلي في كل بلد.'}],links:['cozumler','uretim-teknolojileri','profesyoneller','iletisim']
++  },
++  cozumler:{
++    title:'حلول بورسلان للمطابخ والحمامات والأثاث.',
++    seoTitle:'حلول بورسلان حسب المشروع | Zenith Porcelain',
++    description:'استعرض أسطح المطابخ والأحواض والطاولات ومكونات الأثاث وخدمات القص CNC ونفث الماء وتصفيح الزجاج والبورسلان.',
++    intro:'ابدأ بالمكوّن الذي يحتاجه مشروعك. تُشغّل Zenith اللوح المختار لصناعة سطح مطبخ أو حمام أو حوض أو سطح طاولة أو جزء داخلي، مع دراسة المادة والبنية الحاملة معًا.',
++    sections:[{heading:'لكل تطبيق تفاصيل اتصال مختلفة',text:'في المطبخ تُنسّق فتحات الأجهزة والفواصل والخزائن السفلية. وفي الحمام تُضاف تفاصيل التصريف والميل والتثبيت. أما الطاولة فتحتاج إلى تحديد نقاط الإسناد والاتصال بالقاعدة. اختيار لون أو نقش لا يحدد وحده بنية تنفيذية كاملة.'},{heading:'مكوّن نهائي أم خدمة تشغيل؟',text:'يمكن طلب جزء مكتمل أو عملية محددة من القص أو CNC أو التصفيح. بيّن من يورّد اللوح ومن يعتمد الرسم ويتولى النقل والتركيب. تُراجع ملاءمة المنتج والعمليات المشمولة للطلب المحدد قبل تأكيده.'}],links:['cozumler/mutfak-tezgahlari','cozumler/porselen-lavabo-cozumleri','cozumler/porselen-masa-ve-sehpalar','cozumler/cnc-su-jeti-fason-uretim']
++  },
++  projeler:{
++    title:'تطبيقات البورسلان وتفاصيل التصنيع.',
++    seoTitle:'تطبيقات Laminam وتفاصيل التصنيع | Zenith',
++    description:'شاهد تطبيقات Laminam التي نفذتها Zenith، وميّز الأعمال المنفذة عن المراجع البصرية للمطابخ والحمامات والأثاث.',
++    intro:'لا تحدد الصورة تلقائيًا الجهة المنفذة. يوضح معرض Laminam في موقعنا التركي صراحة دور Zenith في التصنيع والتطبيق. أما الأرشيف العام فيتضمن أيضًا مراجع للتصميم والإلهام.',
++    sections:[{heading:'تمييز المادة عن العمل المنفذ',text:'تعرض المجموعة أحواضًا وأسطح مطابخ وحواف جزر وأسطح أثاث. تشير Laminam إلى علامة المادة، بينما تتولى Zenith الأعمال الموصوفة في تلك المجموعة. الصور مأخوذة من تطبيقات مختلفة، ولا نقدمها بوصفها توثيقًا لمشروع واحد.'},{heading:'تحويل المرجع إلى طلب قابل للدراسة',text:'حدد التفصيل الذي ترغب فيه وأضف الأبعاد والاستخدام والمادة. لا تكفي الصورة لإثبات التركيب الطبقي الكامل أو قدرة التحمل أو نطاق التوريد أو موعد التسليم. تُحسم هذه المسائل في الرسم والمراجعة الفنية للمشروع.'}],links:['cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/porselen-masa-ve-sehpalar','profesyoneller']
++  },
++  koleksiyonlar:{
++    title:'اختيار الأسطح والألوان والملامس.',
++    seoTitle:'اختيار أسطح البورسلان وتشطيباتها | Zenith',
++    description:'استكشف المظهر الخرساني والرخامي والحجري لمكونات البورسلان. تحقق من العينة والمنتج والتشطيب والتوفر قبل التصنيع.',
++    intro:'تنظم المجموعات الاتجاهات الجمالية، ولا تمثل ضمانًا لتوفر المخزون. بعد اختيار المظهر، يجب تحديد المنتج وتشطيبه وسماكته ومقاس اللوح المتاح.',
++    sections:[{heading:'فحص العينة في الإضاءة المقصودة',text:'تؤثر الصورة والإضاءة والشاشة في إدراك اللون. قارن عينة فعلية مع الأثاث والمواد وإضاءة المكان. وعند اختيار عروق واسعة، افحص صورة اللوح الكامل أيضًا؛ فقد لا تمثل العينة الصغيرة مسار النقش كله.'},{heading:'ربط الاختيار بمخطط القص',text:'حدد اتجاه العروق والفواصل والحواف والفتحات قبل القص. اسم العلامة ورمز المنتج أدق من وصف عام مثل المظهر الرخامي. يُؤكد التوفر والكمية وشروط التسليم قبل اعتماد الطلب.'}],links:['collections/endustriyel-beton','collections/statuario-mermer','collections/antrasit-tas','iletisim']
++  },
++  profesyoneller:{
++    title:'شريك تصنيع للمعماريين ومصنّعي المطابخ والأثاث.',
++    seoTitle:'تصنيع البورسلان للمهنيين والمصنّعين | Zenith',
++    description:'مراجعة فنية للمكونات لفرق العمارة والتصنيع. شارك الرسومات والمادة والدعامات والوصلات والكميات مع Zenith Porcelain.',
++    intro:'نعمل مع المعماريين ومصنّعي المطابخ والحمامات والأثاث وفرق المشاريع. تبدأ الدراسة من المكوّن واتصاله بالأجزاء الأخرى، وليس من لون السطح فقط.',
++    sections:[{heading:'إعداد الملف الفني',text:'أرسل رسومات بالأبعاد والمادة والكميات ومكان التركيب. وضح الحواف الظاهرة والثقوب والفتحات والدعامات وتسلسل التجميع. ميّز الأبعاد المعتمدة عن التفاصيل التي ما زالت قيد التأكيد، كي لا يُعامل تصور أولي بوصفه رسم إنتاج نهائيًا.'},{heading:'عينات ووثائق مرتبطة بالمشروع',text:'حدد النشرات الفنية والعينات وصيغ CAD أو متطلبات BIM المطلوبة. نراجع توفرها وملاءمتها؛ فالطلب لا يعني وجود ملف جاهز للتنزيل أو شهادة معتمدة تلقائيًا. في الإنتاج المتكرر وطلبات OEM تُتفق عينات الاعتماد ومعايير الفحص قبل بدء الدفعة.'}],links:['uretim-teknolojileri','cozumler/cnc-su-jeti-fason-uretim','cozumler/3-mm-porselen-mobilya-kaplama','kurumsal-profil']
++  },
++  'uretim-teknolojileri':{
++    title:'قياس رقمي وتشغيل CNC وقص بنفث الماء وتصفيح.',
++    seoTitle:'تقنيات CNC ونفث الماء والتصفيح | Zenith',
++    description:'تعرف على قياس Leica iCON iCS50 وCNC GMM بخمسة محاور وقص الماء وقص الزجاج DRY CUT وتصفيح الزجاج والبورسلان لدى Zenith.',
++    intro:'يبدأ الإنتاج بهندسة وأبعاد وتفاصيل معتمدة. تربط Zenith الرسم وتخطيط المادة بالقياس الرقمي والقص وإعداد المكونات قبل التسليم.',
++    sections:[{heading:'القياس والقص وظيفتان مختلفتان',text:'يُستخدم Leica iCON iCS50 للقياس الرقمي. ويُختار CNC GMM بخمسة محاور أو نفث الماء بحسب الشكل المطلوب. أما DRY CUT CNC فهو جهاز لقص الزجاج، وليس جهاز قياس. تحدد المادة والسماكة وشكل الفتحة طريقة التشغيل المناسبة.'},{heading:'قبل أول عملية قص',text:'تُنسّق مواقع القطع والعروق والفواصل والفتحات والدعامات في الرسم. ثم يُخطط للفحص والترميز والتغليف والنقل. وجود آلة معينة لا يثبت دقة موحدة لكل الأجزاء؛ يجب تحديد أبعاد الفحص والمسؤوليات المطلوبة في الطلب.'}],links:['cozumler/cnc-su-jeti-fason-uretim','cozumler/cam-porselen-laminasyonu','profesyoneller','iletisim']
++  },
++  'yesil-enerji-ve-su-donusumu':{
++    title:'معالجة مياه التشغيل وإعادة استخدامها.',
++    seoTitle:'معالجة المياه وإعادة الاستخدام في الإنتاج | Zenith',
++    description:'تعرف على نهج Zenith في مياه التشغيل. اطلب بيانات ووثائق بيئية تخص المنتج والفترة والاستخدام المرتبط بمشروعك.',
++    intro:'تدخل معالجة المياه وإعادة استخدامها بشكل منضبط ضمن عملية الإنتاج الموصوفة لدى Zenith. يرتبط تجهيز المياه بالتنظيف وإدارة المياه المستخدمة في التشغيل.',
++    sections:[{heading:'دورة تضم مراحل مختلفة',text:'للجمع والمعالجة الأولية والتناضح العكسي وإعادة الاستخدام وظائف متمايزة. يجب أن تتوافق هذه المراحل مع نوع المياه واستخدامها. وصف دورة المعالجة لا يثبت انعدام استهلاك المياه الجديدة أو غياب المياه العادمة بصورة مطلقة.'},{heading:'وثائق لتقييم المورد',text:'إذا احتجت إلى بيانات استهلاك أو تقارير أو مستندات منتج، فحدد الفترة والتطبيق ونوع الإثبات المطلوب. نراجع الوثائق المتاحة. لا تنسب هذه الصفحة نسب توفير أو قيم انبعاثات CO₂ أو شهادات بيئية غير مؤكدة إلى جميع المنتجات.'}],links:['uretim-teknolojileri','kurumsal-profil','profesyoneller','iletisim']
++  },
++  'bilgi-merkezi':{
++    title:'أدلة فنية لاختيار البورسلان وتجهيزه.',
++    seoTitle:'أدلة البورسلان والقياس والتركيب | Zenith',
++    description:'مصادر للقياس والتركيب ومقارنة المواد والتغليف. افتح أدلة Zenith بالتركية أو الإنجليزية مع توضيح لغة كل مورد.',
++    intro:'تساعد المعلومات الفنية في تحويل الاختيار الجمالي إلى طلب يمكن مراجعته. ابدأ بالقياس ورسم المكوّن وأضف تعليمات الشركة المنتجة للمادة المختارة.',
++    sections:[{heading:'الاستعداد للقياس والتركيب',text:'يتناول الدليل التركي جمع بيانات الموقع والكروكيات وفحوص التركيب. يجب دراسة قوالب الأجهزة والخزائن والفتحات ومسار النقل معًا. لا يحل دليل عام محل القياسات المعتمدة أو تعليمات النظام المحدد.'},{heading:'مقارنة المادة والتكلفة والمناولة',text:'تتوفر قائمة مقارنة المواد ودليل عوامل التكلفة بالإنجليزية أيضًا. ويشرح معيار التغليف الإنجليزي حماية الأجزاء وترميزها ومناولتها. تحتاج خصائص المنتج وضمانه إلى وثائقه الخاصة. توضح الروابط التالية اللغة كي تختار المرجع المناسب.'}],links:['profesyoneller','uretim-teknolojileri','iletisim']
++  },
++  hakkimizda:{
++    title:'Zenith Porcelain: تشغيل الألواح في تركيا.',
++    seoTitle:'عن Zenith Porcelain | تشغيل الألواح في تركيا',
++    description:'تحوّل Zenith ألواح البورسلان والكوارتز والحجر الطبيعي المشتراة إلى مكونات نهائية. تعرف على دور التصنيع ومواقع التواصل.',
++    intro:'Zenith Porcelain شركة مصنّعة تقوم بتحويل الألواح إلى أسطح ومكونات مخصصة للمشاريع. نشتري الألواح الجاهزة ونربط اختيارها بالتخطيط الفني والتشغيل والتطبيق المتفق عليه.',
++    sections:[{heading:'بين التصميم والمنتج النهائي',text:'لا نصنع ألواح البورسلان الخام. يتمثل دورنا في تحويل التصميم إلى أبعاد وفتحات وحواف ووصلات قابلة للتنفيذ. للمطبخ والحمام والأثاث متطلبات مختلفة، حتى عند استخدام السطح نفسه.'},{heading:'الإنتاج والتنسيق',text:'يقع المصنع في إسكي شهير، مع مكتب مركزي في إسطنبول وصالات عرض في أنقرة وإسكي شهير. في الطلبات الدولية تُحدد المكونات وشروط التسليم ومسؤوليات الأطراف. يعرض الملف المؤسسي الهوية القانونية، وتعرض صفحة الاتصال بيانات المواقع الحالية.'}],links:['kurumsal-profil','uretim-teknolojileri','projeler','iletisim']
++  },
++  'kurumsal-profil':{
++    title:'الملف المؤسسي وقدرات تشغيل الألواح.',
++    seoTitle:'الملف المؤسسي وقدرات التصنيع | Zenith Porcelain',
++    description:'الهوية القانونية والمواقع وأنشطة Zenith Porcelain. معلومات لفرق العمارة والمشتريات وتقييم الموردين.',
++    intro:'تجمع هذه الصفحة هوية Zenith ونطاق أنشطتها لتقييم المورد. تُعرض العناوين وساعات الزيارة من مصدر بيانات الشركة نفسه المستخدم في صفحة الاتصال.',
++    sections:[{heading:'تحويل الألواح المشتراة',text:'نعالج ألواح البورسلان والكوارتز والحجر الطبيعي التي تُشترى جاهزة. قد يشمل نطاق التوريد أسطح العمل والأحواض والطاولات ومكونات الأثاث والتجهيزات الداخلية. تشير العلامة إلى المادة؛ وتتولى Zenith التصنيع والتطبيق المتفق عليهما صراحة.'},{heading:'وثائق اعتماد التوريد',text:'وضح مستندات الشركة أو النشرات أو التقارير أو العينات التي يشترطها المشروع. تُراجع صلاحيتها وتوفرها للمنتج والعمل المحددين. وصف عمليات CNC أو قص الماء أو التصفيح لا يمنح المكوّن شهادة تلقائية أو اعتمادًا لجميع أسواق التصدير.'}],links:['uretim-teknolojileri','profesyoneller','iletisim']
++  },
++  iletisim:{
++    title:'الاتصال بمكتب Zenith ومصنعها وصالات عرضها.',
++    seoTitle:'الاتصال والمصنع وصالات العرض | Zenith Porcelain',
++    description:'تواصل مع Zenith في إسطنبول وإسكي شهير وأنقرة. اطلع على العناوين وساعات الزيارة وجهّز بيانات مشروعك للمراجعة الفنية.',
++    intro:'اختر نقطة التواصل: المكتب المركزي في إسطنبول، المصنع في إسكي شهير، أو صالات العرض في أنقرة وإسكي شهير. تظهر العناوين وساعات الزيارة أدناه.',
++    sections:[{heading:'قبل الزيارة',text:'تحقق من وجود العينة المطلوبة في الموقع الذي تنوي زيارته. للاجتماع الفني، جهّز رسومات بالأبعاد وصور المكان والمادة المفضلة. زيارة صالة العرض لا تحل محل اعتماد أبعاد التصنيع النهائية.'},{heading:'إرسال استفسار عن المشروع',text:'اذكر التطبيق والأبعاد والكمية والمادة ووجهة التسليم. للمطابخ والحمامات أضف طراز الحوض والأجهزة. يفتح رابط واتساب المحادثة، ولا يصل النص إلا بعد أن ترسله بنفسك. يُؤكد نطاق العمل والمواعيد كتابيًا بعد المراجعة.'}],links:['kurumsal-profil','profesyoneller','cozumler']
++  },
++  'collections/endustriyel-beton':{
++    title:'مظهر خرساني لأسطح العمل والأثاث.',
++    seoTitle:'بورسلان بمظهر خرساني للأسطح والأثاث | Zenith',
++    description:'خطط لاستخدام البورسلان بالمظهر الخرساني: اللون والملمس والعينة والتشطيب والحواف. أكد المنتج المحدد قبل التشغيل.',
++    intro:'يوفر المظهر الخرساني اتجاهًا جماليًا هادئًا ذا طابع معدني. لا يحدد اسم المجموعة وحده الشركة المنتجة أو خاصية فنية أو توفر المادة في المخزون.',
++    sections:[{heading:'مقارنة الملمس والإضاءة',text:'قارن العينة مع الخشب والدهان والمعدن والإضاءة المخطط لها. قد يبدو الملمس الدقيق مختلفًا على مساحة كبيرة. حدد إن كان سطح العمل والجزيرة والأثاث سيحافظ على اتجاه بصري واحد.'},{heading:'تحويل المظهر إلى مواصفات',text:'حدد العلامة والطراز والتشطيب والسماكة ومقاس اللوح، ثم أدرج الحواف والفواصل والفتحات في الرسم. يمكنك إرسال صورة للمظهر المطلوب مع الأبعاد، لنراجع المنتج والعمليات اللازمة دون استنتاج الأداء من الصورة وحدها.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/porselen-masa-ve-sehpalar','iletisim']
++  },
++  'collections/statuario-mermer':{
++    title:'تخطيط البورسلان بمظهر رخام Statuario.',
++    seoTitle:'بورسلان بمظهر رخام Statuario | Zenith',
++    description:'نسّق العروق والفواصل والحواف وتوزيع ألواح البورسلان بمظهر Statuario قبل اعتماد التصنيع.',
++    intro:'يجمع اتجاه Statuario خلفية فاتحة وعروقًا واضحة. تصف هذه المجموعة مظهر الرخام في البورسلان، ولا تضمن رخام Statuario طبيعيًا أو طرازًا محددًا من علامة معينة.',
++    sections:[{heading:'فحص اللوح الكامل',text:'تُدرس العروق لسطح العمل والخلفية وجانب الجزيرة معًا. قد يقطع الفاصل أو الوصل المائل استمرارية النقش. يجب مطابقة رغبة استمرار العروق أو التناظر مع الألواح المتاحة قبل القص.'},{heading:'اعتماد العينة وتوزيع القطع',text:'توضح العينة الصغيرة اللون والتشطيب، لكنها قد لا تعرض مسار العرق الكبير كاملًا. أكد رمز المنتج وتشطيبه ومواضع القطع. تعتمد كمية المادة والفاقد والاستمرارية الممكنة على المشروع الفعلي.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','iletisim']
++  },
++  'collections/antrasit-tas':{
++    title:'مظهر حجري أنثراسيت للأسطح الداخلية.',
++    seoTitle:'البورسلان الداكن ومظهر الأنثراسيت | Zenith',
++    description:'اختر أسطح بورسلان داكنة للمطبخ والحمام والأثاث. راجع العينة والتشطيب والإضاءة والحواف وتعليمات العناية.',
++    intro:'يتيح المظهر الحجري الأنثراسيت تصميم أسطح عمل وطاولات وتفاصيل داخلية داكنة. لا تؤكد العائلة الجمالية نوع حجر طبيعي أو معالجة أو أداءً موحدًا لكل المنتجات.',
++    sections:[{heading:'تقييم العينة في ظروف الاستخدام',text:'افحص المادة مع إضاءة المشروع والحنفيات والأثاث. يؤثر الملمس والتشطيب في ظهور الانعكاسات والبصمات وآثار التنظيف. ارجع إلى دليل العناية بالمنتج بدل الاعتماد على لون الصورة فقط.'},{heading:'تحديد الحواف والوصلات',text:'قد يظهر القص أو الفاصل بلون مختلف عن الوجه الأساسي. وضح الحواف المرئية واستمرارية النقش قبل اعتماد الرسم. أرسل التطبيق والأبعاد والمرجع البصري لمراجعة الاختيار وتأكيد إمكانية التوريد.'}],links:['koleksiyonlar','cozumler/mutfak-tezgahlari','cozumler/porselen-masa-ve-sehpalar','iletisim']
++  },
++  'cozumler/mutfak-tezgahlari':{
++    title:'أسطح مطابخ من البورسلان حسب المقاس.',
++    seoTitle:'أسطح مطابخ بورسلان حسب المقاس | Zenith',
++    description:'تصنع Zenith أسطح المطابخ والجزر والخلفيات من ألواح مختارة. خطط للفتحات والحواف والدعامات ونطاق التسليم قبل القص.',
++    intro:'يربط سطح المطبخ المادة بالخزائن السفلية والحوض والموقد. تُصنّع Zenith وفق الرسم المعتمد، مع تنسيق الفواصل والحواف المرئية وفتحات الأجهزة قبل القص.',
++    sections:[{heading:'البيانات اللازمة لمراجعة المطبخ',text:'أرسل المخطط والأبعاد والمادة وطراز الحوض والموقد. أضف جوانب الجزيرة والخلفية والحافة المطلوبة وظروف الموقع. يجب فحص القوالب الحالية للأجهزة ودعامات السطح قبل اعتماد الإنتاج.'},{heading:'فصل القياس والتصنيع والتركيب',text:'للقياس والتركيب الموقعي في تركيا نطاق إقليمي محدد. في التصدير تُتفق المسؤوليات في الوجهة. تعتمد الخصائص والضمانات على المنتج ونطاق العمل المكتوب؛ فلا يصبح اللوح محصنًا من الضرر بصرف النظر عن فتحاته وحوافه ودعاماته.'}],links:['uretim-teknolojileri','cozumler/cnc-su-jeti-fason-uretim','bilgi-merkezi','iletisim']
++  },
++  'cozumler/banyo-tezgahlari-ve-lavabolar':{
++    title:'أسطح حمامات وأجزاء أحواض من البورسلان.',
++    seoTitle:'أسطح حمامات بورسلان وتجهيزات أحواض | Zenith',
++    description:'نسّق سطح الحمام والحوض والحنفية والتصريف والخزانة. حدد الدعامات والتثبيت قبل تصنيع الأسطح.',
++    intro:'يحتاج سطح الحمام والحوض والحنفية والخزانة إلى حل متكامل. تُشغّل Zenith الألواح المختارة وتنسق الحواف والوصلات مع فريق المشروع.',
++    sections:[{heading:'الاستخدام وتصريف المياه والوصول للصيانة',text:'حدد نوع الحوض وموقع الصرف والحنفية وفتحات الصيانة. تؤثر وصلات الجدار والدعامات والمناطق المعرضة للماء والتثبيت بالخزانة في التصميم. لا تجيب عينة التشطيب وحدها عن هذه الأسئلة الإنشائية.'},{heading:'توضيح ما يشمله التوريد',text:'بيّن إن كنت تطلب السطح فقط أو حوضًا مدمجًا أو مجموعة. لا تُضمّن الخزانة أو الحنفيات أو التركيب أو الوصل الصحي إلا باتفاق صريح. تُدرس العناية والإغلاق المحكم وفق تعليمات المنتج والتكوين المطلوب.'}],links:['cozumler/porselen-lavabo-cozumleri','cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar','projeler','iletisim']
++  },
++  'cozumler/porselen-masa-ve-sehpalar':{
++    title:'طاولات وأسطح طاولات من البورسلان حسب المشروع.',
++    seoTitle:'طاولات وأسطح طاولات بورسلان | Zenith Porcelain',
++    description:'اطلب طاولة مكتملة أو سطحًا مستقلًا من إنتاج إسكي شهير. نسق الشكل والقاعدة والدعامات والحواف والآلية والكمية مع Zenith.',
++    intro:'تصنع Zenith طاولات مكتملة وأسطحًا مستقلة للمنازل ومصنّعي الأثاث وقطاع الضيافة. يُدرس الشكل والسطح مع القاعدة والوصلات المطلوبة.',
++    sections:[{heading:'السطح والقاعدة نظام واحد',text:'حدد الأبعاد والشكل والكمية والاستخدام. لسطح مستقل نحتاج أيضًا إلى بيانات القاعدة الموجودة ونقاط الإسناد والتثبيت. يجب تحديد الحافة والتركيب الطبقي قبل الإنتاج؛ فمادة الوجه وحدها لا تحدد قدرة تحمّل الطاولة.'},{heading:'خيارات ثابتة وقابلة للتمديد',text:'تُراجع خيارات التمديد بحسب الطراز والآلية المطلوبة. وضح وجهة التسليم والمداخل والحاجة إلى التفريغ أو التجميع. لا يحدد وصف إنتاج عام موعد تسليم ثابتًا. تُنسّق المادة والآلية والتغليف والنقل في العرض المكتوب.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/3-mm-porselen-mobilya-kaplama','koleksiyonlar','iletisim']
++  },
++  'cozumler/porselen-lavabo-cozumleri':{
++    title:'أحواض بورسلان مصنّعة حسب المقاس.',
++    seoTitle:'أحواض بورسلان حسب المقاس | Zenith Porcelain',
++    description:'حدد شكل الحوض وميله ومصرفه والحنفية والدعامات والوصلات. اطلب مراجعة فنية قبل تصنيع حوض البورسلان.',
++    intro:'يجمع الحوض المخصص السطح المختار بهندسة محددة. تراجع Zenith الرسم والتصريف والتثبيت قبل اعتماد إنتاج الأجزاء.',
++    sections:[{heading:'البدء بشكل الحوض والتصريف',text:'نحتاج إلى الأبعاد الخارجية وشكل التجويف والارتفاع وطراز المصرف وموقع الحنفية. الميل والفواصل وإمكانية التنظيف قرارات تنفيذية. تعتمد إحكامية الحوض على المجموعة المنفذة وفحصها، لا على اسم المادة وحده.'},{heading:'تحديد مكونات الطلب',text:'يمكن الاستفسار عن حوض واحد أيضًا. خزانة الحمام غير مشمولة تلقائيًا. يجب تحديد التغليف والشحن والتثبيت والوصلات الصحية قبل الطلب. استخدم رسمًا وبيانات المصرف بدل استنتاج المقاسات من صورة فقط.'}],links:['cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar','projeler','iletisim']
++  },
++  'cozumler/mimari-ve-ozel-projeler':{
++    title:'البورسلان للتجهيزات الداخلية والمكونات الخاصة.',
++    seoTitle:'بورسلان للتجهيزات الداخلية والقطع الخاصة | Zenith',
++    description:'خطط لكونترات استقبال وجدران وأرضيات وسلالم وأثاث برسومات وتثبيت محددين. تراجع Zenith التطبيق المطلوب لكل جزء.',
++    intro:'تُشغّل Zenith الألواح لمكونات داخلية مثل كونترات الاستقبال وتكسية الجدران والأرضيات والسلالم والأثاث. تُدرس الملاءمة للاستخدام المحدد لكل جزء.',
++    sections:[{heading:'المادة والتثبيت ضمن مواصفة واحدة',text:'شارك الموقع والاستخدام والقاعدة والأبعاد والوصلات. في الأرضيات والسلالم يجب فحص فئة استخدام المنتج ومتطلبات مقاومة الانزلاق المناسبة. لا تُصمم الكسوة الرأسية تلقائيًا مثل سطح الطاولة.'},{heading:'تنسيق الأشكال والمسؤوليات',text:'تحتاج الوصلات المائلة والفتحات والأشكال الخاصة ومراحل الموقع إلى رسومات وتسلسل تصنيع متفق عليه. حدد من يقيس ويجهّز الهيكل وينقل ويركّب. لا تدخل أنظمة واجهات المباني ضمن نطاقنا؛ فالخبرة في التجهيز الداخلي لا تعني اعتمادًا للواجهات الخارجية.'}],links:['cozumler/cnc-su-jeti-fason-uretim','profesyoneller','uretim-teknolojileri','iletisim']
++  },
++  'cozumler/cnc-su-jeti-fason-uretim':{
++    title:'خدمات تشغيل CNC وقص الماء للغير.',
++    seoTitle:'تشغيل CNC وقص بنفث الماء للغير | Zenith',
++    description:'اطلب تشغيلًا حسب الرسم مع تحديد المادة والسماكة والفتحات والحواف وأبعاد الفحص ومسؤوليات التوريد والنقل.',
++    intro:'تراجع Zenith طلبات التشغيل للغير للألواح والأشكال المتوافقة. الأساس هو رسم واضح ومنتج محدد وقائمة بالعمليات المطلوبة.',
++    sections:[{heading:'رسم مناسب للإنتاج',text:'حدد صيغة الملف والوحدة والأبعاد والكمية والثقوب والفتحات والحواف المرئية. بيّن الأبعاد الواجب فحصها وحالة اعتماد الرسم. المادة والسماكة والهندسة تحدد العملية؛ ولا يعني وجود CNC أو نفث ماء وعدًا بدقة واحدة لكل جزء.'},{heading:'توريد اللوح واستلام القطع',text:'حدد من يوفر اللوح ويوثق حالته ويستلم الأجزاء أو يشحنها. يجب أن يوضح الطلب الحماية والترميز والفحص. يمكن الاتفاق على عينة اعتماد ومتطلبات التكرار للمكونات المتسلسلة قبل تأكيد الدفعة.'}],links:['uretim-teknolojileri','cozumler/cam-porselen-laminasyonu','profesyoneller','iletisim']
++  },
++  'cozumler/cam-porselen-laminasyonu':{
++    title:'تصفيح الزجاج والبورسلان للأثاث وأسطح الطاولات.',
++    seoTitle:'تصفيح الزجاج والبورسلان للأثاث | Zenith',
++    description:'ادرس مكوّنًا من البورسلان ودعامة زجاجية: الطبقات والربط والحواف والدعامات والوصلات المناسبة للتطبيق المطلوب.',
++    intro:'يجمع تصفيح الزجاج والبورسلان سطحًا مختارًا مع طبقة زجاجية خلفية مناسبة للمشروع. يُدرس للجزء المحدد، وليس بوصفه تقوية شاملة لأي شكل أو مقاس.',
++    sections:[{heading:'تحديد الطبقات ببيانات المشروع',text:'أرسل الاستخدام والأبعاد والمنتج والكمية والقاعدة المقترحة. يُراجع نوع الزجاج والربط والحواف والتثبيت معًا. جمع سماكات المواد حسابيًا لا يثبت قدرة التحمل أو سلامة الكسر للجزء المكتمل.'},{heading:'الوصلات والمناولة',text:'يجب أن تنقل نقاط التثبيت والإسناد الأحمال إلى النظام المقصود. وينبغي أن يتوافق النقل والتركيب مع المكوّن المصفّح. تُتفق الفحوص والتفاوتات والحدود اللازمة للطلب؛ فالتصفيح لا يعني استحالة الكسر أو الحصول التلقائي على شهادة أمان.'}],links:['cozumler/porselen-masa-ve-sehpalar','cozumler/3-mm-porselen-mobilya-kaplama','uretim-teknolojileri','iletisim']
++  },
++  'cozumler/marmox-destekli-porselen-lavabo-ve-tezgahlar':{
++    title:'تخطيط البورسلان مع دعامة Marmox.',
++    seoTitle:'مكونات بورسلان بدعامة Marmox | Zenith',
++    description:'ادرس الأحواض والأسطح المدعومة بـMarmox: اللوح الحامل والفواصل والتثبيت والدعامات والعزل لكل تطبيق.',
++    intro:'تُدرس الأنظمة المدعومة بـMarmox للحوض أو سطح العمل المطلوب. المهم هو المكوّن الكامل: المنتج الحامل الفعلي والمادة السطحية والوصلات والتثبيت.',
++    sections:[{heading:'فحص المنتج المحدد',text:'حدد نوع اللوح والهندسة والاستخدام. تؤثر الدعامات والحواف والربط والتعرض للماء في التكوين. ملاءمة لوح حامل منفرد لا تثبت وحدها إحكام أو قدرة تحمّل المجموعة الكاملة.'},{heading:'توثيق الوصلات ونطاق التوريد',text:'ضمّن المصرف والحنفية والاتصال بالجدار والتثبيت بالخزانة أو المبنى. تُحل متطلبات العزل وإمكانية الصيانة بصورة مستقلة. يجب أن تتطابق النشرات والفحوص المطلوبة مع التكوين المقترح فعلًا.'}],links:['cozumler/porselen-lavabo-cozumleri','cozumler/banyo-tezgahlari-ve-lavabolar','profesyoneller','iletisim']
++  },
++  'cozumler/3-mm-porselen-mobilya-kaplama':{
++    title:'أسطح بورسلان بسماكة 3 مم لمكونات الأثاث.',
++    seoTitle:'بورسلان بسماكة 3 مم للأثاث | Zenith Porcelain',
++    description:'خطط للبورسلان الرقيق مع الحامل والحواف والمفصلات والوصلات. اطلب من Zenith مراجعة مكوّن الأثاث كاملًا.',
++    intro:'يمكن استخدام البورسلان بسماكة ثلاثة مليمترات كطبقة ظاهرة لمكوّن أثاث مصمم لذلك. تصف السماكة الطبقة السطحية، لا سماكة الجزء المكتمل أو قدرة تحمّله بالضرورة.',
++    sections:[{heading:'تنسيق السطح والحامل والقطع المعدنية',text:'شارك نوع الأثاث والأبعاد والمنتج والكمية. تحتاج الواجهات والطاولات والكونسولات إلى نقاط إسناد واتصال مختلفة. يجب أن تلائم الثقوب والمفصلات والحواف الحامل المختار وطريقة المناولة المتوقعة.'},{heading:'من العينة إلى الإنتاج المتكرر',text:'يفضل اعتماد عينة ونقش اللوح وأبعاد الاتصال ومعايير الجودة قبل دفعات الأثاث. يمكن دراسة التصفيح بالزجاج للمشروع. لا تُعد هذه الإمكانية موافقة على جميع المقاسات، ولا تستبدل مراجعة الوصلة الفعلية بالأثاث.'}],links:['cozumler/cam-porselen-laminasyonu','cozumler/porselen-masa-ve-sehpalar','profesyoneller','iletisim']
++  },
++} satisfies Record<string,EditorialPage>;

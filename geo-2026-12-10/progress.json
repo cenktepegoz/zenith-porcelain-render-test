@@ -34,16 +34,16 @@
     {
       "id": "languages",
       "requirement": "DE/ES/IT/AR konuya özel içerik",
-      "status": "in_progress",
+      "status": "local_verified",
       "local_verified_locales": {
         "de": 23,
-        "es": 23
+        "es": 23,
+        "it": 23,
+        "ar": 23
       },
-      "remaining_locales": [
-        "it",
-        "ar"
-      ],
-      "local_verified": "Unique page-specific body copy, editorial SEO and social titles, service schema, reference attribution, native contact facts, related links, and responsive hero layouts."
+      "remaining_locales": [],
+      "local_verified": "Unique page-specific body copy, editorial SEO and social titles, service schema, reference attribution, native contact facts, related links, and responsive hero layouts.",
+      "remaining": "Deployed checks and native professional review before publication claims."
     },
     {
       "id": "hreflang",
@@ -54,7 +54,7 @@
         "with_html_alternates": 397,
         "errors": 0
       },
-      "remaining": "Review content equivalence for Italian and Arabic; verify the deployed site and search engine indexing."
+      "remaining": "Verify deployed responses and Search Console indexing; professional translation review remains recommended."
     },
     {
       "id": "comparison",
@@ -183,9 +183,9 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 14,
+    "e2e_tests": 15,
     "overlay_tests": 5,
-    "localized_mobile_pages": 46,
+    "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 421,
     "preview_only": true
   }

@@ -4,7 +4,7 @@
     {
       "path": "app/[locale]/[[...path]]/page.tsx",
       "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
-      "after": "d5ac7708d0ef3d8c1622f345d99edc604c90b373e037f8616cd8b475dc40a7cc"
+      "after": "9fd6e77813f4b3ad30d2cf671164686672d03a7fb013d16f44e2e1af46cdf106"
     },
     {
       "path": "app/boffi-interface.css",
@@ -129,7 +129,7 @@
     {
       "path": "app/components/localized-editorial-body.tsx",
       "before": null,
-      "after": "8cd12163c41a2904a164f0d6f4fcebc72be0199802b1a3a4dbf0cbe1c3a528bf"
+      "after": "7dbef146d8bd95b0b28499ee2bf72f435d95a871dc08bb180eadaf3e1015d7a2"
     },
     {
       "path": "app/localized-editorial/types.ts",
@@ -149,7 +149,7 @@
     {
       "path": "app/localized-editorial/index.ts",
       "before": null,
-      "after": "60a2341e531a81099be15a4f98b17512b08c44f5d14a259885209c0312318943"
+      "after": "d3a597c0fcc79ebed3342207bcdb0bb9b27394e1e38f71f562f0d3c8b57d01dd"
     },
     {
       "path": "app/localized-editorial.css",
@@ -159,7 +159,7 @@
     {
       "path": "tests/release/localized-content.spec.ts",
       "before": null,
-      "after": "b458369da0167474793148efce469bd3902fc2c0655e9a451eacd8944f7480a3"
+      "after": "7a4e8a541be49a3d35151dae0394dd0221d103c929b1e2f1fcfb7e34842131df"
     },
     {
       "path": "app/components/analytics-consent.tsx",
@@ -175,6 +175,16 @@
       "path": "scripts/verify-hreflang.mjs",
       "before": null,
       "after": "eefaab560acf89bcb0a9e38e9fd2807eebdc5f1dd623d7f5bbc4e87811a951b1"
+    },
+    {
+      "path": "app/localized-editorial/it.ts",
+      "before": null,
+      "after": "a8e1f7d742f67c20f75602068867f184f5bea65a18f3c8d1c594387cfad22e98"
+    },
+    {
+      "path": "app/localized-editorial/ar.ts",
+      "before": null,
+      "after": "c77b1f3c42790ae58f62c5847868efdb2d5e07c3af4128dc5dd8ec33e768f70b"
     }
   ]
 }

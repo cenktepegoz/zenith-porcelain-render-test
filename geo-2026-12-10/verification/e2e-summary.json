@@ -1,11 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T07:30:17.663Z",
-    "duration": 6952.5740000000005,
-    "expected": 14,
+    "startTime": "2026-12-10T07:42:38.471Z",
+    "duration": 10527.503,
+    "expected": 15,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "Local Chrome: base navigation, filters, forms, search and attribution; all 46 DE/ES pages checked for content, metadata and mobile layout; translated consent controls. No proof of live deployment or ranking."
+  "scope": "Local production preview; 92 DE/ES/IT/AR editorial routes plus release regression checks. No deployment/indexing claims."
 }

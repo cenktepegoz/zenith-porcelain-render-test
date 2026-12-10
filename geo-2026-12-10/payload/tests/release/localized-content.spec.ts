@@ -2,13 +2,15 @@ import {test,expect} from '@playwright/test';
 import {localizedPageKeys,localizedHref} from '../../app/localized-routes';
 import {germanEditorial} from '../../app/localized-editorial/de';
 import {spanishEditorial} from '../../app/localized-editorial/es';
+import {italianEditorial} from '../../app/localized-editorial/it';
+import {arabicEditorial} from '../../app/localized-editorial/ar';
 
 const keys=localizedPageKeys.filter(key=>key!=='cozumler/yeni-nesil-mutfak-tezgahi-detaylari');
-test('Almanca ve İspanyolca sayfaların tamamı konuya özel metin, doğru dil, canonical ve şema sunar',async({page,request})=>{
-  test.setTimeout(90000);
+test('Dört dildeki sayfaların tamamı konuya özel metin, doğru dil, canonical ve şema sunar',async({page,request})=>{
+  test.setTimeout(180000);
   const texts=new Set<string>();
-  for(const locale of ['de','es'] as const){
-  const pages=locale==='de'?germanEditorial:spanishEditorial;
+  for(const locale of ['de','es','it','ar'] as const){
+  const pages={de:germanEditorial,es:spanishEditorial,it:italianEditorial,ar:arabicEditorial}[locale];
   expect(Object.keys(pages).sort()).toEqual([...keys].sort());
   for(const key of keys){
     const path=localizedHref(locale,key);
@@ -36,7 +38,7 @@ test('Almanca ve İspanyolca sayfaların tamamı konuya özel metin, doğru dil,
     texts.add(parsed.sections.join(' '));
   }
   }
-  expect(texts.size).toBe(keys.length*2);
+  expect(texts.size).toBe(keys.length*4);
 });
 
 test('Almanca iletişim saatleri, proje kaynakları ve dil etiketli rehber bağlantıları çalışır',async({page,request})=>{
@@ -55,10 +57,10 @@ test('Almanca iletişim saatleri, proje kaynakları ve dil etiketli rehber bağl
   expect((await request.get('/images/zenith-laminam/zenith-laminam-banyo-genel.jpg')).status()).toBe(200);
 });
 
-test('46 yerelleştirilmiş sayfanın tamamı mobilde taşmadan ve başlığı kırpmadan açılır',async({page})=>{
-  test.setTimeout(90000);
+test('92 yerelleştirilmiş sayfanın tamamı mobilde taşmadan ve başlığı kırpmadan açılır',async({page})=>{
+  test.setTimeout(180000);
   await page.setViewportSize({width:390,height:844});
-  for(const path of (['de','es'] as const).flatMap(locale=>keys.map(key=>localizedHref(locale,key)))){
+  for(const path of (['de','es','it','ar'] as const).flatMap(locale=>keys.map(key=>localizedHref(locale,key)))){
     await page.goto(path);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path).toBe(true);
     const h1=await page.locator('h1').boundingBox();expect(h1).not.toBeNull();expect(h1!.y).toBeGreaterThanOrEqual(0);
@@ -90,3 +92,16 @@ test('Çerez tercihleri dört dilde anlaşılır; showroom bağlantısı sayfan�
     const showroom=await page.locator('.zp-mobile-dock a').nth(1).getAttribute('href');expect(showroom).toMatch(new RegExp(`^${path}/`));
   }
 });
+
+ test('İtalyanca ve Arapça ziyaret saatleri ile Arapça sayı yönleri doğrulanır',async({page})=>{
+ for(const locale of ['it','ar'] as const){
+ await page.goto(localizedHref(locale,'iletisim'));
+ for(const id of ['istanbul-office','eskisehir-factory','ankara-showroom','eskisehir-showroom']){
+ const location=page.locator(`[data-localized-editorial] #${id}`);
+ await expect(location).toContainText('08:00–19:00');
+ await expect(location.locator('address')).toHaveAttribute('dir','ltr');
+ await expect(location.locator('bdi')).toHaveAttribute('dir','ltr');
+ }
+ if(locale==='ar')await expect(page.locator('html')).toHaveAttribute('dir','rtl');
+ }
+ });
