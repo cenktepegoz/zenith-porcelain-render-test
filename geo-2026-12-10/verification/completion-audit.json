@@ -1,0 +1,286 @@
+{
+  "checkedAt": "2026-12-10T12:57:32.264634+00:00",
+  "fullGoalComplete": false,
+  "scope": "All 27 tracked requirements retained. Evidence existence is checked; each verification limit prevents a narrow test from being treated as full-scope proof. Snapshot before final post-deploy observation.",
+  "rankingGuarantee": "Cannot be provided; no search-engine or AI first-place result is claimed.",
+  "requirements": [
+    {
+      "id": "identity",
+      "requirement": "Şirket kimliği ve ortak veri",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-machine-profiles.json",
+        "capability-pdf-review.json"
+      ],
+      "verificationLimit": "Published identity is consistent in sampled TR/EN profiles and machine JSON. Current statutory registry extract is not established by an HTTP check.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "locations",
+      "requirement": "Lokasyonlar ve ziyaret saatleri",
+      "taskStatus": "live_verified",
+      "evidenceFiles": [
+        "location-review.json",
+        "live-release/live-hreflang-review.json"
+      ],
+      "verificationLimit": "Four locations and eight TR/EN pages are published; exact map entrance/place IDs and external listings remain separate.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "nap-yandex",
+      "requirement": "Yandex No:50/48 düzeltmesi",
+      "taskStatus": "access_required",
+      "evidenceFiles": [
+        "../external-record-corrections.json"
+      ],
+      "verificationLimit": "Prepared corrections are not submitted or published.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "nap-directories",
+      "requirement": "Eski dış rehber adresleri",
+      "taskStatus": "access_required",
+      "evidenceFiles": [
+        "../external-record-corrections.json"
+      ],
+      "verificationLimit": "Public records remain inconsistent; management access required.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "gbp",
+      "requirement": "Google Business Profile doğrulaması",
+      "taskStatus": "access_required",
+      "evidenceFiles": [
+        "search-account-access-review.json"
+      ],
+      "verificationLimit": "Not connected; Windsor Free account limit is 1/1, currently GA4.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "languages",
+      "requirement": "DE/ES/IT/AR konuya özel içerik",
+      "taskStatus": "live_verified",
+      "evidenceFiles": [
+        "live-release/live-e2e-results.json",
+        "localized-browser-review.json"
+      ],
+      "verificationLimit": "92 DE/ES/IT/AR pages passed functional/mobile checks. This does not substitute for a native technical editor sign-off.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "hreflang",
+      "requirement": "Dil eşdeğerliği ve karşılıklı bağlantılar",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-hreflang-review.json"
+      ],
+      "verificationLimit": "429 live URLs, 405 with alternates; zero status/canonical/reciprocity errors in the recorded base-release crawl. Google indexing is separate.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "comparison",
+      "requirement": "Kaynağı belirsiz performans puanları",
+      "taskStatus": "live_verified",
+      "evidenceFiles": [
+        "live-release/live-e2e-results.json"
+      ],
+      "verificationLimit": "Unsupported scoring removed; comparisons still require product/conditions/source-specific claims.",
+      "fullRequirementComplete": true
+    },
+    {
+      "id": "claims",
+      "requirement": "Tüm teknik iddiaların kaynakları",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "product-source-evidence.json",
+        "laminam-designation-units-review.json"
+      ],
+      "verificationLimit": "Field-level checks and manufacturer-grade correction do not certify every performance assertion or every product dossier.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "gallery",
+      "requirement": "Görsel başına kaynak ve Zenith rolü",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "gallery-source-inventory.json"
+      ],
+      "verificationLimit": "47 asset records; actual photo rights and Zenith role are not fully established.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "cases",
+      "requirement": "3–5 belgeli gerçek proje",
+      "taskStatus": "evidence_required",
+      "evidenceFiles": [
+        "project-file-discovery-2026-12-10.json"
+      ],
+      "verificationLimit": "Three current Drive metadata searches returned no matches. Publication-ready project folder and 3–5 cases are still required.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "product-data",
+      "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "product-source-evidence.json",
+        "kale-pending-document-discovery.json"
+      ],
+      "verificationLimit": "87/117 models have at least one checked technical field; 30 remain without one. Even checked models need exact applicability/weight/certification/current supply confirmation.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "schema",
+      "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-schema-audit.json",
+        "laminam-live-release/laminam-live-e2e-results.json"
+      ],
+      "verificationLimit": "Base-release 429-page JSON-LD syntax/host audit plus follow-up product-schema checks; not Google rich-result or AI selection validation.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "service-scope",
+      "requirement": "Montaj, sevkiyat ve ihracat ayrımı",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-e2e-results.json"
+      ],
+      "verificationLimit": "Measurement/installation cities, domestic shipping and export enquiries distinguished. Actual project obligations depend on written scope.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "ai-profile",
+      "requirement": "HTML/JSON/llms/PDF tutarlılığı",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-machine-profiles.json"
+      ],
+      "verificationLimit": "Machine files are reachable and reflect shared data. llms files do not imply Google ranking benefits.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "homepage",
+      "requirement": "İlk ekranda açık hizmet tanımı",
+      "taskStatus": "live_verified",
+      "evidenceFiles": [
+        "live-release/live-e2e-results.json"
+      ],
+      "verificationLimit": "Fabricator role and mobile navigation verified. Actual commercial performance is not inferred.",
+      "fullRequirementComplete": true
+    },
+    {
+      "id": "guides",
+      "requirement": "Satın alma ve teknik rehberler",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "handbook-warranty-review.json",
+        "product-source-evidence.json"
+      ],
+      "verificationLimit": "Approved handbook revised; full technical-claim review and ongoing editorial maintenance remain.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "linking",
+      "requirement": "Ürün–rehber–proje–teklif bağlantıları",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-internal-link-audit.json"
+      ],
+      "verificationLimit": "429 pages and 2606 hrefs passed recorded live crawl. Future real case studies still require evidence before linking/publishing.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "pdf",
+      "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "handbook-warranty-review.json",
+        "capability-pdf-review.json"
+      ],
+      "verificationLimit": "Published revisions and source/hash checks exist. No claim that manufacturer certificates or missing case files were supplied.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "media",
+      "requirement": "Gerçek üretim görsel ve videoları",
+      "taskStatus": "evidence_required",
+      "evidenceFiles": [
+        "gallery-source-inventory.json"
+      ],
+      "verificationLimit": "Production/site footage origin, permissions and project scope remain evidence-dependent.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "indexation",
+      "requirement": "Search Console indeks ve canonical doğrulaması",
+      "taskStatus": "access_required",
+      "evidenceFiles": [
+        "search-account-access-review.json"
+      ],
+      "verificationLimit": "No current Search Console access. Site search/cache and HTTP checks do not prove selected canonical or index status.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "performance",
+      "requirement": "Mobil Core Web Vitals",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "performance-summary.json"
+      ],
+      "verificationLimit": "Lab snapshots exist; field LCP/INP/CLS and sample sufficiency are unverified.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "bot-logs",
+      "requirement": "Gerçek bot IP erişimi ve engeller",
+      "taskStatus": "access_required",
+      "evidenceFiles": [],
+      "verificationLimit": "User-agent names are not IP verification. Current evidence does not establish authenticated crawler traffic or WAF behaviour.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "measurement",
+      "requirement": "AI görünürlüğü ve nitelikli talep ölçümü",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "live-release/live-attribution-results.json",
+        "search-account-access-review.json"
+      ],
+      "verificationLimit": "Actual deployed consent/attribution privacy check passed with Google mocked. Search/CRM attribution requires access and real records.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "conversion",
+      "requirement": "WhatsApp niyeti, mesaj, teklif ve satış ayrımı",
+      "taskStatus": "in_progress",
+      "evidenceFiles": [
+        "laminam-live-release/laminam-live-e2e-results.json"
+      ],
+      "verificationLimit": "Form and WhatsApp draft intent checked. Actual message receipt, qualified lead, quotation and sale are unverified; test sending requires explicit authorization.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "authority",
+      "requirement": "Dış proje referansları ve teknik yayınlar",
+      "taskStatus": "evidence_required",
+      "evidenceFiles": [
+        "gallery-source-inventory.json"
+      ],
+      "verificationLimit": "Existing mentions/reference identities do not substitute for publication-permitted completed Zenith cases and authentic partner citations.",
+      "fullRequirementComplete": false
+    },
+    {
+      "id": "release",
+      "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
+      "taskStatus": "live_verified_with_observation_limitation",
+      "evidenceFiles": [
+        "laminam-live-release/laminam-live-health.json",
+        "laminam-live-release/laminam-live-e2e-results.json"
+      ],
+      "verificationLimit": "PR2 merged, exact deployed commit and 11 live tests confirmed. Post-deploy observation is still running at this audit snapshot.",
+      "fullRequirementComplete": false
+    }
+  ]
+}

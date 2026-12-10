@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-10",
+  "source": "Connected Google Drive metadata search",
+  "queries": [
+    {
+      "query": "referans",
+      "item_type": "folder",
+      "results": 0
+    },
+    {
+      "query": "Zenith proje",
+      "item_type": "document",
+      "results": 0
+    },
+    {
+      "query": "PRJ1008",
+      "item_type": "document",
+      "results": 0
+    }
+  ],
+  "conclusion": "No matching accessible metadata returned for these queries. This is not proof that project files do not exist.",
+  "requiredEvidence": [
+    "3–5 identified projects",
+    "Zenith scope and completion evidence",
+    "original photos/source",
+    "publication permission"
+  ],
+  "userQuestion": "Project folder/system and project names requested; answer pending."
+}

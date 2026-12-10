@@ -4,7 +4,8 @@ export type Surface = { id: string; brand: string; brandId: string; model: strin
 const slug = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g,'i').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 export type TechnicalGroup={page:number;finishes:string[];sizeDescription:string;sizeDescriptionTr?:string;sizes:string[];thicknessLabels:string[]};
 export type ManufacturerVariant={sku:string;brand:string;name:string;widthMm:number;heightMm:number;thicknessMm:number;finishLabel:string;source:string};
-export type SurfaceEvidence = {sourceMarket?:string;variants?:ManufacturerVariant[];source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
+export type SelectorOption={finish:string;widthMm:number;heightMm:number;designation:string;sizeDescription:string;sourceText:string};
+export type SurfaceEvidence = {selectorOptions?:SelectorOption[];sourceScopeTr?:string;sourceScopeEn?:string;sourceMarket?:string;variants?:ManufacturerVariant[];source:string;checkedAt:string;sourceStatus:'product-page'|'generic-page'|'unavailable';verifiedFields:string[];sizes?:string[];thicknesses?:number[];finishLabel?:string;thicknessLabels?:string[];technicalGroups?:TechnicalGroup[];technicalDocument?:{url:string;title:string;sha256:string}};
 const evidenceRecords = evidenceData as Record<string,SurfaceEvidence>;
 export const surfaces: Surface[] = collections.flatMap(c => c.surfaces.map(s => {
  const id = `${c.id}-${slug(s.name)}`;

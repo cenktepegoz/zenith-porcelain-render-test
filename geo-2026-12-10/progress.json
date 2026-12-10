@@ -2,7 +2,7 @@
   "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
   "status": "active",
   "date": "2026-12-10",
-  "publication_status": "live_verified_with_observation_limitation",
+  "publication_status": "live_verified_pending_local_product_expansion",
   "tasks": [
     {
       "id": "identity",
@@ -45,7 +45,8 @@
       "requirement": "Google Business Profile doğrulaması",
       "status": "access_required",
       "priority": "P0",
-      "completion_criterion_tr": "Gerçek dört lokasyonun uygun profil türü, sahiplik/doğrulama durumu, yinelenen kayıtlar, adres/saatler ve kategori/hizmet kapsamı hesap içinden incelenir; kamuya açık sonuçla teyit edilir."
+      "completion_criterion_tr": "Gerçek dört lokasyonun uygun profil türü, sahiplik/doğrulama durumu, yinelenen kayıtlar, adres/saatler ve kategori/hizmet kapsamı hesap içinden incelenir; kamuya açık sonuçla teyit edilir.",
+      "current_blocker": "Only GA4 is connected in Windsor; current Free account limit is 1/1, so an additional Search Console/Business Profile account cannot be saved. An alternative authorised access/export or user-managed capacity change is required."
     },
     {
       "id": "languages",
@@ -201,7 +202,8 @@
       "requirement": "Search Console indeks ve canonical doğrulaması",
       "status": "access_required",
       "priority": "P0",
-      "completion_criterion_tr": "Search Console alan adı mülkü ve URL denetimi erişimiyle örnek şablonlar ve kritik yeni lokasyonlar kontrol edilir; Google canonical, son tarama, robots ve indeks gerekçeleri kaydedilir."
+      "completion_criterion_tr": "Search Console alan adı mülkü ve URL denetimi erişimiyle örnek şablonlar ve kritik yeni lokasyonlar kontrol edilir; Google canonical, son tarama, robots ve indeks gerekçeleri kaydedilir.",
+      "current_blocker": "Only GA4 is connected in Windsor; current Free account limit is 1/1, so an additional Search Console/Business Profile account cannot be saved. An alternative authorised access/export or user-managed capacity change is required."
     },
     {
       "id": "performance",
@@ -250,9 +252,9 @@
     {
       "id": "release",
       "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
-      "status": "live_verified_with_observation_limitation",
+      "status": "live_verified_pending_local_product_expansion",
       "remaining_acceptance": [
-        "A clean independent reachability observation is still needed to establish uninterrupted availability; local probe errors were not conclusively attributed. Render p95 metric was unavailable."
+        "Six locally verified Laminam selector records are not published yet; repeat deployment acceptance when that separate package is released."
       ],
       "priority": "P0",
       "completion_criterion_tr": "Onaylı kod ana dala birleştirildi; Render live ve alan adı kaynak commit eşleşmesi doğrulandı; 15 dakikalık gözlem, hata kayıtları ve metrik özeti tamamlanınca yayın kabulü kapanır."
@@ -353,12 +355,72 @@
   },
   "pendingFollowup": {
     "id": "laminam-grade-units",
-    "status": "locally_verified_not_published",
+    "status": "live_verified",
     "problem": "Laminam manufacturer designation numerals were suffixed with mm and shared numeric millimetre filter values. Manufacturer catalogue demonstrates Laminam 5 can be 5.8 mm.",
     "fix": "Distinct manufacturer-grade labels and filters; no mm unit on grade schema or visible groups; no cross-series physical-thickness inference.",
     "productionBuild": "passed",
     "targetedBrowserTests": 11,
     "typescript": "passed",
     "evidence": "verification/laminam-designation-units-review.json"
+  },
+  "current_live_release": {
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/2",
+    "mergeCommit": "62b0eb5b27126ecb90a449bb343c149438bf3847",
+    "sourceTree": "a6f36af31b02e5f6ee5d378c6d3de2d60539ccbc",
+    "deployId": "dep-dcd9tptbedkc73cnbam0",
+    "renderStatus": "live",
+    "domainCommitVerified": true,
+    "targetedLiveTests": 11,
+    "scope": "Manufacturer designations and units, distinct grade/physical-mm facets, all 234 TR/EN product responses, twelve brand guides, navigation, filter/share, enquiry intent and search. Actual message/CRM delivery not tested.",
+    "observationStatus": "completed_no_probe_errors",
+    "observationSummary": {
+      "complete": true,
+      "postMatchSeconds": 912,
+      "postMatchRounds": 31,
+      "healthDomainCount": 2,
+      "independentConnectivityControl": true,
+      "clientProbeErrors": 0,
+      "sourceCommitMismatches": 0,
+      "runtimeErrorLogs": 0,
+      "http5xxSeriesObserved": false,
+      "renderP95Metric": "unavailable",
+      "renderOtherStatuses": {
+        "404": 4,
+        "499": 4
+      },
+      "scope": "Sampled post-deploy checks and Render metrics/log review, not an uninterrupted availability guarantee or SLA. Other HTTP statuses are not hidden."
+    }
+  },
+  "pendingProductExpansion": {
+    "status": "locally_verified_not_published",
+    "models": [
+      "laminam-taj-mahal",
+      "laminam-calacatta-viola",
+      "laminam-invisible-white",
+      "laminam-travertino-navona",
+      "laminam-cristallo-macchia-vecchia",
+      "laminam-noir-desir"
+    ],
+    "liveModelsWithCheckedBasicFields": 87,
+    "localModelsWithCheckedBasicFields": 93,
+    "modelsWithoutCheckedBasicFieldsAfterPendingRelease": 24,
+    "checkedFields": "manufacturer-selector slab size, grade designation and finish tuples",
+    "notInferred": [
+      "physical thickness from grade numeral",
+      "stock",
+      "performance",
+      "certification",
+      "installation suitability"
+    ],
+    "validation": {
+      "productionBuild": "passed",
+      "typescript": "passed",
+      "targetedBrowserTests": 13,
+      "overlaySafetyTests": 5,
+      "sourceOperations": 92,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true,
+      "scope": "Local production preview only; manufacturer UI tuples, variant sources, 234 product responses, grade facets, brand pages and main user flows."
+    }
   }
 }

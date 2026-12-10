@@ -1,0 +1,573 @@
+{
+  "checkedAt": "2026-12-10",
+  "models": [
+    {
+      "id": "laminam-taj-mahal",
+      "model": "Taj Mahal",
+      "source": "https://www.laminam.com/en/products/taj-mahal/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "8ba1ead6669986b8a76b31f00f3dc8bdbfceda1aad5ddb021b7c620694e60f72",
+      "htmlBytes": 352798,
+      "selectorGroups": [
+        {
+          "finish": "DNA",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA Code",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA Code",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [
+        {
+          "finish": "DNA",
+          "widthMm": 1200,
+          "heightMm": 1200,
+          "designation": "Laminam 6",
+          "sizeDescription": "1200x1200 mm",
+          "sourceText": "1200x1200 mm - Laminam 6 9 Available Faces Supplied Randomly"
+        }
+      ],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "DNA",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA Code",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "DNA Code",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    },
+    {
+      "id": "laminam-calacatta-viola",
+      "model": "Calacatta Viola",
+      "source": "https://www.laminam.com/en/products/i-naturali-calacatta-viola/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "210451363ec2161199f5ee246587748b7d8c39c6ee81ecab41c3c52deb41e40b",
+      "htmlBytes": 340712,
+      "selectorGroups": [
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    },
+    {
+      "id": "laminam-invisible-white",
+      "model": "Invisible White",
+      "source": "https://www.laminam.com/en/products/i-naturali-invisible-white/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "1cc8b8a9a5f394ae276dc4e90da92fb855790f9a26874310c564c98f80745dd3",
+      "htmlBytes": 338023,
+      "selectorGroups": [
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    },
+    {
+      "id": "laminam-travertino-navona",
+      "model": "Travertino Navona",
+      "source": "https://www.laminam.com/en/products/i-naturali-travertino-navona/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "2f8dede023f9923e5a5fe6a29c964a2fc84038d33eae98d0d85d9a1d86f959bd",
+      "htmlBytes": 336142,
+      "selectorGroups": [
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 5 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 3+ 5 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 1000,
+          "designation": "Laminam 6",
+          "sizeDescription": "1000x1000 mm",
+          "sourceText": "1000x1000 mm – Laminam 6 5 Available Faces Supplied Randomly"
+        }
+      ],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 5 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 3+ 5 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    },
+    {
+      "id": "laminam-cristallo-macchia-vecchia",
+      "model": "Cristallo Macchia Vecchia",
+      "source": "https://www.laminam.com/en/products/diamond-cristallo-macchia-vecchia/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "069e0515a975d8a78038023f9916a5853fbd5473d3010c6d7dc9344e6eb3b306",
+      "htmlBytes": 343145,
+      "selectorGroups": [
+        {
+          "finish": "Rain",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200×3000 mm – Laminam 3+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished Starlit",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 1 Available Face"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "Rain",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200×3000 mm – Laminam 3+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished Starlit",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 1 Available Face"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    },
+    {
+      "id": "laminam-noir-desir",
+      "model": "Noir Desir",
+      "source": "https://www.laminam.com/en/products/i-naturali-noir-desir/",
+      "checkedAt": "2026-12-10",
+      "htmlSha256": "35544faad9586f91ce153b9d268b9a007f60be3a06e8d85761cad7085e639aec",
+      "htmlBytes": 371130,
+      "selectorGroups": [
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 3+ 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3",
+          "sizeDescription": "1000x3000 mm Full Size",
+          "sourceText": "1000x3000 mm Full Size - Laminam 3 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200x3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "excludedSmallFormats": [],
+      "scope": "Fields read from the manufacturer finish selector and its matching data-detail-target size/grade list only. Manufacturer designations are not physical millimetres. No performance, certificate, current stock or blanket installation suitability is inferred.",
+      "acceptedGroups": [
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3+",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 3+ 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Natural",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 3",
+          "sizeDescription": "1000×3000 mm Full Size",
+          "sourceText": "1000x3000 mm Full Size - Laminam 3 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Bush Hammered",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5+",
+          "sizeDescription": "1620×3240 mm",
+          "sourceText": "1620×3240 mm – Laminam 5+ 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1000,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1000×3000 mm",
+          "sourceText": "1000×3000 mm – Laminam 5 6 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1620,
+          "heightMm": 3240,
+          "designation": "Laminam 5",
+          "sizeDescription": "1620×3240 mm Full Size",
+          "sourceText": "1620×3240 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm Full Size",
+          "sourceText": "1200×3000 mm Full Size – Laminam 5 3 Available Faces Supplied Randomly"
+        },
+        {
+          "finish": "Polished",
+          "widthMm": 1200,
+          "heightMm": 3000,
+          "designation": "Laminam 5",
+          "sizeDescription": "1200×3000 mm",
+          "sourceText": "1200x3000 mm - Laminam 5 3 Available Faces Supplied Randomly"
+        }
+      ],
+      "reviewStatus": "basic-selector-fields-verified-not-performance-or-stock"
+    }
+  ],
+  "publicationStatus": "local_change_not_published",
+  "scope": "Basic manufacturer-listed sizes, grade designations and finish combinations only. PDF-specific performance, current stock, installation suitability and certifications remain unverified. Missing PDF acceptance requirements are not relaxed for those claims.",
+  "validation": {
+    "productionBuild": "passed",
+    "typescript": "passed",
+    "targetedBrowserTests": 13,
+    "overlaySafetyTests": 5,
+    "sourceOperations": 92,
+    "realBaselineReplay": "passed",
+    "secondApplyIdempotent": true,
+    "scope": "Local production preview only; manufacturer UI tuples, variant sources, 234 product responses, grade facets, brand pages and main user flows."
+  }
+}

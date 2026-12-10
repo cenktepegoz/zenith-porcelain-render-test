@@ -8,7 +8,7 @@
   "visualReview": "Rendered page inspected: Laminam 5 is stated as 5.8 mm; manufacturer grade 5 is not a 5 mm measurement. Taj Mahal DNA/DNA Code/Lucidato appear in the 1200x3000 grade-5 table.",
   "scope": "Supports distinction between manufacturer designation and physical nominal thickness; do not extrapolate 5.8 mm to other grade-5 series or older documents without product-specific confirmation.",
   "change": "Remove mm from checked Laminam grade designations in visible product/card/group tables and schema; grade facets use separate tokens instead of matching numeric millimetres.",
-  "publicationStatus": "locally_verified_not_published",
+  "publicationStatus": "live_verified",
   "validation": {
     "productionBuild": "passed",
     "typescript": "passed",
@@ -19,5 +19,33 @@
     "sourceOperations": 90,
     "realBaselineReplay": "passed",
     "idempotentSecondApply": true
+  },
+  "liveRelease": {
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/2",
+    "mergeCommit": "62b0eb5b27126ecb90a449bb343c149438bf3847",
+    "sourceTree": "a6f36af31b02e5f6ee5d378c6d3de2d60539ccbc",
+    "deployId": "dep-dcd9tptbedkc73cnbam0",
+    "renderStatus": "live",
+    "domainCommitVerified": true,
+    "targetedLiveTests": 11,
+    "scope": "Manufacturer designations and units, distinct grade/physical-mm facets, all 234 TR/EN product responses, twelve brand guides, navigation, filter/share, enquiry intent and search. Actual message/CRM delivery not tested.",
+    "observationStatus": "completed_no_probe_errors",
+    "observationSummary": {
+      "complete": true,
+      "postMatchSeconds": 912,
+      "postMatchRounds": 31,
+      "healthDomainCount": 2,
+      "independentConnectivityControl": true,
+      "clientProbeErrors": 0,
+      "sourceCommitMismatches": 0,
+      "runtimeErrorLogs": 0,
+      "http5xxSeriesObserved": false,
+      "renderP95Metric": "unavailable",
+      "renderOtherStatuses": {
+        "404": 4,
+        "499": 4
+      },
+      "scope": "Sampled post-deploy checks and Render metrics/log review, not an uninterrupted availability guarantee or SLA. Other HTTP statuses are not hidden."
+    }
   }
 }
