@@ -13,16 +13,16 @@ test('Six manufacturer selector records preserve model, finish, size and grade r
    const cells=table.locator('tbody tr').nth(i);await expect(cells.getByRole('cell').nth(0)).toHaveText(row.designation);await expect(cells.getByRole('cell').nth(1)).toHaveText(row.finish);expect(row.designation).not.toContain('mm');
   }
   const schema=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>{const v=JSON.parse(n.textContent||'{}');return Array.isArray(v)?v:[v]}).find(n=>n['@type']==='Product'));
-  expect(schema.subjectOf.url).toBe(s.source);expect(schema.subjectOf['@type']).toBe('WebPage');
+  const sources=Array.isArray(schema.subjectOf)?schema.subjectOf:[schema.subjectOf];expect(sources.some((x:any)=>x.url===s.source&&x['@type']==='WebPage')).toBe(true);
   expect(schema.additionalProperty.find((p:any)=>p.name===(en?'Manufacturer thickness designation':'Üretici kalınlık seri tanımı')).unitText).toBeUndefined();
  }
 });
 
 test('Standard models use standard manufacturer sources and keep broader prose unconfirmed',async({page})=>{
  for(const id of ['laminam-noir-desir','laminam-cristallo-macchia-vecchia']){
-  const s=surfaces.find(s=>s.id===id)!;expect(s.source).not.toContain('book-match');await page.goto(surfaceHref(id));await expect(page.locator('#manufacturer-selector-options').locator('..')).toContainText('Kitap eşleme');
+  const s=surfaces.find(s=>s.id===id)!;expect(s.source).not.toContain('book-match');await page.goto(surfaceHref(id));await expect(page.locator('#manufacturer-selector-options').locator('..')).toContainText(/kitap eşleme/i);
  }
  for(const id of ['laminam-noir-desir','laminam-invisible-white']){
-  const s=surfaces.find(s=>s.id===id)!;expect(s.evidence.thicknessLabels).not.toContain('12+');expect(s.evidence.thicknessLabels).not.toContain('20+');await page.goto(surfaceHref(id,true));await expect(page.locator('#manufacturer-selector-options').locator('..')).toContainText('different ranges');
+  const s=surfaces.find(s=>s.id===id)!;expect(s.evidence.selectorOptions!.map(x=>x.designation)).not.toContain('Laminam 12+');expect(s.evidence.selectorOptions!.map(x=>x.designation)).not.toContain('Laminam 20+');await page.goto(surfaceHref(id,true));await expect(page.locator('#manufacturer-selector-options').locator('..')).toContainText('different ranges');
  }
 });

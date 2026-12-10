@@ -2,7 +2,7 @@
   "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
   "status": "active",
   "date": "2026-12-10",
-  "publication_status": "live_verified_pending_local_product_expansion",
+  "publication_status": "live_verified_pending_local_pdf_scope_update",
   "tasks": [
     {
       "id": "identity",
@@ -364,35 +364,42 @@
     "evidence": "verification/laminam-designation-units-review.json"
   },
   "current_live_release": {
-    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/2",
-    "mergeCommit": "62b0eb5b27126ecb90a449bb343c149438bf3847",
-    "sourceTree": "a6f36af31b02e5f6ee5d378c6d3de2d60539ccbc",
-    "deployId": "dep-dcd9tptbedkc73cnbam0",
+    "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/3",
+    "mergeCommit": "8acd4165860b9cff957c59d3219a8c32a0cb8ced",
+    "sourceTree": "b9ff042a7560e2a26fecca2be4bc1a0166657d7e",
+    "deployId": "dep-dcda9t6q1p3s73c3ofhg",
     "renderStatus": "live",
     "domainCommitVerified": true,
-    "targetedLiveTests": 11,
-    "scope": "Manufacturer designations and units, distinct grade/physical-mm facets, all 234 TR/EN product responses, twelve brand guides, navigation, filter/share, enquiry intent and search. Actual message/CRM delivery not tested.",
+    "targetedLiveTests": 13,
+    "modelsWithAtLeastOneCheckedBasicField": 93,
+    "modelsWithoutCheckedBasicFields": 24,
+    "completeTechnicalDossiersClaimed": false,
+    "indexNow": {
+      "urlCount": 44,
+      "receiptHttpStatus": 200,
+      "indexingConfirmed": false
+    },
     "observationStatus": "completed_no_probe_errors",
     "observationSummary": {
       "complete": true,
-      "postMatchSeconds": 912,
+      "postMatchSeconds": 911,
       "postMatchRounds": 31,
       "healthDomainCount": 2,
       "independentConnectivityControl": true,
-      "clientProbeErrors": 0,
+      "probeErrors": 0,
       "sourceCommitMismatches": 0,
       "runtimeErrorLogs": 0,
       "http5xxSeriesObserved": false,
       "renderP95Metric": "unavailable",
       "renderOtherStatuses": {
-        "404": 4,
-        "499": 4
+        "404": 1,
+        "499": 5
       },
-      "scope": "Sampled post-deploy checks and Render metrics/log review, not an uninterrupted availability guarantee or SLA. Other HTTP statuses are not hidden."
+      "scope": "Sampled release checks and Render metric/log review; not an uninterrupted availability guarantee."
     }
   },
   "pendingProductExpansion": {
-    "status": "locally_verified_not_published",
+    "status": "live_verified",
     "models": [
       "laminam-taj-mahal",
       "laminam-calacatta-viola",
@@ -401,7 +408,7 @@
       "laminam-cristallo-macchia-vecchia",
       "laminam-noir-desir"
     ],
-    "liveModelsWithCheckedBasicFields": 87,
+    "liveModelsWithCheckedBasicFields": 93,
     "localModelsWithCheckedBasicFields": 93,
     "modelsWithoutCheckedBasicFieldsAfterPendingRelease": 24,
     "checkedFields": "manufacturer-selector slab size, grade designation and finish tuples",
@@ -421,6 +428,71 @@
       "realBaselineReplay": "passed",
       "secondApplyIdempotent": true,
       "scope": "Local production preview only; manufacturer UI tuples, variant sources, 234 product responses, grade facets, brand pages and main user flows."
+    },
+    "modelsWithoutCheckedBasicFields": 24
+  },
+  "release_history": [
+    {
+      "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/2",
+      "mergeCommit": "62b0eb5b27126ecb90a449bb343c149438bf3847",
+      "sourceTree": "a6f36af31b02e5f6ee5d378c6d3de2d60539ccbc",
+      "deployId": "dep-dcd9tptbedkc73cnbam0",
+      "renderStatus": "live",
+      "domainCommitVerified": true,
+      "targetedLiveTests": 11,
+      "scope": "Manufacturer designations and units, distinct grade/physical-mm facets, all 234 TR/EN product responses, twelve brand guides, navigation, filter/share, enquiry intent and search. Actual message/CRM delivery not tested.",
+      "observationStatus": "completed_no_probe_errors",
+      "observationSummary": {
+        "complete": true,
+        "postMatchSeconds": 912,
+        "postMatchRounds": 31,
+        "healthDomainCount": 2,
+        "independentConnectivityControl": true,
+        "clientProbeErrors": 0,
+        "sourceCommitMismatches": 0,
+        "runtimeErrorLogs": 0,
+        "http5xxSeriesObserved": false,
+        "renderP95Metric": "unavailable",
+        "renderOtherStatuses": {
+          "404": 4,
+          "499": 4
+        },
+        "scope": "Sampled post-deploy checks and Render metrics/log review, not an uninterrupted availability guarantee or SLA. Other HTTP statuses are not hidden."
+      }
+    }
+  ],
+  "nextDocumentReview": {
+    "status": "reviewed_and_locally_tested_not_published",
+    "models": [
+      "laminam-cristallo-macchia-vecchia",
+      "laminam-noir-desir"
+    ],
+    "notYetClaimed": [
+      "additional verified grades",
+      "model-specific finish combinations from pooled color headers",
+      "performance approval",
+      "certifications"
+    ],
+    "evidence": "verification/laminam-new-sheet-discovery.json"
+  },
+  "pendingPdfScope": {
+    "status": "locally_verified_not_published",
+    "models": [
+      "laminam-noir-desir",
+      "laminam-cristallo-macchia-vecchia"
+    ],
+    "livePdfBackedModels": 15,
+    "localPdfBackedModels": 17,
+    "existingLaminamHeaderScopesClarified": 14,
+    "validation": {
+      "productionBuild": "passed",
+      "typescript": "passed",
+      "targetedBrowserTests": 14,
+      "overlaySafetyTests": 5,
+      "sourceOperations": 93,
+      "realBaselineReplay": "passed",
+      "secondApplyIdempotent": true,
+      "scope": "Local production preview; 234 product responses, grade exclusions, dual source references, header scope, mobile group tables and primary flows."
     }
   }
 }

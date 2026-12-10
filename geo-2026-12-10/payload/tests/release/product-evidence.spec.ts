@@ -21,7 +21,7 @@ test('117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğr
   const expected=['thicknesses','sizes','finishLabel'].filter(x=>s.evidence.verifiedFields.includes(x)).length;
   if(s.evidence.variants){expect(parsed.product['@type'],path).toBe('CollectionPage');expect(parsed.product.mainEntity.itemListElement,path).toHaveLength(s.evidence.variants.length);continue;}
   expect(parsed.product.additionalProperty||[],path).toHaveLength(expected);
-  if(expected){expect(parsed.product.subjectOf.url,path).toBe(s.evidence.technicalDocument?.url||s.source);expect(parsed.text,path).toContain('2026-12-10');}
+  if(expected){const sources=Array.isArray(parsed.product.subjectOf)?parsed.product.subjectOf:[parsed.product.subjectOf];expect(sources.some((x:any)=>x.url===(s.evidence.technicalDocument?.url||s.source)),path).toBe(true);expect(parsed.text,path).toContain('2026-12-10');}
   else{expect(parsed.product.subjectOf,path).toBeUndefined();expect(parsed.text,path).toContain(en?'not yet been verified':'henüz doğrulanmamıştır');}
  }
 });
