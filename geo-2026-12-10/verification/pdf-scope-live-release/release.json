@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-10T13:49:06.019787+00:00",
+  "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/4",
+  "mergeCommit": "45852cc905966280131c80ae30a4990365092b2c",
+  "sourceTree": "91c39f67802b333287ca2d3a6da1c1171a392465",
+  "deployId": "dep-dcdamf29lscs7386c52g",
+  "renderStatus": "live",
+  "domainCommitVerified": true,
+  "targetedLiveTests": 14,
+  "sitemapPages": 429,
+  "alternatePages": 405,
+  "internalHrefs": 2606,
+  "httpLinkOrStaticAnchorErrors": 0,
+  "jsonldBlocks": 837,
+  "jsonldSyntaxOrCanonicalHostErrors": 0,
+  "modelsWithAtLeastOneCheckedBasicField": 93,
+  "modelsWithoutCheckedBasicFields": 24,
+  "pdfBackedModels": 17,
+  "completeTechnicalDossiersClaimed": false,
+  "indexNow": {
+    "urlCount": 36,
+    "receiptHttpStatus": 200,
+    "searchIndexingConfirmed": false,
+    "rankingEffectVerified": false
+  },
+  "observationStatus": "in_progress",
+  "scope": "Scoped manufacturer sheets, existing colour/finish header scopes and live technical regression; no indexing, complete dossier or ranking claim."
+}

@@ -1,0 +1,64 @@
+{
+  "checkedAt": "2026-12-10T13:51:37.476983+00:00",
+  "status": "locally_verified_not_published",
+  "route": "/yesil-enerji-ve-su-donusumu",
+  "changes": [
+    "Replace absolute zero-consumption and guaranteed streak-free wording with conditional process language.",
+    "Distinguish RO permeate and concentrate qualitatively, without importing generic recovery rates as facility measurements.",
+    "Align Turkish title and footer label with actual water-topic content; retain existing URL and approved images.",
+    "Fix mobile hero intrinsic-width clipping, confirmed at 320, 390, 768 and 1440 pixels.",
+    "Request period/scope for project-specific water data, rather than publishing unmeasured savings or energy percentages."
+  ],
+  "source": {
+    "url": "https://www.epa.gov/system/files/documents/2024-03/ws-commercial-bmp-watersenseatwork_section7.1_waterpurification.pdf",
+    "title": "EPA WaterSense at Work 7.1 Water Purification, March 2024",
+    "scope": "General RO process has purified and concentrate streams. Not a Zenith facility audit or measured recovery/saving claim."
+  },
+  "validation": {
+    "productionBuild": "passed",
+    "siteBrowserTests": 5,
+    "responsiveChecks": [
+      {
+        "width": 320,
+        "documentOverflow": false,
+        "copyOverflow": false,
+        "h1Overflow": false,
+        "images": true,
+        "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+      },
+      {
+        "width": 390,
+        "documentOverflow": false,
+        "copyOverflow": false,
+        "h1Overflow": false,
+        "images": true,
+        "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+      },
+      {
+        "width": 768,
+        "documentOverflow": false,
+        "copyOverflow": false,
+        "h1Overflow": false,
+        "images": true,
+        "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+      },
+      {
+        "width": 1440,
+        "documentOverflow": false,
+        "copyOverflow": false,
+        "h1Overflow": false,
+        "images": true,
+        "h1": "Suyu arıtıyor,yeniden kullanıyoruz."
+      }
+    ],
+    "visualReview": "passed after correcting initially observed right-edge clipping",
+    "overlaySafetyTests": 5,
+    "sourceOperations": 95,
+    "realBaselineReplay": "passed",
+    "secondApplyIdempotent": true
+  },
+  "remainingEvidence": [
+    "Facility-specific water balance for a defined period before numerical consumption/savings claims.",
+    "Exact equipment image provenance and any independent environmental certification require separate evidence."
+  ]
+}

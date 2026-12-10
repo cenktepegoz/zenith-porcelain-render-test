@@ -16,7 +16,7 @@ import { installationPaths } from './installation-service';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://zenithporcelain.com";
-  const geoUpdatedPaths = new Set(["/koleksiyonlar","", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
+  const geoUpdatedPaths = new Set(["/yesil-enerji-ve-su-donusumu", "/koleksiyonlar","", "/en", "/kurumsal-profil", "/iletisim", "/projeler", "/projeler/otel-cafe-restoran-porselen-projesi", ...Object.keys(solutionMedia).map(slug=>`/cozumler/${slug}`)]);
   const geoModified = new Date("2026-12-10");
   const lastModified = new Date("2026-09-16");
   const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];

@@ -1176,7 +1176,7 @@
           "reason": "model/color not named"
         }
       ],
-      "publicationStatus": "local_change_not_published"
+      "publicationStatus": "live_verified"
     },
     {
       "id": "laminam-noir-desir",
@@ -1259,7 +1259,7 @@
         }
       ],
       "excludedPages": [],
-      "publicationStatus": "local_change_not_published"
+      "publicationStatus": "live_verified"
     }
   ],
   "scope": "Relevant model/color header groups and exclusions checked; source PDF hashes retained. Performance values are not copied. 1000x1000 tile rows are excluded from this slab catalog. No extrapolation from one color to another, from slab tests to an assembled component, or from listed options to current stock.",

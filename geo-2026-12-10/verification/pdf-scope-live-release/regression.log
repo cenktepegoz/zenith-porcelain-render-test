@@ -1,0 +1,23 @@
+
+Running 14 tests using 2 workers
+
+(node:59487) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:59486) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/release/laminam-pdf-scope.spec.ts:4:1 › PDF grade coverage names the model and excludes Cristallo Macchia Vecchia from the 20+ group (2.0s)
+  ✓   2 tests/release/laminam-designation.spec.ts:4:1 › Laminam grade labels have no millimetre unit in visible content or structured data (2.7s)
+  ✓   4 tests/release/laminam-designation.spec.ts:18:1 › A Laminam 5+ filter selects that manufacturer grade, independently from numeric mm filters (1.8s)
+  ✓   3 tests/release/laminam-selector.spec.ts:4:1 › Six manufacturer selector records preserve model, finish, size and grade relationships (3.2s)
+  ✓   6 tests/release/laminam-selector.spec.ts:21:1 › Standard models use standard manufacturer sources and keep broader prose unconfirmed (1.3s)
+  ✓   7 tests/release/site.spec.ts:4:1 › Ana sayfa ve mobil navigasyon (726ms)
+  ✓   8 tests/release/site.spec.ts:14:1 › Filtre, paylaşılabilir URL ve ürün bağlamı (2.5s)
+  ✓   9 tests/release/site.spec.ts:25:1 › Form doğrulama ve WhatsApp aktarımı (830ms)
+  ✓  10 tests/release/site.spec.ts:35:1 › Dil geçişi ve hreflang (1.1s)
+  ✓  11 tests/release/site.spec.ts:42:1 › TR ve EN statik arama (3.5s)
+  ✓   5 tests/release/product-evidence.spec.ts:5:1 › 117 yüzeyin kaynak kaydı vardır; 234 ürün yanıtında yalnızca doğrulanan alanlar teknik şemaya girer (1.1m)
+  ✓  12 tests/release/product-evidence.spec.ts:29:1 › Güncel üretici seçenekleri arşivdeki yanlış kalınlıkları değiştirir; kombinasyonlar garanti edilmez (1.9s)
+  ✓  13 tests/release/product-evidence.spec.ts:42:2 › 12 marka rehberi mobilde taşmadan tüm yüzeyleri güncel ürün ayrıntılarına bağlar (4.5s)
+  ✓  14 tests/release/product-evidence.spec.ts:56:2 › Laminam teknik föy grupları renk kapsamını ve artı işaretli varyantları korur (6.1s)
+
+  14 passed (1.4m)

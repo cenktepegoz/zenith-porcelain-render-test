@@ -1,0 +1,18 @@
+{
+  "https://zenithporcelain.com": {
+    "status": "ok",
+    "service": "zenith-porcelain",
+    "version": "geo-2026-12-10",
+    "baseVersion": "renewal-light-2026-12-03",
+    "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "timestamp": "2026-12-10T13:49:05.739Z"
+  },
+  "https://zenith-porcelain-test.onrender.com": {
+    "status": "ok",
+    "service": "zenith-porcelain",
+    "version": "geo-2026-12-10",
+    "baseVersion": "renewal-light-2026-12-03",
+    "sourceCommit": "45852cc905966280131c80ae30a4990365092b2c",
+    "timestamp": "2026-12-10T13:49:06.004Z"
+  }
+}
