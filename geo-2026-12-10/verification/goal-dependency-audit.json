@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-10T14:46:31.105499+00:00",
+  "previousGoalTurnClassification": "no_progress",
+  "currentTurnClassification": "no_progress",
+  "consecutiveNoProgressTurnsOnSameBlocker": 3,
+  "blockerFamily": "External evidence and authorized report/account access not supplied",
+  "publicationAccepted": true,
+  "fullGoalComplete": false,
+  "specificMissingInputs": [
+    "Search Console and Business Profile report location/contents (owner said will share; location absent)",
+    "Publication-permitted real project records and photo rights",
+    "Current manufacturer/model documents for 24 pending models and order-specific supply/applicability",
+    "Official registry, actual delivery/CRM and field performance/bot evidence"
+  ],
+  "reviewedRequirements": 27,
+  "safeNextAction": "Read and verify the report location or other required evidence once provided; no unsolicited external messages, plan purchase or invented company/product facts.",
+  "blockedThresholdMet": true
+}

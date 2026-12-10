@@ -1,0 +1,270 @@
+{
+  "origin": "http://127.0.0.1:4390",
+  "checkedAt": "2026-12-10T15:27:50.265Z",
+  "rows": [
+    {
+      "path": "/projeler/laminam-porselen-uygulamalari",
+      "title": "Tamamlanan Uygulamalar | Zenith Porcelain",
+      "lang": "tr",
+      "h1Count": 1,
+      "canonical": "https://zenithporcelain.com/projeler/laminam-porselen-uygulamalari",
+      "documentOverflow": false,
+      "h1Overflow": false,
+      "images": [
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Gri damarlı yüzeylerle lavabo, dolap önleri, duvar ve zeminin bir arada görüldüğü banyo",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-yuzey-detay.jpg",
+          "alt": "Ahşap yüzeyler ve cam duş bölümüyle birlikte görülen damarlı banyo yüzeyleri ve lavabo detayı",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-porselen-lavabo-geometri.jpg",
+          "alt": "Açık damarlı yüzeyli lavabo haznesi, tezgâhı ve krom armatürlerin yakın görünümü",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-lavabo-yan-gorunum.jpg",
+          "alt": "Ahşap duvar önünde damarlı yüzeyli lavabonun tezgâh ve ön yüz detayı",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+          "alt": "Ocak çevresinde açık damarlı mutfak tezgâhı ve tezgâh arası yüzey",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-evye-cevresi.jpg",
+          "alt": "Pencere önündeki evye çevresinde tezgâh ve düşey kaplama yüzeyleri",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-yuzeyi.jpg",
+          "alt": "Mavi cam aksesuarların bulunduğu açık damarlı mutfak adası yüzeyi",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+          "alt": "Mutfak adasının koyu renk alt gövde üzerindeki kenar görünümü",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mobilya-on-yuz.jpg",
+          "alt": "Damarlı yüzeyli mobilya ön yüzleri, tezgâh ve açık renk duvar yüzeyi bulunan mutfak",
+          "loaded": true
+        }
+      ],
+      "schemaImages": [
+        {
+          "name": "Gri damarlı yüzeylerle lavabo, dolap önleri, duvar ve zeminin bir arada görüldüğü banyo",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-banyo-genel.jpg"
+        },
+        {
+          "name": "Ahşap yüzeyler ve cam duş bölümüyle birlikte görülen damarlı banyo yüzeyleri ve lavabo detayı",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-banyo-yuzey-detay.jpg"
+        },
+        {
+          "name": "Açık damarlı yüzeyli lavabo haznesi, tezgâhı ve krom armatürlerin yakın görünümü",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-porselen-lavabo-geometri.jpg"
+        },
+        {
+          "name": "Ahşap duvar önünde damarlı yüzeyli lavabonun tezgâh ve ön yüz detayı",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-lavabo-yan-gorunum.jpg"
+        },
+        {
+          "name": "Ocak çevresinde açık damarlı mutfak tezgâhı ve tezgâh arası yüzey",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg"
+        },
+        {
+          "name": "Pencere önündeki evye çevresinde tezgâh ve düşey kaplama yüzeyleri",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-evye-cevresi.jpg"
+        },
+        {
+          "name": "Mavi cam aksesuarların bulunduğu açık damarlı mutfak adası yüzeyi",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-ada-yuzeyi.jpg"
+        },
+        {
+          "name": "Mutfak adasının koyu renk alt gövde üzerindeki kenar görünümü",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg"
+        },
+        {
+          "name": "Damarlı yüzeyli mobilya ön yüzleri, tezgâh ve açık renk duvar yüzeyi bulunan mutfak",
+          "contentUrl": "https://zenithporcelain.com/images/zenith-laminam/zenith-laminam-mobilya-on-yuz.jpg"
+        }
+      ],
+      "hasProductClaim": false,
+      "widthChecks": [
+        {
+          "width": 320,
+          "documentOverflow": false,
+          "h1Overflow": false
+        },
+        {
+          "width": 390,
+          "documentOverflow": false,
+          "h1Overflow": false
+        },
+        {
+          "width": 768,
+          "documentOverflow": false,
+          "h1Overflow": false
+        },
+        {
+          "width": 1440,
+          "documentOverflow": false,
+          "h1Overflow": false
+        }
+      ]
+    },
+    {
+      "path": "/de/projekte",
+      "title": "Ausgeführte Zenith-Projekte und Details | Zenith",
+      "lang": "de",
+      "h1Count": 1,
+      "canonical": "https://zenithporcelain.com/de/projekte",
+      "documentOverflow": false,
+      "h1Overflow": false,
+      "images": [
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Zenith-Projekte: vom Raum bis zum Detail. | Zenith Porcelain",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Oberflächen an Waschbecken, Möbelfronten, Wand und Boden im Bad",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+          "alt": "Helle Arbeitsplatte mit Kochfeld und Küchenrückwand",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+          "alt": "Kantendetail einer Kücheninsel über einem dunklen Unterbau",
+          "loaded": true
+        }
+      ],
+      "schemaImages": [],
+      "hasProductClaim": false
+    },
+    {
+      "path": "/es/proyectos",
+      "title": "Proyectos y detalles realizados por Zenith",
+      "lang": "es",
+      "h1Count": 1,
+      "canonical": "https://zenithporcelain.com/es/proyectos",
+      "documentOverflow": false,
+      "h1Overflow": false,
+      "images": [
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Proyectos realizados por Zenith: del espacio al detalle. | Zenith Porcelain",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Superficies en lavabo, frentes de muebles, pared y suelo de un baño",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+          "alt": "Encimera clara con placa de cocción y frente de cocina",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+          "alt": "Detalle del canto de una isla de cocina sobre una base oscura",
+          "loaded": true
+        }
+      ],
+      "schemaImages": [],
+      "hasProductClaim": false
+    },
+    {
+      "path": "/it/progetti",
+      "title": "Progetti realizzati da Zenith e dettagli",
+      "lang": "it",
+      "h1Count": 1,
+      "canonical": "https://zenithporcelain.com/it/progetti",
+      "documentOverflow": false,
+      "h1Overflow": false,
+      "images": [
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Progetti realizzati da Zenith: dallo spazio al dettaglio. | Zenith Porcelain",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "Superfici su lavabo, ante, parete e pavimento di un bagno",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+          "alt": "Piano cucina chiaro con piano cottura e alzatina",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+          "alt": "Dettaglio del bordo di un’isola su base scura",
+          "loaded": true
+        }
+      ],
+      "schemaImages": [],
+      "hasProductClaim": false
+    },
+    {
+      "path": "/ar/projects",
+      "title": "مشروعات Zenith المنفذة وتفاصيل التطبيقات",
+      "lang": "ar",
+      "h1Count": 1,
+      "canonical": "https://zenithporcelain.com/ar/projects",
+      "documentOverflow": false,
+      "h1Overflow": false,
+      "images": [
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "مشروعات نفذتها Zenith: من المساحة إلى التفاصيل. | Zenith Porcelain",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-banyo-genel.jpg",
+          "alt": "أسطح للحوض وواجهات الأثاث والجدار والأرضية في حمام",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-mutfak-tezgahi.jpg",
+          "alt": "سطح مطبخ فاتح مع موقد وكسوة خلفية",
+          "loaded": true
+        },
+        {
+          "src": "/images/zenith-laminam/zenith-laminam-ada-kenar-detayi.jpg",
+          "alt": "تفصيل حافة جزيرة مطبخ فوق قاعدة داكنة",
+          "loaded": true
+        }
+      ],
+      "schemaImages": [],
+      "hasProductClaim": false
+    }
+  ],
+  "profiles": [
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "hasMixedBrandSelection": true,
+      "noBlanketVerifiedLaminamLabel": true
+    },
+    {
+      "path": "/llms-full.txt",
+      "status": 200,
+      "hasMixedBrandSelection": true,
+      "noBlanketVerifiedLaminamLabel": true
+    }
+  ],
+  "scope": "Five project pages, nine retained originals and three reused gallery images plus the repeated hero in each translated project page. Per-image manufacturer remains unassigned; no claim of nine distinct projects or photo copyright licensing."
+}

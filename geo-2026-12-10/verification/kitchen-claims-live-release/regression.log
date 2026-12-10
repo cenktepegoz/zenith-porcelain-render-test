@@ -1,0 +1,19 @@
+
+Running 10 tests using 2 workers
+
+(node:64703) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:64704) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/release/gallery-evidence.spec.ts:3:1 › Gallery captions distinguish references from verified Zenith work and preserve source context (1.8s)
+  ✓   2 tests/release/geo.spec.ts:3:1 › Karşılaştırma rehberi belgeli kararları gösterir; eski puanları ve puan görselini yayınlamaz (2.5s)
+  ✓   3 tests/release/gallery-evidence.spec.ts:10:1 › Reused kitchen photos do not claim invisible hob, thickness or sink geometry as image evidence (3.0s)
+  ✓   4 tests/release/geo.spec.ts:39:1 › Şirket profili, görünür adresler ve çalışma saatleri aynı veriyi kullanır (2.8s)
+  ✓   6 tests/release/site.spec.ts:4:1 › Ana sayfa ve mobil navigasyon (1.2s)
+  ✓   5 tests/release/gallery-evidence.spec.ts:15:1 › Reference attribution stays readable on mobile galleries (2.7s)
+  ✓   7 tests/release/site.spec.ts:14:1 › Filtre, paylaşılabilir URL ve ürün bağlamı (2.9s)
+  ✓   8 tests/release/site.spec.ts:25:1 › Form doğrulama ve WhatsApp aktarımı (1.2s)
+  ✓   9 tests/release/site.spec.ts:35:1 › Dil geçişi ve hreflang (1.1s)
+  ✓  10 tests/release/site.spec.ts:42:1 › TR ve EN statik arama (3.5s)
+
+  10 passed (16.2s)

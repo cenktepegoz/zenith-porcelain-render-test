@@ -15,12 +15,27 @@ export const spanishEditorial = {
     sections:[{heading:'Cada pieza tiene interfaces propias',text:'En una cocina importan los huecos de electrodomésticos, las juntas y los muebles inferiores. En un baño hay que resolver desagüe, pendiente y fijaciones. En una mesa se deben definir el bastidor y los apoyos. Una imagen decorativa no establece por sí sola una solución constructiva.'},{heading:'Pieza terminada o servicio de mecanizado',text:'Puede solicitar un componente completo o un trabajo definido de CNC, chorro de agua o laminación. Indique quién suministra la tabla y quién aprueba los planos, transporta e instala. La compatibilidad del producto y los trabajos incluidos se confirman para cada pedido.'}],links:['cozumler/mutfak-tezgahlari','cozumler/porselen-lavabo-cozumleri','cozumler/porselen-masa-ve-sehpalar','cozumler/cnc-su-jeti-fason-uretim']
   },
   projeler:{
-    title:'Aplicaciones de porcelánico y detalles de fabricación.',
-    seoTitle:'Aplicaciones Laminam y detalles de fabricación | Zenith',
-    description:'Vea las aplicaciones de Laminam realizadas por Zenith y distinga trabajos ejecutados de referencias visuales para cocinas, baños y muebles.',
-    intro:'Una fotografía no identifica automáticamente a quien ejecutó la obra. La selección de Laminam de nuestra web en turco indica expresamente el trabajo de fabricación y aplicación de Zenith. El archivo general también contiene referencias de diseño.',
-    sections:[{heading:'Material y trabajo realizado',text:'La selección muestra lavabos, encimeras, cantos de islas y superficies de mobiliario. Laminam identifica la marca del material; Zenith es responsable de los trabajos indicados en esa selección. Son imágenes de distintas aplicaciones, no la documentación de un único proyecto.'},{heading:'Convertir la referencia en un encargo',text:'Señale el detalle que le interesa y añada medidas, uso y material. Una foto no permite confirmar la composición completa, la carga admisible ni el plazo de entrega. Estos aspectos deben resolverse en el plano y en el alcance escrito del pedido.'}],links:['cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/porselen-masa-ve-sehpalar','profesyoneller']
-  },
+  "title": "Proyectos realizados por Zenith: del espacio al detalle.",
+  "seoTitle": "Proyectos y detalles realizados por Zenith",
+  "description": "Vea trabajos realizados por Zenith en cocinas, baños y muebles con tablas de distintas marcas, incluida Laminam.",
+  "intro": "La selección de nuestra web en turco reúne trabajos realizados por Zenith Porcelain. Incluye tablas de Laminam y de otras marcas. El archivo general también contiene referencias de diseño.",
+  "sections": [
+    {
+      "heading": "Distinguir ejecución y marca del material",
+      "text": "Lavabos, encimeras, islas y frentes de muebles muestran aplicaciones diferentes. No todas las fotografías corresponden a un producto Laminam. La marca y el modelo concretos se comprueban con la documentación del proyecto; la selección no se presenta como una sola obra."
+    },
+    {
+      "heading": "Convertir una referencia en una decisión de proyecto",
+      "text": "Señale el detalle que le interesa y añada medidas, uso y material deseado. Una imagen no demuestra por sí sola la composición, la capacidad de carga, el suministro ni el plazo. Estos puntos se definen en la revisión técnica."
+    }
+  ],
+  "links": [
+    "cozumler/mutfak-tezgahlari",
+    "cozumler/banyo-tezgahlari-ve-lavabolar",
+    "cozumler/porselen-masa-ve-sehpalar",
+    "profesyoneller"
+  ]
+},
   koleksiyonlar:{
     title:'Elegir superficies: color, textura y acabado.',
     seoTitle:'Elegir superficies de porcelánico | Zenith',

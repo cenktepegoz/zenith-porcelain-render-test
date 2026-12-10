@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-10T15:26:00.240998+00:00",
+  "submittedChanges": false,
+  "scope": "Public search and web-extraction snapshots, not account or indexed-canonical proof. Direct urllib TaSRehber request returned HTTP 403.",
+  "findings": [
+    {
+      "url": "https://yandex.com.tr/maps/org/zenith_porcelain/50568931013/",
+      "conflict": "Structured No50 and free-text No48 coexist; shown closing17:30 differs from owner-confirmed19:00."
+    },
+    {
+      "url": "https://bioyla.com/isletme-detay/zenith-porcelain-ve-su-jeti-kesim-merkezi-194535",
+      "conflict": "Former Teksan/Adahisar address; hours unknown."
+    },
+    {
+      "url": "https://www.aratsana.com/firma/zenith-porcelain-mobilya-san-as-690m",
+      "conflict": "Mixed Sisli/Istanbul and former Eskisehir address; Saturday15:00 instead19:00."
+    },
+    {
+      "url": "https://tasrehber.com.tr/firma/zenith-porcelain-ve-su-jeti-kesim-merkezi-7859",
+      "conflict": "Search excerpt shows former Teksan address; extracted current page omits a visible street address. Not evidence of a completed correction."
+    }
+  ],
+  "searchEvidenceLimit": "Returned brand/city pages do not establish Google ranking, complete indexing or AI citations."
+}

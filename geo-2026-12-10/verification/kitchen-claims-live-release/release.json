@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-10T14:31:43.086947+00:00",
+  "pr": "https://github.com/cenktepegoz/zenith-porcelain-render-test/pull/6",
+  "mergeCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+  "sourceTree": "62b764742bb92dbd4530f597c4e9dcd1a72edd26",
+  "sourceTreeVerifiedFromGitHubCommitRecord": true,
+  "deployId": "dep-dcdb7l7f3r2c739atm60",
+  "renderStatus": "live",
+  "domainCommitVerified": true,
+  "targetedLiveTests": 10,
+  "reviewedChangedMobilePages": 3,
+  "faqAnswersEqualBetweenVisibleAndJsonLd": 13,
+  "metadataPages": 429,
+  "metadataMissingMultipleOrRepeatedSeparatorIssues": 0,
+  "duplicateTitlesWithinLanguage": 0,
+  "duplicateDescriptionsWithinLanguage": 0,
+  "modelsWithAtLeastOneCheckedBasicField": 93,
+  "modelsWithoutCheckedBasicFields": 24,
+  "pdfBackedModels": 17,
+  "completeTechnicalDossiersClaimed": false,
+  "indexNow": {
+    "urlCount": 3,
+    "receiptHttpStatus": 200,
+    "searchIndexingConfirmed": false,
+    "rankingEffectVerified": false
+  },
+  "observationStatus": "completed_with_sampling_gaps_no_probe_errors",
+  "scope": "Current kitchen/guide claims, metadata and primary flows. Not full technical-dossier, current supply, SDS-percentage, field-CWV, indexing, actual message/CRM delivery or ranking proof.",
+  "observationSummary": {
+    "complete": true,
+    "activeElapsedSeconds": 911,
+    "wallClockSpanSeconds": 1265.16,
+    "postMatchRounds": 31,
+    "healthDomainCount": 2,
+    "independentConnectivityControl": true,
+    "probeErrors": 0,
+    "sourceCommitMismatches": 0,
+    "samplingGapsAbove60Seconds": [
+      {
+        "from": "2026-12-10T14:21:27.927963+00:00",
+        "to": "2026-12-10T14:25:54.480834+00:00",
+        "seconds": 266.553
+      },
+      {
+        "from": "2026-12-10T14:26:24.858006+00:00",
+        "to": "2026-12-10T14:28:43.842559+00:00",
+        "seconds": 138.985
+      }
+    ],
+    "maximumSamplingGapSeconds": 266.552871,
+    "runtimeAppErrorLogs": 0,
+    "http5xxSeriesObserved": false,
+    "renderP95Metric": "unavailable",
+    "renderOtherStatuses": {
+      "301": 1,
+      "308": 0,
+      "404": 1,
+      "499": 1
+    },
+    "renderReviewPeriod": {
+      "start": "2026-12-10T14:18:02Z",
+      "end": "2026-12-10T14:41:40Z"
+    },
+    "scope": "31 sampled rounds over an active 911-second observation; wall-clock gaps explicitly retained. Not proof of uninterrupted reachability, field latency, real bot identity, indexing or ranking."
+  }
+}

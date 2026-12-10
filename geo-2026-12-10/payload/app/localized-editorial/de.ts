@@ -22,15 +22,27 @@ export const germanEditorial = {
     ],links:['cozumler/mutfak-tezgahlari','cozumler/porselen-lavabo-cozumleri','cozumler/porselen-masa-ve-sehpalar','cozumler/cnc-su-jeti-fason-uretim']
   },
   projeler:{
-    title:'Anwendungen und Fertigungsdetails aus Feinsteinzeug.',
-    seoTitle:'Laminam-Anwendungen und Fertigungsdetails | Zenith',
-    description:'Sehen Sie Zeniths Laminam-Anwendungsfotos und unterscheiden Sie ausgeführte Arbeiten von gestalterischen Referenzen für Küche, Bad und Möbel.',
-    intro:'Eine Abbildung zeigt eine Gestaltungsidee, aber nicht automatisch den Ausführenden. Die Laminam-Auswahl auf unserer türkischen Website beschreibt ausdrücklich Zeniths Fertigungs- und Anwendungsarbeiten. Das allgemeine Bildarchiv enthält zusätzlich Gestaltungsreferenzen.',
-    sections:[
-      {heading:'Laminam: Materialmarke und Ausführung unterscheiden',text:'Die Auswahl zeigt unter anderem Waschbecken, Küchenarbeitsplatten, Inselkanten und Möbeloberflächen. Laminam bezeichnet das Material; die dort ausdrücklich beschriebenen Fertigungs- und Anwendungsarbeiten stammen von Zenith. Die Bilder zeigen mehrere Anwendungen und werden nicht als ein einziges Bauvorhaben ausgegeben.'},
-      {heading:'So wird eine Referenz für Ihre Planung nutzbar',text:'Markieren Sie das Detail, das Sie übernehmen möchten, und ergänzen Sie Maße, Nutzung und gewünschtes Produkt. Aus einem Foto lassen sich weder der gesamte Schichtaufbau noch Belastbarkeit, Lieferumfang oder Liefertermin zuverlässig ableiten. Diese Punkte werden in der technischen Projektprüfung geklärt.'}
-    ],links:['cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/porselen-masa-ve-sehpalar','profesyoneller']
-  },
+  "title": "Zenith-Projekte: vom Raum bis zum Detail.",
+  "seoTitle": "Ausgeführte Zenith-Projekte und Details | Zenith",
+  "description": "Einblicke in ausgeführte Zenith-Projekte für Küche, Bad und Möbel mit Platten verschiedener Marken, darunter Laminam.",
+  "intro": "Die Auswahl auf unserer türkischen Website zeigt von Zenith Porcelain ausgeführte Arbeiten. Dabei kamen Laminam und weitere Plattenmarken zum Einsatz. Das allgemeine Bildarchiv enthält zusätzlich gestalterische Referenzen.",
+  "sections": [
+    {
+      "heading": "Ausführung und Materialmarke getrennt betrachten",
+      "text": "Waschbecken, Küchenarbeitsplatten, Inselkanten und Möbelfronten zeigen unterschiedliche Anwendungen. Nicht jedes Foto ist einem Laminam-Produkt zuzuordnen. Eine konkrete Marke oder ein Modell wird anhand der jeweiligen Projektunterlagen geklärt; die Bilder werden nicht als ein einziges Bauvorhaben präsentiert."
+    },
+    {
+      "heading": "Ein Detail für Ihr Projekt auswählen",
+      "text": "Markieren Sie das gewünschte Detail und ergänzen Sie Maße, Nutzung und Materialwunsch. Ein Foto allein belegt weder Schichtaufbau und Belastbarkeit noch Lieferumfang oder Termin. Diese Punkte werden bei der technischen Projektprüfung festgelegt."
+    }
+  ],
+  "links": [
+    "cozumler/mutfak-tezgahlari",
+    "cozumler/banyo-tezgahlari-ve-lavabolar",
+    "cozumler/porselen-masa-ve-sehpalar",
+    "profesyoneller"
+  ]
+},
   koleksiyonlar:{
     title:'Oberflächen auswählen: Farbe, Struktur und Verarbeitung.',
     seoTitle:'Feinsteinzeug-Oberflächen auswählen | Zenith',

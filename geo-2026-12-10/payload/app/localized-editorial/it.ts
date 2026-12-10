@@ -15,12 +15,27 @@ export const italianEditorial = {
     sections:[{heading:'Ogni applicazione ha interfacce diverse',text:'In cucina occorre coordinare fori per elettrodomestici, giunti e basi. Nel bagno si aggiungono scarico, pendenza e fissaggi. Per tavoli e mobili servono appoggi e connessioni al telaio. Una finitura estetica non descrive da sola un sistema costruttivo completo.'},{heading:'Componente finito o lavorazione conto terzi',text:'Potete richiedere una parte completa oppure una lavorazione definita di taglio, CNC o laminazione. Indicate chi fornisce la lastra e chi approva disegno, trasporto e posa. Compatibilità del prodotto e prestazioni comprese vengono confermate per il singolo ordine.'}],links:['cozumler/mutfak-tezgahlari','cozumler/porselen-lavabo-cozumleri','cozumler/porselen-masa-ve-sehpalar','cozumler/cnc-su-jeti-fason-uretim']
   },
   projeler:{
-    title:'Applicazioni in gres e dettagli di lavorazione.',
-    seoTitle:'Applicazioni Laminam e dettagli di produzione | Zenith',
-    description:'Consultate le applicazioni Laminam realizzate da Zenith e distinguete lavori eseguiti da riferimenti di design per cucina, bagno e mobili.',
-    intro:'Una fotografia non identifica automaticamente chi ha eseguito il lavoro. La selezione Laminam sul nostro sito in turco dichiara espressamente la produzione e l’applicazione di Zenith. L’archivio generale comprende anche riferimenti di design.',
-    sections:[{heading:'Materiale e lavoro eseguito',text:'La selezione mostra lavabi, piani cucina, bordi di isole e superfici di mobili. Laminam identifica il materiale; Zenith è responsabile delle lavorazioni indicate nella selezione. Le immagini provengono da applicazioni diverse e non vengono presentate come un unico cantiere.'},{heading:'Dalla fotografia alla verifica tecnica',text:'Segnalate il dettaglio che desiderate e aggiungete misure, utilizzo e materiale. Una foto non permette di stabilire stratigrafia completa, portata, ambito della fornitura o tempi di consegna. Questi elementi vengono definiti nel disegno e nella valutazione del progetto.'}],links:['cozumler/mutfak-tezgahlari','cozumler/banyo-tezgahlari-ve-lavabolar','cozumler/porselen-masa-ve-sehpalar','profesyoneller']
-  },
+  "title": "Progetti realizzati da Zenith: dallo spazio al dettaglio.",
+  "seoTitle": "Progetti realizzati da Zenith e dettagli",
+  "description": "Scoprite lavori Zenith per cucine, bagni e mobili con lastre di marchi diversi, tra cui Laminam.",
+  "intro": "La selezione sul nostro sito in turco raccoglie lavori realizzati da Zenith Porcelain con lastre Laminam e di altri marchi. L’archivio generale contiene anche riferimenti di design.",
+  "sections": [
+    {
+      "heading": "Distinguere lavorazione e marchio del materiale",
+      "text": "Lavabi, piani cucina, isole e frontali dei mobili illustrano applicazioni diverse. Non tutte le fotografie corrispondono a un prodotto Laminam. Marchio e modello si verificano nella documentazione del singolo progetto; la selezione non viene descritta come un unico intervento."
+    },
+    {
+      "heading": "Usare una referenza per la progettazione",
+      "text": "Indicate il dettaglio desiderato e aggiungete misure, utilizzo e materiale richiesto. Una foto non dimostra da sola stratigrafia, portata, fornitura o tempi. Questi aspetti vengono definiti nella verifica tecnica."
+    }
+  ],
+  "links": [
+    "cozumler/mutfak-tezgahlari",
+    "cozumler/banyo-tezgahlari-ve-lavabolar",
+    "cozumler/porselen-masa-ve-sehpalar",
+    "profesyoneller"
+  ]
+},
   koleksiyonlar:{
     title:'Scegliere superfici, colori e finiture.',
     seoTitle:'Superfici in gres porcellanato: scelta e finiture | Zenith',

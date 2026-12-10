@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-12-10T14:36:01.222372+00:00",
+  "liveCommit": "b039d5545ab93ad7dedc47772dec5056d45a1d67",
+  "totalModels": 117,
+  "withAtLeastOneCheckedBasicField": 93,
+  "missingBasicFieldModels": [
+    {
+      "id": "t-one-arabescato-oro",
+      "brand": "Kale",
+      "model": "Arabescato Oro",
+      "sourceStatus": "generic-page",
+      "verifiedFields": []
+    },
+    {
+      "id": "t-one-artwall-lace",
+      "brand": "Kale",
+      "model": "Artwall Lace",
+      "sourceStatus": "generic-page",
+      "verifiedFields": []
+    },
+    {
+      "id": "t-one-calacatta-capraia",
+      "brand": "Kale",
+      "model": "Calacatta Capraia",
+      "sourceStatus": "generic-page",
+      "verifiedFields": []
+    },
+    {
+      "id": "t-one-calacatta-macchia",
+      "brand": "Kale",
+      "model": "Calacatta Macchia",
+      "sourceStatus": "generic-page",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-iceberg",
+      "brand": "Belenco",
+      "model": "Iceberg",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-kashmera-white",
+      "brand": "Belenco",
+      "model": "Kashmera White",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-perla",
+      "brand": "Belenco",
+      "model": "Perla",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-carola",
+      "brand": "Belenco",
+      "model": "Carola",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-babilon",
+      "brand": "Belenco",
+      "model": "Babilon",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-ashen",
+      "brand": "Belenco",
+      "model": "Ashen",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-forza-fume",
+      "brand": "Belenco",
+      "model": "Forza Fume",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-aizano",
+      "brand": "Belenco",
+      "model": "Aizano",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-metropol-grey",
+      "brand": "Belenco",
+      "model": "Metropol Grey",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-montana",
+      "brand": "Belenco",
+      "model": "Montana",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-spa-black",
+      "brand": "Belenco",
+      "model": "Spa Black",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-alinda",
+      "brand": "Belenco",
+      "model": "Alinda",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-anemon",
+      "brand": "Belenco",
+      "model": "Anemon",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-fairy-white",
+      "brand": "Belenco",
+      "model": "Fairy White",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-boletus",
+      "brand": "Belenco",
+      "model": "Boletus",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-polaris",
+      "brand": "Belenco",
+      "model": "Polaris",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-calacatta-paletino",
+      "brand": "Belenco",
+      "model": "Calacatta Paletino",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-calacatta-veneto",
+      "brand": "Belenco",
+      "model": "Calacatta Veneto",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-marquina-tierra",
+      "brand": "Belenco",
+      "model": "Marquina Tierra",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    },
+    {
+      "id": "belenco-statuario-crux",
+      "brand": "Belenco",
+      "model": "Statuario Crux",
+      "sourceStatus": "unavailable",
+      "verifiedFields": []
+    }
+  ],
+  "projectsRequired": {
+    "minimum": 3,
+    "maximum": 5,
+    "publicationPermissionRequired": true,
+    "zenithRoleEvidenceRequired": true
+  },
+  "fullGoalComplete": false
+}

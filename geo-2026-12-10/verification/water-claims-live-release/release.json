@@ -18,12 +18,31 @@
   "modelsWithoutCheckedBasicFields": 24,
   "pdfBackedModels": 17,
   "completeTechnicalDossiersClaimed": false,
-  "observationStatus": "in_progress",
+  "observationStatus": "completed_no_probe_errors",
   "scope": "Current water-topic copy, mobile clipping correction and primary flows; no facility savings measurement, field Core Web Vitals, actual message/CRM delivery, indexing or ranking claim.",
   "indexNow": {
     "urlCount": 1,
     "receiptHttpStatus": 200,
     "searchIndexingConfirmed": false,
     "rankingEffectVerified": false
+  },
+  "observationSummary": {
+    "complete": true,
+    "postMatchSeconds": 911,
+    "postMatchRounds": 31,
+    "healthDomainCount": 2,
+    "independentConnectivityControl": true,
+    "probeErrors": 0,
+    "sourceCommitMismatches": 0,
+    "runtimeErrorLogs": 0,
+    "http5xxSeriesObserved": false,
+    "renderP95Metric": "unavailable",
+    "renderOtherStatuses": {
+      "301": 2,
+      "308": 1,
+      "404": 2,
+      "499": 0
+    },
+    "scope": "Sampled post-deploy checks and Render review, not an uninterrupted uptime, latency, field Core Web Vitals or indexing guarantee."
   }
 }
