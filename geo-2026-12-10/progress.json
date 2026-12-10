@@ -1,0 +1,159 @@
+{
+  "objective": "Zenith Porcelain GEO denetimindeki tüm düzeltmeleri uygulamak ve sonuçlarını doğrulamak",
+  "status": "active",
+  "date": "2026-12-10",
+  "publication_status": "not_deployed",
+  "tasks": [
+    {
+      "id": "identity",
+      "requirement": "Şirket kimliği ve ortak veri",
+      "status": "in_progress"
+    },
+    {
+      "id": "locations",
+      "requirement": "Lokasyonlar ve ziyaret saatleri",
+      "status": "in_progress",
+      "local_verified": "Four location anchors, canonical addresses, opening hours and matching JSON-LD; individual location landing pages remain pending."
+    },
+    {
+      "id": "nap-yandex",
+      "requirement": "Yandex No:50/48 düzeltmesi",
+      "status": "access_required"
+    },
+    {
+      "id": "nap-directories",
+      "requirement": "Eski dış rehber adresleri",
+      "status": "access_required"
+    },
+    {
+      "id": "gbp",
+      "requirement": "Google Business Profile doğrulaması",
+      "status": "access_required"
+    },
+    {
+      "id": "languages",
+      "requirement": "DE/ES/IT/AR konuya özel içerik",
+      "status": "pending"
+    },
+    {
+      "id": "hreflang",
+      "requirement": "Dil eşdeğerliği ve karşılıklı bağlantılar",
+      "status": "in_progress"
+    },
+    {
+      "id": "comparison",
+      "requirement": "Kaynağı belirsiz performans puanları",
+      "status": "local_verified"
+    },
+    {
+      "id": "claims",
+      "requirement": "Tüm teknik iddiaların kaynakları",
+      "status": "in_progress"
+    },
+    {
+      "id": "gallery",
+      "requirement": "Görsel başına kaynak ve Zenith rolü",
+      "status": "pending"
+    },
+    {
+      "id": "cases",
+      "requirement": "3–5 belgeli gerçek proje",
+      "status": "evidence_required"
+    },
+    {
+      "id": "product-data",
+      "requirement": "117 yüzeyin doğrulanabilir teknik bilgileri",
+      "status": "pending"
+    },
+    {
+      "id": "schema",
+      "requirement": "Kurum/lokasyon/ürün/hizmet anlamsal tutarlılığı",
+      "status": "in_progress"
+    },
+    {
+      "id": "service-scope",
+      "requirement": "Montaj, sevkiyat ve ihracat ayrımı",
+      "status": "in_progress"
+    },
+    {
+      "id": "ai-profile",
+      "requirement": "HTML/JSON/llms/PDF tutarlılığı",
+      "status": "in_progress"
+    },
+    {
+      "id": "homepage",
+      "requirement": "İlk ekranda açık hizmet tanımı",
+      "status": "local_verified"
+    },
+    {
+      "id": "guides",
+      "requirement": "Satın alma ve teknik rehberler",
+      "status": "in_progress"
+    },
+    {
+      "id": "linking",
+      "requirement": "Ürün–rehber–proje–teklif bağlantıları",
+      "status": "in_progress"
+    },
+    {
+      "id": "pdf",
+      "requirement": "PDF/HTML revizyon ve bilgi eşleşmesi",
+      "status": "pending"
+    },
+    {
+      "id": "media",
+      "requirement": "Gerçek üretim görsel ve videoları",
+      "status": "evidence_required"
+    },
+    {
+      "id": "indexation",
+      "requirement": "Search Console indeks ve canonical doğrulaması",
+      "status": "access_required"
+    },
+    {
+      "id": "performance",
+      "requirement": "Mobil Core Web Vitals",
+      "status": "pending"
+    },
+    {
+      "id": "bot-logs",
+      "requirement": "Gerçek bot IP erişimi ve engeller",
+      "status": "access_required"
+    },
+    {
+      "id": "measurement",
+      "requirement": "AI görünürlüğü ve nitelikli talep ölçümü",
+      "status": "in_progress"
+    },
+    {
+      "id": "conversion",
+      "requirement": "WhatsApp niyeti, mesaj, teklif ve satış ayrımı",
+      "status": "in_progress"
+    },
+    {
+      "id": "authority",
+      "requirement": "Dış proje referansları ve teknik yayınlar",
+      "status": "evidence_required"
+    },
+    {
+      "id": "release",
+      "requirement": "Gözden geçirilebilir değişiklik, yayın ve canlı doğrulama",
+      "status": "in_progress"
+    }
+  ],
+  "confirmed_facts": {
+    "factory": "No:48 güncel; Teksan/Adahisar eski adresi tamamen kapalı",
+    "hours": "Dört lokasyon: pazartesi–cumartesi 08:00–19:00; pazar kapalı"
+  },
+  "remaining_evidence": [
+    "Yayın izni bulunan 3–5 gerçek proje kaydı ve Zenith iş kapsamı",
+    "Görsel sahipliği/kaynakları",
+    "Ürün bazlı güncel üretici teknik belgeleri",
+    "Gerçek nitelikli teklif ve satış kayıtları"
+  ],
+  "access_findings": {
+    "Windsor": "GA4 bağlı; GBP ve Search Console bağlı değil",
+    "Supermetrics": "GA4 bağlı fakat deneme lisansı 2026-12-03 tarihinde bitmiş; GW/GMB yetkisiz"
+  },
+  "scope_note": "Yerel testler yayın, indekslenme, dış kayıt düzeltmesi veya sıralama başarısı kanıtı değildir."
+}

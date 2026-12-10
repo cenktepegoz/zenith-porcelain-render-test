@@ -1,0 +1,1995 @@
+--- a/app/[locale]/[[...path]]/page.tsx
++++ b/app/[locale]/[[...path]]/page.tsx
+@@ -1,3 +1,4 @@
++import { serviceArea } from "../../company-schema";
+ import type { Metadata } from "next";
+ import { notFound, permanentRedirect } from "next/navigation";
+ import ResilientImage from "../../components/resilient-image";
+@@ -210,7 +211,7 @@
+         {"@type":"Audience",audienceType:"Contractors and project companies"},
+         {"@type":"Audience",audienceType:"Kitchen manufacturers"},
+       ],
+-      areaServed:["Türkiye","Europe","Middle East"],
++      areaServed:serviceArea("yeni-nesil-mutfak-tezgahi-detaylari"),
+       serviceType:solution.eyebrow,
+       hasOfferCatalog:{
+         "@type":"OfferCatalog",
+--- a/app/boffi-interface.css
++++ b/app/boffi-interface.css
+@@ -233,3 +233,6 @@
+  body.editorial-interface .zp-mobile-dock a:hover{background:#e6e6e3}
+ }
+ body.editorial-interface .contact-grid p>a{display:inline-flex;align-items:center;min-height:44px;line-height:1.5}
++
++/* Explicit service description on the image hero. */
++.rn-hero-copy>p.rn-hero-summary{color:#fff;max-width:650px;font-size:clamp(14px,1.15vw,17px);line-height:1.55;margin:20px 0 0;text-wrap:pretty}
+--- a/app/bilgi-merkezi/article-data.ts
++++ b/app/bilgi-merkezi/article-data.ts
+@@ -32,9 +32,9 @@
+     image?: { src: string; alt: string; caption: string };
+   }[];
+   comparison?: { criterion: string; glass: string; wood: string }[];
+-  surfaceComparison?: {
++  decisionComparison?: {
+     columns: string[];
+-    rows: { criterion: string; scores: number[] }[];
++    rows: { criterion: string; values: string[] }[];
+     note: string;
+   };
+   references?: { label: string; url: string }[];
+@@ -244,121 +244,195 @@
+     ],
+   },
+   {
+-    slug: "porselen-tezgah-mi-kuvars-mi",
+-    title: "Porselen Tezgâh mı Kuvars mı? Karşılaştırma Rehberi",
+-    seoTitle: "Porselen mi Kuvars mı? Tezgâh Rehberi",
+-    description: "Porselen, kuvars, doğal taş, laminat, solid surface ve çelik tezgâhları ısı, leke, hijyen, UV ve bakım kriterleriyle karşılaştırın.",
+-    eyebrow: "Mutfak tezgâhı karşılaştırması",
+-    intro: "Bir mutfak tezgâhı katalogda değil, günün içinde sınanır: sıcak tencerenin altında, dökülen kahvede, pencere önündeki güneşte ve yıllar boyunca tekrarlanan temizlikte. Bu nedenle “porselen tezgâh mı kuvars mı?” sorusunun dürüst yanıtı tek kelimelik değildir. Aşağıdaki karşılaştırma; porselen, kuvars, laminat ve ahşap, solid surface, doğal taş ve çeliği aynı kullanım ölçütleri üzerinde görmenizi sağlar.",
+-    published: "2026-08-24",
+-    updated: "2026-09-14",
+-    image: "/images/zenith-porselen-tezgah-karsilastirma-tablosu.png",
+-    imageAlt: "Porselen, kuvars, laminat, solid surface, doğal taş ve çelik tezgâhların performans karşılaştırma tablosu",
+-    keywords: [
++    "slug": "porselen-tezgah-mi-kuvars-mi",
++    "title": "Porselen Tezgâh mı Kuvars mı? Kaynaklı Seçim Rehberi",
++    "seoTitle": "Porselen mi Kuvars mı? Kaynaklı Tezgâh Rehberi",
++    "description": "Porselen ve kuvars tezgâhları ısı, dış mekân, bakım, kenar ve montaj koşullarıyla değerlendirin. Üretici kaynakları ve teklif kontrol listesi.",
++    "eyebrow": "Malzeme seçimi ve uygulama",
++    "intro": "Porselen veya kuvars tezgâh seçimi, yalnız malzemenin adıyla yapılmaz. Seçilen ürünün kullanım kılavuzu, yüzey bitişi, kenar detayı, taşıyıcı sistemi ve montaj koşulları birlikte değerlendirilmelidir. Bu rehber, tüm ürünlere tek bir dayanım puanı vermek yerine karşılaştırılabilir belgeleri ve karar noktalarını gösterir.",
++    "published": "2026-08-24",
++    "updated": "2026-12-10",
++    "keywords": [
+       "porselen tezgâh mı kuvars mı",
+-      "mutfak tezgâhı karşılaştırma",
+-      "en dayanıklı mutfak tezgâhı",
+-      "porselen tezgâh avantajları",
+-      "porselen tezgâh ısıya dayanıklı mı",
+-      "porselen tezgâh çizilir mi",
+-      "kuvars granit porselen karşılaştırması",
+-      "leke tutmayan mutfak tezgâhı",
+-      "hijyenik mutfak tezgâhı",
+-      "dış mekân mutfak tezgâhı",
+-    ],
+-    sections: [
+-      {
+-        heading: "Kısa cevap: En iyi tezgâh, kullanımınıza en doğru cevap verendir",
+-        paragraphs: [
+-          "Tezgâh seçiminin tek bir kazananı yoktur. Yoğun ısı, güneş ve dış mekân koşulları öncelikliyse porselen güçlü bir adaydır. Homojen desen ve belirli kalın kesit beklentilerinde kuvars; doğal ve tekil malzeme karakterinde doğal taş; onarılabilir, bütünleşik detaylarda solid surface; bütçe ve hafiflikte laminat; profesyonel mutfak disiplininde ise çelik anlamlı olabilir.",
+-          "Doğru karar, malzemenin güçlü olduğu özelliği sizin günlük rutininizle eşleştirir. Tabloyu bu nedenle bir sıralama listesi gibi değil, hangi malzemenin hangi koşulda daha rahat çalıştığını gösteren bir karar haritası olarak okuyun.",
+-        ],
+-      },
+-      {
+-        heading: "Porselen neden karşılaştırmada öne çıkıyor?",
+-        paragraphs: [
+-          "Bu tablodaki genel puanlamada mat porselen; hijyen, gözeneksizlik, ısı, termal şok, nem, don, UV, leke, kimyasal temas ve aşınma dahil 14 ölçütün tamamında en yüksek sınıfta yer alıyor. Parlak porselen de güçlü bir genel denge kuruyor; yüzey bitişinden etkilenebilen leke, deterjan, kimyasal ve çizilme-aşınma başlıklarında “iyi” seviyesinde değerlendiriliyor.",
+-          "Bu üstünlüğün tasarıma yansıyan tarafı da önemlidir. Aynı yüzey dili tezgâh, tezgâh arası, ada yanağı ve mobilya kaplamasında sürdürülebilir. Böylece porselen yalnız dayanıklı bir çalışma yüzeyi değil, mekânın farklı parçalarını birbirine bağlayan bir mimari malzeme hâline gelir.",
+-          "Yine de “çizilmez”, “kırılmaz” veya “her kimyasala dayanır” gibi mutlak ifadeler doğru değildir. Gerçek performans; marka, koleksiyon, yüzey bitişi, plaka kalınlığı, kenar geometrisi, taşıyıcı ve montajla birlikte değerlendirilmelidir.",
+-        ],
+-      },
+-      {
+-        heading: "Porselen ve kuvars arasındaki gerçek fark nerede başlar?",
+-        paragraphs: [
+-          "Her iki malzeme de hijyen, gözeneksizlik, nem ve kolay temizlik başlıklarında güçlü seçenekler sunabilir. Ayrım, çoğu zaman kullanımın sınırlarında belirginleşir. Tabloda porselen; dış mekân, yüksek sıcaklık, termal şok ve UV direncinde kuvarstan daha yüksek sınıfta yer alır. Bu fark; güneş alan ada mutfaklarında, pencere önlerinde, açık hava mutfaklarında ve sıcak ekipmanın yoğun kullanıldığı alanlarda kararın yönünü değiştirebilir.",
+-          "Kuvars yüzeylerde reçine içeriği bulunduğu için sıcak cisim ve yoğun güneş konusunda üreticinin teknik talimatı özellikle önemlidir. Porselende de günlük kullanım disiplini değişmez: nihale ve kesme tahtası kullanmak, sert kenar darbelerinden kaçınmak ve uygun temizlik ürünü seçmek yüzeyin ömrünü korur.",
+-        ],
+-      },
+-      {
+-        heading: "Doğal taşın karakteri güçlüdür; performansı taşın türüne bağlıdır",
+-        paragraphs: [
+-          "Doğal taş tek bir malzeme değildir. Granit, mermer, kuvarsit ve diğer taşlar; su emme, leke, asit, çizilme ve ısı davranışında birbirinden ayrılır. Tablodaki “doğal taş” puanları bu geniş grubun genel ve temkinli bir ortalamasıdır; seçilen taşın laboratuvar verisi ve koruyucu işlem ihtiyacı ayrıca incelenmelidir.",
+-          "Doğal taşın benzersiz damar yapısı ve yaş aldıkça kazandığı patina, birçok proje için başlı başına seçim nedenidir. Ancak bakım rutini, olası emprenye ihtiyacı ve asidik gıdalarla temas beklentisi tasarımın en başında konuşulmalıdır.",
+-        ],
+-      },
+-      {
+-        heading: "Laminat, ahşap, solid surface ve çelik ne zaman doğru seçimdir?",
+-        paragraphs: [
+-          "Laminat ve ahşap; sıcak dokusu, hafifliği ve bütçe avantajıyla düşük ısı ve kontrollü nem koşullarındaki projelerde değerlendirilebilir. Solid surface, ek yerlerinin azaltılması, kıvrımlı detaylar ve belirli hasarların yerinde onarılabilmesi açısından tasarım esnekliği sunar. Çelik ise hijyen, gözeneksizlik, ısı ve termal şok performansıyla profesyonel mutfaklarda güçlüdür; buna karşılık çiziklerin görünümü ve yüzeydeki kullanım izleri estetik kararın parçasıdır.",
+-          "Malzemeler birbirinin kusurlu veya kusursuz alternatifi değildir. Her biri farklı bir bütçe, görünüm, bakım alışkanlığı ve teknik detay setiyle çalışır. Sağlıklı seçim, malzemeyi olması gerekmediği bir şeye zorlamaz.",
+-        ],
+-      },
+-      {
+-        heading: "Bir tezgâhın dayanımını yalnız plaka belirlemez",
+-        paragraphs: [
+-          "En yüksek puanlı yüzey bile yanlış ölçü, yetersiz destek, hatalı boşaltma veya sert kenar temasıyla sorun yaşayabilir. Tezgâh; plaka, taşıyıcı, dolap, evye, ocak, birleşim, silikon, sevkiyat ve montajın birlikte çalıştığı bir sistemdir.",
+-          "Zenith Porcelain bu sistemi Leica iCON iCS50 ile milimetrik dijital ölçüm, üretim öncesi teknik çizim, GMM beş eksen CNC ve su jeti işleme ile planlar. Amaç, parçaları sahada yeniden kesmeye ihtiyaç bırakmadan üretmek; damar yönünü, birleşimleri, evye ve ocak boşaltmalarını montajdan önce çözmektir.",
+-        ],
+-        bullets: [
+-          "Seçilen ürünün teknik föyü ve kullanım sınıfı",
+-          "Dolap terazisi, açıklıklar ve gerekli taşıyıcılar",
+-          "Evye, ocak, batarya ve priz boşaltmaları",
+-          "Kenar profili, köşe yarıçapı ve görünür kalınlık",
+-          "Damar yönü, parça yerleşimi ve birleşim noktaları",
+-          "Taşıma güzergâhı, saha erişimi ve montaj sırası",
+-        ],
+-      },
+-      {
+-        heading: "Kullanım senaryosuna göre hızlı seçim",
+-        paragraphs: [
+-          "Güneş, don veya açık hava koşulları olan projelerde UV ve dış mekân sınıfı öne çıkar; tabloda mat ve parlak porselen bu başlıklarda en yüksek değerlendirmeyi alır. Yoğun ısı ve hızlı sıcaklık değişimi görülen mutfaklarda porselen ve çelik güçlü görünür. Kolay bakım ve hijyen önceliğinde porselen, kuvars, solid surface ve çelik farklı tasarım dilleriyle alternatif oluşturur.",
+-          "Doğal ve tekil damar karakteri isteniyorsa seçilen taşın türü belirleyicidir. Ek yersiz, organik formlar veya onarım önceliği varsa solid surface; kontrollü kullanım ve bütçe önceliği varsa laminat değerlendirilebilir. Nihai karar, numune ve teknik föy üzerinden proje koşullarıyla birlikte verilmelidir.",
+-        ],
+-      },
+-    ],
+-    surfaceComparison: {
+-      columns: ["Porselen mat", "Porselen parlak", "Kuvars yüzeyler", "Laminat ve ahşap", "Solid surface", "Doğal taş", "Çelik"],
+-      rows: [
+-        { criterion: "Hijyenik", scores: [3, 3, 3, 1, 3, 1, 3] },
+-        { criterion: "Gözeneksiz", scores: [3, 3, 3, 1, 3, 1, 3] },
+-        { criterion: "Dış mekân kullanımına uygun", scores: [3, 3, 1, 1, 2, 2, 2] },
+-        { criterion: "Isıya ve yüksek sıcaklığa dayanıklı", scores: [3, 3, 2, 1, 1, 2, 3] },
+-        { criterion: "Küf ve mantara dayanıklı", scores: [3, 3, 3, 2, 3, 1, 3] },
+-        { criterion: "Leke tutmaz", scores: [3, 2, 2, 2, 2, 1, 3] },
+-        { criterion: "Deterjana dayanıklı", scores: [3, 2, 2, 2, 1, 1, 1] },
+-        { criterion: "Kimyasallara dayanıklı", scores: [3, 2, 2, 1, 2, 1, 2] },
+-        { criterion: "Termal şoka dayanıklı", scores: [3, 3, 2, 1, 2, 3, 3] },
+-        { criterion: "Dona dayanıklı", scores: [3, 3, 3, 1, 1, 2, 3] },
+-        { criterion: "Neme dayanıklı", scores: [3, 3, 3, 1, 3, 1, 3] },
+-        { criterion: "UV ışınlarına dayanıklı", scores: [3, 3, 2, 1, 1, 2, 3] },
+-        { criterion: "Çizilmeye ve aşınmaya dayanıklı", scores: [3, 2, 2, 1, 1, 2, 1] },
+-        { criterion: "Kolay temizlenir", scores: [3, 3, 3, 2, 2, 1, 1] },
++      "porselen kuvars karşılaştırması",
++      "mutfak tezgâhı seçimi",
++      "porselen tezgâh bakımı"
++    ],
++    "decisionComparison": {
++      "columns": [
++        "Karar noktası",
++        "Porselen / seramik yüzey",
++        "Kuvars / mineral kompozit yüzey",
++        "Tekliften önce doğrulayın"
+       ],
+-      note: "Değerler malzeme gruplarının genel özelliklerine göre karşılaştırmalı olarak verilmiştir. Ürün, marka, renk, yüzey işlemi, bakım geçmişi ve uygulama koşullarına göre farklılık gösterebilir. Nihai seçimde üreticinin güncel teknik föyü ve proje özelindeki uygulama detayları esas alınmalıdır.",
++      "rows": [
++        {
++          "criterion": "Ürünün kimliği",
++          "values": [
++            "Marka, seri, kalınlık ve bitişi birlikte tanımlayın.",
++            "Marka, seri, bileşim ve bitişi birlikte tanımlayın.",
++            "Seçilen ürünün güncel teknik föyü; yalnız malzeme grubu adı yeterli değildir."
++          ]
++        },
++        {
++          "criterion": "Sıcak ekipman",
++          "values": [
++            "Doğrudan ısı, alev ve cihaz temasını ürün kılavuzundan kontrol edin.",
++            "Sıcak cisim ve ani sıcaklık değişimi için bakım talimatını kontrol edin.",
++            "Cosentino, Silestone için nihale önerir. Bu talimat bütün ürünler adına bir test sonucu değildir."
++          ]
++        },
++        {
++          "criterion": "Dış mekân",
++          "values": [
++            "Seçilen ürünün dış mekân onayını ve kurulum sistemini inceleyin.",
++            "Seçilen ürün için açık dış mekân uygunluğu arayın.",
++            "Silestone bakım sayfası UV nedeniyle dış mekân kullanımını önermez; başka ürünlerin kapsamı ayrıca doğrulanır."
++          ]
++        },
++        {
++          "criterion": "Kenar ve boşaltmalar",
++          "values": [
++            "Köşe, evye ve ocak boşlukları ile destek detayını çizimde çözün.",
++            "İzin verilen kenar, boşaltma ve açıklıkları üretici kılavuzuyla eşleştirin.",
++            "Plakanın test değeri, işlenmiş ve monte edilmiş tezgâhın bütününü tek başına tanımlamaz."
++          ]
++        },
++        {
++          "criterion": "Temizlik ve leke",
++          "values": [
++            "Bitişe ve kir türüne uygun temizlik yöntemini seçin.",
++            "Kimyasal türü ve temas süresi sınırlarını bakım kılavuzundan okuyun.",
++            "Günlük bakım, inatçı leke ve uygun olmayan ürünleri ayrı inceleyin."
++          ]
++        },
++        {
++          "criterion": "Darbe ve çizik",
++          "values": [
++            "Kenar darbesini ve yüzey aşınmasını ayrı değerlendirin.",
++            "Yüzey, bitiş ve kullanım talimatına göre değerlendirin.",
++            "“Çizilmez” veya “kırılmaz” kabulüyle karar vermeyin; kesme tahtası kullanın."
++          ]
++        },
++        {
++          "criterion": "Toplam maliyet",
++          "values": [
++            "Plaka yerleşimi, fire, kesimler, kenar, destek ve montajı birlikte hesaplatın.",
++            "Aynı ölçü, boşaltma, kenar ve teslim kapsamıyla teklif alın.",
++            "Malzeme fiyatını bitmiş tezgâh teklifinden ayırın; dahil ve hariç işleri yazılı karşılaştırın."
++          ]
++        }
++      ],
++      "note": "Bu tablo bir laboratuvar testi, sertifika veya marka sıralaması değildir. Kaynaklar belirli üretici ürünlerine aittir; tüm porselenlere veya tüm kuvars yüzeylere genellenmez. Proje kararında seçilen ürünün güncel belgesi ve üretim çizimi esas alınır."
+     },
+-    relatedLinks: [
+-      { label: "Mutfak tezgâhı çözümümüzü inceleyin", url: "/cozumler/mutfak-tezgahlari" },
+-      { label: "6, 12 ve 20 mm porselen kalınlık rehberi", url: "/bilgi-merkezi/porselen-kalinlik-secimi" },
+-      { label: "Porselen tezgâh fiyatını belirleyen unsurlar", url: "/bilgi-merkezi/porselen-tezgah-fiyatlari" },
+-    ],
+-    faqs: [
+-      { question: "Porselen tezgâh mı kuvars tezgâh mı daha dayanıklıdır?", answer: "Dayanım tek bir özellik değildir. Bu karşılaştırmada porselen ısı, termal şok, UV, dış mekân ve çizilme-aşınma başlıklarında daha yüksek genel puan alırken iki malzeme de hijyen, gözeneksizlik, nem ve kolay temizlikte güçlüdür. Nihai karar seçilen ürünün teknik föyü ve proje detayıyla verilmelidir." },
+-      { question: "Porselen tezgâh ısıya dayanıklı mı?", answer: "Porselen, yüksek sıcaklık altında üretilen mineral esaslı bir yüzeydir ve genel olarak yüksek ısı direnciyle öne çıkar. Buna rağmen ani sıcaklık farkı ve yüzey hasarı riskini azaltmak için sıcak tencere altında nihale kullanılması doğru kullanım alışkanlığıdır." },
+-      { question: "Porselen tezgâh çizilir mi?", answer: "Porselen çizilme ve aşınmaya karşı yüksek direnç gösterebilir; ancak hiçbir yüzey çizilmez değildir. Parlak yüzeyler, keskin darbeler ve aşındırıcı temizlik ürünleri farklı izler oluşturabilir. Kesme tahtası kullanılması önerilir." },
+-      { question: "Dış mekân mutfağı için hangi tezgâh seçilir?", answer: "Dış mekânda UV, don, nem ve sıcaklık değişimi birlikte değerlendirilmelidir. Tabloda mat ve parlak porselen bu kriterlerin tümünde en yüksek genel sınıfta yer alır. Taşıyıcı, yapıştırıcı, derz ve montaj sistemi de dış mekâna uygun seçilmelidir." },
+-      { question: "Mat ve parlak porselen arasında performans farkı var mı?", answer: "Genel puanlamada iki yüzey de güçlüdür. Parlak bitiş; leke, kimyasal temas ve çizilme-aşınma gibi bazı başlıklarda mat yüzeye göre daha dikkatli kullanım gerektirebilir. Kesin bakım yöntemi seçilen koleksiyonun teknik dokümanından kontrol edilmelidir." },
+-      { question: "En hijyenik mutfak tezgâhı hangisidir?", answer: "Hijyen yalnız malzemenin gözeneksizliğiyle değil; birleşim sayısı, evye detayı, doğru silikon, düzenli temizlik ve yüzey hasarıyla birlikte değerlendirilir. Bu tabloda porselen, kuvars, solid surface ve çelik hijyen başlığında en yüksek genel sınıfta yer alır." },
+-    ],
++    "sections": [
++      {
++        "heading": "Kısa cevap: Seçilen ürünü ve bitmiş tezgâhı birlikte karşılaştırın",
++        "paragraphs": [
++          "İki tezgâhı aynı çizim, aynı evye ve ocak, aynı kenar beklentisi ve aynı montaj kapsamıyla değerlendirin. Böylece malzeme farkı ile üretim ve uygulama farkını birbirine karıştırmazsınız. Numune, güncel teknik föy ve yazılı iş kapsamı kararın birlikte okunması gereken parçalarıdır."
++        ]
++      },
++      {
++        "heading": "Isı ve dış mekân konusunda üretici talimatı belirleyicidir",
++        "paragraphs": [
++          "Cosentino, Silestone bakım sayfasında ani sıcaklık değişimleri için nihale kullanılmasını önerir ve UV etkisi nedeniyle dış mekân kullanımını önermez. Bu, o ürünün talimatıdır; bütün kuvars veya mineral kompozit ürünlerin aynı koşullara sahip olduğu anlamına gelmez.",
++          "Porselen ve diğer sert yüzeylerde de doğrudan ısı, cihaz teması ve dış mekân uygunluğu ürün bazında kontrol edilmelidir. Plaka, yapıştırıcı, destek ve birleşimlerin aynı kullanım ortamına uygun olması gerekir."
++        ]
++      },
++      {
++        "heading": "Kenar, evye ve taşıyıcı detayını ayrı kontrol edin",
++        "paragraphs": [
++          "Laminam’ın mobilya ve tasarım teknik rehberi; köşeler, kenarlar, entegre evyeler ve işlenmiş alanlarda darbe ve yük konusunda dikkat ister. Bu nedenle sert bir yüzey seçmek, hatalı destek veya uygunsuz boşaltma detayını güvenli hale getirmez.",
++          "Üretim öncesinde köşe yarıçapları, destek noktaları, evye ve ocak şablonları, birleşim yerleri ve taşıma güzergâhı netleştirilmelidir. Evrensel bir açıklık veya kalınlık değeri yerine seçilen sistemin kılavuzu kullanılmalıdır."
++        ]
++      },
++      {
++        "heading": "Mat ve parlak yüzeyi aynı bakım kuralıyla değerlendirmeyin",
++        "paragraphs": [
++          "Laminam’ın temizlik kaynakları yüzey bitişine ve kir türüne göre yöntem tarif eder. Parlak veya mat etiketi tek başına bir performans sıralaması değildir. Numunenin görünümüyle birlikte seçilen ürünün temizlik talimatını ve kullanılmaması gereken kimyasalları inceleyin.",
++          "Kesme tahtası kullanın; kenarlara sert darbelerden kaçının. Üreticinin izin vermediği aşındırıcı veya kimyasal ürünlerle deneme yapmayın."
++        ]
++      },
++      {
++        "heading": "Doğal taş, laminat, ahşap, solid surface ve çelik ayrı seçeneklerdir",
++        "paragraphs": [
++          "Mermer, granit ve kuvarsit tek bir doğal taş puanıyla temsil edilemez. Seçilen taşın bakım ve uygulama belgeleri ayrıca değerlendirilmelidir. Laminat ile masif ahşap da farklı ürün sistemleridir; aynı performans sütununda birleştirilmemelidir.",
++          "Solid surface, çelik veya diğer yüzeyleri değerlendirirken aynı yöntemi kullanın: ürün kimliği, üretici talimatı, birleşim ve bağlantı detayı, bakım ihtiyacı ve iş kapsamı. Bu rehber, belgeleri incelenmemiş ürünler arasında kazanan ilan etmez."
++        ]
++      },
++      {
++        "heading": "Karşılaştırılabilir teklif için kontrol listesi",
++        "paragraphs": [
++          "Zenith Porcelain hazır plakaları projeye göre işleyen uygulamacı üreticidir. Malzeme seçimi, teknik çizim ve üretim kapsamı birlikte değerlendirilir. Plaka üreticisinin ürün garantisi ile Zenith’in yazılı üretim ve montaj kapsamı ayrı okunmalıdır."
++        ],
++        "bullets": [
++          "Marka, model, yüzey bitişi ve gerçek plaka kalınlığı",
++          "Ölçülü plan, parça yerleşimi ve damar yönü",
++          "Evye ve ocak modeli ile güncel montaj şablonları",
++          "Kenar, birleşim, destek ve bağlantı detayları",
++          "Ölçüm, nakliye, montaj, söküm ve tesisat işlerinin dahil/hariç durumu",
++          "Ürünün teknik föyü, bakım talimatı ve yazılı garanti koşulları"
++        ]
++      }
++    ],
++    "references": [
++      {
++        "label": "Cosentino — Silestone bakım, sıcaklık ve dış mekân talimatları",
++        "url": "https://www.cosentino.com/usa/silestone/maintenance/"
++      },
++      {
++        "label": "Laminam — Mobilya ve tasarım teknik rehberi (İngilizce PDF, bakım ve kullanım bölümü)",
++        "url": "https://www.laminam.com/wp-content/uploads/2023/09/technical-guide-for-furnishing-and-design-EN.pdf"
++      },
++      {
++        "label": "Laminam — Temizlik ve bakım",
++        "url": "https://www.laminam.com/en/cleaning-and-maintenance/"
++      }
++    ],
++    "relatedLinks": [
++      {
++        "label": "Mutfak tezgâhı üretim ve montaj kapsamı",
++        "url": "/cozumler/mutfak-tezgahlari"
++      },
++      {
++        "label": "Porselen kalınlık seçimi",
++        "url": "/bilgi-merkezi/porselen-kalinlik-secimi"
++      },
++      {
++        "label": "Fiyatı belirleyen unsurlar",
++        "url": "/bilgi-merkezi/porselen-tezgah-fiyatlari"
++      },
++      {
++        "label": "Ölçü ve montaj teknik el kitabı",
++        "url": "/bilgi-merkezi/porselen-tezgah-olcu-kroki-montaj-rehberi"
++      }
++    ],
++    "faqs": [
++      {
++        "question": "Porselen tezgâh mı kuvars tezgâh mı daha dayanıklıdır?",
++        "answer": "Dayanım; ısı, darbe, aşınma, kimyasal temas ve taşıyıcı davranışı gibi ayrı özelliklerden oluşur. Seçilen ürünlerin teknik föyleri ve aynı proje detayı karşılaştırılmadan tek bir malzeme kazanan ilan edilemez."
++      },
++      {
++        "question": "Sıcak tencere doğrudan tezgâha konulabilir mi?",
++        "answer": "Seçilen ürünün güncel kullanım talimatını izleyin. Silestone üreticisi sıcak cisimler için nihale önerir. Diğer yüzeylerde de ısı ve cihaz teması koşulları ürün bazında doğrulanmalıdır."
++      },
++      {
++        "question": "Porselen tezgâh kırılır veya çizilir mi?",
++        "answer": "Hiçbir tamamlanmış tezgâh koşulsuz kırılmaz veya çizilmez kabul edilmemelidir. Darbe, kenar geometrisi, boşaltma, destek ve kullanım biçimi sonucu etkiler. Kesme tahtası kullanın ve kenarlara sert darbelerden kaçının."
++      },
++      {
++        "question": "Dış mekân için hangi tezgâh seçilir?",
++        "answer": "Seçilen ürünün dış mekân uygunluğu, UV ve don koşulları ile destek, yapıştırıcı ve birleşim sistemi birlikte kontrol edilmelidir. İç mekân onayı dış mekân onayı yerine geçmez."
++      },
++      {
++        "question": "Mat ve parlak porselenin bakım ihtiyacı aynı mıdır?",
++        "answer": "Bakım yöntemi ürün ve yüzey bitişine bağlıdır. Üreticinin kir türüne göre önerdiği temizlik yöntemini kullanın; mat veya parlak adına bütün ürünlere tek puan vermeyin."
++      },
++      {
++        "question": "Fiyat karşılaştırması nasıl yapılır?",
++        "answer": "Aynı çizim, malzeme, kalınlık, kenar, boşaltma, destek, sevkiyat ve montaj kapsamıyla yazılı teklif alın. Sadece metrekare fiyatı toplam iş kapsamını göstermez."
++      }
++    ]
+   },
+   {
+     slug: "porselen-tezgah-fiyatlari",
+--- a/app/bilgi-merkezi/[slug]/page.tsx
++++ b/app/bilgi-merkezi/[slug]/page.tsx
+@@ -6,11 +6,7 @@
+ import { knowledgeArticleBySlug, knowledgeArticles } from "../article-data";
+ import HandbookDownloadCard from "../handbook-download";
+ 
+-const scoreLabels: Record<number, string> = {
+-  1: "Sınırlı",
+-  2: "İyi",
+-  3: "Mükemmel",
+-};
++
+ 
+ export function generateStaticParams() {
+   return knowledgeArticles.map(({ slug }) => ({ slug }));
+@@ -96,37 +92,22 @@
+           <p className="eyebrow">{article.eyebrow}</p>
+           <h1>{article.title}</h1>
+           <p>{article.intro}</p>
+-          <small>Yayın: {publishedDate} · Teknik editör: Zenith Porcelain</small>
++          <small>Yayın: {publishedDate} · Güncelleme: {new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${article.updated}T00:00:00Z`))} · Teknik editör: Zenith Porcelain</small>
+         </header>
+         {article.download && <HandbookDownloadCard document={article.download} />}
+-        {article.image && <figure className={`knowledge-visual section-shell${article.surfaceComparison ? " knowledge-visual-document" : ""}`}><ResilientImage src={article.image} alt={article.imageAlt || article.title} loading={article.surfaceComparison ? "lazy" : "eager"} fetchPriority={article.surfaceComparison ? "auto" : "high"} /><figcaption>{article.imageCaption || article.imageAlt}</figcaption></figure>}
++        {article.image && <figure className={`knowledge-visual section-shell${article.decisionComparison ? " knowledge-visual-document" : ""}`}><ResilientImage src={article.image} alt={article.imageAlt || article.title} loading={article.decisionComparison ? "lazy" : "eager"} fetchPriority={article.decisionComparison ? "auto" : "high"} /><figcaption>{article.imageCaption || article.imageAlt}</figcaption></figure>}
+         {article.gallery && <section className="knowledge-gallery section-shell" aria-label={`${article.title} görselleri`}>{article.gallery.map((item) => <figure key={item.src}><ResilientImage src={item.src} alt={item.alt} loading="lazy" /><figcaption>{item.caption}</figcaption></figure>)}</section>}
+-        {article.surfaceComparison && <section className="surface-comparison section-shell" aria-labelledby="surface-comparison-heading">
+-          <div className="surface-comparison-heading">
+-            <div><p className="eyebrow">Karar tablosu</p><h2 id="surface-comparison-heading">14 ölçütte 7 tezgâh yüzeyi.</h2></div>
+-            <p>Puanları tek başına bir sonuç olarak değil, kullanım senaryonuz için hangi teknik föyleri ve detayları incelemeniz gerektiğini gösteren başlangıç noktası olarak değerlendirin.</p>
+-          </div>
+-          <div className="surface-comparison-scroll" tabIndex={0} role="region" aria-label="Tezgâh malzemeleri karşılaştırma tablosu, yatay kaydırılabilir">
++        {article.decisionComparison && <section className="surface-comparison section-shell" aria-labelledby="surface-comparison-heading">
++          <div className="surface-comparison-heading"><div><p className="eyebrow">Karar tablosu</p><h2 id="surface-comparison-heading">Ürünü, belgeyi ve uygulamayı karşılaştırın.</h2></div><p>Her satır, teklif ve teknik değerlendirmede netleştirilmesi gereken bir kararı gösterir.</p></div>
++          <div className="surface-comparison-scroll" tabIndex={0} role="region" aria-label="Tezgâh seçimi karar tablosu, yatay kaydırılabilir">
+             <table className="surface-score-table">
+-              <caption>Porselen, kuvars, laminat, solid surface, doğal taş ve çelik tezgâhların genel performans karşılaştırması</caption>
+-              <thead><tr><th scope="col">Özellik</th>{article.surfaceComparison.columns.map((column, index) => <th scope="col" className={index < 2 ? "is-porcelain" : undefined} key={column}>{column}</th>)}</tr></thead>
+-              <tbody>
+-                {article.surfaceComparison.rows.map((row) => <tr key={row.criterion}>
+-                  <th scope="row">{row.criterion}</th>
+-                  {row.scores.map((score, index) => <td className={index < 2 ? "is-porcelain" : undefined} key={`${row.criterion}-${article.surfaceComparison?.columns[index]}`}>
+-                    <span className="surface-score" aria-label={scoreLabels[score]} title={scoreLabels[score]}>
+-                      {[1, 2, 3].map((dot) => <i className={dot <= score ? "is-active" : undefined} aria-hidden="true" key={dot} />)}
+-                      <span className="surface-score-text">{scoreLabels[score]}</span>
+-                    </span>
+-                  </td>)}
+-                </tr>)}
+-              </tbody>
++              <caption>Porselen ve kuvars tezgâh seçimi için belge ve uygulama kontrolü</caption>
++              <thead><tr>{article.decisionComparison.columns.map(column => <th scope="col" key={column}>{column}</th>)}</tr></thead>
++              <tbody>{article.decisionComparison.rows.map(row => <tr key={row.criterion}><th scope="row">{row.criterion}</th>{row.values.map((value, index) => <td key={index}>{value}</td>)}</tr>)}</tbody>
+             </table>
+           </div>
+-          <div className="surface-score-legend" aria-label="Puan açıklaması">
+-            {[3, 2, 1].map((score) => <span key={score}><span className="surface-score" aria-hidden="true">{[1, 2, 3].map((dot) => <i className={dot <= score ? "is-active" : undefined} key={dot} />)}</span>{scoreLabels[score]}</span>)}
+-          </div>
+-          <p className="surface-comparison-note">{article.surfaceComparison.note}</p>
++          <p className="surface-comparison-note">{article.decisionComparison.note}</p>
++          <p>Ürün bazındaki örneklerin kaynakları aşağıdaki <a href="#technical-references">teknik kaynaklar</a> bölümündedir.</p>
+         </section>}
+         <div className="knowledge-body section-shell">
+           {article.sections.map((section) => (
+@@ -147,7 +128,7 @@
+         </section>}
+         {(article.relatedLinks || article.references) && <section className="knowledge-resources section-shell">
+           {article.relatedLinks && <div><p className="eyebrow">İlgili içerikler</p><h2>Kararı tamamlayan sayfalar.</h2><ul>{article.relatedLinks.map((link) => <li key={link.url}><a href={link.url}>{link.label} ↗</a></li>)}</ul></div>}
+-          {article.references && <div><p className="eyebrow">Teknik kaynaklar</p><h2>İfadelerin dayanağı.</h2><p>Kaynaklar genel mühendislik ilkelerini açıklar; nihai ürün performansı proje özelinde numune ve testle doğrulanmalıdır.</p><ul>{article.references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.label} ↗</a></li>)}</ul></div>}
++          {article.references && <div><p className="eyebrow">Teknik kaynaklar</p><h2 id="technical-references">İfadelerin dayanağı.</h2><p>Her kaynağın ürün ve uygulama kapsamı kendi belgesinde belirtilir. Seçilen ürünün güncel belgesi ve proje koşulları birlikte değerlendirilmelidir.</p><ul>{article.references.map((reference) => <li key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.label} ↗</a></li>)}</ul></div>}
+         </section>}
+         <section className="faq section-shell">
+           <div><p className="eyebrow">Sık sorulanlar</p><h2>Karar vermeden önce.</h2></div>
+--- a/app/components/renewal/home.tsx
++++ b/app/components/renewal/home.tsx
+@@ -11,7 +11,7 @@
+  const t=(tr:string,eng:string)=>en?eng:tr;
+  return <RenewalShell en={en}>
+  <section className="rn-hero">
+-  <div className="rn-hero-copy"><p className="rn-eyebrow">{t('BÜYÜK EBAT PORSELEN / ZENITH','LARGE-FORMAT PORCELAIN / ZENITH')}</p><h1>{t('Mekânı tanımlayan yüzeyler.','Surfaces that define a space.')} <em>{t('Detayda ustalık. Yaşamda bütünlük.','Considered details. Connected spaces.')}</em></h1><div className="rn-actions"><a className="rn-button" href={enquiryHref(en)}>{t('Projem için teklif al','Request a project quote')} <span aria-hidden>↗</span></a><a className="rn-link" href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyleri keşfet','Explore surfaces')} <span aria-hidden>→</span></a></div></div>
++  <div className="rn-hero-copy"><p className="rn-eyebrow">{t('BÜYÜK EBAT PORSELEN / ZENITH','LARGE-FORMAT PORCELAIN / ZENITH')}</p><h1>{t('Mekânı tanımlayan yüzeyler.','Surfaces that define a space.')} <em>{t('Detayda ustalık. Yaşamda bütünlük.','Considered details. Connected spaces.')}</em></h1><p className="rn-hero-summary">{t("Eskişehir’de porselen tezgâh, lavabo ve masa üretimi. Seçilen plakayı projenize göre işliyoruz.","Porcelain countertops, basins and tables fabricated in Eskişehir, Türkiye. Selected slabs, made for your project.")}</p><div className="rn-actions"><a className="rn-button" href={enquiryHref(en)}>{t('Projem için teklif al','Request a project quote')} <span aria-hidden>↗</span></a><a className="rn-link" href={en?'/en/collections':'/koleksiyonlar'}>{t('Yüzeyleri keşfet','Explore surfaces')} <span aria-hidden>→</span></a></div></div>
+   <figure className="rn-hero-image"><picture><source type="image/avif" srcSet="/media/renewal/hero-800.avif 800w, /media/renewal/hero-1600.avif 1600w" sizes="100vw"/><source type="image/webp" srcSet="/media/renewal/hero-800.webp 800w, /media/renewal/hero-1600.webp 1600w" sizes="100vw"/><img src="/images/zenith-hero-kitchen-1800.jpg" alt={t('Porselen ada ve tezgâh yüzeylerinin mutfak içindeki birlikteliği','Porcelain kitchen island and coordinated countertop surfaces')} width="1800" height="1200" fetchPriority="high" loading="eager"/></picture><figcaption><span>01 / {t('YAŞAM ALANLARI','LIVING SPACES')}</span><a href={uses[0][en?4:3]}>{t('Mutfak çözümlerini inceleyin','Explore kitchen solutions')} ↗</a></figcaption></figure>
+  </section>
+  <section className="rn-brand-intro rn-container"><p className="rn-eyebrow">{t("PLAKADAN YAŞAM ALANINA","FROM SLAB TO LIVING SPACE")}</p><p>{t('Seçtiğiniz büyük ebat porselen plakayı; tezgâh, lavabo, masa ve mimari yüzeye dönüştürüyoruz. Projenize özel ölçü, kontrollü üretim ve planlı montaj bir arada.','We turn selected large-format porcelain slabs into countertops, sinks, tables and architectural surfaces. Bespoke dimensions, controlled fabrication and coordinated delivery, from Türkiye.')}</p><div className="rn-hero-proof"><span>{t('ESKİŞEHİR’DE ÜRETİM','FABRICATED IN ESKİŞEHİR')}</span><span>{t('PROJEYE ÖZEL İŞLEME','BESPOKE FABRICATION')}</span><span>EXPORT & OEM</span></div></section>
+--- a/app/components/footer.tsx
++++ b/app/components/footer.tsx
+@@ -1,13 +1,16 @@
++import company from "../company-data.json";
+ import { ArrowUpRight } from "lucide-react";
+ 
+ export default function Footer() {
++  const factory=company.locations.find(location=>location.id==="eskisehir-factory")!;
++  const office=company.locations.find(location=>location.id==="istanbul-office")!;
+   return (
+     <footer className="zp-footer">
+       <div className="zp-footer-top"><a className="zp-footer-brand" href="/"><img src="/images/zenith-porcelain-logo-clean.png" alt="Zenith Porcelain" /></a><p>Porseleni yüzeyden ürüne dönüştüren<br />mühendislik ve üretim kültürü.</p></div>
+       <a href="/markalar" className="brand-footer-link">Markalar ve yüzey seçim rehberleri →</a>
+       <div className="zp-footer-grid">
+-        <div><h3>Eskişehir Fabrika</h3><address>75. Yıl OSB, Osmangazi Caddesi<br />No: 48, Odunpazarı / Eskişehir</address><a href="tel:+902222555400">+90 222 255 54 00</a><a href="https://wa.me/908502425900?text=Merhaba%20Zenith%20Porcelain%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp · +90 850 242 59 00</a></div>
+-        <div><h3>İstanbul Merkez Ofis</h3><address>Levent 199, Büyükdere Caddesi<br />No: 199, İç Kapı No: 6, Esentepe, Şişli / İstanbul</address><a href="mailto:info@zenithporcelain.com">info@zenithporcelain.com</a></div>
++        <div><h3>Eskişehir Fabrika</h3><address>{factory.address.streetAddress}<br />{factory.address.addressLocality} / {factory.address.addressRegion}</address><a href="tel:+902222555400">+90 222 255 54 00</a><a href="https://wa.me/908502425900?text=Merhaba%20Zenith%20Porcelain%2C%20projem%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp · +90 850 242 59 00</a></div>
++        <div><h3>İstanbul Merkez Ofis</h3><address>{office.address.streetAddress}<br />{office.address.addressLocality} / {office.address.addressRegion}</address><a href="mailto:info@zenithporcelain.com">info@zenithporcelain.com</a></div>
+         <div><h3>Keşfedin</h3><a href="/teknik-kaynaklar">Teknik kaynaklar ve PDF</a><a href="/talep?intent=dealer">Bayi iş ortaklığı</a><a href="/cozumler">Uygulamalar</a><a href="/cozumler/montaj-servis-organizasyonu">Montaj & Servis</a><a href="/projeler">Proje Galerisi</a><a href="/koleksiyonlar">Koleksiyonlar</a><a href="/profesyoneller">Profesyoneller</a><a href="/en/export-oem" lang="en">Export & OEM</a></div>
+         <div><h3>Kurumsal</h3><a href="/hakkimizda">Hakkımızda</a><a href="/kurumsal-profil">Kurumsal Profil</a><a href="/bolge">Hizmet Bölgeleri</a><a href="/uretim-teknolojileri">Üretim Teknolojileri</a><a href="/yesil-enerji-ve-su-donusumu">Yeşil Enerji ve Su Dönüşümü</a><a href="/bilgi-merkezi">Bilgi Merkezi</a><a href="/iletisim">İletişim</a></div>
+       </div>
+--- a/app/cozumler/[slug]/page.tsx
++++ b/app/cozumler/[slug]/page.tsx
+@@ -5,7 +5,7 @@
+ import SubpageShell from "../../components/subpage-shell";
+ import ResilientImage from "../../components/resilient-image";
+ import { solutions } from "../../site-data";
+-import { countertopServiceCities } from "../../region-data";
++import { serviceArea } from "../../company-schema";
+ import { solutionMedia } from "../../project-media";
+ import { localizedAlternates, breadcrumbSchema, compactMetaDescription, compactMetaTitle } from "../../seo";
+ 
+@@ -67,9 +67,7 @@
+       { "@type": "Audience", audienceType: "Müteahhitler ve proje firmaları" },
+       { "@type": "Audience", audienceType: "Mutfak üreticileri" },
+     ] : undefined,
+-    areaServed: ["mutfak-tezgahlari", "yeni-nesil-mutfak-tezgahi-detaylari"].includes(slug)
+-      ? countertopServiceCities.map((name) => ({ "@type": "City", name }))
+-      : slug === "porselen-masa-ve-sehpalar" ? [{ "@type": "Country", name: "Türkiye" }] : ["Türkiye", "Europe", "Middle East"],
++    areaServed: serviceArea(slug),
+     serviceType: solution.eyebrow,
+     hasOfferCatalog: {
+       "@type": "OfferCatalog",
+@@ -130,7 +128,7 @@
+       <p className="solution-video-note"><strong>Teknik not:</strong> Marmox porseleni kırılmaz hâle getirmez. Doğru projelendirilmiş sürekli destek; boşluk ve esnemeyi azaltarak sistemin darbe ve kullanım yükleri karşısındaki dayanımını artırmaya yardımcı olur.</p>
+     </section>}
+     {slug === "cam-porselen-laminasyonu" && <section className="related-guide section-shell"><a href="/bilgi-merkezi/cam-laminasyonlu-porselen-ve-ahsap-altlik-farklari"><div><p className="eyebrow">Yeni teknik rehber</p><h2>Cam laminasyonlu porselen ile ahşap altlık arasındaki farkları inceleyin.</h2></div><span>Rehberi okuyun ↗</span></a></section>}
+-    {slug === "mutfak-tezgahlari" && <section className="related-guide section-shell"><a href="/bilgi-merkezi/porselen-tezgah-mi-kuvars-mi"><div><p className="eyebrow">Malzeme seçim rehberi</p><h2>Porselen, kuvars, doğal taş ve diğer tezgâh yüzeylerini 14 ölçütte karşılaştırın.</h2></div><span>Karşılaştırmayı açın ↗</span></a></section>}
++    {slug === "mutfak-tezgahlari" && <section className="related-guide section-shell"><a href="/bilgi-merkezi/porselen-tezgah-mi-kuvars-mi"><div><p className="eyebrow">Malzeme seçim rehberi</p><h2>Porselen ve kuvars tezgâhları ürün belgesi, bakım ve uygulama koşullarıyla karşılaştırın.</h2></div><span>Karşılaştırmayı açın ↗</span></a></section>}
+     {slug === "mutfak-tezgahlari" && <section className="related-guide section-shell"><a href="/bolge"><div><p className="eyebrow">Bölgesel proje planı</p><h2>Yedi ilde yerinde ölçü ve montaj hizmet kapsamını inceleyin.</h2></div><span>Hizmet bölgelerini açın ↗</span></a></section>}
+     {["mutfak-tezgahlari","porselen-lavabo-cozumleri","3-mm-porselen-mobilya-kaplama","mimari-ve-ozel-projeler"].includes(slug) && <section className="related-guide section-shell"><a href="/projeler/laminam-porselen-uygulamalari"><div><p className="eyebrow">Laminam uygulama seçkisi</p><h2>Mutfak, lavabo ve mobilyada malzemeden detaya.</h2><p>Zenith Porcelain’in üretim ve uygulama çalışmalarını gerçek fotoğraflarla inceleyin.</p></div><span>Uygulamaları inceleyin ↗</span></a></section>}<section className="application-band"><div className="section-shell two-col"><div><p className="eyebrow light">Uygulama alanları</p><h2>{solution.applicationsHeading ? <>{solution.applicationsHeading[0]}<br /><em>{solution.applicationsHeading[1]}</em></> : <>Tek çözüm,<br />farklı kullanım senaryoları.</>}</h2></div><ul>{solution.applications.map((item) => <li key={item}>{item}</li>)}</ul></div></section>
+     <InspirationDetails slug={slug} />
+--- a/app/iletisim/page.tsx
++++ b/app/iletisim/page.tsx
+@@ -1,3 +1,4 @@
++import company from "../company-data.json";
+ import type { Metadata } from "next";
+ import SubpageShell from "../components/subpage-shell";
+ import { locationSchema } from "../location-schema";
+@@ -9,21 +10,17 @@
+   alternates: localizedAlternates("/iletisim"),
+ };
+ 
+-const locations = [
+-  ["Merkez ofis", "İstanbul", "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6", "Şişli / İstanbul"],
+-  ["Üretim tesisi", "Eskişehir Fabrika", "75. Yıl OSB, Osmangazi Cad. No: 48", "Odunpazarı / Eskişehir"],
+-  ["Showroom", "Ankara", "Siteler, Koçak Sk. No: 4, 06160", "Altındağ / Ankara"],
+-  ["Showroom", "Eskişehir", "Bülent Ecevit Blv. No: 16, Batıkent, 26180", "Tepebaşı / Eskişehir"],
+-];
++
+ 
+ export default function Page() {
+   return <SubpageShell>
+     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(locationSchema) }} />
+     <section className="sub-hero section-shell"><p className="eyebrow">İletişim & lokasyonlar</p><h1>Projenizi doğru<br />ekiple başlatın.</h1><p>Merkez ofisimiz, üretim tesisimiz ve showroomlarımız; numune inceleme, teknik değerlendirme, keşif ve proje görüşmeleri için hizmet verir.</p></section>
+     <section id="showrooms" aria-label="Showroomlar ve lokasyonlar" className="contact-grid section-shell">
+-      {locations.map(([type, city, address, district]) => <div key={`${type}-${city}`}><p className="eyebrow">{type}</p><h2>{city}</h2><p>{address}<br />{district}</p><a className="text-link" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address} ${district}`)}`} target="_blank" rel="noreferrer">Haritada açın</a></div>)}
++      {company.locations.map(location => <div id={location.id} key={location.id}><p className="eyebrow">{location.typeTr}</p><h2>{location.cityLabel}</h2><p>{location.address.streetAddress}<br />{location.address.addressLocality} / {location.address.addressRegion}</p><p>{company.visitingHours.tr}</p>{location.id===company.formerFactory.currentLocationId && <p>Teksan / Adahisar’daki eski adresimiz kapalıdır. Üretim tesisimiz Osmangazi Caddesi No:48 adresinde hizmet verir.</p>}<p>Görmek istediğiniz numunenin bulunurluğunu ziyaret öncesinde teyit edin.</p><a className="text-link" href={locationSchema['@graph'].find(item => item['@id']===location['@id'])?.hasMap} target="_blank" rel="noreferrer">Haritada açın</a></div>)}
+       <div><p className="eyebrow">Doğrudan iletişim</p><h2><a href="tel:+902222555400">+90 222 255 54 00</a></h2><p><a href="mailto:info@zenithporcelain.com">info@zenithporcelain.com</a><br /><a href="https://wa.me/908502425900">WhatsApp: +90 850 242 59 00</a><br /><a href="https://instagram.com/zenith_porcelain">Instagram: @zenith_porcelain</a></p><a className="button button-dark" href="/#contact">Projenizi Gönderin</a></div>
+     </section>
++    <section className="detail-section section-shell"><h2>Ölçü, montaj ve sevkiyat kapsamı</h2><p>{company.scope.tr}</p></section>
+     <section className="appointment-band"><div><p className="eyebrow light">Showroom ve keşif randevusu</p><h2>Yüzeyi görün, teknik koşulları birlikte doğrulayalım.</h2><p>Showroom ziyareti veya saha keşfi için proje konumu, ürün türü ve tercih ettiğiniz zaman aralığını paylaşın.</p></div><a className="button button-light" href="/#contact">Randevu Talebi Oluşturun</a></section>
+   </SubpageShell>;
+ }
+--- a/app/kurumsal-profil/page.tsx
++++ b/app/kurumsal-profil/page.tsx
+@@ -1,3 +1,4 @@
++import company from "../company-data.json";
+ import type { Metadata } from "next";
+ import SubpageShell from "../components/subpage-shell";
+ import { breadcrumbSchema, localizedAlternates } from "../seo";
+@@ -21,7 +22,7 @@
+   "@id": "https://zenithporcelain.com/kurumsal-profil#profile",
+   url: "https://zenithporcelain.com/kurumsal-profil",
+   name: "Zenith Porcelain Kurumsal Profil ve Üretim Yetkinlikleri",
+-  dateModified: "2026-09-18",
++  dateModified: company.reviewed,
+   mainEntity: { "@id": "https://zenithporcelain.com/#organization" },
+ };
+ 
+@@ -79,17 +80,16 @@
+         <div className="two-col">
+           <div><p className="eyebrow">Tesis ve lokasyonlar</p><h2>İstanbul, Eskişehir ve Ankara'da doğrudan temas.</h2></div>
+           <div>
+-            <p><strong>Merkez Ofis:</strong> Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6, Şişli / İstanbul</p>
+-            <p><strong>Fabrika:</strong> 75. Yıl OSB, Osmangazi Cad. No: 48, Odunpazarı / Eskişehir</p>
+-            <p><strong>Ankara Showroom:</strong> Siteler, Koçak Sk. No: 4, Altındağ / Ankara</p>
+-            <p><strong>Eskişehir Showroom:</strong> Bülent Ecevit Blv. No: 16 Batıkent, Tepebaşı / Eskişehir</p>
+-            <p><strong>Üretim alanı:</strong> 5.000 m² kapalı ve 8.000 m² açık alan</p>
++            {company.locations.map(location => <p key={location.id}><strong>{location.name}:</strong> {location.address.streetAddress}, {location.address.addressLocality} / {location.address.addressRegion}</p>)}
++            <p><strong>Üretim alanı:</strong> {company.facility.indoorSquareMetres.toLocaleString('tr-TR')} m² kapalı ve {company.facility.outdoorSquareMetres.toLocaleString('tr-TR')} m² açık alan</p>
++            <p><strong>Ziyaret saatleri:</strong> {company.visitingHours.tr}</p>
++            <p><strong>Hizmet kapsamı:</strong> {company.scope.tr}</p>
+           </div>
+         </div>
+       </section>
+ 
+       <section className="values section-shell">
+-        <article><span>01</span><h2>Resmî kimlik</h2><p>ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ. MERSİS 0997189034500001. Ticaret Sicil No 497339-5. İlk tescil 19.12.2023.</p></article>
++        <article><span>01</span><h2>Resmî kimlik</h2><p>{company.organization.legalName}. {company.organization.identifier.map(item => `${item.propertyID} ${item.value}`).join(". ")}. İlk tescil {new Intl.DateTimeFormat("tr-TR", {timeZone:"UTC"}).format(new Date(`${company.organization.foundingDate}T00:00:00Z`))}.</p></article>
+         <article><span>02</span><h2>Bağımsız görünürlük</h2><p>Eskişehir Sanayi Odası ve Ekonomim, Zenith Porcelain'in entegre üretim yatırımı ile Avrupa ve MENA pazarlarına yönelik büyüme yaklaşımını bağımsız haberlerinde yayımladı.</p><a className="text-link" href="https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor" target="_blank" rel="noreferrer">ESO haberini okuyun</a><br /><a className="text-link" href="https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744" target="_blank" rel="noreferrer">Ekonomim haberini okuyun</a></article>
+         <article><span>03</span><h2>Tamamlayıcı ürünler</h2><p>Evye ve Marmox ürün gruplarındaki distribütörlük faaliyetleri, yüzey üretiminin tamamlayıcı ihtiyaçlarını tek teknik temas altında değerlendirmeyi sağlar.</p></article>
+       </section>
+--- a/app/layout.tsx
++++ b/app/layout.tsx
+@@ -16,7 +16,7 @@
+ import "./renewal.css";
+ import "./boffi-interface.css";
+ import { locationSchema } from "./location-schema";
+-import { countertopServiceCities } from "./region-data";
++import { organizationSchema } from "./company-schema";
+ 
+ export const metadata: Metadata = {
+   metadataBase: new URL("https://zenithporcelain.com"),
+@@ -41,78 +41,6 @@
+   },
+ };
+ 
+-const organizationSchema = {
+-  "@context": "https://schema.org",
+-  "@type": "Organization",
+-  "@id": "https://zenithporcelain.com/#organization",
+-  name: "Zenith Porcelain",
+-  legalName: "ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ",
+-  description: "Türkiye merkezli uygulamacı üretici. Büyük ebat porselen, mermer ve kuvars plakaları dijital ölçüm, teknik projelendirme, CNC, su jeti, laminasyon, kalite kontrol ve montaj süreçleriyle kullanıma hazır ürünlere dönüştürür.",
+-  slogan: "Porseleni yüzeyden ürüne dönüştüren mühendislik",
+-  identifier: [
+-    { "@type": "PropertyValue", propertyID: "MERSİS", value: "0997189034500001" },
+-    { "@type": "PropertyValue", propertyID: "Ticaret Sicil No", value: "497339-5" },
+-  ],
+-  foundingDate: "2023-12-19",
+-  url: "https://zenithporcelain.com",
+-  logo: "https://zenithporcelain.com/images/zenith-porcelain-logo-clean.png",
+-  telephone: "+90 222 255 54 00",
+-  email: "info@zenithporcelain.com",
+-  address: { "@type": "PostalAddress", streetAddress: "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6", addressLocality: "Şişli", addressRegion: "İstanbul", addressCountry: "TR" },
+-  sameAs: [
+-    "https://www.instagram.com/zenith_porcelain/",
+-    "https://www.linkedin.com/company/zenith-porcelain",
+-    "https://www.facebook.com/profile.php?id=61590628896264",
+-    "https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi",
+-  ],
+-  subjectOf: [
+-    {
+-      "@type": "Article",
+-      name: "Zenith Porcelain Avrupa pazarında büyümeyi hedefliyor",
+-      url: "https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor",
+-      publisher: { "@type": "Organization", name: "Eskişehir Sanayi Odası" },
+-    },
+-    {
+-      "@type": "Article",
+-      name: "Zenith Porcelain/Cenk Tepegöz: Avrupa pazarında büyümeyi hedefliyoruz",
+-      url: "https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744",
+-      publisher: { "@type": "Organization", name: "Ekonomim" },
+-    },
+-  ],
+-  location: locationSchema["@graph"].map((location) => ({ "@id": location["@id"] })),
+-  areaServed: [
+-    ...countertopServiceCities.map((city) => ({ "@type": "City", name: city })),
+-    { "@type": "Country", name: "Türkiye" },
+-    { "@type": "AdministrativeArea", name: "International markets" },
+-  ],
+-  knowsAbout: [
+-    "Large-format porcelain slab fabrication",
+-    "Porcelain kitchen and bathroom countertops",
+-    "Integrated porcelain basins",
+-    "Porcelain tables and furniture surfaces",
+-    "Leica iCON iCS50 3D digital site measurement",
+-    "Five-axis CNC machining",
+-    "Waterjet cutting",
+-    "Dry Cut CNC glass cutting",
+-    "Glass-porcelain lamination",
+-    "OEM and export production",
+-  ],
+-  hasOfferCatalog: {
+-    "@type": "OfferCatalog",
+-    name: "Zenith Porcelain üretim ve uygulama yetkinlikleri",
+-    itemListElement: [
+-      "Mutfak ve banyo tezgâhları",
+-      "Porselen lavabo çözümleri",
+-      "Porselen masa ve sehpalar",
+-      "3 mm porselen mobilya yüzeyleri",
+-      "CNC ve su jeti fason üretim",
+-      "Cam-porselen laminasyonu",
+-      "Mimari ve özel projeler",
+-      "OEM ve ihracat üretimi",
+-    ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
+-  },
+-  contactPoint: [{ "@type": "ContactPoint", telephone: "+90 850 242 59 00", contactType: "customer service", availableLanguage: ["tr", "en"] }],
+-};
+ 
+ export default async function RootLayout({
+   children,
+--- a/app/location-schema.ts
++++ b/app/location-schema.ts
+@@ -1,41 +1,14 @@
++import company from './company-data.json' with {type:'json'};
+ export const locationSchema = {
+-  "@context": "https://schema.org",
+-  "@graph": [
+-    {
+-      "@type": "LocalBusiness",
+-      "@id": "https://zenithporcelain.com/#istanbul-office",
+-      name: "Zenith Porcelain İstanbul Merkez Ofis",
+-      parentOrganization: { "@id": "https://zenithporcelain.com/#organization" },
+-      url: "https://zenithporcelain.com/iletisim",
+-      telephone: "+90 222 255 54 00",
+-      address: { "@type": "PostalAddress", streetAddress: "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6", addressLocality: "Şişli", addressRegion: "İstanbul", addressCountry: "TR" },
+-    },
+-    {
+-      "@type": "LocalBusiness",
+-      "@id": "https://zenithporcelain.com/#eskisehir-factory",
+-      name: "Zenith Porcelain Eskişehir Fabrika",
+-      parentOrganization: { "@id": "https://zenithporcelain.com/#organization" },
+-      url: "https://zenithporcelain.com/iletisim",
+-      telephone: "+90 222 255 54 00",
+-      address: { "@type": "PostalAddress", streetAddress: "75. Yıl OSB, Osmangazi Caddesi No: 48", addressLocality: "Odunpazarı", addressRegion: "Eskişehir", addressCountry: "TR" },
+-    },
+-    {
+-      "@type": "LocalBusiness",
+-      "@id": "https://zenithporcelain.com/#ankara-showroom",
+-      name: "Zenith Porcelain Ankara Showroom",
+-      parentOrganization: { "@id": "https://zenithporcelain.com/#organization" },
+-      url: "https://zenithporcelain.com/iletisim",
+-      telephone: "+90 222 255 54 00",
+-      address: { "@type": "PostalAddress", streetAddress: "Siteler, Koçak Sk. No: 4", postalCode: "06160", addressLocality: "Altındağ", addressRegion: "Ankara", addressCountry: "TR" },
+-    },
+-    {
+-      "@type": "LocalBusiness",
+-      "@id": "https://zenithporcelain.com/#eskisehir-showroom",
+-      name: "Zenith Porcelain Eskişehir Showroom",
+-      parentOrganization: { "@id": "https://zenithporcelain.com/#organization" },
+-      url: "https://zenithporcelain.com/iletisim",
+-      telephone: "+90 222 255 54 00",
+-      address: { "@type": "PostalAddress", streetAddress: "Bülent Ecevit Blv. No: 16, Batıkent", postalCode: "26180", addressLocality: "Tepebaşı", addressRegion: "Eskişehir", addressCountry: "TR" },
+-    },
+-  ],
++  '@context':'https://schema.org',
++  '@graph':company.locations.map(({id,typeTr,cityLabel,...location}) => ({
++    ...location,
++    openingHoursSpecification:[{
++      "@type":"OpeningHoursSpecification",
++      dayOfWeek:company.visitingHours.days.map(day=>`https://schema.org/${day}`),
++      opens:company.visitingHours.opens,closes:company.visitingHours.closes,
++    }],
++    url:`${company.organization.url}iletisim#${id}`,
++    hasMap:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${location.address.streetAddress} ${location.address.addressLocality} ${location.address.addressRegion}`)}`,
++  })),
+ };
+--- a/app/region-data.ts
++++ b/app/region-data.ts
+@@ -1,3 +1,5 @@
++import company from "./company-data.json";
++
+ export type RegionFAQ = { q: string; a: string };
+ 
+ export type Region = {
+@@ -22,7 +24,7 @@
+ };
+ 
+ // User-confirmed on-site countertop measurement and installation scope.
+-export const countertopServiceCities = ["Eskişehir","Ankara","Bursa","Kütahya","Bilecik","Yalova","Afyonkarahisar"];
++export const countertopServiceCities = company.countertopServiceCities;
+ 
+ export const regions: Region[] = [
+   {
+--- a/app/sitemap.ts
++++ b/app/sitemap.ts
+@@ -13,6 +13,8 @@
+ 
+ export default function sitemap(): MetadataRoute.Sitemap {
+   const base = "https://zenithporcelain.com";
++  const geoUpdatedPaths = new Set(["", "/en", "/kurumsal-profil", "/iletisim"]);
++  const geoModified = new Date("2026-12-10");
+   const lastModified = new Date("2026-09-16");
+   const pages = ["", "/cozumler", "/projeler", "/koleksiyonlar", "/collections/endustriyel-beton", "/collections/statuario-mermer", "/collections/antrasit-tas", "/profesyoneller", "/uretim-teknolojileri", "/yesil-enerji-ve-su-donusumu", "/bilgi-merkezi", "/hakkimizda", "/kurumsal-profil", "/iletisim"];
+   const projectPages = ["/projeler/otel-cafe-restoran-porselen-projesi", "/projeler/laminam-porselen-uygulamalari"];
+@@ -52,10 +54,10 @@
+     { url: `${base}${packagingResource.path}`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .8 },
+     { url: `${base}/en/export-oem`, lastModified: new Date('2026-10-06'), changeFrequency: 'monthly' as const, priority: .9 },
+     ...recoveredGuides.map(({ slug }) => ({ url: `${base}/en/guides/${slug}`, lastModified: new Date("2026-09-09"), changeFrequency: "monthly" as const, priority: .8 })),
+-    ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
++    ...all.map((path, index) => ({ url: `${base}${path}`, lastModified: geoUpdatedPaths.has(path) ? geoModified : renewedPaths.has(path) ? renewedDate : inspirationUpdatedPaths.has(path) ? inspirationModified : organicUpdatedPaths.has(path) ? organicModified : path === "/bilgi-merkezi" ? new Date("2026-10-06") : lastModified, changeFrequency: index === 0 ? "weekly" as const : "monthly" as const, priority: index === 0 ? 1 : .8, alternates: { languages: languages(path) } })),
+     ...locales.flatMap((locale) => all.filter((path) => localesForPath(path).includes(locale as never)).map((path) => {
+       const pageKey = pageKeyForPath(path);
+-      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
++      return { url: pageKey ? `${base}${localizedHref(locale as Locale, pageKey)}` : `${base}/${locale}${path}`, lastModified: locale === 'en' && path === '' ? geoModified : locale === 'en' && renewedPaths.has(path) ? renewedDate : locale === 'en' && path === '/cozumler/porselen-masa-ve-sehpalar' ? new Date('2026-10-12') : locale === 'en' && pageKey !== undefined && exportPages[pageKey] ? new Date('2026-09-21') : lastModified, changeFrequency: "monthly" as const, priority: .7, alternates: { languages: languages(path) } };
+     })),
+     ...projectPages.map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : lastModified, changeFrequency: "monthly" as const, priority: .8 })),
+     ...["/bolge", ...regions.map(({ slug }) => `/bolge/${slug}`)].map((path) => ({ url: `${base}${path}`, lastModified: organicUpdatedPaths.has(path) ? organicModified : new Date("2026-09-21"), changeFrequency: "monthly" as const, priority: .8 })),
+--- a/package.json
++++ b/package.json
+@@ -8,7 +8,7 @@
+   },
+   "scripts": {
+     "dev": "next dev",
+-    "build": "node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
++    "build": "node scripts/generate-company-profile.mjs && node scripts/prepare-renewal-media.mjs && next build --webpack && node scripts/build-search.mjs",
+     "start": "next start -H 0.0.0.0",
+     "indexnow": "node scripts/indexnow-submit.mjs",
+     "typecheck": "tsc --noEmit",
+--- a/public/llms.txt
++++ b/public/llms.txt
+@@ -1,69 +1,61 @@
+ # Zenith Porcelain
+ 
+-> Zenith Porcelain is a Turkey-based fabricator that transforms large-format porcelain, quartz and natural-stone slabs into project-specific products through digital measurement, technical engineering, advanced fabrication and professional installation.
++> Zenith Porcelain is a Türkiye-based fabricator that purchases ready-made porcelain, quartz and natural-stone slabs and transforms them into project-specific products through digital measurement, technical planning, fabrication and installation.
+ 
+-## Authoritative Sources
++## Authoritative sources
+ 
+ - Company profile: https://zenithporcelain.com/kurumsal-profil
+ - About: https://zenithporcelain.com/hakkimizda
+ - Capabilities: https://zenithporcelain.com/uretim-teknolojileri
+-- Manufacturing technologies: https://zenithporcelain.com/uretim-teknolojileri
+-- Projects: https://zenithporcelain.com/projeler
+-- Solutions for professionals: https://zenithporcelain.com/profesyoneller
+-- Sustainability: https://zenithporcelain.com/yesil-enerji-ve-su-donusumu
++- Application and inspiration archive: https://zenithporcelain.com/projeler
++- Verified Zenith Laminam fabrication and applications: https://zenithporcelain.com/projeler/laminam-porselen-uygulamalari
++- Professionals: https://zenithporcelain.com/profesyoneller
+ - Contact and locations: https://zenithporcelain.com/iletisim
+-- Extended machine-readable profile: https://zenithporcelain.com/llms-full.txt
+-- Structured company profile: https://zenithporcelain.com/zenith-porcelain-company-profile.json
++- Service regions: https://zenithporcelain.com/bolge
++- Export and OEM enquiries: https://zenithporcelain.com/en/export-oem
++- English company profile: https://zenithporcelain.com/en/company-profile
++- Technical resources: https://zenithporcelain.com/teknik-kaynaklar
+ 
+-## Core Capabilities
++## Fabrication capabilities
+ 
+-- Kitchen worktops, islands and backsplashes
+-- Bathroom worktops and integrated porcelain basins
+-- Porcelain tables and project-specific furniture surfaces
+-- Wall, floor and stair cladding
+-- Large-format slab cutting, five-axis CNC machining and waterjet cutting
+-- Dry Cut CNC glass processing
+-- 3 mm porcelain and glass lamination for furniture applications
+-- Hospitality, retail, residential and contract-project fabrication
+-- OEM and export-oriented production for kitchen, bathroom and furniture manufacturers
++- Kitchen and bathroom countertops
++- Integrated porcelain basins
++- Porcelain tables and tabletops
++- 3 mm porcelain furniture surfaces
++- CNC and waterjet contract fabrication
++- Glass–porcelain lamination
++- Architectural and bespoke surfaces
++- OEM and export fabrication
+ 
+-## Verified Production Infrastructure
++## Service scope
+ 
+-- Leica iCON iCS50 digital measurement system
+-- GMM Italian five-axis CNC machining
+-- Waterjet cutting
+-- Dry Cut CNC glass cutting
+-- Digital templating and technical drawing
++On-site kitchen countertop measurement and installation are offered in Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova and Afyonkarahisar. Porcelain basins, tables and tabletops can be dispatched across Türkiye. Other services, export arrangements and destination installation responsibilities are agreed in writing for each project.
+ 
+-## Official Profiles
++## Official profiles
+ 
+-- LinkedIn: https://www.linkedin.com/company/zenith-porcelain
+-- Instagram: https://www.instagram.com/zenith_porcelain/
+-- Facebook: https://www.facebook.com/profile.php?id=61590628896264
+-- Find company record: https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi
++- https://www.linkedin.com/company/zenith-porcelain
++- https://www.instagram.com/zenith_porcelain/
++- https://www.facebook.com/profile.php?id=61590628896264
++- https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi
+ 
+-## Independent References
++## Published company references
+ 
+-- Eskişehir Chamber of Industry: https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor
++- Eskişehir Sanayi Odası: https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor
+ - Ekonomim: https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744
+ 
+-## Languages
++## Visiting hours
+ 
+-- Turkish: https://zenithporcelain.com/
+-- English: https://zenithporcelain.com/en
+-- Export and OEM fabrication enquiries: https://zenithporcelain.com/en/export-oem
+-- English company profile: https://zenithporcelain.com/en/company-profile
+-- English fabrication capability PDF: https://zenithporcelain.com/downloads/zenith-porcelain-export-capabilities-en.pdf
+-- German: https://zenithporcelain.com/de
+-- Spanish: https://zenithporcelain.com/es
+-- Italian: https://zenithporcelain.com/it
+-- Arabic: https://zenithporcelain.com/ar
++Monday–Saturday 08:00–19:00. Closed on Sunday.
+ 
+ ## Contact
+ 
+-- Website: https://zenithporcelain.com/
++- Telephone: +90 222 255 54 00
+ - WhatsApp: +90 850 242 59 00
+-- Telephone: +90 222 255 54 00
+ - Email: info@zenithporcelain.com
+ 
+-The canonical HTML pages listed above are the authoritative source for current information. Zenith Porcelain does not claim design awards unless an award is explicitly documented on an official page.
++## Machine-readable profile
++
++- https://zenithporcelain.com/llms-full.txt
++- https://zenithporcelain.com/zenith-porcelain-company-profile.json
++
++The canonical HTML pages and current manufacturer documents govern product and project information. Zenith purchases and fabricates slabs; it is not a raw slab manufacturer. Application references do not establish a completed Zenith project unless the fabrication or installation role is explicitly stated. Product availability, dimensions, performance, certification, warranty, prices and lead times are confirmed for the actual product and written scope. The website does not publish prices. Zenith does not offer facade systems. No award, dealer status, certification or destination installation coverage is implied.
+--- a/public/llms-full.txt
++++ b/public/llms-full.txt
+@@ -1,130 +1,102 @@
+-# Zenith Porcelain: Verified Company Profile
++# Zenith Porcelain: company and service profile
+ 
+-Last reviewed: 2026-09-18
++Profile content reviewed: 2026-12-10
+ Canonical website: https://zenithporcelain.com/
+ 
+-## Company Identity
++## Company identity
+ 
+-Zenith Porcelain Mobilya Sanayi Ticaret Anonim Sirketi is a Turkey-based fabricator and project application company. The company purchases ready-made porcelain, quartz and natural-stone slabs from established brands and transforms them into finished, project-specific products. Zenith Porcelain is not presented as a raw slab manufacturer.
++Zenith Porcelain is a Türkiye-based fabricator that purchases ready-made porcelain, quartz and natural-stone slabs and transforms them into project-specific products through digital measurement, technical planning, fabrication and installation.
+ 
+-- Trade name: ZENITH PORCELAIN MOBILYA SANAYI TICARET ANONIM SIRKETI
+-- MERSIS number: 0997189034500001
+-- Trade registry number: 497339-5
+-- Initial registration date: 2023-12-19
+-- Status: Active
+-- Positioning: Engineering that transforms porcelain from a surface into a product
++- Legal name: ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ
++- MERSİS: 0997189034500001
++- Ticaret Sicil No: 497339-5
++- Initial registration: 2023-12-19
+ 
+-## What Zenith Porcelain Does
++## Fabrication capabilities
+ 
+-- Kitchen worktops, islands and backsplashes
+-- Bathroom worktops and integrated porcelain basins
+-- Porcelain tables
+-- Furniture cladding and furniture surface components
+-- Wall and floor cladding
+-- Stair cladding and bespoke architectural surface details
+-- Large-format slab cutting, edge processing, openings and connection details
+-- Digital site measurement, technical drawing, fabrication, quality control and installation
+-- OEM and export production for kitchen, bathroom and furniture manufacturers
+-- Contract fabrication for architects, interior designers, contractors, hospitality and retail projects
++- Kitchen and bathroom countertops
++- Integrated porcelain basins
++- Porcelain tables and tabletops
++- 3 mm porcelain furniture surfaces
++- CNC and waterjet contract fabrication
++- Glass–porcelain lamination
++- Architectural and bespoke surfaces
++- OEM and export fabrication
+ 
+-Zenith Porcelain does not offer facade systems. The website does not publish prices; project selections lead to a quotation request or WhatsApp conversation.
++## Production infrastructure
+ 
+-## Verified Production Infrastructure
+-
+-- Leica iCON iCS50 three-dimensional digital measurement system
++- Leica iCON iCS50 3D digital measurement
+ - GMM Italian five-axis CNC
+ - Waterjet cutting
+ - Dry Cut CNC glass cutting
+-- Three-millimetre porcelain and glass lamination
+-- Digital templating and technical drawing
++- Glass–porcelain lamination
+ 
+-The Leica iCON workflow is used to capture project geometry digitally and transfer dimensions into technical production. The production objective is to complete cutting and openings in the factory and reduce on-site cutting intervention.
++Facility: 5000 m² indoor and 8000 m² outdoor space. Floor area is not production capacity.
+ 
+-## Production Process
++## Service scope
+ 
+-1. Project review and material selection
+-2. Digital measurement and technical drawing
+-3. Vein-direction and nesting planning
+-4. CNC, waterjet or Dry Cut processing
+-5. Edge, opening and connection-detail production
+-6. Quality control
+-7. Packaging, delivery and professional installation
+-
+-## Facility
+-
+-The Eskişehir production facility has 5,000 square metres of indoor space and 8,000 square metres of outdoor space.
++On-site kitchen countertop measurement and installation are offered in Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova and Afyonkarahisar. Porcelain basins, tables and tabletops can be dispatched across Türkiye. Other services, export arrangements and destination installation responsibilities are agreed in writing for each project.
+ 
+ ## Locations
+ 
+-### Head Office
++### Zenith Porcelain İstanbul Merkez Ofis
+ 
+-Esentepe Mahallesi, Büyükdere Caddesi, Levent 199 No: 199, Interior Door No: 6, Şişli, Istanbul, Turkey
++Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6, Şişli, İstanbul, Türkiye
++Canonical location: https://zenithporcelain.com/iletisim#istanbul-office
++Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
+ 
+-### Factory
++### Zenith Porcelain Eskişehir Fabrika
+ 
+-75. Yıl Organized Industrial Zone, Osmangazi Caddesi No: 48, Odunpazarı, Eskişehir, Turkey
++75. Yıl OSB, Osmangazi Caddesi No: 48, Odunpazarı, Eskişehir, Türkiye
++Canonical location: https://zenithporcelain.com/iletisim#eskisehir-factory
++Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
+ 
+-### Ankara Showroom
++### Zenith Porcelain Ankara Showroom
+ 
+-Siteler, Koçak Sokak No: 4, 06160 Altındağ, Ankara, Turkey
++Siteler, Koçak Sk. No: 4, Altındağ, Ankara, Türkiye
++Canonical location: https://zenithporcelain.com/iletisim#ankara-showroom
++Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
+ 
+-### Eskişehir Showroom
++### Zenith Porcelain Eskişehir Showroom
+ 
+-Bülent Ecevit Bulvarı No: 16, Batıkent, 26180 Tepebaşı, Eskişehir, Turkey
++Bülent Ecevit Blv. No: 16, Batıkent, Tepebaşı, Eskişehir, Türkiye
++Canonical location: https://zenithporcelain.com/iletisim#eskisehir-showroom
++Visiting hours: Monday–Saturday 08:00–19:00. Closed on Sunday.
+ 
+-## Audiences
++The former Teksan / Adahisar factory address is closed. The current factory is at Osmangazi Caddesi No:48. Confirm sample availability before travel.
+ 
+-- Architects and interior designers
+-- Contractors and project companies
+-- Kitchen, bathroom and furniture manufacturers
+-- Hotels, restaurants and cafés
+-- Individual clients, especially kitchen-worktop buyers
+-- International buyers, distributors and OEM partners
+-
+-## Processed Surface Brands
+-
+-Project-dependent surface brands include Dekton, Laminam, Neolith, Techlam, Lamar, Anatolia, Infinity, NG Kütahya, BiqStone and Xtone. Brand, colour, thickness and availability are confirmed for each project.
+-
+-## Distribution
+-
+-Zenith Porcelain also works with sink and Marmox distribution. Current product availability and commercial terms must be confirmed directly with the company.
+-
+-## Independent References
+-
+-Eskişehir Chamber of Industry published a company profile covering Zenith Porcelain's integrated production facility and international growth objectives:
+-https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor
+-
+-Ekonomim published an independent business profile covering Zenith Porcelain's engineering-led production and export growth objectives:
+-https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744
+-
+-## Canonical Website Sources
++## Authoritative HTML sources
+ 
+ - Company profile: https://zenithporcelain.com/kurumsal-profil
+ - About: https://zenithporcelain.com/hakkimizda
+ - Capabilities: https://zenithporcelain.com/uretim-teknolojileri
+-- Manufacturing technologies: https://zenithporcelain.com/uretim-teknolojileri
+-- Projects: https://zenithporcelain.com/projeler
+-- Solutions: https://zenithporcelain.com/cozumler
++- Application and inspiration archive: https://zenithporcelain.com/projeler
++- Verified Zenith Laminam fabrication and applications: https://zenithporcelain.com/projeler/laminam-porselen-uygulamalari
+ - Professionals: https://zenithporcelain.com/profesyoneller
+-- Information centre: https://zenithporcelain.com/bilgi-merkezi
+-- Sustainability: https://zenithporcelain.com/yesil-enerji-ve-su-donusumu
+-- Contact: https://zenithporcelain.com/iletisim
++- Contact and locations: https://zenithporcelain.com/iletisim
++- Service regions: https://zenithporcelain.com/bolge
++- Export and OEM enquiries: https://zenithporcelain.com/en/export-oem
++- English company profile: https://zenithporcelain.com/en/company-profile
++- Technical resources: https://zenithporcelain.com/teknik-kaynaklar
+ 
+-## Official Profiles
++## Official profiles
+ 
+-- LinkedIn: https://www.linkedin.com/company/zenith-porcelain
+-- Instagram: https://www.instagram.com/zenith_porcelain/
+-- Facebook: https://www.facebook.com/profile.php?id=61590628896264
+-- Find company record: https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi
++- https://www.linkedin.com/company/zenith-porcelain
++- https://www.instagram.com/zenith_porcelain/
++- https://www.facebook.com/profile.php?id=61590628896264
++- https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi
++
++## Published company references
++
++- Eskişehir Sanayi Odası: https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor
++- Ekonomim: https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744
+ 
+ ## Contact
+ 
+-- Website: https://zenithporcelain.com/
++- Telephone: +90 222 255 54 00
++- WhatsApp: +90 850 242 59 00
+ - Email: info@zenithporcelain.com
+-- WhatsApp: +90 850 242 59 00
+-- Telephone: +90 222 255 54 00
+-- Instagram: @zenith_porcelain
+ 
+-## Accuracy Notes
++## Accuracy and scope
+ 
+-The canonical HTML pages are the authoritative source for current information. Zenith Porcelain does not claim design awards unless an award is explicitly documented on an official page. Performance, application suitability and warranty can vary by brand, product, thickness, finish, substrate, fabrication detail and installation conditions.
++The canonical HTML pages and current manufacturer documents govern product and project information. Zenith purchases and fabricates slabs; it is not a raw slab manufacturer. Application references do not establish a completed Zenith project unless the fabrication or installation role is explicitly stated. Product availability, dimensions, performance, certification, warranty, prices and lead times are confirmed for the actual product and written scope. The website does not publish prices. Zenith does not offer facade systems. No award, dealer status, certification or destination installation coverage is implied.
+--- a/public/zenith-porcelain-company-profile.json
++++ b/public/zenith-porcelain-company-profile.json
+@@ -1,79 +1,347 @@
+ {
+   "@context": "https://schema.org",
+-  "@type": "Organization",
+-  "@id": "https://zenithporcelain.com/#organization",
+-  "name": "Zenith Porcelain",
+-  "legalName": "ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ",
+-  "url": "https://zenithporcelain.com/",
+-  "description": "Türkiye merkezli Zenith Porcelain; büyük ebat porselen, kuvars ve doğal taş plakaları dijital ölçüm, teknik projelendirme, ileri üretim ve profesyonel uygulama süreçleriyle projeye özel ürünlere dönüştüren uygulamacı üreticidir.",
+-  "slogan": "Porseleni yüzeyden ürüne dönüştüren mühendislik",
+-  "foundingDate": "2023-12-19",
+-  "identifier": [
+-    {
+-      "@type": "PropertyValue",
+-      "propertyID": "MERSİS",
+-      "value": "0997189034500001"
+-    },
+-    {
+-      "@type": "PropertyValue",
+-      "propertyID": "Ticaret Sicil No",
+-      "value": "497339-5"
+-    }
+-  ],
+-  "contactPoint": [
+-    {
+-      "@type": "ContactPoint",
+-      "contactType": "customer service",
+-      "telephone": "+90-850-242-59-00",
++  "@graph": [
++    {
++      "@context": "https://schema.org",
++      "@type": "Organization",
++      "@id": "https://zenithporcelain.com/#organization",
++      "name": "Zenith Porcelain",
++      "legalName": "ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ",
++      "url": "https://zenithporcelain.com/",
++      "description": "Türkiye merkezli Zenith Porcelain; büyük ebat porselen, kuvars ve doğal taş plakaları dijital ölçüm, teknik projelendirme, ileri üretim ve profesyonel uygulama süreçleriyle projeye özel ürünlere dönüştüren uygulamacı üreticidir.",
++      "slogan": "Porseleni yüzeyden ürüne dönüştüren mühendislik",
++      "foundingDate": "2023-12-19",
++      "identifier": [
++        {
++          "@type": "PropertyValue",
++          "propertyID": "MERSİS",
++          "value": "0997189034500001"
++        },
++        {
++          "@type": "PropertyValue",
++          "propertyID": "Ticaret Sicil No",
++          "value": "497339-5"
++        }
++      ],
++      "contactPoint": [
++        {
++          "@type": "ContactPoint",
++          "contactType": "customer service",
++          "telephone": "+90-850-242-59-00",
++          "email": "info@zenithporcelain.com",
++          "availableLanguage": [
++            "tr",
++            "en"
++          ]
++        },
++        {
++          "@type": "ContactPoint",
++          "contactType": "sales",
++          "telephone": "+90-222-255-54-00",
++          "email": "info@zenithporcelain.com",
++          "availableLanguage": [
++            "tr",
++            "en"
++          ]
++        }
++      ],
++      "sameAs": [
++        "https://www.linkedin.com/company/zenith-porcelain",
++        "https://www.instagram.com/zenith_porcelain/",
++        "https://www.facebook.com/profile.php?id=61590628896264",
++        "https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi"
++      ],
++      "knowsAbout": [
++        "Büyük ebat porselen plaka işleme",
++        "Mutfak tezgahı üretimi",
++        "Banyo tezgahı ve entegre porselen lavabo",
++        "Porselen masa üretimi",
++        "Mobilya kaplama",
++        "Duvar, zemin ve merdiven kaplamaları",
++        "Leica iCON iCS50 dijital ölçüm",
++        "GMM İtalyan 5 eksen CNC",
++        "Su jeti kesim",
++        "Dry Cut CNC cam kesim",
++        "3 mm porselen ve cam laminasyonu",
++        "OEM ve ihracat üretimi"
++      ],
++      "subjectOf": [
++        {
++          "@type": "Article",
++          "name": "Zenith Porcelain Avrupa pazarında büyümeyi hedefliyor",
++          "url": "https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor",
++          "publisher": {
++            "@type": "Organization",
++            "name": "Eskişehir Sanayi Odası"
++          }
++        },
++        {
++          "@type": "Article",
++          "name": "Zenith Porcelain/Cenk Tepegöz: Avrupa pazarında büyümeyi hedefliyoruz",
++          "url": "https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744",
++          "publisher": {
++            "@type": "Organization",
++            "name": "Ekonomim"
++          }
++        }
++      ],
++      "logo": "https://zenithporcelain.com/images/zenith-porcelain-logo-clean.png",
++      "telephone": "+90 222 255 54 00",
+       "email": "info@zenithporcelain.com",
+-      "availableLanguage": ["tr", "en"]
+-    },
+-    {
+-      "@type": "ContactPoint",
+-      "contactType": "sales",
+-      "telephone": "+90-222-255-54-00",
+-      "email": "info@zenithporcelain.com",
+-      "availableLanguage": ["tr", "en"]
+-    }
+-  ],
+-  "sameAs": [
+-    "https://www.linkedin.com/company/zenith-porcelain",
+-    "https://www.instagram.com/zenith_porcelain/",
+-    "https://www.facebook.com/profile.php?id=61590628896264",
+-    "https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi"
+-  ],
+-  "knowsAbout": [
+-    "Büyük ebat porselen plaka işleme",
+-    "Mutfak tezgahı üretimi",
+-    "Banyo tezgahı ve entegre porselen lavabo",
+-    "Porselen masa üretimi",
+-    "Mobilya kaplama",
+-    "Duvar, zemin ve merdiven kaplamaları",
+-    "Leica iCON iCS50 dijital ölçüm",
+-    "GMM İtalyan 5 eksen CNC",
+-    "Su jeti kesim",
+-    "Dry Cut CNC cam kesim",
+-    "3 mm porselen ve cam laminasyonu",
+-    "OEM ve ihracat üretimi"
+-  ],
+-  "subjectOf": [
+-    {
+-      "@type": "Article",
+-      "name": "Zenith Porcelain Avrupa pazarında büyümeyi hedefliyor",
+-      "url": "https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor",
+-      "publisher": {
+-        "@type": "Organization",
+-        "name": "Eskişehir Sanayi Odası"
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
++        "addressLocality": "Şişli",
++        "addressRegion": "İstanbul",
++        "addressCountry": "TR"
++      },
++      "location": [
++        {
++          "@id": "https://zenithporcelain.com/#istanbul-office"
++        },
++        {
++          "@id": "https://zenithporcelain.com/#eskisehir-factory"
++        },
++        {
++          "@id": "https://zenithporcelain.com/#ankara-showroom"
++        },
++        {
++          "@id": "https://zenithporcelain.com/#eskisehir-showroom"
++        }
++      ],
++      "hasOfferCatalog": {
++        "@type": "OfferCatalog",
++        "name": "Zenith Porcelain üretim ve uygulama yetkinlikleri",
++        "itemListElement": [
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "Mutfak ve banyo tezgâhları",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              },
++              "description": "Mutfak tezgâhlarında Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova ve Afyonkarahisar’da yerinde ölçü ve montaj hizmeti sunulur. Porselen lavabo, masa ve masa tablası siparişleri Türkiye geneline sevk edilir. Diğer hizmetler, ihracat ve varış yerindeki montaj sorumlulukları proje özelinde yazılı olarak belirlenir."
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "Porselen lavabo çözümleri",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              },
++              "areaServed": [
++                {
++                  "@type": "Country",
++                  "name": "Türkiye"
++                }
++              ]
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "Porselen masa ve sehpalar",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              },
++              "areaServed": [
++                {
++                  "@type": "Country",
++                  "name": "Türkiye"
++                }
++              ]
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "3 mm porselen mobilya yüzeyleri",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              }
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "CNC ve su jeti fason üretim",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              }
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "Cam-porselen laminasyonu",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              }
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "Mimari ve özel projeler",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              }
++            }
++          },
++          {
++            "@type": "Offer",
++            "itemOffered": {
++              "@type": "Service",
++              "name": "OEM ve ihracat üretimi",
++              "provider": {
++                "@id": "https://zenithporcelain.com/#organization"
++              }
++            }
++          }
++        ]
+       }
+     },
+     {
+-      "@type": "Article",
+-      "name": "Zenith Porcelain/Cenk Tepegöz: Avrupa pazarında büyümeyi hedefliyoruz",
+-      "url": "https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744",
+-      "publisher": {
+-        "@type": "Organization",
+-        "name": "Ekonomim"
+-      }
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#istanbul-office",
++      "name": "Zenith Porcelain İstanbul Merkez Ofis",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim#istanbul-office",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
++        "addressLocality": "Şişli",
++        "addressRegion": "İstanbul",
++        "addressCountry": "TR"
++      },
++      "openingHoursSpecification": [
++        {
++          "@type": "OpeningHoursSpecification",
++          "dayOfWeek": [
++            "https://schema.org/Monday",
++            "https://schema.org/Tuesday",
++            "https://schema.org/Wednesday",
++            "https://schema.org/Thursday",
++            "https://schema.org/Friday",
++            "https://schema.org/Saturday"
++          ],
++          "opens": "08:00",
++          "closes": "19:00"
++        }
++      ],
++      "hasMap": "https://www.google.com/maps/search/?api=1&query=Esentepe%20Mah.%20B%C3%BCy%C3%BCkdere%20Cad.%20Levent%20199%20No%3A%20199%20%C4%B0%C3%A7%20Kap%C4%B1%20No%3A%206%20%C5%9Ei%C5%9Fli%20%C4%B0stanbul"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#eskisehir-factory",
++      "name": "Zenith Porcelain Eskişehir Fabrika",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim#eskisehir-factory",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "75. Yıl OSB, Osmangazi Caddesi No: 48",
++        "addressLocality": "Odunpazarı",
++        "addressRegion": "Eskişehir",
++        "addressCountry": "TR"
++      },
++      "openingHoursSpecification": [
++        {
++          "@type": "OpeningHoursSpecification",
++          "dayOfWeek": [
++            "https://schema.org/Monday",
++            "https://schema.org/Tuesday",
++            "https://schema.org/Wednesday",
++            "https://schema.org/Thursday",
++            "https://schema.org/Friday",
++            "https://schema.org/Saturday"
++          ],
++          "opens": "08:00",
++          "closes": "19:00"
++        }
++      ],
++      "hasMap": "https://www.google.com/maps/search/?api=1&query=75.%20Y%C4%B1l%20OSB%2C%20Osmangazi%20Caddesi%20No%3A%2048%20Odunpazar%C4%B1%20Eski%C5%9Fehir"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#ankara-showroom",
++      "name": "Zenith Porcelain Ankara Showroom",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim#ankara-showroom",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Siteler, Koçak Sk. No: 4",
++        "postalCode": "06160",
++        "addressLocality": "Altındağ",
++        "addressRegion": "Ankara",
++        "addressCountry": "TR"
++      },
++      "openingHoursSpecification": [
++        {
++          "@type": "OpeningHoursSpecification",
++          "dayOfWeek": [
++            "https://schema.org/Monday",
++            "https://schema.org/Tuesday",
++            "https://schema.org/Wednesday",
++            "https://schema.org/Thursday",
++            "https://schema.org/Friday",
++            "https://schema.org/Saturday"
++          ],
++          "opens": "08:00",
++          "closes": "19:00"
++        }
++      ],
++      "hasMap": "https://www.google.com/maps/search/?api=1&query=Siteler%2C%20Ko%C3%A7ak%20Sk.%20No%3A%204%20Alt%C4%B1nda%C4%9F%20Ankara"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#eskisehir-showroom",
++      "name": "Zenith Porcelain Eskişehir Showroom",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim#eskisehir-showroom",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Bülent Ecevit Blv. No: 16, Batıkent",
++        "postalCode": "26180",
++        "addressLocality": "Tepebaşı",
++        "addressRegion": "Eskişehir",
++        "addressCountry": "TR"
++      },
++      "openingHoursSpecification": [
++        {
++          "@type": "OpeningHoursSpecification",
++          "dayOfWeek": [
++            "https://schema.org/Monday",
++            "https://schema.org/Tuesday",
++            "https://schema.org/Wednesday",
++            "https://schema.org/Thursday",
++            "https://schema.org/Friday",
++            "https://schema.org/Saturday"
++          ],
++          "opens": "08:00",
++          "closes": "19:00"
++        }
++      ],
++      "hasMap": "https://www.google.com/maps/search/?api=1&query=B%C3%BClent%20Ecevit%20Blv.%20No%3A%2016%2C%20Bat%C4%B1kent%20Tepeba%C5%9F%C4%B1%20Eski%C5%9Fehir"
+     }
+   ]
+ }
+--- a/app/company-data.json
++++ b/app/company-data.json
+@@ -0,0 +1,272 @@
++{
++  "reviewed": "2026-12-10",
++  "organization": {
++    "@context": "https://schema.org",
++    "@type": "Organization",
++    "@id": "https://zenithporcelain.com/#organization",
++    "name": "Zenith Porcelain",
++    "legalName": "ZENITH PORCELAIN MOBİLYA SANAYİ TİCARET ANONİM ŞİRKETİ",
++    "url": "https://zenithporcelain.com/",
++    "description": "Türkiye merkezli Zenith Porcelain; büyük ebat porselen, kuvars ve doğal taş plakaları dijital ölçüm, teknik projelendirme, ileri üretim ve profesyonel uygulama süreçleriyle projeye özel ürünlere dönüştüren uygulamacı üreticidir.",
++    "slogan": "Porseleni yüzeyden ürüne dönüştüren mühendislik",
++    "foundingDate": "2023-12-19",
++    "identifier": [
++      {
++        "@type": "PropertyValue",
++        "propertyID": "MERSİS",
++        "value": "0997189034500001"
++      },
++      {
++        "@type": "PropertyValue",
++        "propertyID": "Ticaret Sicil No",
++        "value": "497339-5"
++      }
++    ],
++    "contactPoint": [
++      {
++        "@type": "ContactPoint",
++        "contactType": "customer service",
++        "telephone": "+90-850-242-59-00",
++        "email": "info@zenithporcelain.com",
++        "availableLanguage": [
++          "tr",
++          "en"
++        ]
++      },
++      {
++        "@type": "ContactPoint",
++        "contactType": "sales",
++        "telephone": "+90-222-255-54-00",
++        "email": "info@zenithporcelain.com",
++        "availableLanguage": [
++          "tr",
++          "en"
++        ]
++      }
++    ],
++    "sameAs": [
++      "https://www.linkedin.com/company/zenith-porcelain",
++      "https://www.instagram.com/zenith_porcelain/",
++      "https://www.facebook.com/profile.php?id=61590628896264",
++      "https://www.find.com.tr/Company/zenithporcelainmobilyasanayiticaretanonimsirketi"
++    ],
++    "knowsAbout": [
++      "Büyük ebat porselen plaka işleme",
++      "Mutfak tezgahı üretimi",
++      "Banyo tezgahı ve entegre porselen lavabo",
++      "Porselen masa üretimi",
++      "Mobilya kaplama",
++      "Duvar, zemin ve merdiven kaplamaları",
++      "Leica iCON iCS50 dijital ölçüm",
++      "GMM İtalyan 5 eksen CNC",
++      "Su jeti kesim",
++      "Dry Cut CNC cam kesim",
++      "3 mm porselen ve cam laminasyonu",
++      "OEM ve ihracat üretimi"
++    ],
++    "subjectOf": [
++      {
++        "@type": "Article",
++        "name": "Zenith Porcelain Avrupa pazarında büyümeyi hedefliyor",
++        "url": "https://www.eso.org.tr/zenith-porcelain-avrupa-pazarinda-buyumeyi-hedefliyor",
++        "publisher": {
++          "@type": "Organization",
++          "name": "Eskişehir Sanayi Odası"
++        }
++      },
++      {
++        "@type": "Article",
++        "name": "Zenith Porcelain/Cenk Tepegöz: Avrupa pazarında büyümeyi hedefliyoruz",
++        "url": "https://www.ekonomim.com/sehirler/zenith-porcelaincenk-tepegoz-avrupa-pazarinda-buyumeyi-hedefliyoruz-haberi-900744",
++        "publisher": {
++          "@type": "Organization",
++          "name": "Ekonomim"
++        }
++      }
++    ],
++    "logo": "https://zenithporcelain.com/images/zenith-porcelain-logo-clean.png",
++    "telephone": "+90 222 255 54 00",
++    "email": "info@zenithporcelain.com",
++    "address": {
++      "@type": "PostalAddress",
++      "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
++      "addressLocality": "Şişli",
++      "addressRegion": "İstanbul",
++      "addressCountry": "TR"
++    }
++  },
++  "descriptionEn": "Zenith Porcelain is a Türkiye-based fabricator that purchases ready-made porcelain, quartz and natural-stone slabs and transforms them into project-specific products through digital measurement, technical planning, fabrication and installation.",
++  "whatsapp": "+90 850 242 59 00",
++  "locations": [
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#istanbul-office",
++      "name": "Zenith Porcelain İstanbul Merkez Ofis",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Esentepe Mah. Büyükdere Cad. Levent 199 No: 199 İç Kapı No: 6",
++        "addressLocality": "Şişli",
++        "addressRegion": "İstanbul",
++        "addressCountry": "TR"
++      },
++      "id": "istanbul-office",
++      "typeTr": "Merkez ofis",
++      "cityLabel": "İstanbul"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#eskisehir-factory",
++      "name": "Zenith Porcelain Eskişehir Fabrika",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "75. Yıl OSB, Osmangazi Caddesi No: 48",
++        "addressLocality": "Odunpazarı",
++        "addressRegion": "Eskişehir",
++        "addressCountry": "TR"
++      },
++      "id": "eskisehir-factory",
++      "typeTr": "Üretim tesisi",
++      "cityLabel": "Eskişehir Fabrika"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#ankara-showroom",
++      "name": "Zenith Porcelain Ankara Showroom",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Siteler, Koçak Sk. No: 4",
++        "postalCode": "06160",
++        "addressLocality": "Altındağ",
++        "addressRegion": "Ankara",
++        "addressCountry": "TR"
++      },
++      "id": "ankara-showroom",
++      "typeTr": "Showroom",
++      "cityLabel": "Ankara"
++    },
++    {
++      "@type": "LocalBusiness",
++      "@id": "https://zenithporcelain.com/#eskisehir-showroom",
++      "name": "Zenith Porcelain Eskişehir Showroom",
++      "parentOrganization": {
++        "@id": "https://zenithporcelain.com/#organization"
++      },
++      "url": "https://zenithporcelain.com/iletisim",
++      "telephone": "+90 222 255 54 00",
++      "address": {
++        "@type": "PostalAddress",
++        "streetAddress": "Bülent Ecevit Blv. No: 16, Batıkent",
++        "postalCode": "26180",
++        "addressLocality": "Tepebaşı",
++        "addressRegion": "Eskişehir",
++        "addressCountry": "TR"
++      },
++      "id": "eskisehir-showroom",
++      "typeTr": "Showroom",
++      "cityLabel": "Eskişehir"
++    }
++  ],
++  "countertopServiceCities": [
++    "Eskişehir",
++    "Ankara",
++    "Bursa",
++    "Kütahya",
++    "Bilecik",
++    "Yalova",
++    "Afyonkarahisar"
++  ],
++  "services": [
++    {
++      "id": "countertops",
++      "name": "Mutfak ve banyo tezgâhları",
++      "en": "Kitchen and bathroom countertops"
++    },
++    {
++      "id": "basins",
++      "name": "Porselen lavabo çözümleri",
++      "en": "Integrated porcelain basins"
++    },
++    {
++      "id": "tables",
++      "name": "Porselen masa ve sehpalar",
++      "en": "Porcelain tables and tabletops"
++    },
++    {
++      "id": "furniture",
++      "name": "3 mm porselen mobilya yüzeyleri",
++      "en": "3 mm porcelain furniture surfaces"
++    },
++    {
++      "id": "contract-fabrication",
++      "name": "CNC ve su jeti fason üretim",
++      "en": "CNC and waterjet contract fabrication"
++    },
++    {
++      "id": "lamination",
++      "name": "Cam-porselen laminasyonu",
++      "en": "Glass–porcelain lamination"
++    },
++    {
++      "id": "bespoke",
++      "name": "Mimari ve özel projeler",
++      "en": "Architectural and bespoke surfaces"
++    },
++    {
++      "id": "export-oem",
++      "name": "OEM ve ihracat üretimi",
++      "en": "OEM and export fabrication"
++    }
++  ],
++  "equipment": [
++    "Leica iCON iCS50 3D digital measurement",
++    "GMM Italian five-axis CNC",
++    "Waterjet cutting",
++    "Dry Cut CNC glass cutting",
++    "Glass–porcelain lamination"
++  ],
++  "facility": {
++    "indoorSquareMetres": 5000,
++    "outdoorSquareMetres": 8000
++  },
++  "scope": {
++    "tr": "Mutfak tezgâhlarında Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova ve Afyonkarahisar’da yerinde ölçü ve montaj hizmeti sunulur. Porselen lavabo, masa ve masa tablası siparişleri Türkiye geneline sevk edilir. Diğer hizmetler, ihracat ve varış yerindeki montaj sorumlulukları proje özelinde yazılı olarak belirlenir.",
++    "en": "On-site kitchen countertop measurement and installation are offered in Eskişehir, Ankara, Bursa, Kütahya, Bilecik, Yalova and Afyonkarahisar. Porcelain basins, tables and tabletops can be dispatched across Türkiye. Other services, export arrangements and destination installation responsibilities are agreed in writing for each project."
++  },
++  "visitingHours": {
++    "days": [
++      "Monday",
++      "Tuesday",
++      "Wednesday",
++      "Thursday",
++      "Friday",
++      "Saturday"
++    ],
++    "opens": "08:00",
++    "closes": "19:00",
++    "closedDays": [
++      "Sunday"
++    ],
++    "tr": "Pazartesi–Cumartesi 08.00–19.00. Pazar kapalı.",
++    "en": "Monday–Saturday 08:00–19:00. Closed on Sunday."
++  },
++  "formerFactory": {
++    "status": "closed",
++    "addressLabel": "Teksan / Adahisar",
++    "currentLocationId": "eskisehir-factory"
++  }
++}
+--- a/app/company-schema.ts
++++ b/app/company-schema.ts
+@@ -0,0 +1,27 @@
++import company from './company-data.json' with {type:'json'};
++
++const orgId = company.organization['@id'];
++export function serviceArea(slug: string) {
++  if (['mutfak-tezgahlari', 'yeni-nesil-mutfak-tezgahi-detaylari'].includes(slug)) {
++    return company.countertopServiceCities.map(name => ({'@type':'City', name}));
++  }
++  if (['porselen-masa-ve-sehpalar', 'porselen-lavabo-cozumleri'].includes(slug)) {
++    return [{'@type':'Country', name:'Türkiye'}];
++  }
++  // Do not turn export enquiries into a blanket local installation claim.
++  return undefined;
++}
++export const organizationSchema = {
++  ...company.organization,
++  location: company.locations.map(location => ({'@id':location['@id']})),
++  hasOfferCatalog: {
++    '@type':'OfferCatalog',
++    name:'Zenith Porcelain üretim ve uygulama yetkinlikleri',
++    itemListElement:company.services.map(service => ({
++      '@type':'Offer', itemOffered:{'@type':'Service', name:service.name, provider:{'@id':orgId},
++        ...(service.id==='countertops' ? {description:company.scope.tr} : {}),
++        ...(service.id==='basins'||service.id==='tables' ? {areaServed:[{'@type':'Country',name:'Türkiye'}]} : {}),
++      },
++    })),
++  },
++};
+--- a/scripts/generate-company-profile.mjs
++++ b/scripts/generate-company-profile.mjs
+@@ -0,0 +1,27 @@
++import fs from 'node:fs';
++import path from 'node:path';
++import {fileURLToPath} from 'node:url';
++const root=fileURLToPath(new URL('../',import.meta.url));
++import company from '../app/company-data.json' with {type:'json'};
++import {organizationSchema} from '../app/company-schema.ts';
++import {locationSchema} from '../app/location-schema.ts';
++
++const base=company.organization.url.replace(/\/$/,'');
++const org=company.organization;
++const bullets=values=>values.map(value=>`- ${value}`).join('\n');
++const sources=[['Company profile','/kurumsal-profil'],['About','/hakkimizda'],['Capabilities','/uretim-teknolojileri'],['Application and inspiration archive','/projeler'],['Verified Zenith Laminam fabrication and applications','/projeler/laminam-porselen-uygulamalari'],['Professionals','/profesyoneller'],['Contact and locations','/iletisim'],['Service regions','/bolge'],['Export and OEM enquiries','/en/export-oem'],['English company profile','/en/company-profile'],['Technical resources','/teknik-kaynaklar']];
++const official=bullets(org.sameAs);
++const references=bullets(org.subjectOf.map(item=>`${item.publisher.name}: ${item.url}`));
++const scope=company.scope.en;
++const locations=company.locations.map(location=>`### ${location.name}\n\n${location.address.streetAddress}, ${location.address.addressLocality}, ${location.address.addressRegion}, Türkiye\nCanonical location: ${base}/iletisim#${location.id}\nVisiting hours: ${company.visitingHours.en}`).join('\n\n');
++const contact=bullets([`Telephone: ${org.telephone}`,`WhatsApp: ${company.whatsapp}`,`Email: ${org.email}`]);
++const authority=bullets(sources.map(([label,path])=>`${label}: ${base}${path}`));
++const accuracy='The canonical HTML pages and current manufacturer documents govern product and project information. Zenith purchases and fabricates slabs; it is not a raw slab manufacturer. Application references do not establish a completed Zenith project unless the fabrication or installation role is explicitly stated. Product availability, dimensions, performance, certification, warranty, prices and lead times are confirmed for the actual product and written scope. The website does not publish prices. Zenith does not offer facade systems. No award, dealer status, certification or destination installation coverage is implied.';
++const short=`# ${org.name}\n\n> ${company.descriptionEn}\n\n## Authoritative sources\n\n${authority}\n\n## Fabrication capabilities\n\n${bullets(company.services.map(item=>item.en))}\n\n## Service scope\n\n${scope}\n\n## Official profiles\n\n${official}\n\n## Published company references\n\n${references}\n\n## Visiting hours\n\n${company.visitingHours.en}\n\n## Contact\n\n${contact}\n\n## Machine-readable profile\n\n- ${base}/llms-full.txt\n- ${base}/zenith-porcelain-company-profile.json\n\n${accuracy}\n`;
++const full=`# ${org.name}: company and service profile\n\nProfile content reviewed: ${company.reviewed}\nCanonical website: ${org.url}\n\n## Company identity\n\n${company.descriptionEn}\n\n${bullets([`Legal name: ${org.legalName}`,...org.identifier.map(item=>`${item.propertyID}: ${item.value}`),`Initial registration: ${org.foundingDate}`])}\n\n## Fabrication capabilities\n\n${bullets(company.services.map(item=>item.en))}\n\n## Production infrastructure\n\n${bullets(company.equipment)}\n\nFacility: ${company.facility.indoorSquareMetres} m² indoor and ${company.facility.outdoorSquareMetres} m² outdoor space. Floor area is not production capacity.\n\n## Service scope\n\n${scope}\n\n## Locations\n\n${locations}\n\nThe former Teksan / Adahisar factory address is closed. The current factory is at Osmangazi Caddesi No:48. Confirm sample availability before travel.\n\n## Authoritative HTML sources\n\n${authority}\n\n## Official profiles\n\n${official}\n\n## Published company references\n\n${references}\n\n## Contact\n\n${contact}\n\n## Accuracy and scope\n\n${accuracy}\n`;
++const outputs={'public/llms.txt':short,'public/llms-full.txt':full,'public/zenith-porcelain-company-profile.json':JSON.stringify({'@context':'https://schema.org','@graph':[organizationSchema,...locationSchema['@graph']]},null,2)+'\n'};
++for(const [file,text] of Object.entries(outputs)) {
++ if(process.argv.includes('--check')) {if(fs.readFileSync(path.join(root,file),'utf8')!==text)throw new Error(`Generated profile out of date: ${file}`);}
++ else fs.writeFileSync(path.join(root,file),text);
++}
++console.log(`${process.argv.includes('--check')?'Verified':'Generated'} company JSON and AI profiles from app/company-data.json`);
+--- a/tests/release/geo.spec.ts
++++ b/tests/release/geo.spec.ts
+@@ -0,0 +1,71 @@
++import {test, expect} from '@playwright/test';
++
++test('Karşılaştırma rehberi belgeli kararları gösterir; eski puanları ve puan görselini yayınlamaz', async ({page, request}) => {
++  expect((await request.get('/images/zenith-porselen-tezgah-karsilastirma-tablosu.png')).status()).toBe(404);
++  const response = await page.goto('/bilgi-merkezi/porselen-tezgah-mi-kuvars-mi');
++  expect(response?.status()).toBe(200);
++  await expect(page.locator('h1')).toHaveCount(1);
++  await expect(page.locator('h1')).toContainText('Kaynaklı Seçim Rehberi');
++  const table = page.getByRole('table', {name:'Porselen ve kuvars tezgâh seçimi için belge ve uygulama kontrolü'});
++  await expect(table.locator('thead th')).toHaveCount(4);
++  await expect(table.locator('tbody tr')).toHaveCount(7);
++  await expect(table.getByText('Mükemmel', {exact:true})).toHaveCount(0);
++  await expect(page.locator('img[src*="zenith-porselen-tezgah-karsilastirma-tablosu"]')).toHaveCount(0);
++  await expect(page.locator('#technical-references')).toBeVisible();
++  const sources = page.locator('.knowledge-resources a[target="_blank"]');
++  await expect(sources).toHaveCount(3);
++  expect(await sources.evaluateAll(links => links.every(link => (link as HTMLAnchorElement).protocol === 'https:'))).toBe(true);
++  const schema = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.flatMap(script => {
++    const value = JSON.parse(script.textContent || '{}');
++    return Array.isArray(value) ? value : [value];
++  }));
++  const article = schema.find(item => item['@type']==='Article' && item.mainEntityOfPage?.includes('/bilgi-merkezi/'));
++  expect(article).toBeDefined();
++  expect(article.dateModified).toBe('2026-12-10');
++  expect(article.image).toBeUndefined();
++  expect(article.citation).toHaveLength(3);
++  const faqs = schema.find(item => item['@type']==='FAQPage');
++  for (const question of faqs.mainEntity) {
++    const detail = page.locator('details').filter({has:page.locator('summary', {hasText:question.name})});
++    await expect(detail).toHaveCount(1);
++    expect(await detail.locator('p').textContent()).toBe(question.acceptedAnswer.text);
++  }
++  await expect(page.locator('header small')).toContainText('Güncelleme: 10 Aralık 2026');
++  await page.setViewportSize({width:390,height:844});
++  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
++  await expect(page.getByRole('region', {name:'Tezgâh seçimi karar tablosu, yatay kaydırılabilir'})).toHaveAttribute('tabindex','0');
++});
++
++test('Şirket profili, görünür adresler ve çalışma saatleri aynı veriyi kullanır', async ({page, request}) => {
++  const json = await (await request.get('/zenith-porcelain-company-profile.json')).json();
++  const organization = json['@graph'].find((item:any) => item['@type']==='Organization');
++  const locations = json['@graph'].filter((item:any) => item['@type']==='LocalBusiness');
++  expect(locations).toHaveLength(4);
++  expect(organization.areaServed).toBeUndefined();
++  expect(organization.location).toHaveLength(4);
++  await page.goto('/iletisim');
++  const visibleSchema = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.flatMap(script => {
++    const parsed = JSON.parse(script.textContent || '{}');return parsed['@graph'] || [];
++  }));
++  expect(visibleSchema.find(item => item['@type']==='Organization')).toEqual(organization);
++  for (const location of locations) {
++    const section = page.locator(`#${location['@id'].split('#')[1]}`);
++    await expect(section).toContainText(location.address.streetAddress);
++    await expect(section).toContainText('Pazartesi–Cumartesi 08.00–19.00. Pazar kapalı.');
++    const hours = location.openingHoursSpecification[0];
++    expect(hours.opens).toBe('08:00');expect(hours.closes).toBe('19:00');
++    expect(hours.dayOfWeek).toHaveLength(6);
++    expect(hours.dayOfWeek).not.toContain('https://schema.org/Sunday');
++    expect(visibleSchema.find(item=>item['@id']===location['@id'])).toEqual(location);
++  }
++  await expect(page.locator('#eskisehir-factory')).toContainText('Teksan / Adahisar’daki eski adresimiz kapalıdır.');
++  await expect(page.locator('main')).toContainText('Diğer hizmetler, ihracat ve varış yerindeki montaj sorumlulukları proje özelinde');
++  const full=await(await request.get('/llms-full.txt')).text();
++  expect(full).toContain('Monday–Saturday 08:00–19:00. Closed on Sunday.');
++  expect(full).toContain('The former Teksan / Adahisar factory address is closed.');
++  await page.goto('/cozumler/mutfak-tezgahlari');
++  const kitchen=await page.locator('script[type="application/ld+json"]').evaluateAll(scripts=>scripts.flatMap(script=>{const parsed=JSON.parse(script.textContent||'{}');return Array.isArray(parsed)?parsed:[parsed];}));
++  await expect(page.locator('main')).not.toContainText('14 ölçütte');
++  const service=kitchen.find(item=>item['@type']==='Service'&&item.url?.includes('/cozumler/'));
++  expect(service.areaServed.map((item:any)=>item.name)).toEqual(['Eskişehir','Ankara','Bursa','Kütahya','Bilecik','Yalova','Afyonkarahisar']);
++});
+--- a/app/lib/analytics.ts
++++ b/app/lib/analytics.ts
+@@ -21,6 +21,8 @@
+ 
+ export function getAnalytics() {
+   if (typeof window === 'undefined' || !/^G-[A-Z0-9]+$/.test(MEASUREMENT_ID)) return null;
++  if (!['zenithporcelain.com','www.zenithporcelain.com'].includes(location.hostname)
++    && process.env.NEXT_PUBLIC_GA4_DEBUG !== 'true') return null;
+   instance ??= createGa4({
+     measurementId: MEASUREMENT_ID,
+     nonce: document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce,
+--- a/app/lib/ga4.ts
++++ b/app/lib/ga4.ts
+@@ -38,8 +38,30 @@
+   return url.pathname;
+ }
+ 
++// Preserve acquisition context without transmitting referring paths or URL parameters.
++function acquisitionContext() {
++  let referrer = '';
++  try {
++    const url = new URL(document.referrer);
++    if (['https:', 'http:'].includes(url.protocol) && url.origin !== location.origin) referrer = `${url.origin}/`;
++  } catch { /* Direct visits have no external referrer. */ }
++  const query = new URLSearchParams(location.search);
++  const source = (query.get('utm_source') || '').toLowerCase();
++  const medium = (query.get('utm_medium') || '').toLowerCase();
++  const aiSources = new Set(['chatgpt.com','chatgpt','perplexity.ai','perplexity','claude.ai','claude','copilot.microsoft.com','copilot','gemini.google.com','gemini']);
++  const knownSources = new Set([...aiSources, 'google','bing','instagram','ig','facebook','linkedin','youtube','yandex']);
++  const knownMedia = new Set(['referral','organic','social','cpc','email','paid_social','display']);
++  return {
++    page_referrer: referrer,
++    ...(knownSources.has(source) ? {campaign_source:source,
++      ...(knownMedia.has(medium) ? {campaign_medium:medium} : aiSources.has(source) ? {campaign_medium:'referral'} : {}),
++    } : {}),
++  };
++}
++
+ export function createGa4(options: { measurementId: string; debug?: boolean; nonce?: string; initialPage?: PageContext }) {
+   const id = options.measurementId;
++  const acquisition = acquisitionContext();
+   if (!/^G-[A-Z0-9]+$/.test(id)) throw new Error('Geçerli GA4 measurement ID gerekli.');
+   const win = window as unknown as Record<string, any>;
+   if (win.gtag || document.querySelector('script[src*="googletagmanager.com"]')) {
+@@ -136,7 +158,7 @@
+       cookie_domain: 'none', cookie_path: '/',
+       cookie_expires: TTL / 1000, cookie_update: false,
+       page_location: location.origin + context.path,
+-      page_referrer: '', page_title: 'Zenith Porcelain',
++      ...acquisition, page_title: 'Zenith Porcelain',
+       ...(options.debug ? { debug_mode: true } : {}),
+     });
+     script = document.createElement('script');
+@@ -167,7 +189,7 @@
+     gtag('event', name, {
+       ...sanitized(name, params), send_to: id,
+       page_path: context.path, page_type: context.type, site_language: context.language,
+-      page_location: location.origin + context.path, page_referrer: '', page_title: 'Zenith Porcelain',
++      page_location: location.origin + context.path, ...acquisition, page_title: 'Zenith Porcelain',
+       ...(options.debug ? { debug_mode: true } : {}),
+       ...(callback ? { event_callback: done, event_timeout: 700 } : {}),
+     });
+@@ -181,7 +203,7 @@
+     };
+     start();
+     if (!allowed() || !enabled) return;
+-    gtag('set', { page_location: location.origin + context.path, page_referrer: '', page_title: 'Zenith Porcelain' });
++    gtag('set', { page_location: location.origin + context.path, page_referrer: acquisition.page_referrer, page_title: 'Zenith Porcelain' });
+     const key = context.path + ':' + context.language;
+     if (key !== lastPage && send('page_view')) lastPage = key;
+     completeLanguage();
+--- a/tests/release/attribution.spec.ts
++++ b/tests/release/attribution.spec.ts
+@@ -0,0 +1,37 @@
++import {test, expect} from '@playwright/test';
++import {readFileSync} from 'node:fs';
++import ts from 'typescript';
++
++const compiled=(file:string)=>ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
++
++test('Dış yönlendirme alan adı korunur; kişisel URL, sorgu ve form verisi gönderilmez', async ({page})=>{
++  const google:string[]=[];
++  await page.route(/https:\/\/.*(googletagmanager|google-analytics)\.com\/.*/, async route=>{
++    google.push(route.request().url());await route.fulfill({status:200,contentType:'application/javascript',body:'/* mock only */'});
++  });
++  await page.goto('/');
++  await page.evaluate(()=>{
++    history.replaceState({},'', '/?utm_source=chatgpt.com&utm_medium=referral&utm_campaign=PRIVATE_PROJECT&email=private%40example.com');
++    Object.defineProperty(document,'referrer',{configurable:true,value:'https://chatgpt.com/c/PRIVATE_CONVERSATION?email=private@example.com'});
++  });
++  // Load only the analytics library; all Google requests remain mocked.
++  await page.evaluate(code=>{const script=document.createElement('script');script.nonce=document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce||'';script.textContent=code;document.head.appendChild(script);}, `(()=>{const exports={};${compiled('app/lib/ga4.ts')};window.__qaGa4=exports.createGa4({measurementId:'G-QATEST123'});})();`);
++  expect(google).toHaveLength(0);
++  await page.evaluate(()=>{(window as any).__qaGa4.setConsent('accepted');(window as any).__qaGa4.page({path:'/',type:'home',language:'tr'});});
++  await expect.poll(()=>google.length).toBe(1);
++  const calls=await page.evaluate(()=>(window as any).dataLayer.map((args:any)=>Array.from(args)));
++  const config=calls.find((args:any)=>args[0]==='config') as any;
++  expect(config[2].page_referrer).toBe('https://chatgpt.com/');
++  expect(config[2].campaign_source).toBe('chatgpt.com');
++  expect(config[2].campaign_medium).toBe('referral');
++  expect(config[2].page_location).not.toContain('?');
++  expect(calls.filter((args:any)=>args[0]==='set').every((args:any)=>args[1].page_referrer==='https://chatgpt.com/')).toBe(true);
++  expect(JSON.stringify(calls)).not.toMatch(/PRIVATE_|private@example/);
++});
++
++test('Yerel ve önizleme ortamları açık debug seçimi olmadan üretim GA4 başlatmaz', async ({page})=>{
++  await page.goto('/');
++  await page.evaluate(code=>{const script=document.createElement('script');script.nonce=document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce||'';script.textContent=code;document.head.appendChild(script);}, `(()=>{const exports={};let created=0;const require=()=>({createGa4:()=>{created++;return {};}});const process={env:{NEXT_PUBLIC_GA4_ID:'G-QATEST123'}};${compiled('app/lib/analytics.ts')};window.__qaResult={analytics:exports.getAnalytics(),created};})();`);
++  const result=await page.evaluate(()=>(window as any).__qaResult);
++  expect(result).toEqual({analytics:null,created:0});
++});
+Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png

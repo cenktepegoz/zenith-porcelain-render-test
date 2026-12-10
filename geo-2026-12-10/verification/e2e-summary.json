@@ -1,0 +1,11 @@
+{
+  "stats": {
+    "startTime": "2026-12-10T07:00:36.912Z",
+    "duration": 6443.03,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "scope": "Local Chrome: navigation, filters, forms, language, search, comparison, company profiles, hours, consent-gated attribution and nonproduction analytics guard. Google requests are mocked for attribution tests."
+}

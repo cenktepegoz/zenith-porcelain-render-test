@@ -1,0 +1,130 @@
+{
+  "baseline_sha256": "7f99642d564e99d4492a1c1b1c697fab20e3b881c591957efcda165a5a8e9a8d",
+  "files": [
+    {
+      "path": "app/[locale]/[[...path]]/page.tsx",
+      "before": "937b57b50882041eaa62381430e0bc9460c320abf292f1df0b6ac7051c7b17ca",
+      "after": "2c110ee2f45ca8f26df983a898b318fce3c787b44a88742b8481fa15e644cc52"
+    },
+    {
+      "path": "app/boffi-interface.css",
+      "before": "484ff5e7e232637a768d7b8a9d3d9e0057564883fd623e46348ea5c26801f3c3",
+      "after": "9d1925ad307604f0e06ed512d9c6262094bdd4329e5440abbb0fe808aab73a62"
+    },
+    {
+      "path": "app/bilgi-merkezi/article-data.ts",
+      "before": "67731006333c71f3e74c8f9d621487f77cc497009173d64132d6061641d97a37",
+      "after": "40bfeae12baa0ae0803cc2df6409312e85dd5b7cf88152d147537cdb57df2adc"
+    },
+    {
+      "path": "app/bilgi-merkezi/[slug]/page.tsx",
+      "before": "0804ac7bd44a644e220f1c30cd70e0d071b67e19a7cef5069e77f6539029a9e4",
+      "after": "bab757fa7f36bfa9dbe4f52320971e5038c888c1d8b8e55ac201085f09611f4a"
+    },
+    {
+      "path": "app/components/renewal/home.tsx",
+      "before": "d173c3db2f4680eeecc5c1d83453c2849227be86c5682f9c13688b8c48de6e2a",
+      "after": "047b36827f4e0341b3b3c450b8c76c33f51f3ac8d1701f943fb3816102751530"
+    },
+    {
+      "path": "app/components/footer.tsx",
+      "before": "9425f94b0b5b20f1766821c4c9761971dee1a9e6a38ce098eea96d226c628ae5",
+      "after": "3c9dbc8de4e627262c9555f47729676e95dbce770ea1251e0aa97fece08e9b08"
+    },
+    {
+      "path": "app/cozumler/[slug]/page.tsx",
+      "before": "38ad7c8d49068b37c75424fb2574356999b81dfe982d840aea262fa2740d52ae",
+      "after": "205c9753c95bedfe08e03181b5bbcddace6fd6a0f5c969235cef3fc6f89cfdf9"
+    },
+    {
+      "path": "app/iletisim/page.tsx",
+      "before": "615d10907d4254cbad91e89083d6b80a12bbe0b1208b9ffcbead7e9c629ce994",
+      "after": "ecdf808187c10fb5cd0c8d7ced65eac9a99158b6e1310b7482a741727346eafe"
+    },
+    {
+      "path": "app/kurumsal-profil/page.tsx",
+      "before": "dc56d06330fd9499e4c6e1d2b2f3c0db5482b3d830e2b0539ad0351c6036669c",
+      "after": "a7fe2dfa0bde6988a0bd7bef6a0e70c2e4f828f23c320e7e4fa0cc6095662dd1"
+    },
+    {
+      "path": "app/layout.tsx",
+      "before": "e4ef0c53ea929c2975aa274352b017525e238c1c1831c9ef7efe2f6d4d43febf",
+      "after": "83f84aa16a7b8e22c94560dfd268b35f9399eb07dd0c25e99894c874ae09771a"
+    },
+    {
+      "path": "app/location-schema.ts",
+      "before": "a96209f0899faf8cef0175ef19b4fd5515c8ca93e473d29441ccac7285d079b3",
+      "after": "ce31f0d6bac5938742394658fa1938ebbb11d80d0532015d068cacc6d9278067"
+    },
+    {
+      "path": "app/region-data.ts",
+      "before": "8111e91141a47f6463ddad34f2596564b8fea461b3a3826d7dcf94e6d0c41aab",
+      "after": "acc10008b952cb78b31c00d02514a124de4c4029dbcfe738f6e45cf5ad17f5ba"
+    },
+    {
+      "path": "app/sitemap.ts",
+      "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
+      "after": "2472e45da34d89f01236e1e9f4f63b0b3c8b017a075de3bfec6a0c6d67f40464"
+    },
+    {
+      "path": "package.json",
+      "before": "8fd4af2dae73081a393e94a46efaf700a1ad8e917783746181322b7eed434b2b",
+      "after": "c23b436984d1248b2283aa02505f049c82c0165e34f856483b5e5c5de25283a2"
+    },
+    {
+      "path": "public/llms.txt",
+      "before": "c1090c5ddc0a1aca2828b049f44d257eb45860c72d0d081528ba53e6ef92b733",
+      "after": "0b38025a7a8db36e9f667207242452faa50181963af8236150df2484fa907dce"
+    },
+    {
+      "path": "public/llms-full.txt",
+      "before": "41b10e1ea094c7b6a608b635702a39efff1bd683135c7a44369d822b914201e1",
+      "after": "f20af5e4a79f1698b17e6e984917f25bca1ef9bb85fb12aab5fc30948fa821a4"
+    },
+    {
+      "path": "public/zenith-porcelain-company-profile.json",
+      "before": "8e85e439f6007773d4e6af9e2873f75d3a691cf0552b2b6b31d67a4506a72fb1",
+      "after": "47255e23e95a0d295f89a12d837d4b2aa90334a5af8e0e11631c49629e185472"
+    },
+    {
+      "path": "app/company-data.json",
+      "before": null,
+      "after": "4d2a26ef82c97195ce7c99222d69dc79400dce9f2158e6c6176e336b8725e377"
+    },
+    {
+      "path": "app/company-schema.ts",
+      "before": null,
+      "after": "0f5fe1150c4e5e4e3ead3f2396cf7b23294aeb908d33b5f196b8c2d2f3b5ffba"
+    },
+    {
+      "path": "scripts/generate-company-profile.mjs",
+      "before": null,
+      "after": "8041b1e839e98b834d08b1a9e9a2af86bd0a5ae1773f509c28551ed880d7de68"
+    },
+    {
+      "path": "tests/release/geo.spec.ts",
+      "before": null,
+      "after": "052e3340582e39e11caad12c4f13493db85ec6c3d1ceedb3a21b5848655a8b71"
+    },
+    {
+      "path": "app/lib/analytics.ts",
+      "before": "dfd6d6f32421cbf2b2e789cd7dcb4eee3957e4a3c70319e9ee3773806645cbef",
+      "after": "6598760c1e181ddd70993b6a8ab3ed79e27662587fe7ca01d00cb87d30e73c67"
+    },
+    {
+      "path": "app/lib/ga4.ts",
+      "before": "b98ffd5dc5e06d82aebff5ff839f874e36ad456ad680e3ffc7dc74024fc0287c",
+      "after": "462549d803f8f53dd1d7f568d5fcd0637987585462f59deac7bf0ef1992c44de"
+    },
+    {
+      "path": "tests/release/attribution.spec.ts",
+      "before": null,
+      "after": "3fdca0a7878c7e6471e34543cc120f3e1d556e9b7e4f38eb084f59e693553683"
+    },
+    {
+      "path": "public/images/zenith-porselen-tezgah-karsilastirma-tablosu.png",
+      "before": "c983a11c456a12be91148e6526802337a400ae2d5cf11676ac2ab10eeb6e4b9a",
+      "after": null
+    }
+  ]
+}
