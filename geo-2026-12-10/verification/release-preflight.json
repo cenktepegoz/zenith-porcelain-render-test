@@ -1,0 +1,73 @@
+{
+  "release": "geo-2026-12-10",
+  "userApproval": "Explicit approval to publish the verified package, received 2026-12-10.",
+  "service": {
+    "id": "srv-da6788bm8hqs73eqcto0",
+    "workspaceId": "tea-da66ioojo6nc73ehedag",
+    "repo": "cenktepegoz/zenith-porcelain-render-test",
+    "branch": "main",
+    "region": "frankfurt",
+    "runtime": "node",
+    "plan": "starter",
+    "healthPath": "/api/health",
+    "automaticDeploy": "on commit"
+  },
+  "previousLive": {
+    "commit": "0078d54577c24709f460426f13ffe1518dae0dcf",
+    "deploy": "dep-dc8rdaueddts73dpe0vg",
+    "healthVersion": "renewal-light-2026-12-03"
+  },
+  "baselineHealth": [
+    {
+      "url": "https://zenithporcelain.com/api/health",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "renewal-light-2026-12-03",
+        "timestamp": "2026-12-10T12:02:45.420Z"
+      },
+      "seconds": 0.529
+    },
+    {
+      "url": "https://zenith-porcelain-test.onrender.com/api/health",
+      "status": 200,
+      "health": {
+        "status": "ok",
+        "service": "zenith-porcelain",
+        "version": "renewal-light-2026-12-03",
+        "timestamp": "2026-12-10T12:02:45.913Z"
+      },
+      "seconds": 0.511
+    }
+  ],
+  "ci": "No pull-request workflow runs exist for the reviewed head. Local production build and release tests are the available preflight evidence; no CI-pass claim.",
+  "databaseMigrations": "None introduced.",
+  "infrastructureChanges": "None. Existing service, plan, domain, region and environment settings retained.",
+  "rollback": {
+    "triggers": [
+      "New release fails startup or HTTP readiness",
+      "Homepage, catalogue, language navigation, downloads or enquiry preparation fail after traffic moves",
+      "Sustained new HTTP 5xx failures or material latency regression during observation"
+    ],
+    "targetDeploy": "dep-dc8rdaueddts73dpe0vg",
+    "fallback": "Create a reverting commit restoring the previous live tree on main, retaining branch history, if direct artifact rollback is unavailable. No database or external message state is changed by this release.",
+    "automaticDeployCaveat": "Dashboard rollback disables auto deploy; API rollback does not. Recheck service configuration after any rollback."
+  },
+  "postLivePlan": [
+    "Check Render live status and exact source commit against /api/health sourceCommit and version",
+    "Verify 429 sitemap routes and reciprocal canonical/hreflang",
+    "Audit internal hrefs and fragments",
+    "Run production-applicable browser/HTTP cases; isolate consent translation and persistence by locale with fresh contexts",
+    "Compare revised PDF metadata and bytes; inspect page and consent behavior",
+    "Observe health and HTTP metrics/logs for 15 minutes"
+  ],
+  "scope": "Preflight and rollout plan; not proof of publication.",
+  "localChecks": {
+    "productionBuild": "passed",
+    "browserHttpTests": 38,
+    "overlaySafetyTests": 5,
+    "sourceOperations": 88,
+    "realBaselineReplay": "passed; idempotent; all hashes match"
+  }
+}

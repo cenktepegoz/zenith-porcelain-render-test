@@ -1,11 +1,11 @@
 {
   "stats": {
-    "startTime": "2026-12-10T11:52:21.327Z",
-    "duration": 20063.226000000002,
-    "expected": 37,
+    "startTime": "2026-12-10T12:04:10.514Z",
+    "duration": 16852.474,
+    "expected": 38,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
   },
-  "scope": "37 local production-preview tests. 234 surface responses, separate code/brand/dimension records in HTML and schema, exclusion of conflicting/tile records, regional source scope, nominal/manufacturing distinction, and prior PDF/gallery/navigation/location/localization/media regressions. No deployment, stock, certification or ranking claim."
+  "scope": "38 local production-preview cases: GEO release health identity plus product/manufacturer, PDF, gallery, language, navigation, location, consent, search and enquiry preparation checks. Not a production publication result."
 }

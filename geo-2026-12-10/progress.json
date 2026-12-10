@@ -223,7 +223,7 @@
   },
   "latest_local_checks": {
     "production_build": "passed",
-    "e2e_tests": 37,
+    "e2e_tests": 38,
     "overlay_tests": 5,
     "localized_mobile_pages": 92,
     "canonical_and_hreflang_urls": 429,
@@ -232,7 +232,7 @@
     "product_source_records": 117,
     "verified_product_technical_records": 87,
     "brand_mobile_pages": 12,
-    "overlay_source_operations": 86,
+    "overlay_source_operations": 88,
     "pdf_backed_product_models": 15,
     "responsive_media_sources": 136,
     "localized_mobile_hero_pages": 92,
@@ -262,5 +262,11 @@
     ],
     "unchanged_pages_pixel_verified": 28,
     "publication": "local only"
+  },
+  "releaseApproval": {
+    "approved": true,
+    "date": "2026-12-10",
+    "reviewedHead": "9a6be514c0a559053bd0520d489e9242385f7ffc",
+    "scope": "Publish verified GEO package to existing production service; evidence gaps remain tracked."
   }
 }

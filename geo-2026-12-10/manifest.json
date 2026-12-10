@@ -430,6 +430,16 @@
       "path": "tests/release/manufacturer-options.spec.ts",
       "before": null,
       "after": "4bd076597a8426ff0e313168a6b54caedb6f591a1a8aa85349995a890e8eda58"
+    },
+    {
+      "path": "app/api/health/route.ts",
+      "before": "3d9f99195ad236e21df3f2b68ec5f854e407ccefe9cfa0bb260589597fab289e",
+      "after": "50163942c73dd534dbac9fb00697e861387702f4c16ccb744b0d117c26be3a37"
+    },
+    {
+      "path": "tests/release/health.spec.ts",
+      "before": null,
+      "after": "d685dec2e79140086d886d695a2cf7264e63c90db0690895aad403dedb778b44"
     }
   ]
 }

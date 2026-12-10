@@ -8116,3 +8116,23 @@ Binary file removed: public/images/zenith-porselen-tezgah-karsilastirma-tablosu.
 + await page.goto(surfaceHref('florim-marble-sequoia',en));const groups=page.locator('section[aria-labelledby="manufacturer-slab-groups"]');await expect(groups).toContainText('1597 × 3197');await expect(groups).toContainText(en?'with mesh':'file arkalıklı');await expect(groups.locator('tbody tr')).toHaveCount(2);}
 + await page.setViewportSize({width:390,height:844});await page.goto(surfaceHref('t-one-calacatta-unique'));await expect(page.locator('[data-manufacturer-sku]')).toHaveCount(8);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
 +});
+--- a/app/api/health/route.ts
++++ b/app/api/health/route.ts
+@@ -5,7 +5,9 @@
+     {
+       status: "ok",
+       service: "zenith-porcelain",
+-      version: process.env.APP_VERSION || "development",
++      version: "geo-2026-12-10",
++      baseVersion: process.env.APP_VERSION || "development",
++      sourceCommit: process.env.RENDER_GIT_COMMIT || null,
+       timestamp: new Date().toISOString(),
+     },
+     {
+--- a/tests/release/health.spec.ts
++++ b/tests/release/health.spec.ts
+@@ -0,0 +1,4 @@
++import {test,expect} from '@playwright/test';
++test('Health identifies the GEO release and remains uncached',async({request})=>{
++ const response=await request.get('/api/health');expect(response.status()).toBe(200);expect(response.headers()['cache-control']).toContain('no-store');const health=await response.json();expect(health.status).toBe('ok');expect(health.service).toBe('zenith-porcelain');expect(health.version).toBe('geo-2026-12-10');expect(Number.isNaN(Date.parse(health.timestamp))).toBe(false);
++});
