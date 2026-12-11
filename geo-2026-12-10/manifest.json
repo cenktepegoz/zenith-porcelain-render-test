@@ -369,7 +369,7 @@
     {
       "path": "app/components/media-attribution.tsx",
       "before": null,
-      "after": "a39e149a24cc331606b772dfddfcd6976f26c4cd5d857e5a94da0fc7ddd86430"
+      "after": "cdb016c0a47b24ffb5da6d4d6b7acdba9da471c720af067db1f846692c055958"
     },
     {
       "path": "app/components/media-attribution.css",
@@ -389,7 +389,7 @@
     {
       "path": "tests/release/gallery-evidence.spec.ts",
       "before": null,
-      "after": "645fc7eb9c87586de54d60aa1e386658ebb2b43323fec766afb703201b8c35be"
+      "after": "d1fc0886bd10f993e8579928bb0fc31648f617189a9bb840414854c55ec3246f"
     },
     {
       "path": "app/localized-routes.ts",
