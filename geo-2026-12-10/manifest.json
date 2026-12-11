@@ -24,7 +24,7 @@
     {
       "path": "app/components/renewal/home.tsx",
       "before": "d173c3db2f4680eeecc5c1d83453c2849227be86c5682f9c13688b8c48de6e2a",
-      "after": "23ac5084d8e2cc660533935b3b6e6e092d825c3f04d619f3a34fd8bf0167e104"
+      "after": "edb705eaf3dd7c46440afa3514da6e525b0ea394d3b06b3161b1eb72d7e98389"
     },
     {
       "path": "app/components/footer.tsx",
@@ -64,7 +64,7 @@
     {
       "path": "app/sitemap.ts",
       "before": "5f87dc260e2a413398ce0707db8c6a94c3128b2d7db802a9967c68553f8e9dc5",
-      "after": "204b5918a02694378ff9b917ce239cffded64e42264930dfec3a67d7b347ba52"
+      "after": "e0954c87362f4ff6a9c6d435e03aa10b3106c0120a57fa5db00f1c27495b97be"
     },
     {
       "path": "package.json",
@@ -404,7 +404,7 @@
     {
       "path": "app/components/editorial-navigation.tsx",
       "before": "b00cfed6703a7bd2d7670243971de2358d8997ac8dd5aa18ca1a2a5b6c2b4657",
-      "after": "349406361e7239dfd10c5dbe677416b57668fced274a84df8a68897f62a7b971"
+      "after": "50085d731120519220f1f03dfaa56501783cb18684e24647df752b64cef69044"
     },
     {
       "path": "scripts/audit-internal-links.mjs",
@@ -485,6 +485,61 @@
       "path": "app/profesyoneller/page.tsx",
       "before": "f84512365b62160be68c8f72b966968a2bc0ed5f4ed4b7fa24a1135672b1d349",
       "after": "21c8a7845ff3724f2d202dc331115be3e4377a83b8af13e6dbe0d0fa37101edd"
+    },
+    {
+      "path": "app/components/renewal/design-film.tsx",
+      "before": null,
+      "after": "8a7e18188cec4fe220bf6b9374f2be563aa74895967ce0498a647a6b89bc1bdc"
+    },
+    {
+      "path": "app/components/renewal/design-film.css",
+      "before": null,
+      "after": "f8a1583af719c695939db62174f7e5536be70635318cabc974d90a4f526ed451"
+    },
+    {
+      "path": "app/lib/design-film.ts",
+      "before": null,
+      "after": "ab1fa46620335d77204c931a229a984ae62ac90ba214842079435d4df8ba7c40"
+    },
+    {
+      "path": "app/videolar/kisiye-ozel-mutfak-tasarimi/page.tsx",
+      "before": null,
+      "after": "419a3ff0c2cc6fd26f58cdeda5dda01c3076017d329d0e20bc2b22912959d2c2"
+    },
+    {
+      "path": "app/en/videos/bespoke-kitchen-design/page.tsx",
+      "before": null,
+      "after": "c345d5d0878782df0370aa7df159a4969ed04948231397c4d0e073620054963f"
+    },
+    {
+      "path": "public/media/zenith-kitchen-design-2026-12-11.mp4",
+      "before": null,
+      "after": "254e915244d36e277f0d2432d41a96996b882babf085ec30d80c432e68d54edd"
+    },
+    {
+      "path": "public/media/zenith-kitchen-design-2026-12-11.jpg",
+      "before": null,
+      "after": "6de18e5f68a5c3b094193699a1132a4787eb1779621cc834de79e4eb526fc728"
+    },
+    {
+      "path": "tests/release/design-film.spec.ts",
+      "before": null,
+      "after": "27aa39f4547644191da8cdd14e41409034568313f3fd7a9b5839e2dae0e2e98a"
+    },
+    {
+      "path": "proxy.ts",
+      "before": "c01b742ec110ae316237460715e1101bed8bf9955aeb9cbd0e6ac0086e40fe66",
+      "after": "ea19277f54df24e7765438e43b422ea89f3192d130fa4579df58a4f98d737caa"
+    },
+    {
+      "path": "app/components/installation-service-page.tsx",
+      "before": "9126711bfdf8593466b37f1af58ccfe92503743031e1acd593924782c20c3bea",
+      "after": "6adc88855d3a13a6f6046b7b7b79ebca1c9cf5ecf333d009ca1906603a437456"
+    },
+    {
+      "path": "app/components/renewal/enquiry.tsx",
+      "before": "8e28b5b090fba078c4fb1ec22ae85fa1fa061f1cd5bbeab4215149b83260270c",
+      "after": "f911295c6a9f0362fd4df3345d543693933b0154ac7aa852585830acb9a68e9d"
     }
   ]
 }

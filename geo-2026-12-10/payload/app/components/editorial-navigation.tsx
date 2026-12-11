@@ -31,7 +31,7 @@ function languagesFor(pathname: string, englishHref?: string, turkishHref?: stri
   const current = locales.find(l => l === segments[0]);
   const path = (current ? segments.slice(1) : segments).join("/");
   if (pathname.startsWith('/urunler/') || pathname.startsWith('/en/products/')) {const id=segments.at(-1);return [item('TR',`/urunler/${id}`),item('EN',`/en/products/${id}`)];}
-  const paired=[['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources'],['/arama','/en/search']];
+  const paired=[['/videolar/kisiye-ozel-mutfak-tasarimi','/en/videos/bespoke-kitchen-design'],['/talep','/en/enquiry'],['/teknik-kaynaklar','/en/resources'],['/arama','/en/search']];
   for(const [tr,en] of paired)if(pathname===tr||pathname===en)return [item('TR',tr),item('EN',en)];
   const key = current ? pageKeyFromRoute(current, path) : localizedPageKeys.find(k => k === path);
   if (key !== undefined) return [item("TR", key ? `/${key}` : "/"), ...publishedLocalesForPage(key).map(l => item(l.toUpperCase(), localizedHref(l, key)))];
